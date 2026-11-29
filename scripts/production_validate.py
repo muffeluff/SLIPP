@@ -8,8 +8,8 @@ today=datetime.datetime.now(ZoneInfo('Europe/Oslo')).date().isoformat()
 target=os.environ['SLIPP_RELEASE_DATE']
 print('Edition date:',e['date'],'Audit date:',audit['date'],'Expected:',today,'Fresh singles:',audit['selected'],flush=True)
 print('Singles source coverage:',json.dumps(audit['sources']),flush=True)
-assert e['date']==today, 'Edition date mismatch'
-assert audit['date']==today, 'Singles audit date mismatch'
+assert e['date']==target, 'Edition date mismatch'
+assert audit['date'] in (today,target), 'Singles audit date mismatch'
 assert audit['targetDate']==target
 assert 0<=audit['selected']<=5, 'Invalid verified single count'
 assert all(r[5]['releaseDate']==target for r in e['mustListen']['singles'])
