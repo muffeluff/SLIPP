@@ -165,7 +165,7 @@ def norwegian(artist):
         query='artist:"'+artist.replace('"','')+'" AND country:NO'
         res=requests.get('https://musicbrainz.org/ws/2/artist',params={'query':query,'fmt':'json','limit':10},headers={'User-Agent':'SLIPP/1.0 (https://slipp.info)'},timeout=15)
         if not res.ok:return False
-        return any(norm(a.get('name',''))==norm(artist) and a.get('country')=='NO' and a.get('score',0)==100 for a in res.json().get('artists',[]))
+        return any(norm(a.get('name',''))==norm(artist) and a.get('country')=='NO' and int(a.get('score',0))>=90 for a in res.json().get('artists',[]))
     except Exception:return False
 norway_items=[]
 for a in pop['genres'].get('Norsk musikk',[])[:40]:
@@ -185,6 +185,72 @@ for score,row in sorted(norway_items,key=lambda x:-x[0]):
     unique.setdefault((norm(row[0]),norm(row[1])),row)
 genres['Norsk musikk']=[dict(source='SLIPP',title='Ukens album',date=date,items=list(unique.values())[:5])]
 genres={g:genres[g] for g in ['Indie','Norsk musikk','R&B','Rock','Country','Pop','Hip-hop','Jazz','Elektronisk','Metal']}
+# Targeted discovery for underfilled categories, independent of chart placement.
+def mb_search(entity,query,limit=40):
+    time.sleep(2)
+    try:
+        res=requests.get('https://musicbrainz.org/ws/2/'+entity,params={'query':query,'fmt':'json','limit':limit},headers={'User-Agent':'SLIPP/1.0 (https://slipp.info)'},timeout=20)
+        if res.ok:return res.json()
+        print('MusicBrainz discovery HTTP',res.status_code)
+    except Exception as exc:print('MusicBrainz discovery',type(exc).__name__)
+    return {}
+def targeted(genre,existing):
+    date_query=' AND firstreleasedate:['+start+' TO '+target+']'
+    if genre=='Country':
+        groups=mb_search('release-group','primarytype:album AND (tag:country OR tag:americana OR tag:bluegrass)'+date_query).get('release-groups',[])
+    else:
+        releases=mb_search('release','country:NO AND primarytype:album AND status:official AND date:['+start+' TO '+target+']',100).get('releases',[])
+        groups=[]
+        for rel in releases:
+            group=rel.get('release-group',{})
+            if group.get('primary-type')!='Album':continue
+            groups.append(dict(group,**{'artist-credit':rel.get('artist-credit',[]),'title':group.get('title') or rel.get('title'),'first-release-date':group.get('first-release-date','')}))
+    found=[];keys={(norm(r[0]),norm(r[1])) for r in existing}
+    checked=set()
+    for group in groups[:40]:
+        if group.get('secondary-types') or group.get('primary-type')!='Album':continue
+        title=group.get('title','')
+        artist=''.join(x.get('name',x.get('artist',{}).get('name',''))+x.get('joinphrase','') for x in group.get('artist-credit',[]))
+        k=(norm(artist),norm(title))
+        if not all(k) or k in keys or k in checked or excluded(title):continue
+        checked.add(k)
+        if genre=='Norsk musikk' and not norwegian(artist):continue
+        try:
+            time.sleep(2)
+            res=get('https://itunes.apple.com/search',params=dict(term=artist+' '+title,entity='album',country='NO' if genre=='Norsk musikk' else 'US',limit=15))
+            if res.status_code in (403,429):break
+            for x in res.json().get('results',[]):
+                if (norm(x.get('artistName','')),norm(x.get('collectionName','')))!=k or x.get('trackCount',0)<7:continue
+                rd=x.get('releaseDate','')[:10]
+                if not start<=rd<=target:continue
+                first=group.get('first-release-date','')
+                if first and not start<=first<=target:continue
+                primary=x.get('primaryGenreName','')
+                if genre=='Country' and genre_of(primary)!='Country':continue
+                art=x.get('artworkUrl100','')
+                if not art:continue
+                im=get(art,stream=True);ok=im.ok and im.headers.get('Content-Type','').startswith('image/');im.close()
+                if not ok:continue
+                row=[artist,title,primary,'',art,dict(releaseDate=rd,articles=coverage(artist,title),signals=[],catalogId=str(x.get('collectionId','')),catalogUrl=x.get('collectionViewUrl',''),verification='MusicBrainz and iTunes')]
+                entry=sp.get(norm(artist)+'|'+norm(title))
+                if entry:row[5]['spotifyUrl']=entry['album'].get('external_urls',{}).get('spotify','')
+                if genre=='Country' and duplicate(row):continue
+                found.append((ranking(row,0,len(entry['markets']) if entry else 0),row))
+                break
+        except Exception:continue
+    print('Targeted discovery',genre,'checked',len(checked),'verified',len(found))
+    return sorted(found,key=lambda x:-x[0])
+for genre in ['Country','Norsk musikk']:
+    items=genres[genre][0]['items']
+    if len(items)>=5:continue
+    for score,row in targeted(genre,items):
+        if len(items)>=5:break
+        if genre=='Country':
+            if duplicate(row):continue
+            seen_titles.add((norm(row[0]),norm(row[1])))
+            if row[5].get('catalogId'):seen_ids.add(row[5]['catalogId'])
+            ranked.append((score,row))
+        items.append(row)
 if not ranked:raise RuntimeError('No verified catalog results; existing edition preserved')
 stamp=old['date']
 ep='archive/'+stamp+'-pretest.json'
