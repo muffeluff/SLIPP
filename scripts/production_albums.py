@@ -7,7 +7,7 @@ def write(p,d):
     Path(p).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
 today=datetime.datetime.now(ZoneInfo('Europe/Oslo')).date()
 target=os.environ.get('SLIPP_RELEASE_DATE',str(today))
-date=str(today)
+date=target
 start=str(datetime.date.fromisoformat(target)-datetime.timedelta(days=6))
 pop=read('album-popularity.json')
 old=read('edition.json')
