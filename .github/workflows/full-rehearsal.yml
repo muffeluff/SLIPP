@@ -34,7 +34,7 @@ jobs:
           e=json.loads((p/'edition.json').read_text())
           g=json.loads((p/'genres.json').read_text())
           a=json.loads((p/'singles-audit.json').read_text())
-          assert set(g)=={'Indie','Rock','Pop','Hip-hop','Country','Jazz','Metal','Elektronisk'}
+          assert set(g)=={'Indie','Rock','Pop','Hip-hop','Country','Jazz','Metal','Elektronisk','R&B','Norsk musikk'}
           assert len(e['mustListen']['singles'])==a['selected']
           print('Albums:',len(e['mustListen']['albums']))
           print('Singles:',a['selected'])
