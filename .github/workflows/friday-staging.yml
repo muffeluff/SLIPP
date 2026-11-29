@@ -31,8 +31,9 @@ jobs:
         run: |
           pip install requests beautifulsoup4 feedparser
           if python -c 'import json,os; e=json.load(open("staging/edition.json")); a=json.load(open("staging/singles-audit.json")); assert e["date"]==a["targetDate"]==os.environ["SLIPP_RELEASE_DATE"]; assert a["selected"]==5'; then
-            exit 0
-          fi
+            cp staging/edition.json staging/genres.json staging/singles-audit.json .
+            python scripts/production_validate.py
+          else
           if python -c 'import json,os; assert json.load(open("staging/edition.json"))["date"]==os.environ["SLIPP_RELEASE_DATE"]'; then
             cp staging/edition.json staging/genres.json .
           else
@@ -42,14 +43,19 @@ jobs:
           fi
           python scripts/production_singles.py
           if test -f staging/singles-audit.json && python -c 'import json,os; a=json.load(open("staging/singles-audit.json")); b=json.load(open("singles-audit.json")); assert a["targetDate"]==os.environ["SLIPP_RELEASE_DATE"] and a["selected"]>b["selected"]'; then
-            exit 0
+            cp staging/edition.json staging/genres.json staging/singles-audit.json .
           fi
           python scripts/production_validate.py
+          fi
           mkdir -p staging
           cp edition.json genres.json singles-audit.json staging/
           cp editorial/album-reviews.json staging/
           git config user.name "SLIPP staging"
           git config user.email "actions@users.noreply.github.com"
           git add staging/
+          if python -c 'import json; a=json.load(open("singles-audit.json")); assert a["selected"]==5'; then
+            python -c 'import json; from pathlib import Path; g=json.load(open("genres.json")); g.pop("Norsk musikk",None); Path("genres.json").write_text(json.dumps(g,ensure_ascii=False,indent=2)+"\n"); e=json.load(open("edition.json")); e["sections"]=[s for s in e["sections"] if not s["title"].startswith("Norsk musikk")]; Path("edition.json").write_text(json.dumps(e,ensure_ascii=False,indent=2)+"\n")'
+            git add edition.json genres.json singles-audit.json editorial/album-reviews.json
+          fi
           git diff --cached --quiet || git commit -m "Stage verified Friday edition"
           git push origin HEAD:main
