@@ -32,7 +32,7 @@ jobs:
           e=json.load(open('edition.json'));g=json.load(open('genres.json'))
           end=datetime.date.fromisoformat(os.environ['SLIPP_RELEASE_DATE']);start=end-datetime.timedelta(days=6)
           rows=[r for sections in g.values() for s in sections for r in s['items']]
-          assert len(g)==8 and rows
+          assert len(g)==10 and rows
           assert all(start.isoformat()<=r[5]['releaseDate']<=end.isoformat() for r in rows)
           assert len({(r[0].casefold(),r[1].casefold()) for r in rows})==len(rows)
           for genre,sections in g.items():
