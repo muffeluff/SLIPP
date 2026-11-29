@@ -1,6 +1,1266 @@
 {
-  "updated": "2026-11-28T14:07:57.899918+00:00",
+  "updated": "2026-11-29T14:10:29.626042+00:00",
   "articles": [
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "She Witnessed Something Horrible as a Kid. Her Movie About It Is Already a Milestone",
+      "url": "https://www.rollingstone.com/tv-movies/tv-movie-features/josephine-beth-de-araujo-interview-1235653079/",
+      "tags": [
+        "TV & Movies",
+        "TV & Movies Features",
+        "Channing Tatum",
+        "Sundance",
+        "Sundance Film Festival",
+        "Zoe Kravitz"
+      ],
+      "published": "2026-11-29T13:00:00+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The writer-director of 'Josephine' on how she channeled a personal experience into one of the most stunning, moving films of 2026"
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Damon Albarn and Ian McKellen among stars for free audio tours of must-see objects at London Museum",
+      "url": "https://www.nme.com/news/music/damon-albarn-ian-mckellen-free-audio-tours-london-museum-3977218",
+      "tags": [
+        "Music News",
+        "News"
+      ],
+      "published": "2026-11-29T11:40:37+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Six public figures have each selected 10 objects to celebrate the opening of the museum’s new home in Smithfield The post Damon Albarn and Ian McKellen among stars for free audio tours of must-see objects at London Museum appeared first on NME ."
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Trivium's Matt Heafy recalls being bullied by metal peers and shunned by audiences",
+      "url": "https://www.loudersound.com/bands-artists/i-was-18-19-at-the-time-a-scrawny-asian-kid-who-grew-up-playing-video-games-never-did-a-sport-in-his-life-didnt-know-how-to-fight-triviums-matt-heafy-recalls-being-bullied-by-metal-peers-and-shunned-by-audiences",
+      "tags": [
+        "Bands & Artists"
+      ],
+      "published": "2026-11-29T11:00:00+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Trivium's rampant rise in the 2000s was tempered by the treatment they received from older metal stars and their fanbases"
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Metallica may start writing new music “pretty soon”, teases Robert Trujillo: “It feels right”",
+      "url": "https://www.nme.com/news/music/metallica-writing-new-music-soon-robert-trujillo-it-feels-right-3977213",
+      "tags": [
+        "Music News",
+        "News",
+        "Metal"
+      ],
+      "published": "2026-11-29T10:36:40+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The bassist has revealed that he, Kirk Hammett and James Hetfield have already been developing ideas The post Metallica may start writing new music “pretty soon”, teases Robert Trujillo: “It feels right” appeared first on NME ."
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "Jamie Miller’s ‘Babydoll’ is Longest-Running U.K. No. 1 by a Welsh Act in 56 Years",
+      "url": "https://www.billboard.com/music/chart-beat/jamie-miller-babydoll-sixth-week-1236390625/",
+      "tags": [
+        "Chart Beat",
+        "Music",
+        "Billboard UK Charts"
+      ],
+      "published": "2026-11-29T10:36:34+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The last Welsh act to achieve a six-week run came in 1971."
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "Take That Score 10th U.K. No. 1 Album With ‘Dreamers’ With Massive Opening Week",
+      "url": "https://www.billboard.com/music/chart-beat/take-that-dreamers-uk-number-one-1236390622/",
+      "tags": [
+        "Chart Beat",
+        "Music",
+        "Billboard UK",
+        "Billboard UK Charts",
+        "genre pop"
+      ],
+      "published": "2026-11-29T10:36:11+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "They're now tied with ABBA, Elton John and Michael Jackson on the all-time list."
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Scene Queen on perverts, Myspace haircuts and why metal is prettier in pink",
+      "url": "https://www.loudersound.com/bands-artists/interviews/scene-queen-on-perverts-myspace-haircuts-and-why-metal-is-prettier-in-pink-if-youre-upset-by-calling-out-predators-what-does-that-say-about-you",
+      "tags": [
+        "Interviews",
+        "Bands & Artists"
+      ],
+      "published": "2026-11-29T10:00:00+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "A no-holds-barred interview with bimbocore pioneer Scene Queen"
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Peter Hook & The Light announce 2027 UK tour playing Joy Division’s ‘Unknown Pleasures’ and ‘Closer’ in full",
+      "url": "https://www.nme.com/news/music/peter-hook-the-light-announce-2027-uk-tour-playing-joy-divisions-unknown-pleasures-and-closer-in-full-3977208",
+      "tags": [
+        "Music News",
+        "News",
+        "Live Music News",
+        "Post-Punk"
+      ],
+      "published": "2026-11-29T09:33:36+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The announcement follows Joy Division and New Order's induction into the Rock And Roll Hall Of Fame earlier this month The post Peter Hook & The Light announce 2027 UK tour playing Joy Division’s ‘Unknown Pleasures’ and ‘Closer’ in full appeared first on NME ."
+    },
+    {
+      "source": "The Quietus",
+      "sourceId": "thequietus.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Electronica",
+        "Ambient"
+      ],
+      "title": "Wolfgang Voigt’s Gas Turns 30",
+      "url": "https://thequietus.com/opinion-and-essays/anniversary/wolfgang-voigt-gas-albums/",
+      "tags": [
+        "Anniversary",
+        "GAS"
+      ],
+      "published": "2026-11-29T09:19:30+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Long term fan David Stubbs sees Gas as a bridge between Krautrock and \"the great dancefloor movements of the late 20th/early 21st century\" For an immediate, extended introduction to the dense topography of Gas, I recommend track five on Königsforst, the third album in the Gas series, released in 1999. It begins with the ghostly, celestial, blast of Alpine long horns, a looming, three-note motif wh"
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "The Beach Boys co-founder Mike Love dies aged 85: “The deeper the joy, the deeper the sorrow”",
+      "url": "https://www.nme.com/news/music/the-beach-boys-co-founder-mike-love-dies-aged-85-3977204",
+      "tags": [
+        "Music News",
+        "News",
+        "..",
+        "Pop"
+      ],
+      "published": "2026-11-29T08:34:33+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The singer co-wrote some of the band's biggest hits, including ‘Good Vibrations’, ‘California Girls’ and ‘Kokomo’ The post The Beach Boys co-founder Mike Love dies aged 85: “The deeper the joy, the deeper the sorrow” appeared first on NME ."
+    },
+    {
+      "source": "All About Jazz",
+      "sourceId": "allaboutjazz.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Jazz"
+      ],
+      "title": "Nicola Angelucci: Identithree",
+      "url": "https://www.allaboutjazz.com/identithree-nicola-angelucci-gleam-records",
+      "tags": [],
+      "published": "2026-11-29T06:33:26+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Identithree is drummer Nicola Angelucci 's fourth album as leader, named for his trio with pianist Enrico Zanisi and double bassist Enzo Pietropaoli ... [ read more ]"
+    },
+    {
+      "source": "All About Jazz",
+      "sourceId": "allaboutjazz.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Jazz"
+      ],
+      "title": "Michael Pagán Big Band: Burn It Forward",
+      "url": "https://www.allaboutjazz.com/burn-it-forward-michael-pagan-capri-records",
+      "tags": [],
+      "published": "2026-11-29T06:33:20+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Those who had been eagerly awaiting an encore after listening to pianist and composer Michael Pagán 's exemplary big-band recording debut, Pag's Groove (Capri Records, 2005), should find themselves more than amply rewarded by Burn It Forward, which not only embodies many of the remarkable aspects of that earlier album but builds on them to produce a second durable storehouse that is well stocked w"
+    },
+    {
+      "source": "All About Jazz",
+      "sourceId": "allaboutjazz.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Jazz"
+      ],
+      "title": "The Primary Influences: Primary Influences",
+      "url": "https://www.allaboutjazz.com/primary-influences-the-primary-influences-cellar-music-group",
+      "tags": [],
+      "published": "2026-11-29T06:33:14+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Trombonist Steve Davis and pianist David Hazeltine begin a fresh chapter in their musical partnership, already rich with memorable moments, with the release of Primary Influences from their new sextet, The Primary Influences band... [ read more ]"
+    },
+    {
+      "source": "All About Jazz",
+      "sourceId": "allaboutjazz.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Jazz"
+      ],
+      "title": "The Who: The Who By Numbers",
+      "url": "https://www.allaboutjazz.com/the-who-by-numbers-the-who-polydor-records",
+      "tags": [],
+      "published": "2026-11-29T06:33:08+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Like its predecessors, My Generation (Polydor, 2016) and The Who Sell Out (Polydor, 2021), among others in The Who's discography, the five-CD plus Blu-ray Super Deluxe Edition of The Who By Numbers presents a summation of that particular era in the iconic band's history. And as with prior such collections, the streamlined two-CD package offers a discerning look into the essential nature of the now"
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "See Mike Love and Brian Wilson Close Out Their Last Concerts With Same Song",
+      "url": "https://www.rollingstone.com/music/music-news/mike-love-brian-wilson-fun-fun-fun-last-concert-show-1235665687/",
+      "tags": [
+        "Music",
+        "Music News",
+        "Beach Boys",
+        "Mike Love"
+      ],
+      "published": "2026-11-29T06:29:27+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The last time they each took the stage, when they were unable to stand and could barely sing, both men ended the night with 1964's \"Fun, Fun, Fun\""
+    },
+    {
+      "source": "SPIN",
+      "sourceId": "spin.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Pop"
+      ],
+      "title": "Beach Boys Co-Founder Mike Love Dies At 85",
+      "url": "https://www.spinmagazine.com/2026/11/beach-boys-mike-love-obituary/",
+      "tags": [
+        "News",
+        "Mike Love",
+        "Pushly",
+        "the beach boys"
+      ],
+      "published": "2026-11-29T06:25:33+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Mike Love, the Beach Boys co-founder whose bright, nasal tenor and sun-drenched lyrics helped define the sound of California pop, has died at 85. Love died Saturday (Nov. 28), in Malibu, Ca., surrounded by family, according to a statement from his publicist. No cause of death has been announced. “An American cultural icon, he will […]"
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "John Stamos, Carnie Wilson and More Remember Beach Boys’ Mike Love",
+      "url": "https://www.billboard.com/music/music-news/mike-love-tributes-john-stamos-beach-boys-1236390600/",
+      "tags": [
+        "Music",
+        "Music News",
+        "Brian Wilson",
+        "obituary",
+        "The Beach Boys",
+        "tribute"
+      ],
+      "published": "2026-11-29T05:44:57+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "John Stamos, Carnie Wilson and more are remembering the Beach Boys co-founder, who died Saturday (Nov. 28) at 85."
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "John Stamos Mourns Bandmate Mike Love: ‘Tonight, I’ll Cry Myself to Sleep’",
+      "url": "https://www.rollingstone.com/music/music-news/john-stamos-mike-love-tribute-1235665663/",
+      "tags": [
+        "Music",
+        "Music News",
+        "Beach Boys",
+        "John Stamos",
+        "Mike Love"
+      ],
+      "published": "2026-11-29T05:24:06+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "\"It’s been a privilege to have loved someone enough to hurt this much,\" Longtime Beach Boys special guest writes"
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Stewart Copeland is bringing his orchestrated Police tour to the UK: “My 75th year on the planet and 50 years of The Police. Time to celebrate!”",
+      "url": "https://www.loudersound.com/bands-artists/concerts-shows/stewart-copeland-police-deranged-uk-tour-2027",
+      "tags": [
+        "Concerts & Shows",
+        "Bands & Artists",
+        "Live Performances"
+      ],
+      "published": "2026-11-29T05:00:00+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Drummer will play the Royal Albert Hall stage for the first time in his career, delivering classic tracks in a format he says never fails"
+    },
+    {
+      "source": "Consequence",
+      "sourceId": "consequence.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Metal",
+        "Pop"
+      ],
+      "title": "Mike Love, Beach Boys Singer and Co-Founding Member, Dead at 85",
+      "url": "https://consequence.net/2026/11/mike-love-the-beach-boys-dead/",
+      "tags": [
+        "Music News",
+        "Music",
+        "News",
+        "Classic Rock",
+        "Obituary",
+        "Pop"
+      ],
+      "published": "2026-11-29T04:44:50+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Despite controversy with bandmates, the singer and songwriter was an undeniable element in the group's success. Mike Love, Beach Boys Singer and Co-Founding Member, Dead at 85 Travis Bland"
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "Mike Love, Beach Boys Singer & ‘Good Vibrations’ Co-Writer, Dies at 85",
+      "url": "https://www.billboard.com/music/pop/mike-love-beach-boys-dead-1236358912/",
+      "tags": [
+        "Music",
+        "Pop",
+        "genre pop",
+        "Music News",
+        "obituary"
+      ],
+      "published": "2026-11-29T04:36:26+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The sole surviving member of the band's founding Wilson family had been touring with the group just last month before his death."
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "Mike Love, Beach Boys Co-Founder Who Kept Band Alive for 65 Years, Dead at 85",
+      "url": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-dead-obituary-203476/",
+      "tags": [
+        "Music",
+        "Music News",
+        "Beach Boys",
+        "Mike Love",
+        "obit",
+        "Obituary",
+        "The Beach Boys"
+      ],
+      "published": "2026-11-29T04:20:04+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Musician helped define the group’s sublime vocal mix and co-wrote many of its most enduring songs"
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "The Beach Boys’ Mike Love Dead At 85",
+      "url": "https://stereogum.com/2522380/mike-love-beach-boys-dead-at-85/news/",
+      "tags": [
+        "News",
+        "Brian Wilson",
+        "John Stamos",
+        "Mike Love",
+        "The Beach Boys"
+      ],
+      "published": "2026-11-29T04:04:00+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post The Beach Boys’ Mike Love Dead At 85 appeared first on Stereogum ."
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "KATSEYE Postpones Mexico City Concert Due to Illness",
+      "url": "https://www.billboard.com/music/music-news/katseye-mexico-city-concert-canceled-1236390584/",
+      "tags": [
+        "Music",
+        "Music News",
+        "genre pop",
+        "News",
+        "Touring"
+      ],
+      "published": "2026-11-29T02:51:18+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The news comes just weeks after the group called off three other shows on the North American leg of their tour, after Megan suffered a concussion."
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Chris Garza quits Suicide Silence – citing podcast, sobriety and commitment to future wife",
+      "url": "https://www.loudersound.com/bands-artists/i-no-longer-associate-myself-with-suicide-silence-guitarist-chris-garza-quits-citing-podcast-sobriety-and-commitment-to-future-wife",
+      "tags": [
+        "Bands & Artists"
+      ],
+      "published": "2026-11-29T01:00:00+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Chris Garza has left Suicide Silence following the death of his mother and says relationship with future wife is his priority"
+    },
+    {
+      "source": "A Closer Listen",
+      "sourceId": "acloserlisten.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Ambient",
+        "Electronica"
+      ],
+      "title": "Clark ~ Steep Stims II",
+      "url": "https://acloserlisten.com/2026/11/29/clark-steep-stims-ii/",
+      "tags": [
+        "Electronic",
+        "Clark",
+        "Marcello Ursic",
+        "Steep Stims",
+        "Steep Stims II",
+        "Throttle Records"
+      ],
+      "published": "2026-11-29T00:01:42+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "review",
+      "verification": "pending",
+      "excerpt": "A truism commonly credited to any number of people is that some of the best art is made within limitations. In an era of endless choice, limitations are something that have to be artificially imposed by artists themselves as Clark"
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Today’s Wordle answer and hints for #1989 on November 29",
+      "url": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
+      "tags": [
+        "Gaming Guides",
+        "Guides",
+        "-",
+        "Mobile",
+        "PC"
+      ],
+      "published": "2026-11-29T00:01:34+00:00",
+      "firstSeen": "2026-11-24T10:04:56.619450+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "There's no need to lose your streak - here's the 'Wordle' answer for today The post Today’s Wordle answer and hints for #1989 on November 29 appeared first on NME ."
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "‘Connections’ answers and hints for today, November 29",
+      "url": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
+      "tags": [
+        "Gaming Guides",
+        "Guides",
+        "-",
+        "Mobile",
+        "PC"
+      ],
+      "published": "2026-11-29T00:00:27+00:00",
+      "firstSeen": "2026-11-24T10:04:56.619450+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Here are hints, groups and answers for 'Connections' #1267 The post ‘Connections’ answers and hints for today, November 29 appeared first on NME ."
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Globle answer today – here’s the answer and hints for November 29",
+      "url": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
+      "tags": [
+        "Gaming Guides",
+        "Guides",
+        "-",
+        "PC"
+      ],
+      "published": "2026-11-29T00:00:17+00:00",
+      "firstSeen": "2026-11-24T10:04:56.619450+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Where in the world? The post Globle answer today – here’s the answer and hints for November 29 appeared first on NME ."
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Framed answer today – here’s the solution for November 29",
+      "url": "https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186",
+      "tags": [
+        "Gaming Guides",
+        "Guides",
+        "-",
+        "Mobile"
+      ],
+      "published": "2026-11-29T00:00:09+00:00",
+      "firstSeen": "2026-11-24T10:04:56.619450+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "You’ve been framed The post Framed answer today – here’s the solution for November 29 appeared first on NME ."
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "Riding Along With Devo at Macy’s 100th Thanksgiving Day Parade",
+      "url": "https://www.rollingstone.com/music/music-news/devo-macys-thanksgiving-day-parade-whip-it-1235665564/",
+      "tags": [
+        "Music",
+        "Music News",
+        "Devo",
+        "John Popper",
+        "Mark Mothersbaugh"
+      ],
+      "published": "2026-11-28T23:36:14+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Mark Mothersbaugh and Gerald Casale look back on the band's early New York days, the enduring appeal of “Whip It,” and a holiday appearance they never expected"
+    },
+    {
+      "source": "All About Jazz",
+      "sourceId": "allaboutjazz.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Jazz"
+      ],
+      "title": "Higino Andrade: In Depth",
+      "url": "https://www.allaboutjazz.com/in-depth-higino-andrade-melro-preto",
+      "tags": [],
+      "published": "2026-11-28T23:33:00+00:00",
+      "firstSeen": "2026-11-28T14:07:57.899918+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "In Haboku sansui by the 15th-century Japanese monk Sesshū Tōyō, an ink blot on a scroll of washi (traditional Japanese paper) diffuses into the silhouette of an overgrown cliff with a faint roofline against a blurred mountainside. Ink wash paintings (suibokuga) such as this one merely suggest a landscape with their bold strokes and fading splashes, leaving plenty of room for the imagination... [ r"
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "Dolly Parton’s Sister Reacts to ‘Jolene’ Duet From 2026 Soul Train Awards",
+      "url": "https://www.billboard.com/music/awards/dolly-parton-jolene-soul-train-awards-sister-stella-1236390540/",
+      "tags": [
+        "Awards",
+        "Music",
+        "genre country",
+        "genre rb",
+        "Music News",
+        "News",
+        "Soul Train Awards"
+      ],
+      "published": "2026-11-28T23:14:52+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "\"If you’re gonna do something do it with your whole heart and both titties,\" Stella Parton wrote, raving about Mickey Guyton and Brittney Spencer's performance in tribute to the country icon."
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "The Nintendo Switch 2 Is Marked Down Online Ahead of the Holidays With This Black Friday Deal",
+      "url": "https://www.billboard.com/culture/product-recommendations/nintendo-switch-sale-walmart-deals-1235437178/",
+      "tags": [
+        "Culture",
+        "Product Recommendations",
+        "Billboard Family",
+        "Billboard Gaming",
+        "gaming",
+        "NOADS"
+      ],
+      "published": "2026-11-28T22:51:54+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Here's how to score a rare $50 discount on the newest Switch console."
+    },
+    {
+      "source": "London Jazz News",
+      "sourceId": "londonjazznews.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Jazz"
+      ],
+      "title": "Five gigs in December 2026 – a personal selection",
+      "url": "https://ukjazznews.com/five-gigs-in-december-2026-a-personal-selection/",
+      "tags": [
+        "Features/Interviews",
+        "Previews"
+      ],
+      "published": "2026-11-28T21:22:44+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Welcome back to my top five gig picks this month! We’ll be looking at some of the most exciting performances happening across the UK this December. I’m Evie Hill, a jazz vocalist and songwriter, and these are my personal top five UK jazz gigs to attend from a selection of hundreds of great gigs. They’re […] The post Five gigs in December 2026 – a personal selection first appeared on UK Jazz News ."
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "The Best Bug-Out Bags and Emergency Survival Kits",
+      "url": "https://www.rollingstone.com/product-recommendations/lifestyle/best-survival-kit-bug-out-bag-966266/",
+      "tags": [
+        "Lifestyle",
+        "RS Recommends",
+        "camping",
+        "emergency kit",
+        "noads",
+        "Survival"
+      ],
+      "published": "2026-11-28T20:30:12+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "From face masks to food, these backpacks contain all the basic essentials you need to stay safe for up to 72 hours"
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "Kelly Osbourne Reveals Why She Called Off Engagement to Sid Wilson",
+      "url": "https://www.billboard.com/music/music-news/kelly-osbourne-sid-wilson-engagement-split-interview-1236390531/",
+      "tags": [
+        "Music",
+        "Music News",
+        "genre rock"
+      ],
+      "published": "2026-11-28T20:26:01+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The former couple, who share a young son, called off their engagement earlier this year."
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "Here’s Where to Watch WWE Survivor Series: WarGames 2026 Live Online Free",
+      "url": "https://www.billboard.com/culture/product-recommendations/wwe-survivor-series-wargames-2026-watch-live-online-free-1236388475/",
+      "tags": [
+        "Culture",
+        "Product Recommendations",
+        "espn",
+        "how to watch",
+        "NOADS",
+        "streaming",
+        "wwe"
+      ],
+      "published": "2026-11-28T20:00:00+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Don't miss The Bloodline vs. The 946, as well as Dwayne \"The Rock\" Johnson's 30th anniversary of his WWE debut."
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "Macy’s Thanksgiving Day Parade Gives Touching Dolly Parton Tribute",
+      "url": "https://www.rollingstone.com/culture/culture-news/dolly-parton-tribute-thanksgiving-parade-tribute-1235664337/",
+      "tags": [
+        "(Sub)Culture News",
+        "Culture",
+        "Dolly Parton",
+        "thanksgiving day parade"
+      ],
+      "published": "2026-11-28T18:42:10+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "\"So many people have graced this parade with their legendary talent, but nobody embodied the true spirit of this day better than Dolly Parton,\" Al Roker said"
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "Ye Releases New Song ‘Out of My Mind’: Stream It Here",
+      "url": "https://www.billboard.com/music/rb-hip-hop/kanye-west-out-of-my-mind-stream-here-1236390515/",
+      "tags": [
+        "Music",
+        "R&B/Hip-Hop",
+        "genre hiphop",
+        "Music News"
+      ],
+      "published": "2026-11-28T18:28:19+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The track marks the superstar rapper’s second solo release since his March 2026 album, Bully ."
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Test your kvlt knowledge with this ice cold black metal trivia quiz",
+      "url": "https://www.loudersound.com/culture/quiz/black-metal-quiz",
+      "tags": [
+        "Quiz",
+        "Culture"
+      ],
+      "published": "2026-11-28T18:00:00+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Are you grim and frostbitten, or just a black metal poser?"
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "Always Be Prepared With the Best Earthquake Alert Alarms",
+      "url": "https://www.rollingstone.com/product-recommendations/electronics/best-earthquake-alert-alarms-1174530/",
+      "tags": [
+        "Electronics",
+        "RS Recommends",
+        "emergency kit",
+        "noads"
+      ],
+      "published": "2026-11-28T17:59:57+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "If you live in an area impacted by earthquakes, make sure your home has one of these quake detectors"
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "Devo Bring ‘Whip It’ to Thanksgiving Day Parade",
+      "url": "https://www.rollingstone.com/music/music-news/devo-whip-it-thanksgiving-day-parade-1235664212/",
+      "tags": [
+        "Music",
+        "Music News",
+        "Devo",
+        "thanksgiving day parade"
+      ],
+      "published": "2026-11-28T17:44:50+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "New-wave legends hop aboard the GEICO float to bring their 1980 classic to the postponed parade"
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "How to Watch U2 Live at the Tate Modern Streaming Online Free",
+      "url": "https://www.rollingstone.com/music/music-news/watch-u2-bbc-tate-modern-concert-us-streaming-online-free-1235665592/",
+      "tags": [
+        "Music",
+        "Music News",
+        "noads",
+        "RS Recommends",
+        "U2"
+      ],
+      "published": "2026-11-28T17:29:59+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Tonight's hour-long special features the band performing songs from across their extensive catalogue, alongside tracks from new album, Carnaval De Luz"
+    },
+    {
+      "source": "Consequence",
+      "sourceId": "consequence.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Metal",
+        "Pop"
+      ],
+      "title": "Janelle Monáe, Ms. Rachel, Kneecap, More Sign Letter to Venues Macklemore Said Wouldn’t Host “Free Palestine Tour”",
+      "url": "https://consequence.net/2026/11/letter-supporting-macklemore/",
+      "tags": [
+        "Music News",
+        "Music",
+        "News",
+        "Hip-Hop",
+        "Palestine"
+      ],
+      "published": "2026-11-28T17:28:35+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Jane Fonda, Mark Ruffalo, and Allison Russell also signed the letter calling out Madison Square Garden, Crypto.com Arena, Chase Center, and more. Janelle Monáe, Ms. Rachel, Kneecap, More Sign Letter to Venues Macklemore Said Wouldn’t Host “Free Palestine Tour” Travis Bland"
+    },
+    {
+      "source": "The Line of Best Fit",
+      "sourceId": "thelineofbestfit.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Pop"
+      ],
+      "title": "Fontaines D.C. live in London",
+      "url": "https://www.thelineofbestfit.com/features/photos/fontaines-d-c-live-photos-o2-arena-2026",
+      "tags": [
+        "Features",
+        "Photos"
+      ],
+      "published": "2026-11-28T17:00:00+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Fontaines D.C. wrap up their UK and EU tour with a sold-out show at London's O2 Arena."
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Clutch frontman Neil Fallon says early days felt like \"what I'm gonna do before I get a job I hate\"",
+      "url": "https://www.loudersound.com/bands-artists/clutch-frontman-neil-fallon-says-early-days-of-band-felt-like-what-im-gonna-do-before-i-get-a-job-i-hate",
+      "tags": [
+        "Bands & Artists"
+      ],
+      "published": "2026-11-28T17:00:00+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "It took Neil Fallon 10 years to believe that being in Clutch might be something more than a passion project"
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "How Orbit Culture went from Swedish backwoods to metal's biggest stages",
+      "url": "https://www.loudersound.com/bands-artists/interviews/orbit-culture-niklas-karlsson-interview-metal-hammer-2026",
+      "tags": [
+        "Interviews",
+        "Bands & Artists"
+      ],
+      "published": "2026-11-28T16:00:00+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Orbit Culture vocalist Niklas Karlsson shares how he went from backwoods hopeful to hanging out with metal's best bands"
+    },
+    {
+      "source": "Angry Metal Guy",
+      "sourceId": "angrymetalguy.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Iommi – From the Dark Review",
+      "url": "https://www.angrymetalguy.com/iommi-from-the-dark-review/",
+      "tags": [
+        "Reviews",
+        "2026",
+        "4.0",
+        "Ark",
+        "Black Sabbath",
+        "BMG",
+        "British Metal",
+        "Candlemass",
+        "Dio",
+        "Doom Metal",
+        "From the Dark",
+        "Fury",
+        "Heaven & Hell",
+        "Heavy Metal",
+        "Iommi",
+        "Jorn",
+        "Masterplan",
+        "Mercyful Fate",
+        "Oct26",
+        "Review"
+      ],
+      "published": "2026-11-28T15:57:26+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "review",
+      "verification": "pending",
+      "excerpt": "\"It has been way too long since Tony Iommi's riffs have last graced new music in proper full-length form. Aside from Heaven & Hell 's excellent The Devil You Know in 2009 and Black Sabbath 's 2013 farewell, the previous time we heard of Iommi was 2005 Glenn Hughes collaboration Fused . A whopping 21 years ago! Some of our younger readers weren't even born yet. As such, there was simply no way a re"
+    },
+    {
+      "source": "Consequence",
+      "sourceId": "consequence.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Metal",
+        "Pop"
+      ],
+      "title": "Ginuwine Is on a Mission to Take Back His Master Tapes in Absurd AI Video Game",
+      "url": "https://consequence.net/2026/11/ginuwine-ai-video-game/",
+      "tags": [
+        "Music News",
+        "News",
+        "Video Games"
+      ],
+      "published": "2026-11-28T15:37:47+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The R&B singer goes face-to-face with an evil Sony Music executive in the outlandish web game. Ginuwine Is on a Mission to Take Back His Master Tapes in Absurd AI Video Game Travis Bland"
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "How Rage Against the Machine Beat Simon Cowell to Christmas No. 1",
+      "url": "https://metalinjection.net/editorials/how-rage-against-the-machine-beat-simon-cowell-to-christmas-no-1",
+      "tags": [
+        "Editorials",
+        "Rage Against The Machine"
+      ],
+      "published": "2026-11-28T15:18:17+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Fed up with Simon Cowell owning the UK Christmas chart, two fans rallied more than half a million buyers behind Rage Against the Machine. The post How Rage Against the Machine Beat Simon Cowell to Christmas No. 1 appeared first on Metal Injection ."
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Watch: Gojira's Mario Duplantier Releases New Drum Solo Video \"In Limbo\"",
+      "url": "https://metalinjection.net/news/watch-gojiras-mario-duplantier-releases-new-drum-solo-video-in-limbo",
+      "tags": [
+        "Latest News",
+        "In the News",
+        "Gojira",
+        "mario duplantier"
+      ],
+      "published": "2026-11-28T15:16:15+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Gojira fans know a thing or two about living in limbo. A new album from the French titans was promised for 2026, but the calendar is down to its last […] The post Watch: Gojira's Mario Duplantier Releases New Drum Solo Video \"In Limbo\" appeared first on Metal Injection ."
+    },
+    {
+      "source": "London Jazz News",
+      "sourceId": "londonjazznews.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Jazz"
+      ],
+      "title": "Roberto Bonati ParmaFrontiere Orchestra – ‘Be a Candle In The Darkness’",
+      "url": "https://ukjazznews.com/roberto-bonati-parmafrontiere-orchestra-be-a-candle-in-the-darkness/",
+      "tags": [
+        "Albums",
+        "Reviews"
+      ],
+      "published": "2026-11-28T15:13:32+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Be a Candle In The Darkness by the Roberto Bonati ParmaFrontiere Orchestra, belongs firmly within the long tradition of jazz being not just a medium for musical innovation but also a vehicle for political expression, with landmark antecedents such as Sonny Rollins’ Freedom Suite or Max Roach’s We Insist!. The work is conceived almost to […] The post Roberto Bonati ParmaFrontiere Orchestra – ‘Be a "
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Billy Strings and Trey Anastasio Cover Metallica, Slipknot Drop a New Dr. Marten's Collab + More Top Stories of the Week",
+      "url": "https://metalinjection.net/injection-reflection/billy-strings-and-trey-anastasio-cover-metallica-slipknot-drop-a-new-dr-martens-collab-more-top-stories-of-the-week",
+      "tags": [
+        "Injection Reflection",
+        "Slipknot",
+        "Billy Strings",
+        "Trey Anastasio"
+      ],
+      "published": "2026-11-28T14:39:24+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Plus some big tours, Jim Root gets real about Slipknot's next album + more. The post Billy Strings and Trey Anastasio Cover Metallica, Slipknot Drop a New Dr. Marten's Collab + More Top Stories of the Week appeared first on Metal Injection ."
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Oathbreaker Share Previously Unreleased Cocteau Twins Cover",
+      "url": "https://stereogum.com/2522279/oathbreaker-share-previously-unreleased-cocteau-twins-cover/music/",
+      "tags": [
+        "New Music",
+        "Club Kid",
+        "Cocteau Twins",
+        "Oathbreaker"
+      ],
+      "published": "2026-11-28T14:14:18+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Oathbreaker Share Previously Unreleased Cocteau Twins Cover appeared first on Stereogum ."
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "John Carpenter Will Give “Piece Of Shit” William Shatner Another Chance To Greet Him",
+      "url": "https://stereogum.com/2522275/john-carpenter-will-give-piece-of-shit-william-shatner-another-chance-to-greet-him/news/",
+      "tags": [
+        "News",
+        "John Carpenter",
+        "William Shatner"
+      ],
+      "published": "2026-11-28T14:02:23+00:00",
+      "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post John Carpenter Will Give “Piece Of Shit” William Shatner Another Chance To Greet Him appeared first on Stereogum ."
+    },
     {
       "source": "Louder",
       "sourceId": "loudersound.com",
@@ -64,7 +1324,7 @@
       "firstSeen": "2026-11-28T14:07:57.899918+00:00",
       "kind": "other",
       "verification": "pending",
-      "excerpt": "What Remains brings together two well established musicians from the improvised music community, vocalist Maggie Nicols and multi-instrumentalist Phil Durrant with the young drummer  Emil Karlsen who has become a key member of that community, having studied at Leeds Conservatoire and made his base in the city, seemingly because there are more opportunities to play free jazz […] The post Maggie Nic"
+      "excerpt": "What Remains brings together two well established musicians from the improvised music community, vocalist Maggie Nicols and multi-instrumentalist Phil Durrant with the young drummer from Norway Emil Karlsen who has become a key member of that community, having studied at Leeds Conservatoire and made his base in the city, partly because he was impressed with […] The post Maggie Nicols Phil Durrant "
     },
     {
       "source": "Metal Injection",
@@ -377,22 +1637,6 @@
       "genres": [
         "Jazz"
       ],
-      "title": "Higino Andrade: In Depth",
-      "url": "https://www.allaboutjazz.com/in-depth-higino-andrade-melro-preto",
-      "tags": [],
-      "published": "2026-11-28T06:33:30+00:00",
-      "firstSeen": "2026-11-28T14:07:57.899918+00:00",
-      "kind": "other",
-      "verification": "pending",
-      "excerpt": "In Haboku sansui by the 15th-century Japanese monk Sesshū Tōyō, an ink blot on a scroll of washi (traditional Japanese paper) diffuses into the silhouette of an overgrown cliff with a faint roofline against a blurred mountainside. Ink wash paintings (suibokuga) such as this one merely suggest a landscape with their bold strokes and fading splashes, leaving plenty of room for the imagination... [ r"
-    },
-    {
-      "source": "All About Jazz",
-      "sourceId": "allaboutjazz.com",
-      "sourceType": "editorial",
-      "genres": [
-        "Jazz"
-      ],
       "title": ": Phillip Golub's Notes Between the Notes",
       "url": "https://www.allaboutjazz.com/phillip-golubs-notes-between-the-notes",
       "tags": [],
@@ -511,7 +1755,7 @@
       "firstSeen": "2026-11-28T14:07:57.899918+00:00",
       "kind": "other",
       "verification": "pending",
-      "excerpt": "The Go-Betweens' Robert Forster has a novel out – it joins a wretched parade of books by pop musicians hellbent on parlaying their fame in the publishing world Earlier this year, Robert Forster, ex-Go-Between and respected elder-statesman of indie rock, did something only a handful of his peers have had the nerve – or foolhardiness – to do before. He put his reputation on the line, flung all cauti"
+      "excerpt": "The Go-Betweens' Robert Forster has a novel out – it joins a wretched parade of books by pop musicians hellbent on parlaying their fame in the publishing world, says W.B. Gooderham Earlier this year, Robert Forster, ex-Go-Between and respected elder-statesman of indie rock, did something only a handful of his peers have had the nerve – or foolhardiness – to do before. He put his reputation on the "
     },
     {
       "source": "Louder",
@@ -672,100 +1916,6 @@
       "kind": "review",
       "verification": "pending",
       "excerpt": "Birdsong and flowing water are familiar staples of field recording, and both feature in Nicola Di Croce’s Attuning To / Resonating With (Aomori). But they are only part of a more complex sonic ecosystem encompassing fishing communities, nuclear facilities and"
-    },
-    {
-      "source": "NME",
-      "sourceId": "nme.com",
-      "sourceType": "editorial",
-      "genres": [
-        "Indie",
-        "Rock",
-        "Pop"
-      ],
-      "title": "Today’s Wordle answer and hints for #1988 on November 28",
-      "url": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
-      "tags": [
-        "Gaming Guides",
-        "Guides",
-        "-",
-        "Mobile",
-        "PC"
-      ],
-      "published": "2026-11-28T00:01:34+00:00",
-      "firstSeen": "2026-11-24T10:04:56.619450+00:00",
-      "kind": "other",
-      "verification": "pending",
-      "excerpt": "There's no need to lose your streak - here's the 'Wordle' answer for today The post Today’s Wordle answer and hints for #1988 on November 28 appeared first on NME ."
-    },
-    {
-      "source": "NME",
-      "sourceId": "nme.com",
-      "sourceType": "editorial",
-      "genres": [
-        "Indie",
-        "Rock",
-        "Pop"
-      ],
-      "title": "‘Connections’ answers and hints for today, November 28",
-      "url": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
-      "tags": [
-        "Gaming Guides",
-        "Guides",
-        "-",
-        "Mobile",
-        "PC"
-      ],
-      "published": "2026-11-28T00:00:27+00:00",
-      "firstSeen": "2026-11-24T10:04:56.619450+00:00",
-      "kind": "other",
-      "verification": "pending",
-      "excerpt": "Here are hints, groups and answers for 'Connections' #1266 The post ‘Connections’ answers and hints for today, November 28 appeared first on NME ."
-    },
-    {
-      "source": "NME",
-      "sourceId": "nme.com",
-      "sourceType": "editorial",
-      "genres": [
-        "Indie",
-        "Rock",
-        "Pop"
-      ],
-      "title": "Globle answer today – here’s the answer and hints for November 28",
-      "url": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
-      "tags": [
-        "Gaming Guides",
-        "Guides",
-        "-",
-        "PC"
-      ],
-      "published": "2026-11-28T00:00:17+00:00",
-      "firstSeen": "2026-11-24T10:04:56.619450+00:00",
-      "kind": "other",
-      "verification": "pending",
-      "excerpt": "Where in the world? The post Globle answer today – here’s the answer and hints for November 28 appeared first on NME ."
-    },
-    {
-      "source": "NME",
-      "sourceId": "nme.com",
-      "sourceType": "editorial",
-      "genres": [
-        "Indie",
-        "Rock",
-        "Pop"
-      ],
-      "title": "Framed answer today – here’s the solution for November 28",
-      "url": "https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186",
-      "tags": [
-        "Gaming Guides",
-        "Guides",
-        "-",
-        "Mobile"
-      ],
-      "published": "2026-11-28T00:00:09+00:00",
-      "firstSeen": "2026-11-24T10:04:56.619450+00:00",
-      "kind": "other",
-      "verification": "pending",
-      "excerpt": "You’ve been framed The post Framed answer today – here’s the solution for November 28 appeared first on NME ."
     },
     {
       "source": "Billboard",
@@ -11821,7 +12971,10 @@
       "title": "Lambrini Girls – “Don’t Talk To Me Until I’ve Had My Abortion”",
       "url": "https://stereogum.com/2521215/lambrini-girls-dont-talk-to-me-until-ive-had-my-abortion/music/",
       "tags": [
-        "New Music"
+        "New Music",
+        "Iggy Pop",
+        "Kathleen Hanna",
+        "Lambrini Girls"
       ],
       "published": "2026-11-24T16:43:13+00:00",
       "firstSeen": "2026-11-25T15:31:54.555973+00:00",

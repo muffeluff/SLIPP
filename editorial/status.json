@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T14:07:57.899918+00:00",
-  "total": 1610,
+  "updated": "2026-11-29T14:10:29.626042+00:00",
+  "total": 1661,
   "candidates": 65,
   "sources": [
     {
@@ -150,8 +150,8 @@
     },
     {
       "id": "electronicsound.co.uk",
-      "count": 0,
-      "status": "Empty feed"
+      "count": 10,
+      "status": "ok"
     },
     {
       "id": "daily.bandcamp.com",
@@ -175,8 +175,8 @@
     },
     {
       "id": "drumandbass.nl",
-      "count": 10,
-      "status": "ok"
+      "count": 0,
+      "status": "Empty feed"
     },
     {
       "id": "acloserlisten.com",
