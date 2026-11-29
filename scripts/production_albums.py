@@ -251,6 +251,58 @@ for genre in ['Country','Norsk musikk']:
             if row[5].get('catalogId'):seen_ids.add(row[5]['catalogId'])
             ranked.append((score,row))
         items.append(row)
+# Editorial discovery: use permitted feed metadata and manually verified release-list seeds.
+def editorial_discovery(genre,existing):
+    seeds=[]
+    try:
+        data=read('editorial/album-discovery.json')
+        if data.get('targetDate')==target:
+            seeds.extend(x for x in data.get('items',[]) if x.get('genre')==genre and x.get('url','').startswith('https://'))
+    except Exception:pass
+    for x in articles:
+        if x.get('sourceId')=='inverted-audio.com':continue
+        if not x.get('published') or not start<=x['published'][:10]<=target:continue
+        if genre not in x.get('genres',[]) and not (genre=='Norsk musikk' and re.search(r'norwegian|norsk',x.get('title',''),re.I)):continue
+        if x.get('kind') not in ('review','recommendation','premiere'):continue
+        title=re.sub(r'^(album review|review|album of the day)\s*:\s*','',x.get('title',''),flags=re.I)
+        parts=re.split(r'\s+[–—~]\s+|\s+-\s+|:\s+',title,maxsplit=1)
+        if len(parts)==2:seeds.append(dict(artist=parts[0],title=parts[1].strip('“”"'),url=x['url']))
+    found=[];checked=set();existing_keys={(norm(r[0]),norm(r[1])) for r in existing}
+    for seed in seeds[:40]:
+        artist=seed.get('artist','');title=seed.get('title','');k=(norm(artist),norm(title))
+        if not all(k) or k in checked or k in existing_keys or excluded(title):continue
+        checked.add(k)
+        if genre=='Norsk musikk' and not norwegian(artist):continue
+        try:
+            time.sleep(2)
+            res=get('https://itunes.apple.com/search',params=dict(term=artist+' '+title,entity='album',country='NO' if genre=='Norsk musikk' else 'US',limit=15))
+            if res.status_code in (403,429):break
+            for x in res.json().get('results',[]):
+                if (norm(x.get('artistName','')),norm(x.get('collectionName','')))!=k or x.get('trackCount',0)<7:continue
+                rd=x.get('releaseDate','')[:10];primary=x.get('primaryGenreName','')
+                if not start<=rd<=target or (genre!='Norsk musikk' and genre_of(primary)!=genre):continue
+                art=x.get('artworkUrl100','')
+                if not art:continue
+                im=get(art,stream=True);ok=im.ok and im.headers.get('Content-Type','').startswith('image/');im.close()
+                if not ok:continue
+                row=[artist,title,primary,'',art,dict(releaseDate=rd,articles=coverage(artist,title),signals=[],catalogId=str(x.get('collectionId','')),catalogUrl=x.get('collectionViewUrl',''),discoveryUrl=seed['url'])]
+                entry=sp.get(norm(artist)+'|'+norm(title))
+                if entry:row[5]['spotifyUrl']=entry['album'].get('external_urls',{}).get('spotify','')
+                found.append((ranking(row,0,len(entry['markets']) if entry else 0),row));break
+        except Exception:continue
+    print('Editorial discovery',genre,'seeds',len(seeds),'checked',len(checked),'verified',len(found))
+    return sorted(found,key=lambda x:-x[0])
+for genre in genres:
+    items=genres[genre][0]['items']
+    if len(items)>=5:continue
+    for score,row in editorial_discovery(genre,items):
+        if len(items)>=5:break
+        if genre!='Norsk musikk':
+            if duplicate(row):continue
+            seen_titles.add((norm(row[0]),norm(row[1])))
+            if row[5].get('catalogId'):seen_ids.add(row[5]['catalogId'])
+            ranked.append((score,row))
+        items.append(row)
 if not ranked:raise RuntimeError('No verified catalog results; existing edition preserved')
 stamp=old['date']
 ep='archive/'+stamp+'-pretest.json'
