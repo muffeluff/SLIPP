@@ -101,7 +101,7 @@ except Exception as exc:
     print('Spotify discovery unavailable:',type(exc).__name__);sp={}
 print('Spotify album candidates:',len(sp),'window:',start,target)
 def genre_of(s):
-    for g,p in [('Metal','metal'),('Hip-hop','hip.hop|rap'),('Elektronisk','electronic|dance|house|techno|ambient'),('Country','country|americana|bluegrass'),('Jazz','jazz'),('Indie','alternative|indie'),('Rock','rock'),('Pop','pop')]:
+    for g,p in [('Metal','metal'),('Hip-hop','hip.hop|rap'),('Elektronisk','electronic|dance|house|techno|ambient'),('Country','country|americana|bluegrass'),('Jazz','jazz'),('Indie','alternative|indie'),('Rock','rock'),('R&B',r'r&b|rnb|rhythm and blues|soul'),('Pop','pop')]:
         if re.search(p,s,re.I):return g
     return None
 genres={}
@@ -113,10 +113,10 @@ def duplicate(row):
     # Cross-script localized artist names with identical titles are conservatively merged.
     return any(t==title and (a==artist or (a.isascii()!=artist.isascii())) for a,t in seen_titles) or bool(row[5].get('catalogId') and row[5]['catalogId'] in seen_ids)
 ranked=[]
-for genre in ['Indie','Rock','Pop','Hip-hop','Country','Jazz','Metal','Elektronisk']:
+for genre in ['Indie','Rock','Pop','Hip-hop','Country','Jazz','Metal','Elektronisk','R&B']:
     items=[]
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
-        results=list(pool.map(check,[a for a in pop['genres'][genre] if not a.get('releaseDate') or start<=a['releaseDate']<=target][:60]))
+        results=list(pool.map(check,[a for a in pop['genres'].get(genre,[]) if not a.get('releaseDate') or start<=a['releaseDate']<=target][:60]))
     for result in results:
         if not result:continue
         a,x,rd,art=result
@@ -155,6 +155,36 @@ for genre in ['Indie','Rock','Pop','Hip-hop','Country','Jazz','Metal','Elektroni
         if len(selected)==5:break
     items=selected
     genres[genre]=[dict(source='SLIPP',title='Ukens album',date=date,items=items)]
+# Norway is a cross-genre category: market presence alone is not nationality.
+import time
+from functools import lru_cache
+@lru_cache(maxsize=100)
+def norwegian(artist):
+    time.sleep(2)
+    try:
+        query='artist:"'+artist.replace('"','')+'" AND country:NO'
+        res=requests.get('https://musicbrainz.org/ws/2/artist',params={'query':query,'fmt':'json','limit':10},headers={'User-Agent':'SLIPP/1.0 (https://slipp.info)'},timeout=15)
+        if not res.ok:return False
+        return any(norm(a.get('name',''))==norm(artist) and a.get('country')=='NO' and a.get('score',0)==100 for a in res.json().get('artists',[]))
+    except Exception:return False
+norway_items=[]
+for a in pop['genres'].get('Norsk musikk',[])[:40]:
+    result=check(a)
+    if not result:continue
+    a,x,rd,art=result
+    if not norwegian(a['artist']):continue
+    row=[a['artist'],a['title'],x.get('primaryGenreName',''),'',
+         art,dict(releaseDate=rd,articles=coverage(a['artist'],a['title']),signals=a['signals'],catalogUrl=x.get('collectionViewUrl',''),catalogId=str(a['catalogId']),artistCountry='NO')]
+    entry=sp.get(norm(row[0])+'|'+norm(row[1]))
+    if entry:row[5]['spotifyUrl']=entry['album'].get('external_urls',{}).get('spotify','')
+    norway_items.append((ranking(row,a['score'],len(entry['markets']) if entry else 0),row))
+for score,row in ranked:
+    if norwegian(row[0]):norway_items.append((score,row))
+unique={}
+for score,row in sorted(norway_items,key=lambda x:-x[0]):
+    unique.setdefault((norm(row[0]),norm(row[1])),row)
+genres['Norsk musikk']=[dict(source='SLIPP',title='Ukens album',date=date,items=list(unique.values())[:5])]
+genres={g:genres[g] for g in ['Indie','Norsk musikk','R&B','Rock','Country','Pop','Hip-hop','Jazz','Elektronisk','Metal']}
 if not ranked:raise RuntimeError('No verified catalog results; existing edition preserved')
 stamp=old['date']
 ep='archive/'+stamp+'-pretest.json'
