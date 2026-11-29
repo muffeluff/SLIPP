@@ -13,11 +13,14 @@ assert audit['date']==today, 'Singles audit date mismatch'
 assert audit['targetDate']==target
 assert 0<=audit['selected']<=5, 'Invalid verified single count'
 assert all(r[5]['releaseDate']==target for r in e['mustListen']['singles'])
-assert len(g)==8 and 1<=len(e['mustListen']['albums'])<=5 and len(e['mustListen']['singles'])==audit['selected']
+assert set(g)=={'Indie','Rock','Pop','Hip-hop','Country','Jazz','Metal','Elektronisk','R&B','Norsk musikk'} and 1<=len(e['mustListen']['albums'])<=5 and len(e['mustListen']['singles'])==audit['selected']
 rows=[r for sections in g.values() for s in sections for r in s['items']]
 assert all(len(s['items'])<=5 for sections in g.values() for s in sections)
 print('Friday album coverage:',{k:sum(len(s['items']) for s in v) for k,v in g.items()})
-assert len({(norm(r[0]),norm(r[1])) for r in rows})==len(rows), 'Duplicate albums'
+core=[r for k,sections in g.items() if k!='Norsk musikk' for s in sections for r in s['items']]
+assert len({(norm(r[0]),norm(r[1])) for r in core})==len(core), 'Duplicate albums'
+assert len({(norm(r[0]),norm(r[1])) for s in g['Norsk musikk'] for r in s['items']})==sum(len(s['items']) for s in g['Norsk musikk'])
+rows=list({(norm(r[0]),norm(r[1])):r for r in rows}.values())
 try:
     a=read('editorial/articles.json')['articles']
 except Exception as exc:
