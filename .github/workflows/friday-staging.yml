@@ -39,11 +39,11 @@ jobs:
       - if: steps.gate.outputs.go == 'true'
         run: |
           pip install requests beautifulsoup4 feedparser
-          if python -c 'import json,os; e=json.load(open("staging/edition.json")); a=json.load(open("staging/singles-audit.json")); assert e["date"]==a["targetDate"]==os.environ["SLIPP_RELEASE_DATE"]; assert a["selected"]==5'; then
+          if python -c 'import json,os; e=json.load(open("staging/edition.json")); a=json.load(open("staging/singles-audit.json")); assert e["date"]==a["targetDate"]==os.environ["SLIPP_RELEASE_DATE"]; assert set(json.load(open("staging/genres.json")))=={"Indie","Rock","Pop","Hip-hop","Country","Jazz","Metal","Elektronisk","R&B","Norsk musikk"}; assert a["selected"]==5'; then
             cp staging/edition.json staging/genres.json staging/singles-audit.json .
             python scripts/production_validate.py
           else
-          if python -c 'import json,os; assert json.load(open("staging/edition.json"))["date"]==os.environ["SLIPP_RELEASE_DATE"]'; then
+          if python -c 'import json,os; assert json.load(open("staging/edition.json"))["date"]==os.environ["SLIPP_RELEASE_DATE"]; assert set(json.load(open("staging/genres.json")))=={"Indie","Rock","Pop","Hip-hop","Country","Jazz","Metal","Elektronisk","R&B","Norsk musikk"}'; then
             cp staging/edition.json staging/genres.json .
           else
             python scripts/production_album_feeds.py
@@ -51,7 +51,7 @@ jobs:
             python scripts/production_albums.py
           fi
           python scripts/production_singles.py
-          if test -f staging/singles-audit.json && python -c 'import json,os; a=json.load(open("staging/singles-audit.json")); b=json.load(open("singles-audit.json")); assert a["targetDate"]==os.environ["SLIPP_RELEASE_DATE"] and a["selected"]>b["selected"]'; then
+          if test -f staging/singles-audit.json && python -c 'import json,os; a=json.load(open("staging/singles-audit.json")); b=json.load(open("singles-audit.json")); assert a["targetDate"]==os.environ["SLIPP_RELEASE_DATE"] and a["selected"]>b["selected"]; assert set(json.load(open("staging/genres.json")))=={"Indie","Rock","Pop","Hip-hop","Country","Jazz","Metal","Elektronisk","R&B","Norsk musikk"}'; then
             cp staging/edition.json staging/genres.json staging/singles-audit.json .
           fi
           python scripts/production_validate.py
