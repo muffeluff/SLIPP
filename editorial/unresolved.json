@@ -1,6 +1,73 @@
 {
-  "updated": "2026-11-28T14:08:15.436895+00:00",
+  "updated": "2026-11-29T14:10:50.257208+00:00",
   "articles": [
+    {
+      "article": {
+        "source": "A Closer Listen",
+        "sourceId": "acloserlisten.com",
+        "sourceType": "editorial",
+        "genres": [
+          "Ambient",
+          "Electronica"
+        ],
+        "title": "Clark ~ Steep Stims II",
+        "url": "https://acloserlisten.com/2026/11/29/clark-steep-stims-ii/",
+        "tags": [
+          "Electronic",
+          "Clark",
+          "Marcello Ursic",
+          "Steep Stims",
+          "Steep Stims II",
+          "Throttle Records"
+        ],
+        "published": "2026-11-29T00:01:42+00:00",
+        "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+        "kind": "review",
+        "verification": "pending",
+        "excerpt": "A truism commonly credited to any number of people is that some of the best art is made within limitations. In an era of endless choice, limitations are something that have to be artificially imposed by artists themselves as Clark"
+      },
+      "reason": "no_exact_recent_catalog_match"
+    },
+    {
+      "article": {
+        "source": "Angry Metal Guy",
+        "sourceId": "angrymetalguy.com",
+        "sourceType": "editorial",
+        "genres": [
+          "Metal"
+        ],
+        "title": "Iommi – From the Dark Review",
+        "url": "https://www.angrymetalguy.com/iommi-from-the-dark-review/",
+        "tags": [
+          "Reviews",
+          "2026",
+          "4.0",
+          "Ark",
+          "Black Sabbath",
+          "BMG",
+          "British Metal",
+          "Candlemass",
+          "Dio",
+          "Doom Metal",
+          "From the Dark",
+          "Fury",
+          "Heaven & Hell",
+          "Heavy Metal",
+          "Iommi",
+          "Jorn",
+          "Masterplan",
+          "Mercyful Fate",
+          "Oct26",
+          "Review"
+        ],
+        "published": "2026-11-28T15:57:26+00:00",
+        "firstSeen": "2026-11-29T14:10:29.626042+00:00",
+        "kind": "review",
+        "verification": "pending",
+        "excerpt": "\"It has been way too long since Tony Iommi's riffs have last graced new music in proper full-length form. Aside from Heaven & Hell 's excellent The Devil You Know in 2009 and Black Sabbath 's 2013 farewell, the previous time we heard of Iommi was 2005 Glenn Hughes collaboration Fused . A whopping 21 years ago! Some of our younger readers weren't even born yet. As such, there was simply no way a re"
+      },
+      "reason": "no_exact_recent_catalog_match"
+    },
     {
       "article": {
         "source": "A Closer Listen",
@@ -1378,59 +1445,6 @@
         "excerpt": "From wah-drenched solos to fretless grooves and overdriven roar, ten metal songs that open on the bass guitar. The post The 10 Best Metal Bass Intros of All Time appeared first on Metal Injection ."
       },
       "reason": "manual_extraction_required"
-    },
-    {
-      "article": {
-        "source": "Pitchfork",
-        "sourceId": "pitchfork.com",
-        "sourceType": "editorial",
-        "genres": [
-          "Indie",
-          "Pop",
-          "Hip-hop",
-          "Rock",
-          "Electronica",
-          "Metal"
-        ],
-        "title": "Glitter",
-        "url": "https://pitchfork.com/reviews/albums/mariah-carey-glitter/",
-        "tags": [
-          "Reviews / Albums",
-          "Sunday Review"
-        ],
-        "published": "2026-11-22T05:00:00+00:00",
-        "firstSeen": "2026-11-24T10:04:56.619450+00:00",
-        "kind": "review",
-        "verification": "pending",
-        "excerpt": "Each Sunday, Pitchfork takes an in-depth look at a significant album from the past, and any record not in our archives is eligible. Today, we revisit the superstar’s infamous eighth album and film soundtrack, an effervescent blend of retro synth-pop, aughties hip-hop, and piano balladry with legendary baggage."
-      },
-      "reason": "manual_extraction_required"
-    },
-    {
-      "article": {
-        "source": "A Closer Listen",
-        "sourceId": "acloserlisten.com",
-        "sourceType": "editorial",
-        "genres": [
-          "Ambient",
-          "Electronica"
-        ],
-        "title": "gina lo ~ thousands of glowing eyes",
-        "url": "https://acloserlisten.com/2026/11/22/gina-lo-thousands-of-glowing-eyes/",
-        "tags": [
-          "Field Recording & Soundscape",
-          "forms of minutiae",
-          "gina lo",
-          "Richard Allen",
-          "thousands of glowing eyes"
-        ],
-        "published": "2026-11-22T00:01:02+00:00",
-        "firstSeen": "2026-11-24T10:04:56.619450+00:00",
-        "kind": "review",
-        "verification": "pending",
-        "excerpt": "After nearly a year of silence, forms of minutiae has returned!  Our Label of the Year in 2024 dominated our field recording charts with the Ice Series in 2025, so it’s great to have them back.  f-o-m’s triumphant return begins with a"
-      },
-      "reason": "no_exact_recent_catalog_match"
     }
   ]
 }
