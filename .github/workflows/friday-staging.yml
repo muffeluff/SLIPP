@@ -4,6 +4,11 @@ on:
     - cron: '17 * * * 5'
     - cron: '17 22,23 * * 4'
   workflow_dispatch:
+    inputs:
+      rehearsal:
+        description: Simulate publication without pushing changes
+        type: boolean
+        default: true
 permissions:
   contents: write
 concurrency:
@@ -22,7 +27,11 @@ jobs:
       - name: Check Oslo schedule
         id: gate
         run: |
-          if [ "$(date +%u)" = "5" ]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.rehearsal }}" = "true" ]; then
+            echo "go=true" >> "$GITHUB_OUTPUT"
+            echo "SLIPP_RELEASE_DATE=$(python -c 'import datetime as d; t=d.date.today(); print(t-d.timedelta(days=(t.weekday()-4)%7))')" >> "$GITHUB_ENV"
+            echo "REHEARSAL=true" >> "$GITHUB_ENV"
+          elif [ "$(date +%u)" = "5" ]; then
             test "$(date +%u)" = 5
             echo "go=true" >> "$GITHUB_OUTPUT"
             echo "SLIPP_RELEASE_DATE=$(date +%F)" >> "$GITHUB_ENV"
@@ -58,4 +67,9 @@ jobs:
             git add edition.json genres.json singles-audit.json editorial/album-reviews.json
           fi
           git diff --cached --quiet || git commit -m "Stage verified Friday edition"
-          git push origin HEAD:main
+          if [ "${REHEARSAL:-false}" = true ]; then
+            git show --stat --oneline HEAD
+            echo 'Rehearsal only: no production push'
+          else
+            git push origin HEAD:main
+          fi
