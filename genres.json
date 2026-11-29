@@ -1069,5 +1069,160 @@
         ]
       ]
     }
+  ],
+  "R&B": [
+    {
+      "source": "SLIPP",
+      "title": "Ukens album",
+      "date": "2026-11-27",
+      "items": [
+        [
+          "RnBoi",
+          "Après Minuit",
+          "R&B/Soul",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/3a/d2/f33ad271-ce6d-2aaa-39bf-57e9bc8ea761/5056556187615_cover.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-11-27",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "fr",
+                "rank": 3,
+                "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=15/json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "ca",
+                "rank": 64,
+                "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=15/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/fr/album/apr%C3%A8s-minuit/6822698796?uo=4",
+            "catalogId": "6822698796",
+            "ranking": {
+              "charts": 4.5,
+              "spotify": 0.0,
+              "editorial": 0.0,
+              "freshness": 10.0
+            }
+          }
+        ],
+        [
+          "Isaia Huron",
+          "Basement, floored",
+          "R&B/Soul",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/08/b2/1b08b200-15ea-752f-1419-c5b66e07f874/196874902042.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-11-27",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "us",
+                "rank": 23,
+                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=15/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/us/album/basement-floored/6831822539?uo=4",
+            "catalogId": "6831822539",
+            "ranking": {
+              "charts": 2.6,
+              "spotify": 0.0,
+              "editorial": 0.0,
+              "freshness": 10.0
+            }
+          }
+        ],
+        [
+          "Doz",
+          "OVERDOSE",
+          "R&B/Soul",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/6e/8c/276e8c87-f139-9d3d-55cb-30f32301f247/artwork.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-11-27",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "de",
+                "rank": 37,
+                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=15/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/de/album/overdose/6837591453?uo=4",
+            "catalogId": "6837591453",
+            "ranking": {
+              "charts": 2.1333333333333333,
+              "spotify": 0.0,
+              "editorial": 0.0,
+              "freshness": 10.0
+            }
+          }
+        ],
+        [
+          "Brenneaux",
+          "Brenneaux:Part 2",
+          "R&B/Soul",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/c1/31/cec131b5-e356-ff08-4e19-88aafffe7590/artwork.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-11-27",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "ca",
+                "rank": 63,
+                "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=15/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/ca/album/brenneaux-part-2/6838520030?uo=4",
+            "catalogId": "6838520030",
+            "ranking": {
+              "charts": 1.2666666666666668,
+              "spotify": 0.0,
+              "editorial": 0.0,
+              "freshness": 10.0
+            }
+          }
+        ],
+        [
+          "Kira Music Night Radio",
+          "Breakfast with Kira",
+          "R&B/Soul",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b8/84/4b/b8844b95-62f8-a058-319f-bdfe7fc565da/artwork.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-11-22",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "de",
+                "rank": 38,
+                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=15/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/de/album/breakfast-with-kira/6836006105?uo=4",
+            "catalogId": "6836006105",
+            "ranking": {
+              "charts": 2.1,
+              "spotify": 0.0,
+              "editorial": 0.0,
+              "freshness": 2.857142857142857
+            }
+          }
+        ]
+      ]
+    }
   ]
 }
