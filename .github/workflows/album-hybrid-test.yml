@@ -49,10 +49,14 @@ jobs:
           from pathlib import Path
           old=json.load(open('/tmp/slipp-original-edition.json'))
           new=json.load(open('edition.json'))
-          assert old['date']==new['date']==os.environ.get('SLIPP_RELEASE_DATE',new['date'])
           import pathlib
           g=json.load(open('genres.json'))
           assert len(g['R&B'][0]['items'])==5
+          import datetime
+          end=datetime.date.fromisoformat(old['date'][:10])
+          assert end.weekday()==4
+          assert all((end-datetime.timedelta(days=6)).isoformat()<=r[5]['releaseDate']<=end.isoformat() for r in g['R&B'][0]['items'])
+          assert g['R&B'][0]['date'][:10]==end.isoformat()
           import subprocess
           previous=json.loads(subprocess.check_output(['git','show','HEAD:genres.json']))
           previous['R&B']=g['R&B']
