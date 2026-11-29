@@ -2,7 +2,7 @@ import requests,json,datetime,concurrent.futures,os
 from zoneinfo import ZoneInfo
 target=os.environ.get('SLIPP_RELEASE_DATE',datetime.datetime.now(ZoneInfo('Europe/Oslo')).date().isoformat())
 from pathlib import Path
-genres={'Indie':20,'Rock':21,'Pop':14,'Hip-hop':18,'Country':6,'Jazz':11,'Metal':1153,'Elektronisk':7}
+genres={'Indie':20,'Rock':21,'Pop':14,'Hip-hop':18,'Country':6,'Jazz':11,'Metal':1153,'Elektronisk':7,'R&B':15}
 jobs=[]
 for country in ['us','gb','no','se','de','fr','jp','au','ca','nl']:
     jobs.append(('Apple Music v2','Alle',None,f'https://rss.marketingtools.apple.com/api/v2/{country}/music/most-played/100/albums.json',country))
@@ -21,7 +21,7 @@ def check(job):
         def label(x,k):return x.get(k,{}).get('label','')
         parsed=[dict(rank=i+1,artist=x.get('artistName') or label(x,'im:artist'),title=x.get('name') or label(x,'im:name'),date=x.get('releaseDate') or label(x,'im:releaseDate'),genre=x.get('genres') or x.get('category',{}).get('attributes',{}),id=x.get('id') if isinstance(x.get('id'),str) else x.get('id',{}).get('attributes',{}).get('im:id')) for i,x in enumerate(rows)]
         cutoff=(datetime.date.today()-datetime.timedelta(days=30)).isoformat()
-        recent=[x for x in parsed if x['date'][:10]==target]
+        recent=[x for x in parsed if (datetime.date.fromisoformat(target)-datetime.timedelta(days=6)).isoformat()<=x['date'][:10]<=target]
         out.update(count=len(parsed),recentCount=len(recent),sample=parsed[:3],recentSample=recent,feedTitle=feed.get('title'),status='returned_rows' if parsed else 'empty')
     except Exception as e:out.update(status='error',error=str(e))
     return out
@@ -51,5 +51,15 @@ for genre,gid in genres.items():
         row['streamScore']=sum(101-x['rank'] for x in row['signals'] if x['source']=='Apple Music v2')
         row['score']=row['purchaseScore']+row['streamScore']
     ranked[genre]=sorted(albums.values(),key=lambda x:-x['score'])
+norway={}
+for feed in results:
+    if feed['country']!='no':continue
+    for a in feed.get('recentSample',[]):
+        if not a['artist'] or not a['title'] or not a['id']:continue
+        k=norm(a['artist'])+'|'+norm(a['title'])
+        row=norway.setdefault(k,dict(artist=a['artist'],title=a['title'],releaseDate=a['date'][:10],catalogId=a['id'],signals=[],score=0))
+        row['signals'].append(dict(source=feed['source'],country='no',rank=a['rank'],url=feed['url']))
+        row['score']+=101-a['rank']
+ranked['Norsk musikk']=sorted(norway.values(),key=lambda x:-x['score'])
 Path('album-popularity.json').write_text(json.dumps(dict(updated=datetime.datetime.now(datetime.timezone.utc).isoformat(),method='Sum of 101 minus rank per source and country; purchase and streaming scores separate; not a global official chart',genres=ranked),indent=2,ensure_ascii=False))
 for r in results:print(r['country'],r['source'],r['genre'],r['status'],r.get('count'),r.get('recentCount'))
