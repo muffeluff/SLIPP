@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T14:30:00.069538+00:00",
+  "updated": "2026-11-30T17:21:38.359552+00:00",
   "releaseDate": "2026-11-27",
   "windowStart": "2026-11-21",
   "genres": {
@@ -28,12 +28,12 @@
         "url": "https://music.apple.com/gb/album/dametalmessiah-x-fabriclive/6832559604?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/f8/4d/30f84d57-03e5-45ef-4885-b54be6528992/cover.jpg/170x170bb.png",
-        "rank": 1,
+        "rank": 3,
         "country": "gb",
         "signals": {
-          "gb": 100
+          "gb": 98
         },
-        "score": 100,
+        "score": 98,
         "articles": []
       }
     ],
@@ -52,6 +52,21 @@
         },
         "score": 100,
         "articles": []
+      },
+      {
+        "artist": "RAMA SPIRITS",
+        "title": "WAKE THE DEAD - EP",
+        "releaseDate": "2026-11-27",
+        "url": "https://music.apple.com/us/album/wake-the-dead-ep/6834666570?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/58/02/a7/5802a78a-65e3-7e3a-559c-1eff127e7f74/artwork.jpg/170x170bb.png",
+        "rank": 4,
+        "country": "us",
+        "signals": {
+          "us": 97
+        },
+        "score": 97,
+        "articles": []
       }
     ],
     "House": [
@@ -62,14 +77,31 @@
         "url": "https://music.apple.com/gb/album/next-chapter/6839131617?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/d3/8c/03d38c87-a131-1c52-7390-94ede7b48466/artwork.jpg/170x170bb.png",
-        "rank": 35,
+        "rank": 67,
         "country": "gb",
         "signals": {
-          "gb": 66,
-          "de": 96,
+          "gb": 34,
+          "de": 97,
+          "fr": 92
+        },
+        "score": 223,
+        "articles": []
+      },
+      {
+        "artist": "Tour-Maubourg",
+        "title": "It's Time - EP",
+        "releaseDate": "2026-11-27",
+        "url": "https://music.apple.com/gb/album/its-time-ep/6815184036?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/21/ff/3c21ff86-7895-d2d4-fd5b-756058ec8523/cover.jpg/170x170bb.png",
+        "rank": 47,
+        "country": "gb",
+        "signals": {
+          "gb": 54,
+          "de": 57,
           "fr": 97
         },
-        "score": 259,
+        "score": 208,
         "articles": []
       },
       {
@@ -83,9 +115,9 @@
         "country": "us",
         "signals": {
           "us": 98,
-          "au": 99
+          "au": 97
         },
-        "score": 197,
+        "score": 195,
         "articles": []
       },
       {
@@ -95,44 +127,29 @@
         "url": "https://music.apple.com/gb/album/fabric-presents-palms-trax/6826230376?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/78/f1/9b78f11c-1068-ec3f-4a5f-5847dd532b1d/cover.jpg/170x170bb.png",
-        "rank": 9,
+        "rank": 44,
         "country": "gb",
         "signals": {
-          "gb": 92,
-          "jp": 85
+          "gb": 57,
+          "jp": 72
         },
-        "score": 177,
+        "score": 129,
         "articles": []
       },
       {
-        "artist": "Tour-Maubourg",
-        "title": "It's Time - EP",
+        "artist": "Felipe Gordon",
+        "title": "The Multicolor - EP",
         "releaseDate": "2026-11-27",
-        "url": "https://music.apple.com/gb/album/its-time-ep/6815184036?uo=2",
+        "url": "https://music.apple.com/gb/album/the-multicolor-ep/6824753722?uo=2",
         "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/21/ff/3c21ff86-7895-d2d4-fd5b-756058ec8523/cover.jpg/170x170bb.png",
-        "rank": 14,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/22/2c/f7222c26-590c-0982-c139-ca53a929dd89/cover.jpg/170x170bb.png",
+        "rank": 71,
         "country": "gb",
         "signals": {
-          "gb": 87,
-          "de": 78
+          "gb": 30,
+          "de": 80
         },
-        "score": 165,
-        "articles": []
-      },
-      {
-        "artist": "Multi-interprètes",
-        "title": "Tech House Energy, Vol. 17",
-        "releaseDate": "2026-11-23",
-        "url": "https://music.apple.com/fr/album/tech-house-energy-vol-17/6829898489?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d3/3c/19/d33c196f-3023-a861-b859-b977aa5d162d/cover.jpg/170x170bb.png",
-        "rank": 5,
-        "country": "fr",
-        "signals": {
-          "fr": 96
-        },
-        "score": 96,
+        "score": 110,
         "articles": []
       }
     ],
@@ -144,14 +161,14 @@
         "url": "https://music.apple.com/us/album/elser-ep/6832586824?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/45/17/e245178f-46da-4ad1-4fdd-c92ac8ac7f4a/5063817017093_cover.jpg/170x170bb.png",
-        "rank": 6,
+        "rank": 10,
         "country": "us",
         "signals": {
-          "us": 95,
-          "gb": 92,
-          "de": 95
+          "us": 91,
+          "gb": 78,
+          "de": 94
         },
-        "score": 282,
+        "score": 263,
         "articles": []
       },
       {
@@ -161,12 +178,42 @@
         "url": "https://music.apple.com/us/album/identity/6816045863?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0d/8c/a2/0d8ca2c7-b802-7813-3727-c8f7e9a359ae/cover.jpg/170x170bb.png",
-        "rank": 7,
+        "rank": 1,
         "country": "us",
         "signals": {
-          "us": 94
+          "us": 100
         },
-        "score": 94,
+        "score": 100,
+        "articles": []
+      },
+      {
+        "artist": "P.B.K.",
+        "title": "What a World - EP",
+        "releaseDate": "2026-11-22",
+        "url": "https://music.apple.com/gb/album/what-a-world-ep/6822973251?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/84/1e/93/841e938a-0baa-3f96-a7f3-929506c54c24/cover.jpg/170x170bb.png",
+        "rank": 14,
+        "country": "gb",
+        "signals": {
+          "gb": 87
+        },
+        "score": 87,
+        "articles": []
+      },
+      {
+        "artist": "Abstract Drumz & Polska",
+        "title": "Abstractska",
+        "releaseDate": "2026-11-22",
+        "url": "https://music.apple.com/gb/album/abstractska/6822972726?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ca/e9/c9/cae9c9bf-26bd-5910-f2b7-61feae1fbe5d/cover.jpg/170x170bb.png",
+        "rank": 15,
+        "country": "gb",
+        "signals": {
+          "gb": 86
+        },
+        "score": 86,
         "articles": []
       },
       {
@@ -176,27 +223,12 @@
         "url": "https://music.apple.com/gb/album/92-n-you-ep/6827355128?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/22/70/3722704b-3227-f33a-5303-4cc6b0c9458c/823375562061_Cover.jpg/170x170bb.png",
-        "rank": 25,
+        "rank": 38,
         "country": "gb",
         "signals": {
-          "gb": 76
+          "gb": 63
         },
-        "score": 76,
-        "articles": []
-      },
-      {
-        "artist": "Fishy & Professor Funk",
-        "title": "Silhouettes - EP",
-        "releaseDate": "2026-11-27",
-        "url": "https://music.apple.com/us/album/silhouettes-ep/6832616589?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/90/01/6e/90016e59-4c97-0ca2-7851-10cb931833e4/cover.jpg/170x170bb.png",
-        "rank": 61,
-        "country": "us",
-        "signals": {
-          "us": 40
-        },
-        "score": 40,
+        "score": 63,
         "articles": []
       }
     ],
@@ -212,55 +244,9 @@
         "country": "se",
         "signals": {
           "se": 100,
-          "jp": 91
+          "jp": 72
         },
-        "score": 191,
-        "articles": []
-      },
-      {
-        "artist": "Jaklyn Feara",
-        "title": "All I Want For Christmas Is Your Soul",
-        "releaseDate": "2026-11-23",
-        "url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-your-soul/6834182133?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e8/6e/a7/e86ea73f-ec6c-3921-78ea-33aa5a182d05/artwork.jpg/170x170bb.png",
-        "rank": 57,
-        "country": "us",
-        "signals": {
-          "us": 44,
-          "se": 98
-        },
-        "score": 142,
-        "articles": []
-      },
-      {
-        "artist": "A.Paul",
-        "title": "Fifty Five",
-        "releaseDate": "2026-11-26",
-        "url": "https://music.apple.com/us/album/fifty-five/6833080685?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ce/d1/16/ced11696-2d3d-9127-6f49-afffe6e562d0/cover.jpg/170x170bb.png",
-        "rank": 11,
-        "country": "us",
-        "signals": {
-          "us": 90
-        },
-        "score": 90,
-        "articles": []
-      },
-      {
-        "artist": "Vera-XX",
-        "title": "Izanami",
-        "releaseDate": "2026-11-23",
-        "url": "https://music.apple.com/us/album/izanami/6838652388?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/01/83/6b/01836b63-bea0-8246-dcac-0fa2d3769403/artwork.jpg/170x170bb.png",
-        "rank": 27,
-        "country": "us",
-        "signals": {
-          "us": 74
-        },
-        "score": 74,
+        "score": 172,
         "articles": []
       },
       {
@@ -270,12 +256,59 @@
         "url": "https://music.apple.com/gb/album/movements-for-four-dancers/6827563563?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/e3/3a/4ae33a40-8b80-948b-8302-f4bc49ca1312/5063817016591_cover.jpg/170x170bb.png",
-        "rank": 33,
+        "rank": 39,
         "country": "gb",
         "signals": {
-          "gb": 68
+          "gb": 62,
+          "jp": 97
         },
-        "score": 68,
+        "score": 159,
+        "articles": []
+      },
+      {
+        "artist": "Jaklyn Feara",
+        "title": "All I Want For Christmas Is Your Soul",
+        "releaseDate": "2026-11-23",
+        "url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-your-soul/6834182133?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e8/6e/a7/e86ea73f-ec6c-3921-78ea-33aa5a182d05/artwork.jpg/170x170bb.png",
+        "rank": 65,
+        "country": "us",
+        "signals": {
+          "us": 36,
+          "se": 98
+        },
+        "score": 134,
+        "articles": []
+      },
+      {
+        "artist": "FENIM0RE",
+        "title": "Self Exile",
+        "releaseDate": "2026-11-27",
+        "url": "https://music.apple.com/de/album/self-exile/6823061381?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c3/af/91/c3af918c-eb4f-9829-6634-6ca937c55d26/4065328971940.png/170x170bb.png",
+        "rank": 14,
+        "country": "de",
+        "signals": {
+          "de": 87
+        },
+        "score": 87,
+        "articles": []
+      },
+      {
+        "artist": "A.Paul",
+        "title": "Fifty Five",
+        "releaseDate": "2026-11-26",
+        "url": "https://music.apple.com/us/album/fifty-five/6833080685?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ce/d1/16/ced11696-2d3d-9127-6f49-afffe6e562d0/cover.jpg/170x170bb.png",
+        "rank": 20,
+        "country": "us",
+        "signals": {
+          "us": 81
+        },
+        "score": 81,
         "articles": []
       }
     ],
@@ -287,13 +320,13 @@
         "url": "https://music.apple.com/us/album/siente-anthology-ep/6834036897?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/2d/3a/a42d3a9c-71c7-f16f-d4a2-357614d43f11/708208620692_cover.jpg/170x170bb.png",
-        "rank": 24,
+        "rank": 30,
         "country": "us",
         "signals": {
-          "us": 77,
-          "gb": 90
+          "us": 71,
+          "gb": 82
         },
-        "score": 167,
+        "score": 153,
         "articles": []
       },
       {
@@ -312,33 +345,33 @@
         "articles": []
       },
       {
-        "artist": "Fabio Fusco",
-        "title": "Hope",
-        "releaseDate": "2026-11-27",
-        "url": "https://music.apple.com/de/album/hope/6833377556?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/e1/21/9ce12158-cf9c-e510-3274-c69edd470067/823375593010_Cover.jpg/170x170bb.png",
-        "rank": 5,
-        "country": "de",
-        "signals": {
-          "de": 96
-        },
-        "score": 96,
-        "articles": []
-      },
-      {
         "artist": "Various Artists",
         "title": "A State of Trance 25 Years - 2024 Highlights",
         "releaseDate": "2026-11-27",
         "url": "https://music.apple.com/gb/album/a-state-of-trance-25-years-2024-highlights/6823097988?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/f7/9b/94f79bb3-e7a0-cfa1-6b4a-13e9dc5fa9f8/8718522607769.png/170x170bb.png",
-        "rank": 12,
+        "rank": 3,
         "country": "gb",
         "signals": {
-          "gb": 89
+          "gb": 98
         },
-        "score": 89,
+        "score": 98,
+        "articles": []
+      },
+      {
+        "artist": "Fabio Fusco",
+        "title": "Hope",
+        "releaseDate": "2026-11-27",
+        "url": "https://music.apple.com/de/album/hope/6833377556?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/e1/21/9ce12158-cf9c-e510-3274-c69edd470067/823375593010_Cover.jpg/170x170bb.png",
+        "rank": 15,
+        "country": "de",
+        "signals": {
+          "de": 86
+        },
+        "score": 86,
         "articles": []
       },
       {
@@ -348,12 +381,12 @@
         "url": "https://music.apple.com/gb/album/bindweed-limonata-mix/6818548338?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c8/b4/7e/c8b47e54-1296-7e31-d71d-791ce1324f49/5039061288497.png/170x170bb.png",
-        "rank": 15,
+        "rank": 22,
         "country": "gb",
         "signals": {
-          "gb": 86
+          "gb": 79
         },
-        "score": 86,
+        "score": 79,
         "articles": []
       }
     ],
@@ -365,14 +398,14 @@
         "url": "https://music.apple.com/us/album/children-of-phoenix/6804752966?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/12/02/d4/1202d459-87e8-0f64-baf1-21af44db4821/3663729462589_cover.jpg/170x170bb.png",
-        "rank": 18,
+        "rank": 58,
         "country": "us",
         "signals": {
-          "us": 83,
-          "gb": 91,
-          "jp": 92
+          "us": 43,
+          "gb": 78,
+          "jp": 90
         },
-        "score": 266,
+        "score": 211,
         "articles": []
       },
       {
@@ -382,12 +415,12 @@
         "url": "https://music.apple.com/us/album/heavy-rain-for-deep-relaxation-ep/6828920047?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/1d/c7/7f1dc793-216f-62a4-79d0-14f55a6e15d3/1609139.jpg/170x170bb.png",
-        "rank": 16,
+        "rank": 56,
         "country": "us",
         "signals": {
-          "us": 85
+          "us": 45
         },
-        "score": 85,
+        "score": 45,
         "articles": []
       },
       {
@@ -397,12 +430,12 @@
         "url": "https://music.apple.com/us/album/dusk-to-dawn/6834028556?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/62/bd/4762bdd0-cc83-84ac-dbac-2415b3ad423b/5059449484778.png/170x170bb.png",
-        "rank": 33,
+        "rank": 75,
         "country": "us",
         "signals": {
-          "us": 68
+          "us": 26
         },
-        "score": 68,
+        "score": 26,
         "articles": []
       }
     ],
@@ -423,18 +456,18 @@
         "articles": []
       },
       {
-        "artist": "Paul Losev",
-        "title": "Pòmny - EP",
+        "artist": "The Silent Tide",
+        "title": "The Silent Tide",
         "releaseDate": "2026-11-27",
-        "url": "https://music.apple.com/de/album/p%C3%B2mny-ep/6821852208?uo=2",
+        "url": "https://music.apple.com/gb/album/the-silent-tide/6819423063?uo=2",
         "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/31/6b/d5316bad-b6c2-13a2-be85-b78b5409773f/00_Cover_Art.jpg/170x170bb.png",
-        "rank": 10,
-        "country": "de",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/87/45/178745b2-2f63-18c3-3d3c-dcfec22aee46/artwork.jpg/170x170bb.png",
+        "rank": 6,
+        "country": "gb",
         "signals": {
-          "de": 91
+          "gb": 95
         },
-        "score": 91,
+        "score": 95,
         "articles": []
       },
       {
@@ -444,12 +477,27 @@
         "url": "https://music.apple.com/jp/album/the-secret-diary/6815453921?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/3f/fd/8f3ffd32-7e66-1002-b445-5e86d1dc81a9/00_Cover_Art.jpg/170x170bb.png",
-        "rank": 11,
+        "rank": 12,
         "country": "jp",
         "signals": {
-          "jp": 90
+          "jp": 89
         },
-        "score": 90,
+        "score": 89,
+        "articles": []
+      },
+      {
+        "artist": "Paul Losev",
+        "title": "Pòmny - EP",
+        "releaseDate": "2026-11-27",
+        "url": "https://music.apple.com/de/album/p%C3%B2mny-ep/6821852208?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/31/6b/d5316bad-b6c2-13a2-be85-b78b5409773f/00_Cover_Art.jpg/170x170bb.png",
+        "rank": 16,
+        "country": "de",
+        "signals": {
+          "de": 85
+        },
+        "score": 85,
         "articles": []
       },
       {
@@ -459,16 +507,31 @@
         "url": "https://music.apple.com/de/album/god-make-me-worthy-of-this-love/6837556915?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/50/83/ed5083c5-914e-217b-e1d5-cf24a3d9b10d/artwork.jpg/170x170bb.png",
-        "rank": 18,
+        "rank": 24,
         "country": "de",
         "signals": {
-          "de": 83
+          "de": 77
         },
-        "score": 83,
+        "score": 77,
         "articles": []
       }
     ],
     "Electronica": [
+      {
+        "artist": "Druj & Sole",
+        "title": "Nuit",
+        "releaseDate": "2026-11-27",
+        "url": "https://music.apple.com/fr/album/nuit/6821923086?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/82/07/e9/8207e9a1-a7e4-ff4d-bf83-d459dd8b24da/cover.jpg/170x170bb.png",
+        "rank": 2,
+        "country": "fr",
+        "signals": {
+          "fr": 99
+        },
+        "score": 99,
+        "articles": []
+      },
       {
         "artist": "Empire State Human",
         "title": "One Last Dance - EP",
@@ -491,12 +554,12 @@
         "url": "https://music.apple.com/gb/album/making-memories/6836968427?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/20/91/85/2091851c-193c-a498-1247-41ce4d49733c/artwork.jpg/170x170bb.png",
-        "rank": 13,
+        "rank": 15,
         "country": "gb",
         "signals": {
-          "gb": 88
+          "gb": 86
         },
-        "score": 88,
+        "score": 86,
         "articles": []
       },
       {
@@ -506,12 +569,12 @@
         "url": "https://music.apple.com/de/album/pretty-without-you-ep/6804843668?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f6/ab/d1/f6abd179-d03a-0ad8-b160-952384ecd47f/cover.jpg/170x170bb.png",
-        "rank": 16,
+        "rank": 23,
         "country": "de",
         "signals": {
-          "de": 85
+          "de": 78
         },
-        "score": 85,
+        "score": 78,
         "articles": []
       },
       {
@@ -521,27 +584,12 @@
         "url": "https://music.apple.com/gb/album/untaken-paths-ep/6829868133?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/f3/52/ebf35256-210c-5bd9-a9ea-d388f0d7f86c/artwork.jpg/170x170bb.png",
-        "rank": 29,
+        "rank": 31,
         "country": "gb",
         "signals": {
-          "gb": 72
+          "gb": 70
         },
-        "score": 72,
-        "articles": []
-      },
-      {
-        "artist": "Sergio Athena",
-        "title": "The Eight Lights Harmonic Edition",
-        "releaseDate": "2026-11-25",
-        "url": "https://music.apple.com/us/album/the-eight-lights-harmonic-edition/6839487724?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/85/a9/7385a99d-e964-9f3f-8b19-8e00fd0de258/artwork.jpg/170x170bb.png",
-        "rank": 50,
-        "country": "us",
-        "signals": {
-          "us": 51
-        },
-        "score": 51,
+        "score": 70,
         "articles": []
       }
     ],
@@ -569,12 +617,12 @@
         "url": "https://music.apple.com/us/album/gta-night-drive/6838514963?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/94/fd/a7/94fda77d-f22f-6ec9-d087-dac402b0d153/0.jpg/170x170bb.png",
-        "rank": 7,
+        "rank": 11,
         "country": "us",
         "signals": {
-          "us": 94
+          "us": 90
         },
-        "score": 94,
+        "score": 90,
         "articles": []
       }
     ],
@@ -587,12 +635,12 @@
         "url": "https://music.apple.com/us/album/witch-trials-ep/6838437172?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/d8/53/44d853de-3b78-f2ee-8a3b-d28ee898f573/artwork.jpg/170x170bb.png",
-        "rank": 2,
+        "rank": 6,
         "country": "us",
         "signals": {
-          "us": 99
+          "us": 95
         },
-        "score": 99,
+        "score": 95,
         "articles": []
       }
     ],
@@ -659,25 +707,25 @@
     },
     "Hardcore": {
       "successfulCharts": 8,
-      "eligible": 1,
-      "selected": 1,
+      "eligible": 2,
+      "selected": 2,
       "matched": 0
     },
     "House": {
       "successfulCharts": 8,
-      "eligible": 21,
+      "eligible": 23,
       "selected": 5,
       "matched": 0
     },
     "Jungle/Drum & Bass": {
       "successfulCharts": 8,
-      "eligible": 4,
-      "selected": 4,
+      "eligible": 6,
+      "selected": 5,
       "matched": 0
     },
     "Techno": {
       "successfulCharts": 8,
-      "eligible": 8,
+      "eligible": 9,
       "selected": 5,
       "matched": 0
     },
@@ -695,13 +743,13 @@
     },
     "Downtempo": {
       "successfulCharts": 8,
-      "eligible": 4,
-      "selected": 4,
+      "eligible": 5,
+      "selected": 5,
       "matched": 0
     },
     "Electronica": {
       "successfulCharts": 8,
-      "eligible": 6,
+      "eligible": 7,
       "selected": 5,
       "matched": 0
     },
