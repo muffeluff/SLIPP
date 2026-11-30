@@ -1,7 +1,76 @@
 {
-  "updated": "2026-11-29T14:10:50.257208+00:00",
+  "updated": "2026-11-30T16:50:42.018401+00:00",
   "method": "Exact recent iTunes catalog match; editorial endorsement not verified",
   "releases": [
+    {
+      "artist": "Ezra Brooks",
+      "title": "Tales From The Ezra Brooks Cycle",
+      "releaseDate": "2026-11-27",
+      "genre": "Metal",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/cf/34/36cf34a6-6fb8-fa1a-1061-b032ccb9d483/artwork.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/tales-from-the-ezra-brooks-cycle/6840544999?uo=4",
+      "catalogId": 6840544999,
+      "articles": [
+        {
+          "source": "Angry Metal Guy",
+          "sourceId": "angrymetalguy.com",
+          "sourceType": "editorial",
+          "title": "Ezra Brooks – Tales from the Ezra Brooks Cycle Review",
+          "url": "https://www.angrymetalguy.com/ezra-brooks-tales-from-the-ezra-brooks-cycle-review/",
+          "published": "2026-11-30T12:07:09+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Anton Anishchanka",
+      "title": "IMŠARA",
+      "releaseDate": "2026-11-27",
+      "genre": "Traditional Folk",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/a6/44/05a64420-d9f3-2db8-628d-dd2f54634754/859748851418_cover.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/im%C5%A1ara/6823506231?uo=4",
+      "catalogId": 6823506231,
+      "articles": [
+        {
+          "source": "The Quietus",
+          "sourceId": "thequietus.com",
+          "sourceType": "editorial",
+          "title": "Anton Anishchanka – Imšara",
+          "url": "https://thequietus.com/quietus-reviews/anton-anishchanka-imsara-review/",
+          "published": "2026-11-30T06:00:00+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Oakenthrone",
+      "title": "Ad Silvam",
+      "releaseDate": "2026-11-27",
+      "genre": "Metal",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/f1/7d/a0f17d2b-c7ed-930f-d500-a7b85c57da52/artwork.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/ad-silvam/6801820153?uo=4",
+      "catalogId": 6801820153,
+      "articles": [
+        {
+          "source": "Angry Metal Guy",
+          "sourceId": "angrymetalguy.com",
+          "sourceType": "editorial",
+          "title": "Oakenthrone – Ad Silvam Review",
+          "url": "https://www.angrymetalguy.com/oakenthrone-ad-silvam-review/",
+          "published": "2026-11-29T14:32:45+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
     {
       "artist": "Laura Cannell",
       "title": "Winter Rites",
@@ -95,6 +164,29 @@
       "independentSourceCount": 1
     },
     {
+      "artist": "Saba Lou",
+      "title": "Nothing But Love",
+      "releaseDate": "2026-11-20",
+      "genre": "Indie Rock",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/f6/c9/68f6c947-a488-79e1-930d-8857a0b0e862/885288316537.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/nothing-but-love/6802387882?uo=4",
+      "catalogId": 6802387882,
+      "articles": [
+        {
+          "source": "Bandcamp Daily",
+          "sourceId": "daily.bandcamp.com",
+          "sourceType": "editorial",
+          "title": "Saba Lou, “Nothing But Love”",
+          "url": "https://daily.bandcamp.com/album-of-the-day/saba-lou-nothing-but-love",
+          "published": "2026-11-30T14:44:23+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
+    {
       "artist": "Golgothan Remains",
       "title": "Born From Darkness Absolute",
       "releaseDate": "2026-11-20",
@@ -180,52 +272,6 @@
           "title": "The Foreshadowing – Ozymandias Review",
           "url": "https://www.angrymetalguy.com/the-foreshadowing-ozymandias-review/",
           "published": "2026-11-24T12:27:54+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Bang on a Can All-Stars",
-      "title": "Sakamoto: 1996",
-      "releaseDate": "2026-11-20",
-      "genre": "Classical Crossover",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e8/d1/8d/e8d18d30-cb57-6b9f-1db5-08a424aec3b7/713746322625.png/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/sakamoto-1996/6825117573?uo=4",
-      "catalogId": 6825117573,
-      "articles": [
-        {
-          "source": "Bandcamp Daily",
-          "sourceId": "daily.bandcamp.com",
-          "sourceType": "editorial",
-          "title": "Bang on a Can All-Stars, “Sakamoto: 1996”",
-          "url": "https://daily.bandcamp.com/album-of-the-day/bang-on-a-can-all-stars-sakamoto-1996-review",
-          "published": "2026-11-23T14:23:31+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Soulfallen",
-      "title": "Uncharted Plains",
-      "releaseDate": "2026-11-20",
-      "genre": "Death Metal/Black Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/30/cc/39/30cc39f8-72ed-339c-7226-6412fa2b448a/cover.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/uncharted-plains/6827593089?uo=4",
-      "catalogId": 6827593089,
-      "articles": [
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "Soulfallen – Uncharted Plains Review",
-          "url": "https://www.angrymetalguy.com/soulfallen-uncharted-plains-review/",
-          "published": "2026-11-23T12:13:00+00:00",
           "kind": "review"
         }
       ],
