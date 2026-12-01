@@ -1,6 +1,4834 @@
 {
-  "updated": "2026-11-30T16:50:17.297690+00:00",
+  "updated": "2026-12-01T23:45:56.025517+00:00",
   "articles": [
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "TOMORROW X TOGETHER Lands 12th Top 10 on Album Sales Chart With ‘PERFECT STORM’",
+      "url": "https://www.billboard.com/music/chart-beat/tomorrow-x-together-perfect-storm-top-10-album-sales-chart-1236392362/",
+      "tags": [
+        "Chart Beat",
+        "Music",
+        "genre kpop",
+        "Music News",
+        "Top Album Sales"
+      ],
+      "published": "2026-12-01T23:27:12+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Plus, Grand Theft Auto VI: The Album , Nine Inch Nails & Boys Noize and System of a Down shake up the top 10."
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "Richard Drummie, Co-Founder of Eighties Duo Go West, Dead at 67",
+      "url": "https://www.rollingstone.com/music/music-news/richard-drummie-go-west-dead-obituary-1235667425/",
+      "tags": [
+        "Music",
+        "Music News",
+        "Go West",
+        "Obituary",
+        "Richard Drummie"
+      ],
+      "published": "2026-12-01T23:26:37+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The guitarist, alongside bandmate Peter Cox, crafted hits like “King of Wishful Thinking\""
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "Dolly Parton Looms Large Over Thanksgiving Weekend, Thanks to U2 Halftime & Soul Train Awards Duet",
+      "url": "https://www.billboard.com/media/podcasts/dolly-parton-u2-halftime-soul-train-awards-pop-shop-podcast-1236392131/",
+      "tags": [
+        "Media",
+        "Podcasts",
+        "genre country",
+        "genre pop",
+        "Music News",
+        "pop shop",
+        "Pop Shop Podcast - New Every Tuesday"
+      ],
+      "published": "2026-12-01T23:23:20+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "On the new Pop Shop Podcast , we're reviewing a jam-packed weekend of entertainment, including 4 halftime shows & a postponed parade."
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "Signed: Jill Scott Inks With IAG on Heels of Grammy Nods; blackbear Heats Up at Mercury",
+      "url": "https://www.billboard.com/lists/jill-scott-iag-blackbear-mercury-artist-signings/",
+      "tags": [
+        "Business",
+        "Business News",
+        "Music News",
+        "Signed",
+        "signings"
+      ],
+      "published": "2026-12-01T23:17:39+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Other recent artist signings include Debbie Gibson with Paladin, Nathaniel Rateliff with Red Light and more."
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "Fuerza Regida Announces New Album After Major Legal Win",
+      "url": "https://www.rollingstone.com/music/music-latin/fuerza-regida-new-album-announcement-lawsuit-1235667369/",
+      "tags": [
+        "Latin Music",
+        "Music",
+        "Fuerza Regida"
+      ],
+      "published": "2026-12-01T23:08:33+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The band will drop another installment of their live LP Pisteando con la Regida (Vol. 4) on Dec. 3"
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "Demi Lovato Says 2018 Overdose Made Her ‘So Humbled & So Appreciative’ of Every Opportunity Since",
+      "url": "https://www.billboard.com/music/rb-hip-hop/demi-lovato-drug-overdose-perspective-career-1236392102/",
+      "tags": [
+        "Music",
+        "R&B/Hip-Hop",
+        "genre pop",
+        "Music News"
+      ],
+      "published": "2026-12-01T22:55:02+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "After achieving teen stardom on Disney & performing in arenas, Lovato also reflected on being forced to tour in much smaller, intimate venues following 2022's HOLY FVCK ."
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "Sienna Spiro Prepares for ‘The End of the World’ With New Cover for ‘Avengers: Doomsday’ Soundtrack",
+      "url": "https://www.billboard.com/culture/tv-film/sienna-spiro-marvel-avengers-doomsday-soundtrack-end-world-1236392261/",
+      "tags": [
+        "Culture",
+        "TV/Film",
+        "marvel",
+        "Music News",
+        "TV / Film"
+      ],
+      "published": "2026-12-01T22:44:48+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The soulful singer is covering Skeeter Davis in a recording exclusively made for the film."
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "Michael Caine: 15 Essential Movies",
+      "url": "https://www.rollingstone.com/tv-movies/tv-movie-lists/michael-caine-best-movies-1333122/",
+      "tags": [
+        "TV & Movies",
+        "TV & Movies Lists",
+        "Christian Bale",
+        "Christopher Nolan",
+        "Michael Caine",
+        "obit",
+        "Steve Martin",
+        "Woody Allen"
+      ],
+      "published": "2026-12-01T22:30:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "From elegant spies to Ebenezer Scrooge, tough guys to gentlemen doctors — the best of the late, great star's roles"
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "Lainey Wilson, Raye, Shaboozey Join ‘Dick Clark’s New Year’s Rockin’ Eve’ Lineup",
+      "url": "https://www.rollingstone.com/music/music-news/dick-clarks-new-years-rockin-eve-2027-lineup-1235667323/",
+      "tags": [
+        "Music",
+        "Music News",
+        "Dick Clark",
+        "Jade",
+        "Lainey Wilson",
+        "New Years Rockin Eve",
+        "Raye",
+        "Ryan Seacrest",
+        "Shaboozey"
+      ],
+      "published": "2026-12-01T22:21:25+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Becky G, Charlie Puth, Jade, Hilary Duff, Boyz II Men, and more will also perform during the multi-city celebration"
+    },
+    {
+      "source": "Consequence",
+      "sourceId": "consequence.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Metal",
+        "Pop"
+      ],
+      "title": "Mark Lanegan Tribute Concert in Seattle to Feature Josh Homme, Dave Gahan, Greg Dulli & More",
+      "url": "https://consequence.net/2026/12/mark-lanegan-seattle-tribute-concert-josh-homme-dave-gahan/",
+      "tags": [
+        "Music News",
+        "Music",
+        "News",
+        "Alternative Rock",
+        "Benefit Concert",
+        "Grunge",
+        "Indie Rock"
+      ],
+      "published": "2026-12-01T22:13:15+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The one-night Paramount Theatre show will feature Soulsavers as the house band, with a rotating cast of Lanegan’s friends and collaborators. Mark Lanegan Tribute Concert in Seattle to Feature Josh Homme, Dave Gahan, Greg Dulli & More Alex Krinsky"
+    },
+    {
+      "source": "Consequence",
+      "sourceId": "consequence.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Metal",
+        "Pop"
+      ],
+      "title": "Christina Hendricks Revisits the Albums That Shaped Her for KCRW’s Must Listen",
+      "url": "https://consequence.net/2026/12/christina-hendricks-kcrw-must-listen-albums/",
+      "tags": [
+        "Music News",
+        "Music",
+        "News",
+        "Christina Hendricks",
+        "KCRW"
+      ],
+      "published": "2026-12-01T22:08:55+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Hendricks gets wistful over Disintegration, recalls singing along to Simon & Garfunkel as a kid, and explains why Tori Amos immediately caught her attention. Christina Hendricks Revisits the Albums That Shaped Her for KCRW’s Must Listen Alex Krinsky"
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "Where to Watch the 2026 CMA Country Christmas Special Free Online",
+      "url": "https://www.billboard.com/culture/product-recommendations/where-to-watch-2026-cma-country-christmas-free-online-1236391658/",
+      "tags": [
+        "Culture",
+        "Product Recommendations",
+        "christmas",
+        "christmas music",
+        "Christmas Songs",
+        "cma",
+        "holidays",
+        "how to watch",
+        "NOADS",
+        "streaming",
+        "television"
+      ],
+      "published": "2026-12-01T22:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The 17th annual holiday show will air on Tuesday, Dec. 1 at 8 p.m. CT/9 p.m. ET."
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "Watch Seth Rogen Get Slapped by Madonna & Cussed Out by A$AP Rocky in ‘The Studio’ Season 2 Trailer",
+      "url": "https://www.billboard.com/culture/tv-film/madonna-asap-rocky-the-studio-season-2-trailer-watch-1236392155/",
+      "tags": [
+        "Culture",
+        "TV/Film",
+        "Music News",
+        "TV / Film"
+      ],
+      "published": "2026-12-01T21:57:02+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Emma Stone, Paul Rudd and Danny McBride also make cameos."
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "Mariah Carey Is Bringing This Brazilian Sweet Treat to the Masses for Christmas",
+      "url": "https://www.rollingstone.com/product-recommendations/lifestyle/mariah-carey-bauducco-panettone-chocottone-campaign-shop-1235666199/",
+      "tags": [
+        "Lifestyle",
+        "RS Recommends",
+        "food and drink",
+        "Mariah Carey",
+        "noads"
+      ],
+      "published": "2026-12-01T21:53:08+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Carey stars in a new commercial for Bauducco chocottone , a chocolate chip-inspired twist on the classic holiday panettone"
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "Christopher Nolan Honors Michael Caine: ‘How Lucky Was I to Work With a Master’",
+      "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/michael-caine-tribute-christopher-nolan-1235667366/",
+      "tags": [
+        "TV & Movies",
+        "TV & Movies News",
+        "Christopher Nolan",
+        "Michael Caine"
+      ],
+      "published": "2026-12-01T21:50:31+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The director and late actor collaborated numerous times over 20 years, starting with Batman Begins in 2005"
+    },
+    {
+      "source": "Consequence",
+      "sourceId": "consequence.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Metal",
+        "Pop"
+      ],
+      "title": "Christopher Nolan Remembers Michael Caine: “He’ll Always Be With Me”",
+      "url": "https://consequence.net/2026/12/christopher-nolan-michael-caine-tribute/",
+      "tags": [
+        "TV & Movie News",
+        "News",
+        "TV & Movies",
+        "Christopher Nolan",
+        "Michael Caine"
+      ],
+      "published": "2026-12-01T21:44:29+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The director relied heavily on the Oscar-winning star, from Batman Begins to Tenet. Christopher Nolan Remembers Michael Caine: “He’ll Always Be With Me” Liz Shannon Miller"
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "Immigration Judge Claims She Was Fired for Taking a Photo With Joan Baez in New Lawsuit",
+      "url": "https://www.rollingstone.com/music/music-news/immigration-judge-claims-fired-joan-baez-photo-1235667259/",
+      "tags": [
+        "Music",
+        "Music News",
+        "Immigration",
+        "Joan Baez",
+        "Todd Blanche"
+      ],
+      "published": "2026-12-01T21:32:20+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The folk legend and activist appeared in Victoria Levin's Arizona courtroom in October for a bond hearing for a man who'd been held in ICE detention for two years"
+    },
+    {
+      "source": "The FADER",
+      "sourceId": "thefader.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Hip-hop",
+        "Pop",
+        "Indie"
+      ],
+      "title": "Lana Del Rey announces new single “Calico Christmas” dropping on Friday",
+      "url": "https://www.thefader.com/2026/12/01/lana-del-rey-new-single-announce-calico-christmas-stove-album-done",
+      "tags": [],
+      "published": "2026-12-01T21:30:15+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "And her next two albums, tentatively titled Stove and Spyda , are “finished.”"
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "WINWIN Covers Billboard China ‘SPOTLIGHT’ with Debut Solo Mini Album",
+      "url": "https://www.billboard.com/music/music-news/winwin-billboard-china-spotlight-1236392143/",
+      "tags": [
+        "Music",
+        "Music News",
+        "Billboard China",
+        "Global",
+        "International"
+      ],
+      "published": "2026-12-01T21:29:38+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "RE-fresh officially launched his solo music chapter."
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Snot Announces 2027 Co-Headlining Tour With Nonpoint",
+      "url": "https://metalinjection.net/tour-dates/snot-nonpoint-2027-tour-dates",
+      "tags": [
+        "Tour Dates",
+        "snot",
+        "nonpoint"
+      ],
+      "published": "2026-12-01T21:18:21+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Influential '90s groove and nu-metal band Snot have been putting in work lately, having finished up their much anticipated new record that's set to come out next year. They'll also […] The post Snot Announces 2027 Co-Headlining Tour With Nonpoint appeared first on Metal Injection ."
+    },
+    {
+      "source": "Aquarium Drunkard",
+      "sourceId": "aquariumdrunkard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Jazz",
+        "Country",
+        "Ambient"
+      ],
+      "title": "Osamu Kitajima :: Benzaiten",
+      "url": "https://aquariumdrunkard.com/2026/12/01/osamu-kitajima-benzaiten/",
+      "tags": [
+        "Japan",
+        "Osamu Kitajima"
+      ],
+      "published": "2026-12-01T21:12:13+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Released 50 years ago in 1976, Osamu Kitajima’s eclectic and unmoored Benzaiten sounds like it landed via some alternate timeline, where Japanese folk traditions, psychedelia and primitive electronics collide and converge. Koto, biwa and shakuhachi put in the work alongside fuzz guitar, the Ace Tone rhythm machine and synths, moving between pastoral reverie and astral expanse. The post Osamu Kitaj"
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Bon Jovi add eight more dates to Forever stadium tour",
+      "url": "https://www.loudersound.com/bands-artists/concerts-shows/bon-jovi-add-eight-more-dates-to-forever-stadium-tour-an-incredible-celebration-of-the-music-and-the-fans-who-have-been-with-us-all-these-years",
+      "tags": [
+        "Concerts & Shows",
+        "Bands & Artists",
+        "Live Performances"
+      ],
+      "published": "2026-12-01T21:10:53+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "New Jersey legends Bon Jovi add shows in Europe, North America and Brazil"
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Ex-Slipknot drummer Jay Weinberg looks back on supporting Metallica: “with an audience five feet in front of you and five feet behind you, there’s nowhere to hide”",
+      "url": "https://www.loudersound.com/news/slipknot-jay-weinberg-remembers-supporting-metallica-suicidial-tendencies-2026",
+      "tags": [
+        "Live Performances",
+        "Bands & Artists"
+      ],
+      "published": "2026-12-01T21:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The 36-year-old was a member of Suicidal Tendencies when the thrashers hit the road with the biggest metal band on Earth"
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "How to Watch the 2026 ‘CMA Country Christmas’ Special",
+      "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/how-to-watch-cma-country-christmas-2026-live-free-online-1235667099/",
+      "tags": [
+        "TV & Movies",
+        "TV & Movies News",
+        "noads",
+        "RS Recommends",
+        "streaming"
+      ],
+      "published": "2026-12-01T21:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Lady A will host the special, with performances by Zach Top, Dan + Shay, and a Dolly Parton tribute from Trisha Yearwood"
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "Sex Work Is No Longer on the Streets in ‘GTA VI’. People in the Industry Have Mixed Feelings",
+      "url": "https://www.rollingstone.com/culture/culture-commentary/gta-vi-sex-work-1235667120/",
+      "tags": [
+        "Cultural Commentary",
+        "Culture",
+        "Grand Theft Auto",
+        "Grand Theft Auto VI",
+        "GTA VI",
+        "Sex Work",
+        "sex workers"
+      ],
+      "published": "2026-12-01T20:58:29+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Players can't hire women on the street for sex in the new Grand Theft Auto . We talked to people in the industry about whether or not that's a good thing"
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "How Big a Deal Is ‘Grand Theft Auto VI: The Album’ Becoming the First Video Game Soundtrack to Top the Billboard 200?",
+      "url": "https://www.billboard.com/music/chart-beat/grand-theft-auto-vi-album-number-one-five-burning-questions-1236392073/",
+      "tags": [
+        "Chart Beat",
+        "Music",
+        "five burning questions",
+        "GTA"
+      ],
+      "published": "2026-12-01T20:52:04+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "This week's Five Burning Questions looks at the sprawling musical accompaniment to the record-breaking video game, now a historic success in its own right."
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "David Byrne’s Best, Quirkiest, and Most Surprising Guest Appearances",
+      "url": "https://www.rollingstone.com/music/music-lists/david-byrne-best-surprise-guest-appearances-1235666812/",
+      "tags": [
+        "Music",
+        "Music Lists",
+        "Angelique Kidjo",
+        "David Byrne",
+        "LCD Soundsystem",
+        "Olivia Rodrigo",
+        "Paul Simon",
+        "Wilco"
+      ],
+      "published": "2026-12-01T20:43:36+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The legendary showman loves to pop up at other artists' concerts for a song or two. Here are a few of his most memorable cameos"
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "deBasement – “No Sleep Just Drugs” (Feat. u.r.trax)",
+      "url": "https://stereogum.com/2524215/debasement-no-sleep-just-drugs-feat-u-r-trax/music/",
+      "tags": [
+        "New Music",
+        "Alli Logout",
+        "deBasement",
+        "Margo XS",
+        "Special Interest",
+        "u.r.trax"
+      ],
+      "published": "2026-12-01T20:37:21+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post deBasement – “No Sleep Just Drugs” (Feat. u.r.trax) appeared first on Stereogum ."
+    },
+    {
+      "source": "Angry Metal Guy",
+      "sourceId": "angrymetalguy.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Lily of the Valley – Adorn the Earth [Things You Might Have Missed 2026]",
+      "url": "https://www.angrymetalguy.com/lily-of-the-valley-adorn-the-earth-things-you-might-have-missed-2026/",
+      "tags": [
+        "Things You Might Have Missed 2026",
+        "Adorn the Earth",
+        "Australian Metal",
+        "Julie Christmas",
+        "Lily of the Valley",
+        "Post-Hardcore",
+        "Post-Metal",
+        "Sludge",
+        "Things You Might Have Missed"
+      ],
+      "published": "2026-12-01T20:37:01+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "\"Once every few years, I encounter an album that’s so emotionally impactful that it borders on unlistenable. One such album is Trees of Eternity ’s 2016 swansong debut, which I had to forbid myself from listening to at work for fear that I’d break down crying. Another is Ultha ’s 2022 opus, which earned the questionable honor of contributing to my first-ever panic attack. The little-known debut fr"
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Ice Nine Kills' Joe Occhiuti Gives Nova Charisma's #1 TikTok Hit \"Stolen From Each Other\" an 8-Bit Makeover",
+      "url": "https://metalinjection.net/new-music/nova-charisma-stolen-from-each-other-8-bit-joe-occhiuti-ice-nine-kills",
+      "tags": [
+        "New Music",
+        "Nova Charisma"
+      ],
+      "published": "2026-12-01T20:34:37+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "\"Stolen From Each Other\" is No. 1 on the TikTok music chart. The post Ice Nine Kills' Joe Occhiuti Gives Nova Charisma's #1 TikTok Hit \"Stolen From Each Other\" an 8-Bit Makeover appeared first on Metal Injection ."
+    },
+    {
+      "source": "XXL",
+      "sourceId": "xxlmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Hip-hop"
+      ],
+      "title": "Lil Durk's Bail Request Conditionally Granted by Judge",
+      "url": "https://www.xxlmag.com/lil-durk-bond-conditionally-granted/",
+      "tags": [
+        "News",
+        "Lil Durk"
+      ],
+      "published": "2026-12-01T20:33:03+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Prince Williams/Getty Images"
+    },
+    {
+      "source": "Consequence",
+      "sourceId": "consequence.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Metal",
+        "Pop"
+      ],
+      "title": "Dua Lipa Picks Patti Smith’s Bread of Angels for December Service95 Book Club",
+      "url": "https://consequence.net/2026/12/dua-lipa-patti-smith-bread-of-angels-book-club/",
+      "tags": [
+        "Music News",
+        "Music",
+        "News",
+        "Pop",
+        "Punk"
+      ],
+      "published": "2026-12-01T20:28:55+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Lipa praised Smith’s memoir for moving from a poverty-stricken childhood into New York’s punk scene, while tracing love, motherhood, and loss. Dua Lipa Picks Patti Smith’s Bread of Angels for December Service95 Book Club Alex Krinsky"
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "One Step Closer – “About A Boy” (Feat. Pat Flynn)",
+      "url": "https://stereogum.com/2524211/one-step-closer-about-a-boy-feat-pat-flynn/music/",
+      "tags": [
+        "New Music",
+        "Fiddlehead",
+        "Have Heart",
+        "One Step Closer",
+        "Pat Flynn"
+      ],
+      "published": "2026-12-01T20:23:11+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post One Step Closer – “About A Boy” (Feat. Pat Flynn) appeared first on Stereogum ."
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "Fuerza Regida Lawsuits, Lil Durk Bail Ruling, Julión Álvarez Case & More Top Music Law News",
+      "url": "https://www.billboard.com/pro/fuerza-regida-ruling-lil-durk-bail-julion-alvarez-music-law/",
+      "tags": [
+        "Business",
+        "Legal News",
+        "Crime",
+        "lawsuit",
+        "Legal",
+        "Legal Beat",
+        "Music News"
+      ],
+      "published": "2026-12-01T20:22:59+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "In this week's Legal Beat newsletter, Fuerza Regida wins a ruling, a judge clears Lil Durk for bail, Julión Álvarez sues UMG and much more."
+    },
+    {
+      "source": "Consequence",
+      "sourceId": "consequence.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Metal",
+        "Pop"
+      ],
+      "title": "King Gizzard & The Lizard Wizard Unveil “Angel” from Upcoming Album Entropy: Stream",
+      "url": "https://consequence.net/2026/12/king-gizzard-the-lizard-wizard-new-song-angel/",
+      "tags": [
+        "News Bites",
+        "Music",
+        "Music News",
+        "Music Videos",
+        "New Music Releases",
+        "News",
+        "Electronic",
+        "Experimental",
+        "Rock"
+      ],
+      "published": "2026-12-01T20:07:48+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The Australian psychedelic band's latest single gives listeners jittery and dark techno. King Gizzard & The Lizard Wizard Unveil “Angel” from Upcoming Album Entropy: Stream Travis Bland"
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Soul Glo – “The Hardest R”",
+      "url": "https://stereogum.com/2524161/soul-glo-the-hardest-r/music/",
+      "tags": [
+        "New Music",
+        "Soul Glo"
+      ],
+      "published": "2026-12-01T20:07:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Soul Glo – “The Hardest R” appeared first on Stereogum ."
+    },
+    {
+      "source": "Decibel",
+      "sourceId": "decibelmagazine.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Interview: Temple of Bones Discuss Writing Debut EP, Walk the Winds",
+      "url": "https://www.decibelmagazine.com/2026/12/01/interview-temple-of-bones-discuss-writing-debut-ep-walk-the-winds/",
+      "tags": [
+        "Interview",
+        "dim mak",
+        "Ripping Corpse",
+        "temple of bones"
+      ],
+      "published": "2026-12-01T20:00:39+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Death/thrashers Temple of Bones (feat. members of Ripping Corpse) shed some light on their new album and the band's origins. The post Interview: Temple of Bones Discuss Writing Debut EP, <i>Walk the Winds</i> appeared first on Decibel Magazine ."
+    },
+    {
+      "source": "Consequence",
+      "sourceId": "consequence.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Metal",
+        "Pop"
+      ],
+      "title": "Cyber Monday Is Over, But These Deals on AirPods and Headphones from Beats, Bose, and Sony Are Still Live",
+      "url": "https://consequence.net/2026/12/best-extended-cyber-monday-deals-still-live-2026/",
+      "tags": [
+        "Tech News",
+        "News",
+        "Pop Culture",
+        "AirPods",
+        "Apple",
+        "Bose"
+      ],
+      "published": "2026-12-01T19:53:42+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "AirPods Max 2, Beats Studio Pro, and the updated Bose QuietComfort are all heavily discounted. Cyber Monday Is Over, But These Deals on AirPods and Headphones from Beats, Bose, and Sony Are Still Live Eddie Fu"
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Deathcore Prodigies Rev3rent Announce 2027 Headlining Tour",
+      "url": "https://metalinjection.net/tour-dates/deathcore-prodigies-rev3rent-announce-2027-headlining-tour",
+      "tags": [
+        "Tour Dates",
+        "rev3rent"
+      ],
+      "published": "2026-12-01T19:53:18+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Their very first headlining tour with Mauled, Displaced, and Destroy All! Humans as support. The post Deathcore Prodigies Rev3rent Announce 2027 Headlining Tour appeared first on Metal Injection ."
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Kora Puckett Announces Debut Album That High Lonesome Sound: Hear “What Do I Need”",
+      "url": "https://stereogum.com/2524156/kora-puckett-announces-debut-album-that-high-lonesome-sound-hear-what-do-i-need/music/",
+      "tags": [
+        "New Music",
+        "Kora Puckett",
+        "Steve Marino"
+      ],
+      "published": "2026-12-01T19:40:35+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Kora Puckett Announces Debut Album <em>That High Lonesome Sound</em>: Hear “What Do I Need” appeared first on Stereogum ."
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "The Femcels – “Plastic Poppies”",
+      "url": "https://stereogum.com/2524151/the-femcels-plastic-poppies/music/",
+      "tags": [
+        "New Music",
+        "The Femcels"
+      ],
+      "published": "2026-12-01T19:17:55+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post The Femcels – “Plastic Poppies” appeared first on Stereogum ."
+    },
+    {
+      "source": "Kerrang!",
+      "sourceId": "kerrang.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Enter Shikari announce huge 20-year celebration show in Manchester with stacked supporting line-up",
+      "url": "https://www.kerrang.com/enter-shikari-announce-huge-20th-anniversary-celebration-show-in-manchester-with-stacked-supporting-line-up-bec-arena-boston-manor-gurriers-unpeople-outbreak-no-barrier-hiatus",
+      "tags": [
+        "News"
+      ],
+      "published": "2026-12-01T19:15:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "So that's what the teasing was for! Enter Shikari are playing Manchester's BEC Arena with Boston Manor, unpeople and more supporting in a glorious celebration of 20 years of great tunes."
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "The 25 Best Metal Albums of 2026",
+      "url": "https://metalinjection.net/lists/best-metal-albums-2026",
+      "tags": [
+        "Lists",
+        "Lamb Of God",
+        "neurosis",
+        "At The Gates",
+        "Corrosion of Conformity",
+        "Mastodon",
+        "Anthrax",
+        "Amon Amarth",
+        "Trivium",
+        "Megadeth",
+        "wolves in the throne room",
+        "Converge",
+        "tony iommi",
+        "KHEMMIS",
+        "Spirit Adrift",
+        "emma ruth rundle",
+        "Mental Cruelty",
+        "poppy",
+        "Blackwater Holylight",
+        "featured2",
+        "Pain Of Truth",
+        "Chat Pile",
+        "Static Dress",
+        "Imminence",
+        "peelingflesh",
+        "Bosse-De-Nage",
+        "Lex Legion"
+      ],
+      "published": "2026-12-01T19:13:27+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "recommendation",
+      "verification": "pending",
+      "excerpt": "This is it. This is the list. The post The 25 Best Metal Albums of 2026 appeared first on Metal Injection ."
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Day Residue Announce New Album Atrophia: Hear “Celebrate Me”",
+      "url": "https://stereogum.com/2524118/day-residue-announce-new-album-atrophia-hear-celebrate-me/music/",
+      "tags": [
+        "New Music",
+        "Day Residue"
+      ],
+      "published": "2026-12-01T19:03:25+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Day Residue Announce New Album <em>Atrophia</em>: Hear “Celebrate Me” appeared first on Stereogum ."
+    },
+    {
+      "source": "Consequence",
+      "sourceId": "consequence.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Metal",
+        "Pop"
+      ],
+      "title": "Where to Stream Michael Caine’s Best Movies",
+      "url": "https://consequence.net/2026/12/michael-caines-best-movies-where-to-stream/",
+      "tags": [
+        "TV & Movie Features",
+        "TV & Movies",
+        "Alfonso Cuaron",
+        "Christopher Nolan",
+        "Michael Caine"
+      ],
+      "published": "2026-12-01T19:01:08+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Here's where his classic early films, unexpected comedies, and Christopher Nolan favorites are currently available to watch. Where to Stream Michael Caine’s Best Movies Liz Shannon Miller"
+    },
+    {
+      "source": "The FADER",
+      "sourceId": "thefader.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Hip-hop",
+        "Pop",
+        "Indie"
+      ],
+      "title": "Ethel Cain announces new single “Punish II” out tonight",
+      "url": "https://www.thefader.com/2026/12/01/ethel-cain-new-single-punish-ii",
+      "tags": [],
+      "published": "2026-12-01T18:59:44+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The Southern Gothic experimental popstar expands on her 2025 album Perverts with a hotly-anticipated demo track."
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Listen: Rising Alt-Metal Unit Tropic Gold Drop New Single “Crocodile Tears”",
+      "url": "https://metalinjection.net/new-music/listen-rising-alt-metal-unit-tropic-gold-drop-new-single-crocodile-tears",
+      "tags": [
+        "New Music",
+        "tropic gold"
+      ],
+      "published": "2026-12-01T18:59:06+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Their third release now that they're under the BLKIIBLK umbrella. The post Listen: Rising Alt-Metal Unit Tropic Gold Drop New Single “Crocodile Tears” appeared first on Metal Injection ."
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Bleachers Bring Out The Waterboys’ Mike Scott At Their First Ireland Show",
+      "url": "https://stereogum.com/2524129/bleachers-bring-out-the-waterboys-mike-scott-at-their-first-ireland-show/news/",
+      "tags": [
+        "News",
+        "Bleachers",
+        "Jack Antonoff",
+        "Mike Scott",
+        "The Waterboys"
+      ],
+      "published": "2026-12-01T18:54:53+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Bleachers Bring Out The Waterboys’ Mike Scott At Their First Ireland Show appeared first on Stereogum ."
+    },
+    {
+      "source": "XXL",
+      "sourceId": "xxlmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Hip-hop"
+      ],
+      "title": "Chief Keef Puts Rare Jewelry, Cybertruck and More Up for Auction",
+      "url": "https://www.xxlmag.com/chief-keef-auction/",
+      "tags": [
+        "News",
+        "Chief Keef"
+      ],
+      "published": "2026-12-01T18:42:15+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Paul Archuleta/Getty Images for Complex/Gemz Vault/Gemz Vault (2)"
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Cloud Nothings – “That’s Life”",
+      "url": "https://stereogum.com/2524117/cloud-nothings-thats-life/music/",
+      "tags": [
+        "New Music",
+        "Cloud Nothings"
+      ],
+      "published": "2026-12-01T18:17:38+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Cloud Nothings – “That’s Life” appeared first on Stereogum ."
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "One Step Closer Drops New Song “About a Boy” Featuring Pat Flynn from Fiddlehead",
+      "url": "https://metalinjection.net/new-music/one-step-closer-drops-new-song-about-a-boy-featuring-pat-flynn-from-fiddlehead",
+      "tags": [
+        "New Music",
+        "One Step Closer"
+      ],
+      "published": "2026-12-01T18:15:22+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "'Zero' comes out February 19 on Run For Cover Records. The post One Step Closer Drops New Song “About a Boy” Featuring Pat Flynn from Fiddlehead appeared first on Metal Injection ."
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Photos: Underoath, August Burns Red, and Atreyu in Denver",
+      "url": "https://metalinjection.net/photos/photos-underoath-denver-show-november-2026",
+      "tags": [
+        "Photos",
+        "underoath",
+        "August Burns Red",
+        "atreyu",
+        "featured"
+      ],
+      "published": "2026-12-01T18:09:41+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Taken while Underoath are on their 'Define the Great Line' 20th anniversary tour. The post Photos: Underoath, August Burns Red, and Atreyu in Denver appeared first on Metal Injection ."
+    },
+    {
+      "source": "Saving Country Music",
+      "sourceId": "savingcountrymusic.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Country"
+      ],
+      "title": "2026 Saving Country Music Album of the Year Nominees",
+      "url": "https://savingcountrymusic.com/2026-saving-country-music-album-of-the-year-nominees/",
+      "tags": [
+        "Reviews",
+        "Alex Amen",
+        "AMerican Aquiarum",
+        "Brandon Flowers",
+        "Charles Wesley Godwin",
+        "Charley Crockett",
+        "Chasen Wayne",
+        "Emily Scott Robinson",
+        "Ian Noe",
+        "J.D. Graham",
+        "JOe Stamm",
+        "John R. Miller",
+        "Kaitlin Butts",
+        "Low Gap",
+        "Pony Bradshaw",
+        "Rachel Brooke",
+        "Red Shahan",
+        "The Darryl's",
+        "The Wilder Blue",
+        "Trey Hensley"
+      ],
+      "published": "2026-12-01T18:04:45+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "It’s that time of year again to ask who released the album that best defines this year, spoke to us most deeply, pushed the legacy of country and roots music forward, while also firmly holding to its roots. The post 2026 Saving Country Music Album of the Year Nominees first appeared on Saving Country Music ."
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Hurray For The Riff Raff Announces New Album Utopian Impulse: Hear The Title Track",
+      "url": "https://stereogum.com/2524101/hurray-for-the-riff-raff-announces-new-album-utopian-impulse-hear-the-title-track/music/",
+      "tags": [
+        "New Music",
+        "Brad Cook",
+        "Hurrray For The Riff Raff",
+        "Jack Massucci"
+      ],
+      "published": "2026-12-01T18:04:30+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Hurray For The Riff Raff Announces New Album <em>Utopian Impulse</em>: Hear The Title Track appeared first on Stereogum ."
+    },
+    {
+      "source": "DIY",
+      "sourceId": "diymag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Shygirl: Make Love",
+      "url": "https://diymag.com/in-deep/shygirl-swallow-in-deep",
+      "tags": [
+        "Features",
+        "In Deep",
+        "Shygirl",
+        "Alex Rigotti"
+      ],
+      "published": "2026-12-01T18:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Fusing her love for forward-facing club-pop with emotive indie sensibilities, sophomore album ‘SWALLOW!’ finds Shygirl embracing happiness with an open heart."
+    },
+    {
+      "source": "The FADER",
+      "sourceId": "thefader.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Hip-hop",
+        "Pop",
+        "Indie"
+      ],
+      "title": "The best songs on Molly Santana’s Black Punk",
+      "url": "https://www.thefader.com/2026/12/01/molly-santana-black-punk-best-songs",
+      "tags": [],
+      "published": "2026-12-01T17:48:40+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "recommendation",
+      "verification": "pending",
+      "excerpt": "Listen to standout tracks from the “Ran to Atlanta” rapper’s third studio album featuring Che, Rico Nasty, SlimeGetEm, and more."
+    },
+    {
+      "source": "Consequence",
+      "sourceId": "consequence.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Metal",
+        "Pop"
+      ],
+      "title": "Netflix Gets Stiff Penalty for Michael Bay Joke About David’s Penis",
+      "url": "https://consequence.net/2026/12/netflix-joke-david-penis-italy/",
+      "tags": [
+        "TV & Movie News",
+        "News",
+        "TV & Movies",
+        "Italy",
+        "Michael Bay",
+        "Netflix",
+        "Ryan Reynolds"
+      ],
+      "published": "2026-12-01T17:45:26+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "You might think a dick joke is a dick joke on both sides of the Atlantic, but there's a vas deferens. Netflix Gets Stiff Penalty for Michael Bay Joke About David’s Penis Wren Graves"
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Dayseeker Announces 2027 North American Headlining Tour With Fit For a King, Rain City Drive and Colorblind",
+      "url": "https://metalinjection.net/tour-dates/dayseeker-2027-north-american-tour",
+      "tags": [
+        "Tour Dates",
+        "Dayseeker"
+      ],
+      "published": "2026-12-01T17:42:07+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Tickets will go on sale this coming Friday. The post Dayseeker Announces 2027 North American Headlining Tour With Fit For a King, Rain City Drive and Colorblind appeared first on Metal Injection ."
+    },
+    {
+      "source": "Consequence",
+      "sourceId": "consequence.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Metal",
+        "Pop"
+      ],
+      "title": "Snail Mail Sets 2027 North American Tour",
+      "url": "https://consequence.net/2026/12/snail-mail-2027-tour-dates/",
+      "tags": [
+        "Tour Dates",
+        "Live",
+        "Music",
+        "Music News",
+        "News",
+        "2027 Tour Dates",
+        "Indie Rock"
+      ],
+      "published": "2026-12-01T17:37:23+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The jaunt is in further support of Lindsey Jordan’s latest album, Ricochet. Snail Mail Sets 2027 North American Tour Eddie Fu"
+    },
+    {
+      "source": "Consequence",
+      "sourceId": "consequence.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Metal",
+        "Pop"
+      ],
+      "title": "Power Trip Announce Spring 2027 North American Tour",
+      "url": "https://consequence.net/2026/12/power-trip-spring-2027-american-tour/",
+      "tags": [
+        "Heavy Music News",
+        "Heavy Consequence",
+        "Heavy Music Concerts",
+        "Live",
+        "Music",
+        "Music News",
+        "News",
+        "Tour Dates",
+        "Hardcore",
+        "Heavy Metal",
+        "Thrash Metal"
+      ],
+      "published": "2026-12-01T17:34:37+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The \"Disrupting the Order\" tour sees support from NAILS, 200 Stab Wounds, Crossspitter, and more. Power Trip Announce Spring 2027 North American Tour Langdon Hickman"
+    },
+    {
+      "source": "DJ Mag",
+      "sourceId": "djmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Elektronisk",
+        "House",
+        "UK Garage",
+        "Techno",
+        "Trance",
+        "Drum & Bass"
+      ],
+      "title": "James T. Russell, inventor who pioneered CD technology, dies aged 95",
+      "url": "https://djmag.com/news/james-t-russell-inventor-who-pioneered-cd-technology-dies-aged-95",
+      "tags": [],
+      "published": "2026-12-01T17:32:32+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "His work on optical digital recording in the ’60s helped pave the way for the commercial CD"
+    },
+    {
+      "source": "Groove",
+      "sourceId": "groove.de",
+      "sourceType": "editorial",
+      "genres": [
+        "Techno",
+        "House",
+        "Electronica"
+      ],
+      "title": "Mögliche Höchststrafe von bis zu 750.000 Euro: „Wall of Bass 4“-Crew steht vor Gericht",
+      "url": "https://groove.de/2026/12/01/moegliche-hoechststrafe-wall-of-bass-4-crew-steht-vor-gericht/",
+      "tags": [
+        "News",
+        "Illegale Raves",
+        "Luxemburg",
+        "Wall of Bass 4"
+      ],
+      "published": "2026-12-01T17:27:18+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Wall-of-Bass-4-Gäste sollen Einsatzkräfte beleidigt, bedroht und mit Bierdosen beworfen haben. Am 24. November begann der Prozess gegen die 63 Organisator:innen im luxemburgischen Diekirch. Der Beitrag Mögliche Höchststrafe von bis zu 750.000 Euro: „Wall of Bass 4“-Crew steht vor Gericht erschien zuerst auf Groove ."
+    },
+    {
+      "source": "Consequence",
+      "sourceId": "consequence.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Metal",
+        "Pop"
+      ],
+      "title": "elbow Announce Asleep in the Back 25th Anniversary North American Tour",
+      "url": "https://consequence.net/2026/12/elbow-asleep-in-the-back-25th-anniversary-north-american-tour/",
+      "tags": [
+        "Tour Dates",
+        "Music",
+        "Music News",
+        "News",
+        "2027 Tour Dates",
+        "Alternative Rock",
+        "Rock"
+      ],
+      "published": "2026-12-01T17:26:44+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The British band will be performing their debut album in full each night of the tour. elbow Announce Asleep in the Back 25th Anniversary North American Tour Paolo Ragusa"
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "da Googie + Cara Tivey – “The Last One”",
+      "url": "https://stereogum.com/2524070/da-googie-cara-tivey-the-last-one/music/",
+      "tags": [
+        "New Music",
+        "Cara Tivey",
+        "da Googie",
+        "Deb Googe",
+        "My Bloody Valentine"
+      ],
+      "published": "2026-12-01T17:20:14+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post da Googie + Cara Tivey – “The Last One” appeared first on Stereogum ."
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Michael Caine, legendary star of ‘The Italian Job’, the ‘Batman’ franchise and ‘Get Carter’, has died",
+      "url": "https://www.nme.com/news/film/michael-caine-legendary-star-of-the-italian-job-the-batman-franchise-and-get-carter-has-died-3977420",
+      "tags": [
+        "Film News",
+        "News",
+        "..",
+        "Batman"
+      ],
+      "published": "2026-12-01T17:18:18+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Caine appeared in over 160 films during his career The post Michael Caine, legendary star of ‘The Italian Job’, the ‘Batman’ franchise and ‘Get Carter’, has died appeared first on NME ."
+    },
+    {
+      "source": "Groove",
+      "sourceId": "groove.de",
+      "sourceType": "editorial",
+      "genres": [
+        "Techno",
+        "House",
+        "Electronica"
+      ],
+      "title": "[REWIND 2026] „Toto, I’ve a feeling we’re not in Kansas anymore”: Was 2026 mit der Technokultur gemacht hat",
+      "url": "https://groove.de/2026/12/01/rewind-2026-toto-ive-a-feeling-were-not-in-kansas-anymore-was-2026-mit-der-technokultur-gemacht-hat/",
+      "tags": [
+        "Feature",
+        "Kolumnen",
+        "Berlin",
+        "Clubsterben",
+        "Instagram",
+        "REWIND 2026"
+      ],
+      "published": "2026-12-01T17:17:28+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Zum Auftakt unseres REWIND 2026 blicken wir auf ein Jahr zurück, in dem die Technokultur an allen Fronten getroffen wurde. Der Beitrag [REWIND 2026] „Toto, I’ve a feeling we’re not in Kansas anymore”: Was 2026 mit der Technokultur gemacht hat erschien zuerst auf Groove ."
+    },
+    {
+      "source": "XXL",
+      "sourceId": "xxlmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Hip-hop"
+      ],
+      "title": "MGK and Actress Dakota Johnson Are Dating",
+      "url": "https://www.xxlmag.com/mgk-dakota-johnson-dating/",
+      "tags": [
+        "News",
+        "Machine Gun Kelly",
+        "MGK"
+      ],
+      "published": "2026-12-01T17:16:24+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Gregory Shamus/Dimitrios Kambouris/Getty Images (2)"
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "President announce North American tour: \"There is much work still to be done”",
+      "url": "https://www.loudersound.com/bands-artists/president-north-american-tour-2027",
+      "tags": [
+        "Bands & Artists"
+      ],
+      "published": "2026-12-01T17:10:59+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The Live Across North America bill features support from Holding Absence, sace6, and Ando San"
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Watch The Waterboys’ Mike Scott join Bleachers to cover ‘The Whole Of The Moon’ in Dublin",
+      "url": "https://www.nme.com/news/music/watch-the-waterboys-mike-scott-join-bleachers-to-cover-the-whole-of-the-moon-in-dublin-3977408",
+      "tags": [
+        "Music News",
+        "News",
+        "Indie",
+        "Live Music News",
+        "Pop"
+      ],
+      "published": "2026-12-01T17:00:58+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Jack Antonoff's band previously shared their cover of the track from New York’s Electric Lady Studios The post Watch The Waterboys’ Mike Scott join Bleachers to cover ‘The Whole Of The Moon’ in Dublin appeared first on NME ."
+    },
+    {
+      "source": "Decibel",
+      "sourceId": "decibelmagazine.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Track-by-Track: Stormruler – Morning Nautical Twilight",
+      "url": "https://www.decibelmagazine.com/2026/12/01/track-by-track-stormruler-morning-nautical-twilight/",
+      "tags": [
+        "Exclusive",
+        "Streaming",
+        "Distortion Music Group",
+        "Morning Nautical Twilight",
+        "stormruler"
+      ],
+      "published": "2026-12-01T17:00:32+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Stormruler go track-by-track with Morning Nautical Twilight , a black metal fantasy narrative, tracing the fall and resurgence of a realm whose survival depends on the alliances it can rebuild. The post Track-by-Track: Stormruler – <i>Morning Nautical Twilight</i> appeared first on Decibel Magazine ."
+    },
+    {
+      "source": "Consequence",
+      "sourceId": "consequence.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Metal",
+        "Pop"
+      ],
+      "title": "Michael Caine, Cinema’s Rough-and-Tumble Elder Statesman, Dead at 93",
+      "url": "https://consequence.net/2026/12/michael-caine-dead-at-93-obituary/",
+      "tags": [
+        "TV & Movie News",
+        "News",
+        "TV & Movies",
+        "Michael Caine",
+        "Obituary"
+      ],
+      "published": "2026-12-01T16:58:49+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "From Alfie, The Italian Job, and Get Carter to The Muppet Christmas Carol and Christopher Nolan's Dark Knight trilogy, Caine leaves behind an extraordinary cinematic legacy. Michael Caine, Cinema’s Rough-and-Tumble Elder Statesman, Dead at 93 Jo Vito"
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Power Trip Announce 2027 Tour With Nails and 200 Stab Wounds, Sign Up for Metal Injection's Exclusive Presale",
+      "url": "https://metalinjection.net/tour-dates/power-trip-2027-tour-metal-injection-presale",
+      "tags": [
+        "Tour Dates",
+        "Power Trip",
+        "featured1"
+      ],
+      "published": "2026-12-01T16:58:43+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Power Trip is touring next year. Sign up for the exclusive presale here. Power Trip is, as you should know, one of the best live units going. If you need […] The post Power Trip Announce 2027 Tour With Nails and 200 Stab Wounds, Sign Up for Metal Injection's Exclusive Presale appeared first on Metal Injection ."
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Album Of The Week: King Gizzard & The Lizard Wizard Entropy",
+      "url": "https://stereogum.com/2523424/album-of-the-week-king-gizzard-the-lizard-wizard-entropy/reviews/album-of-the-week/",
+      "tags": [
+        "Album Of The Week",
+        "Reviews",
+        "King Gizzard & The Lizard Wizard"
+      ],
+      "published": "2026-12-01T16:55:51+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Album Of The Week: King Gizzard & The Lizard Wizard <em>Entropy</em> appeared first on Stereogum ."
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Buck Meek – “Under The Bridge” (Red Hot Chili Peppers Cover)",
+      "url": "https://stereogum.com/2524056/buck-meek-under-the-bridge-red-hot-chili-peppers-cover/music/",
+      "tags": [
+        "New Music",
+        "Big Thief",
+        "Buck Meek",
+        "Red Hot Chili Peppers"
+      ],
+      "published": "2026-12-01T16:54:09+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Buck Meek – “Under The Bridge” (Red Hot Chili Peppers Cover) appeared first on Stereogum ."
+    },
+    {
+      "source": "DJ Mag",
+      "sourceId": "djmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Elektronisk",
+        "House",
+        "UK Garage",
+        "Techno",
+        "Trance",
+        "Drum & Bass"
+      ],
+      "title": "Tomorrowland’s UNITY returns to Sphere for Super Bowl Weekend 2027",
+      "url": "https://djmag.com/news/tomorrowlands-unity-returns-sphere-super-bowl-weekend-2027",
+      "tags": [],
+      "published": "2026-12-01T16:51:51+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "UNITY returns to the sphere on 12th and 13th February with ZHU, Alok and Maddix already confirmed as headliners"
+    },
+    {
+      "source": "Angry Metal Guy",
+      "sourceId": "angrymetalguy.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Týr – Týr Review",
+      "url": "https://www.angrymetalguy.com/tyr-tyr-review/",
+      "tags": [
+        "Reviews",
+        "2026",
+        "3.0",
+        "Ensiferum",
+        "Faroese Metal",
+        "Faroian Metal",
+        "Folk Metal",
+        "Heavy Metal",
+        "Heidevolk",
+        "Nov26",
+        "Review",
+        "Runic Records",
+        "Tyr",
+        "Viking Metal",
+        "Vintersorg"
+      ],
+      "published": "2026-12-01T16:50:35+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "review",
+      "verification": "pending",
+      "excerpt": "\"My relationship with Týr dates back to their 2013 release Valkyrja , and although that feels like a long time ago, it was the band’s seventh overall record. It took six years to unleash Hel in 2019 and another five to serenade us with Battle Ballads in 2024. Only two years later, Týr presents their tenth and self-titled album. As expected, Týr still sounds like the same Viking-forward, heavy-folk"
+    },
+    {
+      "source": "Consequence",
+      "sourceId": "consequence.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Metal",
+        "Pop"
+      ],
+      "title": "Lana Del Rey Announces New Christmas Song to Celebrate New Album Being Finished",
+      "url": "https://consequence.net/2026/12/lana-del-rey-christmas-song-calico-christmas-new-album-finished/",
+      "tags": [
+        "News Bites",
+        "Music",
+        "Music News",
+        "News",
+        "Christmas Music",
+        "Pop"
+      ],
+      "published": "2026-12-01T16:50:33+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "\"Calico Christmas\" is out everywhere on Friday, December 4th. Lana Del Rey Announces New Christmas Song to Celebrate New Album Being Finished Paolo Ragusa"
+    },
+    {
+      "source": "Consequence",
+      "sourceId": "consequence.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Metal",
+        "Pop"
+      ],
+      "title": "ZZ Top Announce Spring 2027 US Tour",
+      "url": "https://consequence.net/2026/12/zz-top-spring-2027-us-tour/",
+      "tags": [
+        "Heavy Music Concerts",
+        "Heavy Consequence",
+        "Heavy Music News",
+        "Live",
+        "Music",
+        "Music News",
+        "New Music Releases",
+        "News",
+        "Tour Dates",
+        "Blues Rock",
+        "Classic Rock",
+        "Southern Rock"
+      ],
+      "published": "2026-12-01T16:39:23+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The tour runs from early March through late April. ZZ Top Announce Spring 2027 US Tour Spencer Kaufman"
+    },
+    {
+      "source": "Consequence",
+      "sourceId": "consequence.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Metal",
+        "Pop"
+      ],
+      "title": "Kim Gordon Uses Furniture as Guitar Slide in NPR Tiny Desk Concert Debut: Watch",
+      "url": "https://consequence.net/2026/12/kim-gordon-npr-tiny-desk-concert-debut-watch/",
+      "tags": [
+        "Music News",
+        "Music",
+        "News",
+        "Alternative Rock",
+        "Tiny Desk Concert"
+      ],
+      "published": "2026-12-01T16:32:08+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The Sonic Youth co-founder spanned her solo career with \"Paprika Pony,\" \"NAIL BITER,\" and \"BYE BYE.\" Kim Gordon Uses Furniture as Guitar Slide in NPR Tiny Desk Concert Debut: Watch Eddie Fu"
+    },
+    {
+      "source": "XXL",
+      "sourceId": "xxlmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Hip-hop"
+      ],
+      "title": "Drake Earns Big Year-End Achievements for Iceman, Songwriting",
+      "url": "https://www.xxlmag.com/drake-2026-year-end-achievements/",
+      "tags": [
+        "News",
+        "Drake"
+      ],
+      "published": "2026-12-01T16:14:47+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "NY/Star Max/GC Images"
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Watch: Fear Factory Plays Through 'Demanufacture' and 'Obsolete' In Full in New Pro-Shot Footage",
+      "url": "https://metalinjection.net/news/fear-factory-whisky-a-go-go-demanufacture-obsolete-pro-shot-footage",
+      "tags": [
+        "Latest News",
+        "Fear Factory"
+      ],
+      "published": "2026-12-01T16:05:55+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Fear Factory performed 'Demanufacture' and 'Obsolete' in full. The post Watch: Fear Factory Plays Through 'Demanufacture' and 'Obsolete' In Full in New Pro-Shot Footage appeared first on Metal Injection ."
+    },
+    {
+      "source": "The Line of Best Fit",
+      "sourceId": "thelineofbestfit.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Pop"
+      ],
+      "title": "\"Paddy is a Christmas song for the disenfranchised\": Lisa O’Neill unveils new single, \"Paddy\"",
+      "url": "https://www.thelineofbestfit.com/news/lisa-oneill-unveils-new-single-paddy",
+      "tags": [
+        "News"
+      ],
+      "published": "2026-12-01T16:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Irish singer-songwriter Lisa O'Neill has released her new song, \"Paddy\"."
+    },
+    {
+      "source": "Mixmag",
+      "sourceId": "mixmag.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Elektronisk",
+        "House",
+        "UK Garage",
+        "Techno",
+        "Trance",
+        "Disco"
+      ],
+      "title": "New documentary explores the link between cocaine use and male suicide",
+      "url": "https://mixmag.net/read/new-documentary-explores-link-between-cocaine-use-and-suicides-news",
+      "tags": [],
+      "published": "2026-12-01T15:51:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Cocaethylene, which is created in the liver through combined use of alcohol and cocaine, is thought to put users at greater risk of sudden cardiac arrest Continue reading..."
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Band To Watch: nowhere else to be",
+      "url": "https://stereogum.com/2523683/band-to-watch-nowhere-else-to-be/interviews/band-to-watch/",
+      "tags": [
+        "Band To Watch",
+        "Interviews",
+        "New Music",
+        "nowhere else to be"
+      ],
+      "published": "2026-12-01T15:49:30+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Band To Watch: nowhere else to be appeared first on Stereogum ."
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "President Announces 2027 Headlining Tour",
+      "url": "https://metalinjection.net/tour-dates/president-band-2027-tour-dates",
+      "tags": [
+        "Tour Dates",
+        "featured",
+        "PRESIDENT"
+      ],
+      "published": "2026-12-01T15:48:56+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "They call their fans citizens, apparently. The post President Announces 2027 Headlining Tour appeared first on Metal Injection ."
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "LCD Soundsystem Bring Out David Byrne & Dave Grohl, Debut New Covers At 100th NYC Residency Show",
+      "url": "https://stereogum.com/2524007/lcd-soundsystem-bring-out-david-byrne-dave-grohl-debut-new-covers-at-100th-nyc-residency-show/news/",
+      "tags": [
+        "News",
+        "Dave Grohl",
+        "David Byrne",
+        "Laurie Anderson",
+        "LCD Soundsystem",
+        "Norah Jones",
+        "Oscar Isaac",
+        "Stuart Bogie",
+        "Suicide"
+      ],
+      "published": "2026-12-01T15:44:51+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post LCD Soundsystem Bring Out David Byrne & Dave Grohl, Debut New Covers At 100th NYC Residency Show appeared first on Stereogum ."
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Go West guitarist and co-founder Richard Drummie dies, aged 67: “Quite simply, a lovely man, gone too soon”",
+      "url": "https://www.nme.com/news/music/go-west-guitarist-and-co-founder-richard-drummie-dies-aged-67-quite-simply-a-lovely-man-gone-too-soon-3977402",
+      "tags": [
+        "Music News",
+        "News",
+        "..",
+        "Pop"
+      ],
+      "published": "2026-12-01T15:43:44+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Rick Astley, Duran Duran, Nik Kershaw, Bros and Beverley Knight are among those who paid tribute to the late pop star The post Go West guitarist and co-founder Richard Drummie dies, aged 67: “Quite simply, a lovely man, gone too soon” appeared first on NME ."
+    },
+    {
+      "source": "PopMatters",
+      "sourceId": "popmatters.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Indie",
+        "Jazz"
+      ],
+      "title": "The 10 Best Emo Albums of 2026",
+      "url": "https://www.popmatters.com/best-emo-albums-of-2026",
+      "tags": [
+        "Music",
+        "Feature Sub Head",
+        "Features",
+        "Music Features",
+        "PopMatters Picks",
+        "The Best Music of 2026",
+        "american football",
+        "best emo",
+        "best music of 2026",
+        "Deer Leap",
+        "emo",
+        "Holidays in United States",
+        "MyVeronica",
+        "Oso Oso",
+        "Pet Fox",
+        "Shaking Hand",
+        "Sweet Pill",
+        "The Ritornello Form",
+        "Tigers Jaw"
+      ],
+      "published": "2026-12-01T15:40:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "recommendation",
+      "verification": "pending",
+      "excerpt": "From scrappy second-wave revivalists to scene veterans finding new ground, these are the best emo albums of 2026, across Midwest emo, math rock and slowcore."
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Chat Pile Releases 'Blood at Night III' Compilation",
+      "url": "https://metalinjection.net/new-music/chat-pile-release-blood-at-night-iii-compilation",
+      "tags": [
+        "New Music",
+        "featured",
+        "Chat Pile"
+      ],
+      "published": "2026-12-01T15:35:29+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The Oklahoma group put together a collection of \"odds and ends\" from their 'Who Loves the Sun' recording sessions. The post Chat Pile Releases 'Blood at Night III' Compilation appeared first on Metal Injection ."
+    },
+    {
+      "source": "PopMatters",
+      "sourceId": "popmatters.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Indie",
+        "Jazz"
+      ],
+      "title": "Jesse Welles Sings For Solidarity Against the Empire",
+      "url": "https://www.popmatters.com/jesse-welles-concert-2026-2",
+      "tags": [
+        "Music",
+        "Events",
+        "Music Reviews",
+        "Reviews",
+        "americana",
+        "event review",
+        "folk rock",
+        "Jesse Welles",
+        "roots rock",
+        "Sonoma"
+      ],
+      "published": "2026-12-01T15:31:18+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Jesse Welles weaves critical lyrics with infectious melodies, singing with soulful compassion and speaking truth to the world's sad state."
+    },
+    {
+      "source": "Mixmag",
+      "sourceId": "mixmag.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Elektronisk",
+        "House",
+        "UK Garage",
+        "Techno",
+        "Trance",
+        "Disco"
+      ],
+      "title": "“Time capsule” of posts from '00s grime and dubstep forum RWD unearthed",
+      "url": "https://mixmag.net/read/time-capsule-posts-2000s-grime-dubstep-forum-rwd-unearthed-news",
+      "tags": [],
+      "published": "2026-12-01T15:30:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Over 176,000 posts shared on the forum between 2001 and 2009 have been restored and shared Continue reading..."
+    },
+    {
+      "source": "SPIN",
+      "sourceId": "spin.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Pop"
+      ],
+      "title": "LCD Soundsystem Parties With Dave Grohl, David Byrne",
+      "url": "https://www.spinmagazine.com/2026/12/lcd-soundsystem-100th-residency-show/",
+      "tags": [
+        "News",
+        "Dave Grohl",
+        "David Byrne",
+        "james murphy",
+        "LCD Soundsystem",
+        "Norah Jones",
+        "Pushly",
+        "Stuart Bogie"
+      ],
+      "published": "2026-12-01T15:23:28+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "LCD Soundsystem marked a major milestone in its long-running New York residency Monday..."
+    },
+    {
+      "source": "SPIN",
+      "sourceId": "spin.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Pop"
+      ],
+      "title": "Mark Lanegan To Be Honored At All-Star Seattle Show",
+      "url": "https://www.spinmagazine.com/2026/12/mark-lanegan-tribute-concert/",
+      "tags": [
+        "News",
+        "Mark Lanegan",
+        "Pushly"
+      ],
+      "published": "2026-12-01T15:22:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Mark Lanegan’s friends and collaborators will gather in Seattle next month for a concert celebrating..."
+    },
+    {
+      "source": "Saving Country Music",
+      "sourceId": "savingcountrymusic.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Country"
+      ],
+      "title": "Weary Boys Frontman Talks Band’s Restart and New Album on The Hook",
+      "url": "https://savingcountrymusic.com/weary-boys-frontman-talks-bands-restart-and-new-album-on-the-hook/",
+      "tags": [
+        "News",
+        "Alison Tucker",
+        "Boone Carter",
+        "Darren Sluyter",
+        "Jeff Knight",
+        "Jerry Renshaw",
+        "Kalen Ahart",
+        "Mario Matteoli",
+        "Mark Czarek",
+        "Patrick D'Eimon",
+        "Phlip Coggins",
+        "Russ Somers",
+        "Silas Lowe",
+        "The Weary Boys"
+      ],
+      "published": "2026-12-01T15:21:21+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "For those that were around in the early '00s in the Austin roots music scene and beyond, they don't need to be sold on the power and importance of The Weary Boys. They were pioneering in an era mixing bluegrass with a punk attitude. The post Weary Boys Frontman Talks Band’s Restart and New Album on The Hook first appeared on Saving Country Music ."
+    },
+    {
+      "source": "SPIN",
+      "sourceId": "spin.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Pop"
+      ],
+      "title": "Tom Petty, Pearl Jam, Phish Team With Fandiem For Giving Tuesday",
+      "url": "https://www.spinmagazine.com/2026/12/fandiem-giving-tuesday/",
+      "tags": [
+        "News",
+        "Fandiem",
+        "Pushly"
+      ],
+      "published": "2026-12-01T15:21:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Giving Tuesday has a pretty formidable soundtrack this year. Fandiem has assembled more than 50 charitable fundraising campaigns featuring..."
+    },
+    {
+      "source": "SPIN",
+      "sourceId": "spin.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Pop"
+      ],
+      "title": "The Strokes, Robyn, Massive Attack Lead Flow Festival Bill",
+      "url": "https://www.spinmagazine.com/2026/12/flow-festival-lineup/",
+      "tags": [
+        "News",
+        "BST Hyde Park",
+        "Flow Festival",
+        "Pushly",
+        "the strokes"
+      ],
+      "published": "2026-12-01T15:20:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The Strokes will make their Finnish debut at Helsinki’s Flow Festival next summer..."
+    },
+    {
+      "source": "PopMatters",
+      "sourceId": "popmatters.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Indie",
+        "Jazz"
+      ],
+      "title": "Fabian Almazan Reinvents Solo Piano for a Warming World",
+      "url": "https://www.popmatters.com/fabian-almazan-world-of-wound",
+      "tags": [
+        "Music",
+        "Music Reviews",
+        "Reviews",
+        "Biofilia",
+        "chamber music",
+        "fabian almazan",
+        "jazz",
+        "jazz piano",
+        "music review",
+        "solo piano"
+      ],
+      "published": "2026-12-01T15:19:13+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "On A World of Wounds , Fabian Almazan stretches solo piano with electronics and the voices of climate activists and Miami residents, and the risk pays off."
+    },
+    {
+      "source": "SPIN",
+      "sourceId": "spin.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Pop"
+      ],
+      "title": "Elbow Bringing ‘Asleep In The Back’ To North America",
+      "url": "https://www.spinmagazine.com/2026/12/elbow-asleep-in-the-back-tour/",
+      "tags": [
+        "News",
+        "elbow",
+        "Guy Garvey",
+        "Pushly"
+      ],
+      "published": "2026-12-01T15:19:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "A quarter century after Asleep in the Back introduced Elbow's widescreen rock sound to the world..."
+    },
+    {
+      "source": "SPIN",
+      "sourceId": "spin.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Pop"
+      ],
+      "title": "King Gizzard Seeks Divine Intervention In ‘Angel’ Video",
+      "url": "https://www.spinmagazine.com/2026/12/king-gizzard-angel-video/",
+      "tags": [
+        "News",
+        "king gizzard & the lizard wizard",
+        "Pushly"
+      ],
+      "published": "2026-12-01T15:18:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "King Gizzard & the Lizard Wizard have transmitted another dispatch from its increasingly busy electronic music laboratory."
+    },
+    {
+      "source": "PopMatters",
+      "sourceId": "popmatters.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Indie",
+        "Jazz"
+      ],
+      "title": "Painting with Sound: The Songscapes of Don McLean",
+      "url": "https://www.popmatters.com/don-mclean-thom-macfarlane-soundscapes",
+      "tags": [
+        "Books",
+        "Feature Sub Head",
+        "Features",
+        "biography",
+        "books feature",
+        "country",
+        "country pop",
+        "Don McLean",
+        "folk",
+        "folk rock",
+        "memoir",
+        "music",
+        "music criticism",
+        "musicology",
+        "philosophy of art",
+        "soft rock",
+        "Thom MacFarlane"
+      ],
+      "published": "2026-12-01T15:15:01+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Thom MacFarlane uses a unique lens to explore the musical development of Don McLean, one of popular music's most significant figures, while presenting a compelling hybrid memoir."
+    },
+    {
+      "source": "SPIN",
+      "sourceId": "spin.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Pop"
+      ],
+      "title": "Peter Gabriel Plays the Long Game on ‘O\\I’ I",
+      "url": "https://www.spinmagazine.com/2026/12/peter-gabriel-plays-the-long-game-on-oi-i/",
+      "tags": [
+        "New Music",
+        "album review",
+        "peter gabriel",
+        "Pushly"
+      ],
+      "published": "2026-12-01T15:14:38+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "review",
+      "verification": "pending",
+      "excerpt": "A second Peter Gabriel album in three years feels like a momentous occasion. After releasing records at a somewhat steady clip in the ’80s, the former Genesis frontman went silent for 10 years after 1992’s Us. Fans then had to wait 21 years for new material between Up (2002) and I/O, Gabriel’s excellent 2023 return. […]"
+    },
+    {
+      "source": "London Jazz News",
+      "sourceId": "londonjazznews.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Jazz"
+      ],
+      "title": "Parents In Jazz: Orrin Evans",
+      "url": "https://ukjazznews.com/parents-in-jazz-orrin-evans/",
+      "tags": [
+        "Features/Interviews"
+      ],
+      "published": "2026-12-01T15:13:02+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Pianist Orrin Evans’ work spans hard bop, post-bop, avant-garde, and beyond. He was born in Trenton, New Jersey and raised in Philadelphia, where the city’s hard-driving jam session culture shaped his musical identity from an early age. Orrin studied at Rutgers University under pianist Kenny Barron. To date, his career spans more than three decades […] The post Parents In Jazz: Orrin Evans first a"
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Bathead Bourbon Launches 10-Year Ozzy Osbourne Tribute in a Coffin-Shaped Case",
+      "url": "https://metalinjection.net/news/ozzy-osbourne-bathead-bourbon",
+      "tags": [
+        "Latest News",
+        "Ozzy Osbourne",
+        "featured"
+      ],
+      "published": "2026-12-01T15:12:54+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The man who famously struggled with substance abuse now has a posthumous signature bourbon. The post Bathead Bourbon Launches 10-Year Ozzy Osbourne Tribute in a Coffin-Shaped Case appeared first on Metal Injection ."
+    },
+    {
+      "source": "Bandcamp Daily",
+      "sourceId": "daily.bandcamp.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Ambient",
+        "Electronica",
+        "Jazz",
+        "Metal",
+        "Indie",
+        "House",
+        "Techno",
+        "Disco",
+        "Drum & Bass",
+        "UK Garage"
+      ],
+      "title": "“Cuban Funk” Is A Myth. “Beat & Fantasia” Has the Receipts.",
+      "url": "https://daily.bandcamp.com/features/cuban-beat-and-fantasia-feature",
+      "tags": [
+        "Features"
+      ],
+      "published": "2026-12-01T15:04:28+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "A new compilation honors Cuba's musical rebels of the ’70s and ’80s, and the oft-overlooked movement they wrought. Read full story on the Bandcamp Daily ."
+    },
+    {
+      "source": "Bandcamp Daily",
+      "sourceId": "daily.bandcamp.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Ambient",
+        "Electronica",
+        "Jazz",
+        "Metal",
+        "Indie",
+        "House",
+        "Techno",
+        "Disco",
+        "Drum & Bass",
+        "UK Garage"
+      ],
+      "title": "Anton Anishchanka, “IMŠARA”",
+      "url": "https://daily.bandcamp.com/album-of-the-day/anton-anishchanka-imsara-review",
+      "tags": [
+        "Album of the Day"
+      ],
+      "published": "2026-12-01T15:04:16+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "review",
+      "verification": "pending",
+      "excerpt": "The Minsk-based sound artist weaves together experimental jazz, field recordings, and ethnography to explore the social significance of the Belarusian wetlands. Read full story on the Bandcamp Daily ."
+    },
+    {
+      "source": "SPIN",
+      "sourceId": "spin.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Pop"
+      ],
+      "title": "Scott Holiday: “I Didn’t Get My Old Self Back. I’m Glad.”",
+      "url": "https://www.spinmagazine.com/2026/12/scott-holiday-i-didnt-get-my-old-self-back-im-glad/",
+      "tags": [
+        "Artist POV",
+        "Pushly",
+        "rival sons",
+        "Scott Holiday"
+      ],
+      "published": "2026-12-01T15:00:23+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "A little while ago, I was riding an electric bike home from a neighborhood bar. I was a few minutes from my house. Life was good. I had a wife and kids and pets waiting for me. I was making a record I was excited about, and I assumed I would wake up the next […]"
+    },
+    {
+      "source": "No Depression",
+      "sourceId": "nodepression.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Country"
+      ],
+      "title": "THROUGH THE LENS: ND Photographers’ Favorite Roots Music Concerts of 2026",
+      "url": "https://nodepression.org/through-the-lens-nd-photographers-favorite-roots-music-concerts-of-2026/",
+      "tags": [
+        "Columns"
+      ],
+      "published": "2026-12-01T15:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": ""
+    },
+    {
+      "source": "Mixmag",
+      "sourceId": "mixmag.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Elektronisk",
+        "House",
+        "UK Garage",
+        "Techno",
+        "Trance",
+        "Disco"
+      ],
+      "title": "Algoriddim unveils new TrackSense technology as part of djay Pro 6",
+      "url": "https://mixmag.net/read/algoriddim-unveils-new-tracksense-technology-as-part-of-djay-pro-6-tech",
+      "tags": [],
+      "published": "2026-12-01T15:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The technology allows users to anticipate mixes, rearrange songs live, and trigger loops and jumps Continue reading..."
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Big Big Train announce The Underfall Yard & Other Tales European Tour for September 2027",
+      "url": "https://www.loudersound.com/bands-artists/concerts-shows/big-big-train-announce-the-underfall-yard-and-other-tales-european-tour-for-september-2027",
+      "tags": [
+        "Concerts & Shows",
+        "Bands & Artists",
+        "Live Performances"
+      ],
+      "published": "2026-12-01T14:58:41+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "UK proggers Big Big Train will perform their 2009 abum The Underfall Yard in its entirety for the first time"
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Loathe Announce 2027 North American Tour With Lip Critic, Truck Violence, and bucki sugar",
+      "url": "https://metalinjection.net/tour-dates/loathe-2027-tour-dates",
+      "tags": [
+        "Tour Dates",
+        "Loathe"
+      ],
+      "published": "2026-12-01T14:53:34+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "General on-sale starts this Friday. The post Loathe Announce 2027 North American Tour With Lip Critic, Truck Violence, and bucki sugar appeared first on Metal Injection ."
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Hootie & The Blowfish’s Darius Rucker Is Still Saying “Fuck Tom Hanks”",
+      "url": "https://stereogum.com/2523985/hootie-the-blowfishs-darius-rucker-is-still-saying-fuck-tom-hanks/news/",
+      "tags": [
+        "News",
+        "Darius Rucker",
+        "Guns N' Roses",
+        "Hootie And The Blowfish",
+        "Jelly Roll",
+        "Rock And Roll Hall Of Fame",
+        "Tom Hanks"
+      ],
+      "published": "2026-12-01T14:52:58+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Hootie & The Blowfish’s Darius Rucker Is Still Saying “Fuck Tom Hanks” appeared first on Stereogum ."
+    },
+    {
+      "source": "DJ Mag",
+      "sourceId": "djmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Elektronisk",
+        "House",
+        "UK Garage",
+        "Techno",
+        "Trance",
+        "Drum & Bass"
+      ],
+      "title": "RWD forum restores archive documenting the early UK grime scene",
+      "url": "https://djmag.com/news/rwd-forum-restores-archive-documenting-early-uk-grime-scene",
+      "tags": [],
+      "published": "2026-12-01T14:51:05+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The Lost Signal Project has restored over 173,000 posts from between 2001 and 2009"
+    },
+    {
+      "source": "Groove",
+      "sourceId": "groove.de",
+      "sourceType": "editorial",
+      "genres": [
+        "Techno",
+        "House",
+        "Electronica"
+      ],
+      "title": "Saarbrücken: Vergnügungssteuer für Clubs und Kinos soll abgeschafft werden",
+      "url": "https://groove.de/2026/12/01/saarbruecken-vergnuegungssteuer-fuer-clubs-und-kinos-soll-abgeschafft-werden/",
+      "tags": [
+        "News",
+        "Clubsterben",
+        "Saarbrücken",
+        "Vergnügungssteuer"
+      ],
+      "published": "2026-12-01T14:48:34+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "So will die Stadt Saarbrücken die lokale Kulturszene stärken und auf seit Jahren steigende Betriebskosten reagieren. Der Beitrag Saarbrücken: Vergnügungssteuer für Clubs und Kinos soll abgeschafft werden erschien zuerst auf Groove ."
+    },
+    {
+      "source": "DJ Mag",
+      "sourceId": "djmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Elektronisk",
+        "House",
+        "UK Garage",
+        "Techno",
+        "Trance",
+        "Drum & Bass"
+      ],
+      "title": "Six emerging artists you need to hear: December 2026",
+      "url": "https://djmag.com/features/six-emerging-artists-you-need-hear-december-2026",
+      "tags": [],
+      "published": "2026-12-01T14:47:46+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The latest and greatest DJs and producers rising to the top this month. From spellbinding bass experiments and rave breaks spliced with Brazilian rhythms, to funk-fuelled hardgroove, ethereal dance-pop and beyond, here's December 2026's list of upcoming talent you should be keeping track of"
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "The Strokes add Glasgow and Dublin shows to summer 2027 tour plans",
+      "url": "https://www.nme.com/news/music/the-strokes-add-glasgow-and-dublin-shows-to-summer-2027-tour-plans-3977396",
+      "tags": [
+        "Music News",
+        "News",
+        "Indie",
+        "Live Music News",
+        "Rock"
+      ],
+      "published": "2026-12-01T14:33:43+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "It comes after the NYC indie icons announced two huge UK shows headlining London's BST Hyde Park and Roundhay Festival The post The Strokes add Glasgow and Dublin shows to summer 2027 tour plans appeared first on NME ."
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "The 50 Best Albums Of 2026",
+      "url": "https://stereogum.com/2520250/the-50-best-albums-of-2026/lists/year-in-review/2026-in-review/",
+      "tags": [
+        "2026 In Review",
+        "Album List",
+        "Lists",
+        "Year In Review",
+        "2hollis",
+        "Aldous Harding",
+        "Ana Roxanne",
+        "Angel Du$t",
+        "Arima Ederra",
+        "Armand Hammer",
+        "Atlas Sound",
+        "Charli XCX",
+        "Chat Pile",
+        "DIIV",
+        "ear",
+        "Fire-Toolz",
+        "Friko",
+        "Gilla Band",
+        "Greg Freeman",
+        "Helen",
+        "Horse Lords",
+        "Isaiah Rashad",
+        "June McDoom",
+        "Kelela",
+        "Kevin Morby",
+        "L'Rain",
+        "Lambchop",
+        "Mandy Indiana",
+        "Neurosis",
+        "Nia Archives",
+        "Olivia Rodrigo",
+        "Phoebe Bridgers",
+        "PISS",
+        "Poison Ruïn",
+        "Quiet Light",
+        "Radie Peat",
+        "Ratboys",
+        "Robyn",
+        "Roc Marciano",
+        "Sam And Louise Sullivan",
+        "Slayyyter",
+        "Slippers",
+        "Sophia Stel",
+        "Squirrel Flower",
+        "Star Moles",
+        "Styrofoam Winos",
+        "This Is Lorelei",
+        "Tiffany Day",
+        "Tinashe",
+        "underscores",
+        "Victoryland",
+        "WestSide Cowboy",
+        "Wild Pink",
+        "Worm"
+      ],
+      "published": "2026-12-01T14:05:11+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "recommendation",
+      "verification": "pending",
+      "excerpt": "The post The 50 Best Albums Of 2026 appeared first on Stereogum ."
+    },
+    {
+      "source": "The Line of Best Fit",
+      "sourceId": "thelineofbestfit.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Pop"
+      ],
+      "title": "jasmine.4.t, The Mystery Jets, bdrmm and more join line-up of guest singers for David Byrne’s Night tour",
+      "url": "https://www.thelineofbestfit.com/news/the-mystery-jets-jasmine-4-t-bdrmm-and-more-join-guest-singers-for-david-byrnes-night",
+      "tags": [
+        "News"
+      ],
+      "published": "2026-12-01T14:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "David Byrne’s Night — the Talking Heads/Robert Burns tribute act — has announced a second wave of acts for its January 2027 tour."
+    },
+    {
+      "source": "The Line of Best Fit",
+      "sourceId": "thelineofbestfit.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Pop"
+      ],
+      "title": "Buck Meek covers Red Hot Chili Peppers’ \"Under The Bridge\"",
+      "url": "https://www.thelineofbestfit.com/news/buck-meek-covers-red-hot-chili-peppers-under-the-bridge",
+      "tags": [
+        "News"
+      ],
+      "published": "2026-12-01T14:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Buck Meek has released a cover of Red Hot Chili Peppers’ 1991 song, \"Under The Bridge\"."
+    },
+    {
+      "source": "The Line of Best Fit",
+      "sourceId": "thelineofbestfit.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Pop"
+      ],
+      "title": "Scottish shoegaze band Dallas Love Field announce debut EP, Believe It All the Time",
+      "url": "https://www.thelineofbestfit.com/news/scottish-shoegaze-band-dallas-love-field-announce-debut-ep-believe-it-all-the-time",
+      "tags": [
+        "News"
+      ],
+      "published": "2026-12-01T14:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Dallas Love Field have revealed plans for their first EP, Believe It All The Time, and unveiled the lead single, \"Bliss\"."
+    },
+    {
+      "source": "The Line of Best Fit",
+      "sourceId": "thelineofbestfit.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Pop"
+      ],
+      "title": "Divide and Dissolve details new classical doom album, FOR WHEN I FORGET TO BREATHE",
+      "url": "https://www.thelineofbestfit.com/news/divide-and-dissolve-details-new-classical-doom-album-for-when-i-forget-to-breathe",
+      "tags": [
+        "News"
+      ],
+      "published": "2026-12-01T14:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Divide and Dissolve — the project of artist Takiaya Reed — has announced her sixth album, FOR WHEN I FORGET TO BREATHE, and shared new single, \"BEAUTY\"."
+    },
+    {
+      "source": "Aquarium Drunkard",
+      "sourceId": "aquariumdrunkard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Jazz",
+        "Country",
+        "Ambient"
+      ],
+      "title": "Teodros Makonnen :: The Aquarium Drunkard Interview",
+      "url": "https://aquariumdrunkard.com/2026/12/01/teodros-makonnen-the-aquarium-drunkard-interview/",
+      "tags": [
+        "Teodros Makonnen",
+        "The AD Interview"
+      ],
+      "published": "2026-12-01T14:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Teodros Makonnen’s improbable journey—from Addis Ababa’s hotel jazz circuit and a midnight, one-take synth cassette to decades of obscurity in America—finds a new chapter with Muzikawi’s reissue of Teodros Makonnen With His Organ . We catch up with Makonnen to discuss the music, the memories, and an archive of sounds waiting to be heard. The post Teodros Makonnen :: The Aquarium Drunkard Interview"
+    },
+    {
+      "source": "SPIN",
+      "sourceId": "spin.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Pop"
+      ],
+      "title": "Every Ariana Grande Album, Ranked",
+      "url": "https://www.spinmagazine.com/2026/12/every-ariana-grande-album-ranked/",
+      "tags": [
+        "Features",
+        "Lists",
+        "ariana grande",
+        "Pushly"
+      ],
+      "published": "2026-12-01T13:51:08+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Ariana Grande-Butera was born in 1993 in Boca Raton, Florida. She was 8years old when she starred in a regional production of Annie and sang the national anthem at an NHL game. And as she grew up, Grande ascended to fame in some of the same ways that many other talented young singer/actors have over […]"
+    },
+    {
+      "source": "DJ Mag",
+      "sourceId": "djmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Elektronisk",
+        "House",
+        "UK Garage",
+        "Techno",
+        "Trance",
+        "Drum & Bass"
+      ],
+      "title": "$5,899 gold-plated Walkman unveiled as part of new Sony product series",
+      "url": "https://djmag.com/news/5899-gold-plated-walkman-unveiled-part-of-new-sony-product-series",
+      "tags": [],
+      "published": "2026-12-01T13:48:58+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Sony describes the players as offering its “most advanced portable listening experience yet”"
+    },
+    {
+      "source": "Mixmag",
+      "sourceId": "mixmag.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Elektronisk",
+        "House",
+        "UK Garage",
+        "Techno",
+        "Trance",
+        "Disco"
+      ],
+      "title": "Andy Burnham to fast-track anti-ticket touting legislation in the UK",
+      "url": "https://mixmag.net/read/andy-burnham-fast-track-uk-anti-ticket-touting-legislation-news",
+      "tags": [],
+      "published": "2026-12-01T13:44:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The sale of gig tickets for higher than face value will be outlawed next year, with the bill set to be presented in front of Parliament before Christmas Continue reading..."
+    },
+    {
+      "source": "DJ Mag",
+      "sourceId": "djmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Elektronisk",
+        "House",
+        "UK Garage",
+        "Techno",
+        "Trance",
+        "Drum & Bass"
+      ],
+      "title": "UK to ban ticket reselling for profit as government fast-tracks new law",
+      "url": "https://djmag.com/news/uk-ban-ticket-reselling-profit-government-fast-tracks-new-law",
+      "tags": [],
+      "published": "2026-12-01T13:10:46+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The new rules are to be introduced by culture secretary Lisa Nandy within the next few weeks"
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Blaze Bayley to play Iron Maiden material on European tour supporting Saxon",
+      "url": "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026",
+      "tags": [
+        "Live Performances",
+        "Bands & Artists"
+      ],
+      "published": "2026-12-01T13:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The singer, who was inducted into the Rock And Roll Hall Of Fame last month, previously celebrated his Maiden stint at the band’s festival, Eddfest"
+    },
+    {
+      "source": "Mixmag",
+      "sourceId": "mixmag.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Elektronisk",
+        "House",
+        "UK Garage",
+        "Techno",
+        "Trance",
+        "Disco"
+      ],
+      "title": "DJ workshops for aspiring deaf and hearing impaired artists to launch in 2027",
+      "url": "https://mixmag.net/read/dj-workshops-aspiring-deaf-hearing-impaired-artists-launch-2027-news",
+      "tags": [],
+      "published": "2026-12-01T13:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Deaf Rave are hosting a series of sessions in London, starting in February Continue reading..."
+    },
+    {
+      "source": "Aquarium Drunkard",
+      "sourceId": "aquariumdrunkard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Jazz",
+        "Country",
+        "Ambient"
+      ],
+      "title": "Yesterday’s Sound :: Madlib’s Infinite World of Jazz",
+      "url": "https://aquariumdrunkard.com/2026/12/01/yesterdays-sound-madlibs-infinite-world-of-jazz/",
+      "tags": [
+        "Jazz",
+        "Madlib"
+      ],
+      "published": "2026-12-01T13:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "When Madlib launched his initial Yesterdays New Quintet jazz project, it launched a full scale worldbuilding continuum of fictitious aliases and releases. While along the way creating classics like the Shades of Blue excavation of the deeper Blue Note library, the vast discography of the musician's tireless excursions is endlessly rewarding. While these abyssal and meticulous jazz efforts were to "
+    },
+    {
+      "source": "DIY",
+      "sourceId": "diymag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Evelyn Gray shares new double single ‘Hang in there, baby!’ and Clinic cover ‘Distortions’",
+      "url": "https://diymag.com/news/evelyn-gray-shares-new-double-single-hang-in-there-baby-and-clinic-cover-distortions",
+      "tags": [
+        "News",
+        "Evelyn Gray",
+        "Listen",
+        "A. L. Noonan"
+      ],
+      "published": "2026-12-01T12:58:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The former Tapir! frontwoman has also announced her signing to Domino."
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "‘Grand Theft Auto 6: The Album’ is first video game soundtrack to top US Billboard chart",
+      "url": "https://www.nme.com/news/gaming-news/grand-theft-auto-6-the-album-record-break-top-us-billboard-chart-3977394",
+      "tags": [
+        "Gaming News",
+        "Music News",
+        "News",
+        "Video game music"
+      ],
+      "published": "2026-12-01T12:52:48+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The blockbuster record features original music from Dua Lipa, Lana Del Rey, Justice and Travis Scott The post ‘Grand Theft Auto 6: The Album’ is first video game soundtrack to top US Billboard chart appeared first on NME ."
+    },
+    {
+      "source": "Groove",
+      "sourceId": "groove.de",
+      "sourceType": "editorial",
+      "genres": [
+        "Techno",
+        "House",
+        "Electronica"
+      ],
+      "title": "Über 176.000 Posts aus den 2000ern: Legendäres Grime-Forum RWD kehrt als Archiv zurück",
+      "url": "https://groove.de/2026/12/01/ueber-176-000-posts-aus-den-2000ern-legendaeres-grime-forum-rwd-kehrt-als-archiv-zurueck/",
+      "tags": [
+        "News",
+        "Dubstep",
+        "Grime",
+        "KI",
+        "Kode9",
+        "London",
+        "RWD",
+        "Skepta",
+        "UK Garage",
+        "Wiley"
+      ],
+      "published": "2026-12-01T12:44:44+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Gründer Vector Meldrew hat das verschollene Forum RWD mithilfe von KI rekonstruiert und damit ein wichtiges Zeitdokument zugänglich gemacht. Der Beitrag Über 176.000 Posts aus den 2000ern: Legendäres Grime-Forum RWD kehrt als Archiv zurück erschien zuerst auf Groove ."
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "PJ Harvey pays tribute to former manager Paul McGuinness: “I’m so grateful to have had him as my guide”",
+      "url": "https://www.nme.com/news/music/pj-harvey-pays-tribute-former-manager-paul-mcguinness-grateful-to-have-him-guide-3977391",
+      "tags": [
+        "Music News",
+        "News",
+        "Rock"
+      ],
+      "published": "2026-12-01T12:29:51+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "U2 said that they “owe him so much”, and Bruce Springsteen’s manager Jon Landau said he “personified the values and beliefs of his artist better than any other manager” The post PJ Harvey pays tribute to former manager Paul McGuinness: “I’m so grateful to have had him as my guide” appeared first on NME ."
+    },
+    {
+      "source": "Angry Metal Guy",
+      "sourceId": "angrymetalguy.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Chants – Echoes Review",
+      "url": "https://www.angrymetalguy.com/chants-echoes-review/",
+      "tags": [
+        "Reviews",
+        "2026",
+        "3.0",
+        "Atmospheric Black Metal",
+        "Black Metal",
+        "Chants",
+        "Echoes",
+        "Everlasting Spew Records",
+        "Gaerea",
+        "Nov26",
+        "Portugese Metal",
+        "Post-Black Metal",
+        "Post-Metal",
+        "Review"
+      ],
+      "published": "2026-12-01T12:05:47+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "review",
+      "verification": "pending",
+      "excerpt": "\"Born from the mind of former Gaerea guitarist Miguel Vanzeler, just as Gaerea were starting to move away from their well-established black metal sound into unexpected territory, Portuguese post-black metal trio Chants entered the metalverse in 2025. Though the power of bitterness and WENGEANCE, they spawned from their maws a full-length LP in the next year.\" Sleep perchants to scream. The post Ch"
+    },
+    {
+      "source": "The Line of Best Fit",
+      "sourceId": "thelineofbestfit.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Pop"
+      ],
+      "title": "Former Tapir! singer Evelyn Gray signs to Domino and unveils new songs, “Hang in there, baby!” and “Distortions”",
+      "url": "https://www.thelineofbestfit.com/news/evelyn-gray-signs-to-domino-unveils-new-songs-hang-in-there-baby-and-distortions",
+      "tags": [
+        "News"
+      ],
+      "published": "2026-12-01T12:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Evelyn Gray — the former lead of English indie folk band Tapir! — has announced her signing to Domino and shared new singles “Hang in there, baby!” and “Distortions”, a cover by psych-rock band Clinic."
+    },
+    {
+      "source": "The Line of Best Fit",
+      "sourceId": "thelineofbestfit.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Pop"
+      ],
+      "title": "\"We’ll bring in this law as soon as possible and put fans first\": Andy Burnham rolls out early plans to ban ticket touting",
+      "url": "https://www.thelineofbestfit.com/news/andy-burnham-rolls-out-early-plans-to-ban-ticket-touting",
+      "tags": [
+        "News"
+      ],
+      "published": "2026-12-01T12:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Prime Minister Andy Burnham has announced that the government will be accelerating legislation to ban reselling tickets to live events for profit."
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "‘Final Fantasy 14’ orchestral concert series confirms 2027 world tour",
+      "url": "https://www.nme.com/news/gaming-news/final-fantasy-14-orchestral-tour-dates-tickets-presale-3977385",
+      "tags": [
+        "Gaming News",
+        "News",
+        "Video game music"
+      ],
+      "published": "2026-12-01T11:55:47+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "It’s the first time the ‘Eorzean Symphony’ has toured outside of Japan The post ‘Final Fantasy 14’ orchestral concert series confirms 2027 world tour appeared first on NME ."
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Fat White Family announce surprise intimate London shows",
+      "url": "https://www.nme.com/news/music/fat-white-family-announce-surprise-intimate-london-shows-3977384",
+      "tags": [
+        "Music News",
+        "News",
+        "Indie",
+        "Live Music News"
+      ],
+      "published": "2026-12-01T11:50:49+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "They have said that the shows will be “more intimate than you can possibly imagine” The post Fat White Family announce surprise intimate London shows appeared first on NME ."
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Girl In The Year Above announce 2027 UK tour with Heidi Curtis and Kate Couriel",
+      "url": "https://www.nme.com/news/music/girl-in-the-year-above-announce-2027-uk-tour-with-heidi-curtis-and-kate-couriel-3977374",
+      "tags": [
+        "Music News",
+        "News",
+        "Indie",
+        "Live Music News"
+      ],
+      "published": "2026-12-01T11:25:49+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Dates include a show at the Electric Ballroom in London The post Girl In The Year Above announce 2027 UK tour with Heidi Curtis and Kate Couriel appeared first on NME ."
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "David Fincher defends AI use on ‘Cliff Booth’: “I’m fixing things you may never be aware of”",
+      "url": "https://www.nme.com/news/film/david-fincher-defends-ai-use-cliff-booth-brad-pitt-3977375",
+      "tags": [
+        "Film News",
+        "News"
+      ],
+      "published": "2026-12-01T11:24:33+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "“What is your understanding of AI, generative or not?” The post David Fincher defends AI use on ‘Cliff Booth’: “I’m fixing things you may never be aware of” appeared first on NME ."
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "W.A.S.P. announce UK leg of 1984 to Headless tour with KK's Priest",
+      "url": "https://www.loudersound.com/bands-artists/concerts-shows/wasp-announce-uk-leg-of-1984-to-headless-tour",
+      "tags": [
+        "Concerts & Shows",
+        "Bands & Artists",
+        "Live Performances"
+      ],
+      "published": "2026-12-01T10:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Blackie Lawless & Co.'s six-date UK tour will bring highlights from W.A.S.P.'s first four albums back to the stage"
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Steve Hackett to play two live shows in aid of Save The Children",
+      "url": "https://www.loudersound.com/bands-artists/concerts-shows/steve-hackett-to-play-two-live-shows-in-aid-of-save-the-children",
+      "tags": [
+        "Concerts & Shows",
+        "Bands & Artists",
+        "Live Performances"
+      ],
+      "published": "2026-12-01T09:59:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Former Genesis guitarist Steve Hackett doesn't rule out one or two surprise appearances at the upcoming charity shows in November"
+    },
+    {
+      "source": "Inverted Audio",
+      "sourceId": "inverted-audio.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Elektronisk",
+        "Electronica",
+        "House",
+        "Techno",
+        "Ambient"
+      ],
+      "title": "Premiere: Viiaan – On Demons and Diamonds",
+      "url": "https://inverted-audio.com/premiere-viiaan-on-demons-and-diamonds/",
+      "tags": [
+        "Premiere"
+      ],
+      "published": "2026-12-01T09:53:11+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending"
+    },
+    {
+      "source": "The Quietus",
+      "sourceId": "thequietus.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Electronica",
+        "Ambient"
+      ],
+      "title": "What the Western Music Press has got wrong about Afrobeats",
+      "url": "https://thequietus.com/opinion-and-essays/black-sky-thinking/afrobeats-2026/",
+      "tags": [
+        "Black Sky Thinking"
+      ],
+      "published": "2026-12-01T09:51:38+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Mary Chiney talks us through a dramatic year for a genre which is doing better than ever domestically, while being declared dead and buried in the Western press Somewhere around May, the obituaries started. The Guardian ran a report asking whether African pop could find its way back to global success, which is the type of question you only ask when you have decided you already know the answer. A m"
+    },
+    {
+      "source": "The Quietus",
+      "sourceId": "thequietus.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Electronica",
+        "Ambient"
+      ],
+      "title": "Defying Gravity: Asia Menor Interviewed",
+      "url": "https://thequietus.com/interviews/asia-minor-interview/",
+      "tags": [
+        "A Quietus Interview"
+      ],
+      "published": "2026-12-01T09:17:34+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Before the Chilean post-hardcore outliers fly, they have an awful lot to share with Cal Cashin. Band portraits by Nicolas Molina Vaho by Asia Menor “It’s just one battle after another,” Asia Menor frontman Jorge Scheuermann says, his deep voice accompanied by the din of the departure gate at Santiago Airport. “Every new policy feels like political revenge, almost. It’s really childish and stupid.”"
+    },
+    {
+      "source": "The Line of Best Fit",
+      "sourceId": "thelineofbestfit.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Pop"
+      ],
+      "title": "MF Tomlinson signs to Small Matter Records and celebrates the power of live music on new song, \"Roadrunner '26\"",
+      "url": "https://www.thelineofbestfit.com/news/mf-tomlinson-signs-to-small-matter-records-and-celebrates-the-power-of-live-music-on-new-song-roadrunner-26",
+      "tags": [
+        "News"
+      ],
+      "published": "2026-12-01T09:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "London-based Australian songwriter MF Tomlinson has signed to Small Matter Records and shared his first single on the label, \"Roadrunner '26\"."
+    },
+    {
+      "source": "The Line of Best Fit",
+      "sourceId": "thelineofbestfit.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Pop"
+      ],
+      "title": "The Strokes to headline BST Hyde Park after twelve years",
+      "url": "https://www.thelineofbestfit.com/news/the-strokes-to-headline-bst-hyde-park-after-twelve-years",
+      "tags": [
+        "News"
+      ],
+      "published": "2026-12-01T09:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "BST Hyde Park has announced The Strokes as their fifth headliner for the summer concert series, which will see the band lead an indie rock day out on Friday, 2 July 2027."
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "The Strokes confirmed for London's BST Hyde Park and Roundhay Festival in Leeds",
+      "url": "https://www.loudersound.com/bands-artists/music-festivals/the-strokes-confirmed-for-bst-hyde-park-and-roundhay-festival-in-leeds",
+      "tags": [
+        "Music Festivals",
+        "Bands & Artists",
+        "Live Performances"
+      ],
+      "published": "2026-12-01T09:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The Strokes join a list of headliners that already includes Bon Jovi and Muse"
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Dream Theater announce An Evening With... European tour for 2027",
+      "url": "https://www.loudersound.com/bands-artists/concerts-shows/dream-theater-announce-an-evening-with-european-tour-for-2027",
+      "tags": [
+        "Concerts & Shows",
+        "Bands & Artists",
+        "Live Performances"
+      ],
+      "published": "2026-12-01T08:57:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "US prog metal giants Dream Theater will be on the road in Europe throughout October and November 2027"
+    },
+    {
+      "source": "The Quietus",
+      "sourceId": "thequietus.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Electronica",
+        "Ambient"
+      ],
+      "title": "Inturist – Beige",
+      "url": "https://thequietus.com/quietus-reviews/inturist-beige-review/",
+      "tags": [
+        "Reviews"
+      ],
+      "published": "2026-12-01T08:29:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "review",
+      "verification": "pending",
+      "excerpt": "Inturist Beige Nomadic Russian exile Jenya Gorbunov finds a peculiar homeliness in the warmth of 70s-style production techniques Beige by Inturist The wanderer Jenya Gorbunov returns. Gorbunov’s life has proved nomadic since Russia’s brutal invasion of Ukraine. His music has since then mirrored his status and proved somewhat otherworldly, but always fascinating. Forgive what may sound like an oxym"
+    },
+    {
+      "source": "The Line of Best Fit",
+      "sourceId": "thelineofbestfit.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Pop"
+      ],
+      "title": "PISS are reckoning with humility",
+      "url": "https://www.thelineofbestfit.com/features/interviews/piss-reckoning-with-humility",
+      "tags": [
+        "Features",
+        "Interviews"
+      ],
+      "published": "2026-12-01T08:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The songs that form the outstanding debut record from PISS are built from the trauma of singer Taylor Zantingh but the Ontario-born singer is working towards a world with no use for the music she makes."
+    },
+    {
+      "source": "All About Jazz",
+      "sourceId": "allaboutjazz.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Jazz"
+      ],
+      "title": "Joshua Redman: If Ever You Would Leave Us (We Play For Rollins)",
+      "url": "https://www.allaboutjazz.com/if-ever-you-would-leave-us-we-play-for-rollins-joshua-redman-blue-note-records",
+      "tags": [],
+      "published": "2026-12-01T07:01:26+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "In a nutshell, or a thumbnail as the kids are likely to say, Joshua Redman gives credit where credit is due and captures the blue acoustics of the Williamsburg Bridge with If Ever You Would Leave Us, his loose, luminous tribute to Sonny Rollins ... [ read more ]"
+    },
+    {
+      "source": "All About Jazz",
+      "sourceId": "allaboutjazz.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Jazz"
+      ],
+      "title": "Art Blakey and The Jazz Messengers: Blue Moon Over Paris: ORTF Recordings 1963 and 1968",
+      "url": "https://www.allaboutjazz.com/blue-moon-over-paris-ortf-recordings-1963-and-1968-art-blakey-elemental-music__16152",
+      "tags": [],
+      "published": "2026-12-01T07:01:16+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Art Blakey was special. His tours of Europe were always fascinating, not least because of the power generated by Blakey and the ever-changing, always challenging musicians who passed through the ranks of the Jazz Messengers. The list of players schooled in Blakey's group is impressive: Jackie McLean , Benny Golson , Lee Morgan , Woody Shaw , Donald Byrd , Hank Mobley and Chuck Mangione , among man"
+    },
+    {
+      "source": "All About Jazz",
+      "sourceId": "allaboutjazz.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Jazz"
+      ],
+      "title": ": C. Michael Bailey's Holiday Bundle 2026",
+      "url": "https://www.allaboutjazz.com/c-michael-baileys-holiday-bundle-2026-april-varner",
+      "tags": [],
+      "published": "2026-12-01T07:01:11+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The holiday music season routinely brings a predictable wave of festive releases, yet a careful examination of this year's select offerings reveals a deeper, more sophisticated soundscape. Moving past standard commercial fare, these five distinct recordings treat holiday and sacred repertoire with an academic eye that never sacrifices the underlying physical groove... [ read more ]"
+    },
+    {
+      "source": "All About Jazz",
+      "sourceId": "allaboutjazz.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Jazz"
+      ],
+      "title": "Ryan Middagh Jazz Orchestra: A Merry Bari Christmas",
+      "url": "https://www.allaboutjazz.com/a-merry-bari-christmas-ryan-middagh-jazz-orchestra-self-produced",
+      "tags": [],
+      "published": "2026-12-01T07:01:08+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "'Tis the season for warm and festive holiday albums, and that is precisely what Ryan Middagh 's Tennessee-based Jazz Orchestra delivers on A Merry Bari Christmas. As may be presumed by the recording's title, Middagh is indeed a baritone saxophonist, and he lends the seasonal celebration an extra kick by enlisting the services of four more baritone monarchs: Jeff Coffin , Michael Dease , Mark Douth"
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Heart's Ann Wilson cancels upcoming shows after breaking leg",
+      "url": "https://www.loudersound.com/bands-artists/hearts-ann-wilson-cancels-two-shows-in-australia-after-breaking-leg",
+      "tags": [
+        "Bands & Artists"
+      ],
+      "published": "2026-12-01T06:58:37+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Ann Wilson was due to perform with opera star José Carreras this week in Woolloongabba, Australia"
+    },
+    {
+      "source": "The Quietus",
+      "sourceId": "thequietus.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Electronica",
+        "Ambient"
+      ],
+      "title": "Gordan – Gastarbeiter",
+      "url": "https://thequietus.com/quietus-reviews/gordan-gastarbeiter-review/",
+      "tags": [
+        "Reviews"
+      ],
+      "published": "2026-12-01T06:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "review",
+      "verification": "pending",
+      "excerpt": "Gordan Gastarbeiter Memefied turbofolk and Serbian ballads with metallic percussion – could this trio of Guido Möbius, Andi Stecher and Svetlana Spajić be the Balkan Can? Gastarbeiter by Gordan The term ‘Gastarbeiter’ became widespread in West Germany in the 1960s, describing workers arriving from countries such as Italy, Greece, Turkey, Yugoslavia and Morocco. Sometimes they stayed for just a few"
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Why Stewart Copeland is writing a book about surviving fame",
+      "url": "https://www.loudersound.com/bands-artists/stewart-copeland-surviving-fame-book",
+      "tags": [
+        "Bands & Artists"
+      ],
+      "published": "2026-12-01T05:38:38+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Drummer says it’s a literary version of Spinal Tap, but there’s a serious point to be made too"
+    },
+    {
+      "source": "Pitchfork",
+      "sourceId": "pitchfork.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Pop",
+        "Hip-hop",
+        "Rock",
+        "Electronica",
+        "Metal"
+      ],
+      "title": "Unusua",
+      "url": "https://pitchfork.com/reviews/albums/toro-y-moi-unusua/",
+      "tags": [
+        "Reviews / Albums"
+      ],
+      "published": "2026-12-01T05:03:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "review",
+      "verification": "pending",
+      "excerpt": "The shapeshifting indie musician changes tack yet again, swapping his habitual stylistic markers—psych pop, emo rap, low-key dance bangers—for synth-heavy ambient and sentimental piano."
+    },
+    {
+      "source": "Pitchfork",
+      "sourceId": "pitchfork.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Pop",
+        "Hip-hop",
+        "Rock",
+        "Electronica",
+        "Metal"
+      ],
+      "title": "From the Land",
+      "url": "https://pitchfork.com/reviews/albums/sob-x-rbe-from-the-land/",
+      "tags": [
+        "Reviews / Albums"
+      ],
+      "published": "2026-12-01T05:02:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "review",
+      "verification": "pending",
+      "excerpt": "Now working as a trio, the Bay Area group returns with a new album that injects the hard-nosed raps and springy electro basslines with a dose of smooth R&B."
+    },
+    {
+      "source": "Pitchfork",
+      "sourceId": "pitchfork.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Pop",
+        "Hip-hop",
+        "Rock",
+        "Electronica",
+        "Metal"
+      ],
+      "title": "The Universal Bubba",
+      "url": "https://pitchfork.com/reviews/albums/willi-carlisle-the-universal-bubba/",
+      "tags": [
+        "Reviews / Albums"
+      ],
+      "published": "2026-12-01T05:01:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "review",
+      "verification": "pending",
+      "excerpt": "Produced by Tyler Childers, the 17-track album from the Midwestern songwriter is a vivid set of radical folk music full of empathy, humor, and defiant visions of building something better."
+    },
+    {
+      "source": "Pitchfork",
+      "sourceId": "pitchfork.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Pop",
+        "Hip-hop",
+        "Rock",
+        "Electronica",
+        "Metal"
+      ],
+      "title": "Mass Appeal",
+      "url": "https://pitchfork.com/reviews/albums/uniiqu3-mass-appeal/",
+      "tags": [
+        "Reviews / Albums"
+      ],
+      "published": "2026-12-01T05:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "review",
+      "verification": "pending",
+      "excerpt": "The reigning queen of Jersey club celebrates elite status with an airline-themed album that considers her work as a hub for the genre’s global expansion."
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Kiss ditch the face paint and deliver an 80s metal monster on Lick It Up",
+      "url": "https://www.loudersound.com/music/albums/kiss-lick-it-up",
+      "tags": [
+        "Albums",
+        "Music"
+      ],
+      "published": "2026-12-01T02:48:04+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Lick It Up's tone was fast, flashy heavy metal - and it sold over a million copies"
+    },
+    {
+      "source": "XXL",
+      "sourceId": "xxlmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Hip-hop"
+      ],
+      "title": "Travis Scott Captures Sweet Moment Styling Daughter Stormi's Hair",
+      "url": "https://www.xxlmag.com/travis-scott-helps-daughter-stormi-style-hair/",
+      "tags": [
+        "News",
+        "Travis $cott"
+      ],
+      "published": "2026-12-01T02:12:30+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "travisscott/Instagram"
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "U2 and Bruce Springsteen pay tribute to former U2 manager Paul McGuinness, who has died aged 75",
+      "url": "https://www.loudersound.com/music-industry/u2-and-bruce-springsteen-pays-tribute-to-former-u2-manager-paul-mcguinness",
+      "tags": [
+        "Music Industry"
+      ],
+      "published": "2026-12-01T01:03:01+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Paul McGuinness was the \"fifth member\" of U2, who handled their career from 1978 until 2013"
+    },
+    {
+      "source": "XXL",
+      "sourceId": "xxlmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Hip-hop"
+      ],
+      "title": "Big Moochie Grape Arrested on His Birthday for 2016 Drug Case",
+      "url": "https://www.xxlmag.com/big-moochie-grape-arrested-birthday-2016-drug-case/",
+      "tags": [
+        "News",
+        "Big Moochie Grape"
+      ],
+      "published": "2026-12-01T00:34:06+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "4 Shooters Only/YouTube/Shelby County Sheriff's Office"
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Bonnie Raitt announces The Tide Will Rise tour with Bruce Hornsby",
+      "url": "https://www.loudersound.com/bands-artists/concerts-shows/bonnie-raitt-announces-the-tide-will-rise-tour-with-bruce-hornsby",
+      "tags": [
+        "Concerts & Shows",
+        "Bands & Artists",
+        "Live Performances"
+      ],
+      "published": "2026-12-01T00:09:35+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Bonnie Raitt has named the tour after a Bruce Hornsby song she sang on in 1993"
+    },
+    {
+      "source": "RapReviews",
+      "sourceId": "rapreviews.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Hip-hop"
+      ],
+      "title": "Frisco Boogie :: The Fake, The Fragile & The Unforgiving",
+      "url": "https://www.rapreviews.com/2026/12/frisco-boogie-the-fake-the-fragile-the-unforgiving/",
+      "tags": [
+        "LP",
+        "Review",
+        "Frisco Boogie",
+        "Hidden Hobby Records"
+      ],
+      "published": "2026-12-01T00:05:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "In my review of Frisco Boogie’s last album (2024’s “Lost in the Loophole”), I touched off by wondering what topic he’d delve into on his next album. Two years later, the Nottingham UK emcee/producer/all-around hip-hop b-boy has given me the answer with “The Fake, The Fragile & The Unforgiving”. An 8-track examination of his social […]"
+    },
+    {
+      "source": "RapReviews",
+      "sourceId": "rapreviews.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Hip-hop"
+      ],
+      "title": "nobigdyl. & DJ Mykael V :: GIFT RAP",
+      "url": "https://www.rapreviews.com/2026/12/nobigdyl-dj-mykael-v-gift-rap/",
+      "tags": [
+        "Back to the Lab",
+        "LP",
+        "Review",
+        "GIFT RAP",
+        "nobigdyl. & DJ Mykael V"
+      ],
+      "published": "2026-12-01T00:04:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "It’s December. It’s the holiday season right? That makes it the right time to talk about gift wrap, the art of disguising the things you bought for friends and loved ones to give them on December 25th. Oh — my bad. We’re talking about “GIFT RAP.” That’s the album put together by a duo known […]"
+    },
+    {
+      "source": "RapReviews",
+      "sourceId": "rapreviews.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Hip-hop"
+      ],
+      "title": "OTL Beezy & Little Snake :: Paranormal Aktivity",
+      "url": "https://www.rapreviews.com/2026/12/otl-beezy-little-snake-paranormal-aktivity/",
+      "tags": [
+        "Back to the Lab",
+        "LP",
+        "Review",
+        "OTL Beezy & Little Snake",
+        "Paranormal Aktivity"
+      ],
+      "published": "2026-12-01T00:03:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Things get silly very quickly when you try to look up OTL Beezy, whether you’re writing a review about “Paranormal Aktivity” or not. Before long you stumble across what might be a self-authored bio claiming he sold his soul to the devil and his “siblings” are Lucifer, Lilith and Mammon. A slightly better bio says […]"
+    },
+    {
+      "source": "RapReviews",
+      "sourceId": "rapreviews.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Hip-hop"
+      ],
+      "title": "Viper :: The Southwest Hooligan",
+      "url": "https://www.rapreviews.com/2026/12/viper-the-southwest-hooligan/",
+      "tags": [
+        "Back to the Lab",
+        "LP",
+        "Review",
+        "The Southwest Hooligan",
+        "Viper"
+      ],
+      "published": "2026-12-01T00:02:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "EDITOR’S NOTE: The subject of today’s review is a man convicted of sexual assault who is not eligible for parole until 2031. If you would find this discussion disturbing I recommend not reading the review. I sincerely hope that during his incarceration he’s ineligible to receive any proceeds of his music career, or that said […]"
+    },
+    {
+      "source": "A Closer Listen",
+      "sourceId": "acloserlisten.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Ambient",
+        "Electronica"
+      ],
+      "title": "ACL 2026 ~ The Year in Review",
+      "url": "https://acloserlisten.com/2026/12/01/acl-2026-the-year-in-review/",
+      "tags": [
+        "Featured Articles",
+        "ACL 2026",
+        "Richard Allen",
+        "The Year in Review"
+      ],
+      "published": "2026-12-01T00:01:40+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "review",
+      "verification": "pending",
+      "excerpt": "2026 was another rough year for the music industry, marked by continued problems with distribution and the accelerated incursion of A.I.  As the trends of the last half-decade have solidified, fans have become acclimated to the end of open trade’s"
+    },
+    {
+      "source": "RapReviews",
+      "sourceId": "rapreviews.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Hip-hop"
+      ],
+      "title": "Thirstin Howl the 3rd :: Thoughts Skillustrated",
+      "url": "https://www.rapreviews.com/2026/12/thirstin-howl-the-3rd-thoughts-skillustrated/",
+      "tags": [
+        "Back to the Lab",
+        "LP",
+        "Review",
+        "Thirstin Howl the 3rd",
+        "Thoughts Skillustrated"
+      ],
+      "published": "2026-12-01T00:01:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "There are many qualities about Thirstin Howl the 3rd that I appreciate, but in the modern world we live in what I appreciate most is how UNIQUE his flow and vocal tone are. Among the “Brownsville Legends” he raps with on the opening track of “Thoughts Skillustrated,” his style immediately stands out. He is little […]"
+    },
+    {
+      "source": "RapReviews",
+      "sourceId": "rapreviews.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Hip-hop"
+      ],
+      "title": "An important notice for supporting RapReviews",
+      "url": "https://www.rapreviews.com/2026/12/an-important-notice-to-patreon-supporters/",
+      "tags": [
+        "Editorials",
+        "Review",
+        "Patreon",
+        "RapReviews"
+      ],
+      "published": "2026-12-01T00:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "EDITOR’S NOTE: To create or update your Patreon membership please CLICK HERE. Last month I talked to Patreon customer support about the (forced and unwanted) change to subscription billing, and the lady I communicated with informed me the change would take effect in December. That sounded fine… until she told me that because my lowest […]"
+    },
+    {
+      "source": "The FADER",
+      "sourceId": "thefader.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Hip-hop",
+        "Pop",
+        "Indie"
+      ],
+      "title": "The Opener: Lambb’s maximalist dance music will make you move",
+      "url": "https://www.thefader.com/2026/11/30/the-opener-lambb-theres-someone-yard-ep-dance",
+      "tags": [],
+      "published": "2026-11-30T23:16:07+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Her latest EP There’s Someone In the Yard presents the Venice Beach singer as an electro-popstar in the making."
+    },
+    {
+      "source": "The FADER",
+      "sourceId": "thefader.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Hip-hop",
+        "Pop",
+        "Indie"
+      ],
+      "title": "Ariana Grande to drop the eternal sunshine tour live album",
+      "url": "https://www.thefader.com/2026/11/30/ariana-grande-eternal-sunshine-tour-live-album-film-announce",
+      "tags": [],
+      "published": "2026-11-30T22:22:01+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The new live recording arrives December 12 alongside a documentary and concert film streaming on Peacock."
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "What Bruce Dickinson told Trivium's Matt Heafy: \"I was like, 'Holy sh*t!'\"",
+      "url": "https://www.loudersound.com/bands-artists/trivium-matt-heafy-iron-maiden-bruce-dickinson-ronnie-james-dio",
+      "tags": [
+        "Bands & Artists"
+      ],
+      "published": "2026-11-30T22:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Heafy was a guest on the Iron Maiden frontman's BBC Radio 6 music show"
+    },
+    {
+      "source": "XXL",
+      "sourceId": "xxlmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Hip-hop"
+      ],
+      "title": "Prodigy's Daughter Vows She Will Fight to Protect His Legacy",
+      "url": "https://www.xxlmag.com/prodigy-daughter-fight-protect-legacy/",
+      "tags": [
+        "News",
+        "2Pac",
+        "Angie Martinez",
+        "Mobb Deep",
+        "Prodigy",
+        "Tupac Shakur"
+      ],
+      "published": "2026-11-30T21:58:03+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Mike Lawrie/Getty Images/Santana Fox/YouTube"
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Claire George Announces Winter Hymns Vol. I EP: Hear “Meet Me At The Exit”",
+      "url": "https://stereogum.com/2523451/claire-george-announces-winter-hymns-vol-i-ep-hear-meet-me-at-the-exit/music/",
+      "tags": [
+        "New Music",
+        "Claire George"
+      ],
+      "published": "2026-11-30T21:40:59+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Claire George Announces <em>Winter Hymns Vol. I</em> EP: Hear “Meet Me At The Exit” appeared first on Stereogum ."
+    },
+    {
+      "source": "The Quietus",
+      "sourceId": "thequietus.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Electronica",
+        "Ambient"
+      ],
+      "title": "tQ’s Subscriber Playlist for November is Here!",
+      "url": "https://thequietus.com/subscriber-area/monthly-playlists/your-november-playlist-is-here/",
+      "tags": [
+        "Monthly Playlists"
+      ],
+      "published": "2026-11-30T21:31:44+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Catch up with all the astonishing perks our subscribers were sent last month, as well as the playlist rounding up everything we wrote about on the site Before we crack on with the links to the playlist of everything we wrote about during a very busy November, a quick reminder of all the exclusive material we sent to our Subscriber and Subscriber Plus tier supporters over the past month. In the Low"
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Deep Purple Announces New 2027 Tour Dates",
+      "url": "https://metalinjection.net/tour-dates/deep-purple-announces-new-2027-tour-dates",
+      "tags": [
+        "Tour Dates",
+        "Ian Gillan",
+        "deep purple"
+      ],
+      "published": "2026-11-30T21:24:02+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Previously purchased tickets will still be honored. The post Deep Purple Announces New 2027 Tour Dates appeared first on Metal Injection ."
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Chuquimamani-Condori – “Sartayaña Salay”",
+      "url": "https://stereogum.com/2523241/chuquimamani-condori-sartayana-salay/music/",
+      "tags": [
+        "New Music",
+        "Chuquimamani-Condori"
+      ],
+      "published": "2026-11-30T21:16:05+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Chuquimamani-Condori – “Sartayaña Salay” appeared first on Stereogum ."
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "The Genesis insult that ignited Peter Gabriel’s career",
+      "url": "https://www.loudersound.com/bands-artists/peter-gabriel-genesis-insult",
+      "tags": [
+        "Bands & Artists"
+      ],
+      "published": "2026-11-30T21:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "He recalls the band being told to go back their day jobs, how it felt to watch their final show – and whether they really took themselves too seriously"
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Louder Than Life Announces 2027 Festival Dates",
+      "url": "https://metalinjection.net/tour-dates/festivals/louder-than-life-announces-2027-festival-dates",
+      "tags": [
+        "Festivals",
+        "Louder Than Life"
+      ],
+      "published": "2026-11-30T20:51:25+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Pre-sale starts this Thursday. The post Louder Than Life Announces 2027 Festival Dates appeared first on Metal Injection ."
+    },
+    {
+      "source": "XXL",
+      "sourceId": "xxlmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Hip-hop"
+      ],
+      "title": "Rihanna Breaks Her Silence on Terrifying Shooting at Her Home",
+      "url": "https://www.xxlmag.com/rihanna-breaks-silence-home-shooting/",
+      "tags": [
+        "News",
+        "A$AP Rocky",
+        "Rihanna"
+      ],
+      "published": "2026-11-30T20:45:05+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "NBC 6 South Florida/YouTube/ABC 7/YouTube"
+    },
+    {
+      "source": "Angry Metal Guy",
+      "sourceId": "angrymetalguy.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Sacred Oath – Don’t Be Afraid Review",
+      "url": "https://www.angrymetalguy.com/sacred-oath-dont-be-afraid-review/",
+      "tags": [
+        "Reviews",
+        "2026",
+        "3.0",
+        "American Metal",
+        "Crimson Glory",
+        "Dec26",
+        "Heavy Metal",
+        "Mercyful Fate",
+        "Power Metal",
+        "Queensryche",
+        "Sacred Oath",
+        "Self Release"
+      ],
+      "published": "2026-11-30T20:36:44+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "review",
+      "verification": "pending",
+      "excerpt": "\" Sacred Oath is one of the more obscure acts that came out of the U.S. power metal scene (USPM) in the 80s. Acts like Crimson Glory , Attacker , and Jag Panzer developed the style using radically different shades and colors beginning in the early 80s. Competing genres like speed and thrash soon stole attention from the more classically-oriented USPM genre, but a few die-hard acts like Omen , Hels"
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Best Friends Forever Festival Is Moving To Chicago For 2027",
+      "url": "https://stereogum.com/2520259/best-friends-forever-festival-is-moving-to-chicago-for-2027/news/",
+      "tags": [
+        "News",
+        "Best Friends Forever"
+      ],
+      "published": "2026-11-30T20:31:48+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Best Friends Forever Festival Is Moving To Chicago For 2027 appeared first on Stereogum ."
+    },
+    {
+      "source": "XXL",
+      "sourceId": "xxlmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Hip-hop"
+      ],
+      "title": "Lil Uzi Vert Pays Tribute to 10-Year-Old Malayshia Alford",
+      "url": "https://www.xxlmag.com/lil-uzi-vert-malayshia-alford-tribute/",
+      "tags": [
+        "News",
+        "Lil Uzi Vert"
+      ],
+      "published": "2026-11-30T20:20:02+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Dimitrios Kambouris/Getty Images for Marc Jacobs/Fox 29 Philadelphia/YouTube"
+    },
+    {
+      "source": "XXL",
+      "sourceId": "xxlmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Hip-hop"
+      ],
+      "title": "Meek Mill Takes Shot at A$AP Rocky, Challenges Joe Budden",
+      "url": "https://www.xxlmag.com/meek-mill-disses-asap-rocky-challenges-joe-budden/",
+      "tags": [
+        "News",
+        "A$AP Rocky",
+        "Joe Budden",
+        "Meek Mill"
+      ],
+      "published": "2026-11-30T20:11:03+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Emilee Chinn/Noam Galai/Noam Galai/Getty Images (3)"
+    },
+    {
+      "source": "Decibel",
+      "sourceId": "decibelmagazine.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Video Premiere: Salvation – “Quotas”",
+      "url": "https://www.decibelmagazine.com/2026/11/30/video-premiere-salvation-quotas/",
+      "tags": [
+        "Exclusive",
+        "Featured",
+        "Videos",
+        "chicago",
+        "Grunge",
+        "Noise-rock",
+        "Quotas",
+        "Salvation",
+        "The Haunted"
+      ],
+      "published": "2026-11-30T20:00:48+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Get your fill of Chicago noise rock trio Salvation in the new video for \"Quotas.\" The post Video Premiere: Salvation – “Quotas” appeared first on Decibel Magazine ."
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Go West’s Richard Drummie Dead At 67",
+      "url": "https://stereogum.com/2523423/go-wests-richard-drummie-dead-at-67/news/",
+      "tags": [
+        "News",
+        "Go West",
+        "Richard Drummie"
+      ],
+      "published": "2026-11-30T19:59:38+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Go West’s Richard Drummie Dead At 67 appeared first on Stereogum ."
+    },
+    {
+      "source": "Saving Country Music",
+      "sourceId": "savingcountrymusic.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Country"
+      ],
+      "title": "Album Review – Eddie 9V’s “Down Here”",
+      "url": "https://savingcountrymusic.com/album-review-eddie-9vs-down-here/",
+      "tags": [
+        "Reviews",
+        "Dan Auerbach",
+        "Eddie 9V",
+        "Marcus King"
+      ],
+      "published": "2026-11-30T18:42:14+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "review",
+      "verification": "pending",
+      "excerpt": "Rumbling in from Hotlanta like the Schlitz Malt Liquor Bull, Eddie 9V is a guitar-slinging, soul-singing, Southern music wild man revivalist apt to re-awaken your Southern rock appetite and all manner of bad habits in the process. The post Album Review – Eddie 9V’s “Down Here” first appeared on Saving Country Music ."
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Woman Jon Bon Jovi Saved From Jumping Off A Bridge Reveals What He Said To Her",
+      "url": "https://stereogum.com/2523370/woman-jon-bon-jovi-saved-from-jumping-off-a-bridge-reveals-what-he-said-to-her/news/",
+      "tags": [
+        "News",
+        "Jon Bon Jovi"
+      ],
+      "published": "2026-11-30T18:40:59+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Woman Jon Bon Jovi Saved From Jumping Off A Bridge Reveals What He Said To Her appeared first on Stereogum ."
+    },
+    {
+      "source": "SPIN",
+      "sourceId": "spin.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Pop"
+      ],
+      "title": "Longtime U2 Manager Paul McGuinness Dies At 75",
+      "url": "https://www.spinmagazine.com/2026/11/u2-paul-mcguinness-obituary/",
+      "tags": [
+        "News",
+        "Paul McGuinness",
+        "Pushly",
+        "u2"
+      ],
+      "published": "2026-11-30T18:40:17+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Paul McGuinness, the shrewd, fiercely protective manager who helped turn U2 from an ambitious young Dublin band into one of the biggest acts in rock history, has died."
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Roger Waters Says “Zionist” Eagles Manager Blocked His Sphere Residency",
+      "url": "https://stereogum.com/2523367/roger-waters-says-zionist-eagles-manager-blocked-his-sphere-residency/news/",
+      "tags": [
+        "News",
+        "David Gilmour",
+        "Eagles",
+        "Irving Azoff",
+        "Pink Floyd",
+        "Roger Waters",
+        "Sphere"
+      ],
+      "published": "2026-11-30T18:33:14+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Roger Waters Says “Zionist” Eagles Manager Blocked His Sphere Residency appeared first on Stereogum ."
+    },
+    {
+      "source": "No Depression",
+      "sourceId": "nodepression.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Country"
+      ],
+      "title": "BEST OF BLUES: November 2026",
+      "url": "https://nodepression.org/best-of-blues-november-2026/",
+      "tags": [
+        "Columns"
+      ],
+      "published": "2026-11-30T18:21:54+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "November's offerings jump around stylistically. Eddie 9V looks like he's had an outlaw makeover, but his blues-soaked soul still shines through. Sue Foley’s release is a little early for the Holiday season, but her curmudgeonly collection was too good to ignore. And Brownie"
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "QOTSA Josh Homme names which Misfits album shaped his musical path",
+      "url": "https://www.loudersound.com/bands-artists/queens-of-the-stone-age-josh-homme-on-misfits-stooges-cramps",
+      "tags": [
+        "Bands & Artists"
+      ],
+      "published": "2026-11-30T18:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Homme reflects on his first musical purchases and which album \"terrified\" him"
+    },
+    {
+      "source": "Angry Metal Guy",
+      "sourceId": "angrymetalguy.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Wolves in the Throne Room – Estuary Review",
+      "url": "https://www.angrymetalguy.com/wolves-in-the-throne-room-estuary-review/",
+      "tags": [
+        "Reviews",
+        "2026",
+        "4.0",
+        "American Metal",
+        "Aridus",
+        "Atmospheric Black Metal",
+        "Black Metal",
+        "Estuary",
+        "Lynx",
+        "Oct26",
+        "Relapse Records",
+        "Review",
+        "Street Tombs",
+        "WitTR",
+        "Wolves in the Throne Room"
+      ],
+      "published": "2026-11-30T17:57:13+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "review",
+      "verification": "pending",
+      "excerpt": "\"Oops... I did it again. Wolves in the Throne Room was primed for October's Filter feature, but as I wrote about Estuary , the Olympia, Washington outfit's eighth album, enough testimony accumulated that I couldn't deny it deserved more. And so it is that, like Lynx , I submit an unreasonably tardy, yet necessary, full-blown review.\" Wolves come early but late. The post Wolves in the Throne Room –"
+    },
+    {
+      "source": "XXL",
+      "sourceId": "xxlmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Hip-hop"
+      ],
+      "title": "Chrisean Rock Claims She’s Pregnant Again by Blueface, He Denies",
+      "url": "https://www.xxlmag.com/chrisean-rock-pregnant-blueface-denies-child-his/",
+      "tags": [
+        "News",
+        "Blueface",
+        "Chrisean Rock"
+      ],
+      "published": "2026-11-30T17:51:02+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Chrisean/Kick/JC Olivera/Getty Images"
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Angie Martinez Shares Explosive Tupac Interview Shelved 30 Years Ago",
+      "url": "https://stereogum.com/2523319/angie-martinez-shares-explosive-tupac-interview-shelved-30-years-ago/news/",
+      "tags": [
+        "News",
+        "2Pac",
+        "Angie Martinez",
+        "Chino XL",
+        "De La Soul",
+        "LL Cool J",
+        "Mobb Deep",
+        "Nas",
+        "Sean Combs",
+        "The Fugees",
+        "The Notorious B.I.G.",
+        "Wendy Williams"
+      ],
+      "published": "2026-11-30T17:49:24+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Angie Martinez Shares Explosive Tupac Interview Shelved 30 Years Ago appeared first on Stereogum ."
+    },
+    {
+      "source": "No Depression",
+      "sourceId": "nodepression.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Country"
+      ],
+      "title": "As a Producer, Shooter Jennings Finds ‘Diamonds’ for His Father Waylon and Other Musicians",
+      "url": "https://nodepression.org/as-a-producer-shooter-jennings-finds-diamonds-for-his-father-waylon-and-other-musicians/",
+      "tags": [
+        "Stories"
+      ],
+      "published": "2026-11-30T17:43:38+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "“Didn't I give you diamonds? / Didn't I give you stars? / Give up my drinkin' / fightin' in bars,” Waylon Jennings intreats in the first verse of “Diamonds,” the title track of his latest posthumous album. Waylon continues this way, sounding a"
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "On The Girl Of Your Dreams, Ashe Finds Herself In Fantasy",
+      "url": "https://stereogum.com/2523237/on-the-girl-of-your-dreams-ashe-finds-herself-in-fantasy/columns/chained-to-the-rhythm/",
+      "tags": [
+        "Chained To The Rhythm: The Month In Pop",
+        "Columns",
+        "Reviews",
+        "Absolutely",
+        "Amma",
+        "Ashe",
+        "Chxrry",
+        "Dominic Fike",
+        "Erika de Casier",
+        "Grace Ives",
+        "Justice",
+        "King Gizzard & The Lizard Wizard",
+        "Magdalene",
+        "Raye",
+        "Rema",
+        "Sophie Powers",
+        "SZA",
+        "Tame Impala",
+        "Yoasobi",
+        "Yves",
+        "Zoe Ko"
+      ],
+      "published": "2026-11-30T17:23:50+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "As long as there is access to older music, there will be artists who make vintage-repro versions of it. And one specific subset seems to fascinate each generation anew: artists who recreate the starstruck, moon-eyed love songs of the good old days, but with the lyrics given a spit-shine of arch irony and scrubbed of anything too trad. The post On <em>The Girl Of Your Dreams</em>, Ashe Finds Hersel"
+    },
+    {
+      "source": "DJ Mag",
+      "sourceId": "djmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Elektronisk",
+        "House",
+        "UK Garage",
+        "Techno",
+        "Trance",
+        "Drum & Bass"
+      ],
+      "title": "Sober day party series, Club Soft, to make Scottish debut at Glasgow’s Stereo",
+      "url": "https://djmag.com/news/sober-day-party-series-club-soft-make-scottish-debut-glasgows-stereo",
+      "tags": [],
+      "published": "2026-11-30T17:19:07+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The evening event will take place on Sunday 13th December"
+    },
+    {
+      "source": "DJ Mag",
+      "sourceId": "djmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Elektronisk",
+        "House",
+        "UK Garage",
+        "Techno",
+        "Trance",
+        "Drum & Bass"
+      ],
+      "title": "Baalti share new compilation celebrating West Bengal’s Dek Bass sound system culture",
+      "url": "https://djmag.com/news/baalti-share-new-compilation-celebrating-west-bengals-dek-bass-sound-system-culture",
+      "tags": [],
+      "published": "2026-11-30T17:05:59+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "‘Competition Sound Vol. 1’ collects 14 tracks made by figures involved in the extreme bass music scene"
+    },
+    {
+      "source": "Decibel",
+      "sourceId": "decibelmagazine.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Full EP Stream: Casket Sealed Shut – “The Strength of Death”",
+      "url": "https://www.decibelmagazine.com/2026/11/30/full-ep-stream-casket-sealed-shut-the-strength-of-death/",
+      "tags": [
+        "Full Album Stream",
+        "Streaming",
+        "Casked Sealed Shut",
+        "death metal",
+        "premiere",
+        "Wise Blood Records"
+      ],
+      "published": "2026-11-30T17:00:12+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Indianapolis newcomers Casket Sealed Shut , featuring ex-Obscene vocalist Kyle Shaw, deliver gnarly death metal musings on their debut EP. The post Full EP Stream: Casket Sealed Shut – “The Strength of Death” appeared first on Decibel Magazine ."
+    },
+    {
+      "source": "Decibel",
+      "sourceId": "decibelmagazine.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Live Review: The Great NOLA Trendkill – Lakefront Arena, New Orleans (November 20-21, 2026)",
+      "url": "https://www.decibelmagazine.com/2026/11/30/live-review-the-great-nola-trendkill-lakefront-arena-new-orleans-november-20-21-2026/",
+      "tags": [
+        "Live Review",
+        "News",
+        "Corrosion of Conformity",
+        "Crowbar",
+        "Down",
+        "Eyehategod",
+        "Live review",
+        "Pantera",
+        "pig destroyer"
+      ],
+      "published": "2026-11-30T17:00:11+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Pantera , Down , Crowbar , Eyehategod , and Corrosion of Conformity share a stage, which somehow does not collapse under the heaviness. The post Live Review: The Great NOLA Trendkill – Lakefront Arena, New Orleans (November 20-21, 2026) appeared first on Decibel Magazine ."
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Grand Theft Auto VI Soundtrack Makes History as First Video Game Album to Hit No. 1 on the Billboard 200",
+      "url": "https://metalinjection.net/news/grand-theft-auto-vi-soundtrack-makes-history-as-first-video-game-album-to-hit-no-1-on-the-billboard-200",
+      "tags": [
+        "Latest News",
+        "featured",
+        "Grand Theft Auto VI"
+      ],
+      "published": "2026-11-30T16:57:24+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "It may be easier to list off records that GTA VI hasn't broken. The post Grand Theft Auto VI Soundtrack Makes History as First Video Game Album to Hit No. 1 on the Billboard 200 appeared first on Metal Injection ."
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Loose Leash Announce Debut Album Year One: Hear “Hidden Hand”",
+      "url": "https://stereogum.com/2523300/loose-leash-announce-debut-album-year-one-hear-hidden-hand/music/",
+      "tags": [
+        "New Music",
+        "Bacchae",
+        "Give",
+        "Loose Leash"
+      ],
+      "published": "2026-11-30T16:54:22+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Loose Leash Announce Debut Album <em>Year One</em>: Hear “Hidden Hand” appeared first on Stereogum ."
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Sumerian Records' Ash Avildsen Announces Anti-AI Music and Video Platform Coming 2027",
+      "url": "https://metalinjection.net/news/sumerian-records-ash-avildsen-announces-anti-ai-music-and-video-platform-coming-2027",
+      "tags": [
+        "Latest News",
+        "sumerian records"
+      ],
+      "published": "2026-11-30T16:50:09+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "\"A place where the mantra is: NEVER SELL OUT.\" The post Sumerian Records' Ash Avildsen Announces Anti-AI Music and Video Platform Coming 2027 appeared first on Metal Injection ."
+    },
+    {
+      "source": "XXL",
+      "sourceId": "xxlmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Hip-hop"
+      ],
+      "title": "Havoc Responds to Tupac Shakur's Threat in The Tupac Tapes",
+      "url": "https://www.xxlmag.com/tupac-shakur-mobb-deep-threat-tupac-tapes/",
+      "tags": [
+        "News",
+        "Angie Martinez",
+        "Havoc",
+        "Mobb Deep",
+        "Prodigy",
+        "Tupac Shakur"
+      ],
+      "published": "2026-11-30T16:47:09+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Ron Galella Collection/Shareif Ziyadat/Getty Images (2)"
+    },
+    {
+      "source": "DJ Mag",
+      "sourceId": "djmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Elektronisk",
+        "House",
+        "UK Garage",
+        "Techno",
+        "Trance",
+        "Drum & Bass"
+      ],
+      "title": "W1 Curates: where club culture meets immersive art",
+      "url": "https://djmag.com/features/w1-curates-where-club-culture-meets-immersive-art",
+      "tags": [],
+      "published": "2026-11-30T16:45:13+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Taking work rooted in electronic music and exploring how it can translate across different formats, W1 Curates has built a cross-platform approach to breaking artists out of the standard release cycle and enabling them to make their community and audience a part of their output. Here, founder Mark Dale talks through 10 projects that showcase its output in creating shared experiences"
+    },
     {
       "source": "Mixmag",
       "sourceId": "mixmag.net",
@@ -342,6 +5170,54 @@
       "excerpt": "“Words can sound so hollow, Shane’s words never did and never will” The post The Pogues’ icon Shane MacGowan remembered on third anniversary of death: “A magnificent human being, with a heart that reached out to the lost” appeared first on NME ."
     },
     {
+      "source": "PopMatters",
+      "sourceId": "popmatters.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Indie",
+        "Jazz"
+      ],
+      "title": "The 80 Best Albums of 2026",
+      "url": "https://www.popmatters.com/80-best-albums-of-2026",
+      "tags": [
+        "Music",
+        "Featured: Top of Home Page",
+        "Features",
+        "Music Features",
+        "PopMatters Picks",
+        "The Best Music of 2026",
+        "best albums",
+        "best music of 2026"
+      ],
+      "published": "2026-11-30T16:11:39+00:00",
+      "firstSeen": "2026-11-30T16:50:17.297690+00:00",
+      "kind": "recommendation",
+      "verification": "pending",
+      "excerpt": "The best albums of 2026 run from bold debuts to long-awaited comebacks, with 80 records PopMatters kept returning to all year."
+    },
+    {
+      "source": "DJ Mag",
+      "sourceId": "djmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Elektronisk",
+        "House",
+        "UK Garage",
+        "Techno",
+        "Trance",
+        "Drum & Bass"
+      ],
+      "title": "Martin Garrix teases first Spanish-language single with Aitana, 'Not Giving Up On Us'",
+      "url": "https://djmag.com/news/martin-garrix-teases-first-spanish-language-single-aitana-not-giving-us",
+      "tags": [],
+      "published": "2026-11-30T16:10:57+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "He debuted an early version of the track during a show in Mexico City in October"
+    },
+    {
       "source": "Clash",
       "sourceId": "clashmusic.com",
       "sourceType": "editorial",
@@ -670,6 +5546,27 @@
       "kind": "other",
       "verification": "pending",
       "excerpt": "Did the singer hint at departure from band with phrases like “I’ll never ever forget about you guys” and “’til we all meet again”?"
+    },
+    {
+      "source": "DJ Mag",
+      "sourceId": "djmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Elektronisk",
+        "House",
+        "UK Garage",
+        "Techno",
+        "Trance",
+        "Drum & Bass"
+      ],
+      "title": "Justice to host special GTA VI club event in Paris this week",
+      "url": "https://djmag.com/news/justice-host-special-gta-vi-club-event-paris-week",
+      "tags": [],
+      "published": "2026-11-30T15:45:41+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The French duo will play a headline DJ set at Mia Mao this Thursday (3rd December)"
     },
     {
       "source": "Stereogum",
@@ -1671,33 +6568,6 @@
       "excerpt": "The remix originally began life as an edit made for his DJ sets"
     },
     {
-      "source": "PopMatters",
-      "sourceId": "popmatters.com",
-      "sourceType": "editorial",
-      "genres": [
-        "Pop",
-        "Indie",
-        "Jazz"
-      ],
-      "title": "The 80 Best Albums of 2026",
-      "url": "https://www.popmatters.com/80-best-albums-of-2026",
-      "tags": [
-        "Music",
-        "Featured: Top of Home Page",
-        "Features",
-        "Music Features",
-        "PopMatters Picks",
-        "The Best Music of 2026",
-        "best albums",
-        "best music of 2026"
-      ],
-      "published": "2026-11-30T13:25:39+00:00",
-      "firstSeen": "2026-11-30T16:50:17.297690+00:00",
-      "kind": "recommendation",
-      "verification": "pending",
-      "excerpt": "The best albums of 2026 run from bold debuts to long-awaited comebacks, with 80 records PopMatters kept returning to all year."
-    },
-    {
       "source": "London Jazz News",
       "sourceId": "londonjazznews.com",
       "sourceType": "editorial",
@@ -1715,6 +6585,31 @@
       "kind": "other",
       "verification": "pending",
       "excerpt": "London-born pianist Bill Laurance is perhaps best known for his keyboard chops as a member of Snarky Puppy. But there’s another side to him away from the bombast of the Puppies. As a collaborator, soloist and bandleader he’s proved himself adept in more intimate (and for this writer, more satisfying) settings – as demonstrated by […] The post Bill Laurance/ Michael League – ‘Close To Home’ first a"
+    },
+    {
+      "source": "Groove",
+      "sourceId": "groove.de",
+      "sourceType": "editorial",
+      "genres": [
+        "Techno",
+        "House",
+        "Electronica"
+      ],
+      "title": "Superbloom findet nicht statt: München verliert Festival für rund 60.000 Besuchende",
+      "url": "https://groove.de/2026/11/30/superbloom-findet-nicht-statt-muenchen-verliert-festival/",
+      "tags": [
+        "News",
+        "Festival",
+        "München",
+        "Olympiapark",
+        "Olympiastadion",
+        "SUPERBLOOM"
+      ],
+      "published": "2026-11-30T13:15:20+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Wegen der Umbauarbeiten im Olympiapark gibt Goodlive das Superbloom nach fünf Ausgaben auf. Der Beitrag Superbloom findet nicht statt: München verliert Festival für rund 60.000 Besuchende erschien zuerst auf Groove ."
     },
     {
       "source": "DJ Mag",
@@ -2173,6 +7068,27 @@
       "kind": "review",
       "verification": "pending",
       "excerpt": "Teil 3 unserer Alben des Monats mit Âme, ANNA Z, Sascha Funke, Skee Mask & North Americans, Speedy J & Rødhåd, Steffi, VS--55 und Wallace. Der Beitrag GROOVE Reviews: Die Alben im November 2026 (Teil 3/3) erschien zuerst auf Groove ."
+    },
+    {
+      "source": "DJ Mag",
+      "sourceId": "djmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Elektronisk",
+        "House",
+        "UK Garage",
+        "Techno",
+        "Trance",
+        "Drum & Bass"
+      ],
+      "title": "New York’s first-ever Director of Music appointed by Mayor Zohran Mamdani",
+      "url": "https://djmag.com/news/new-yorks-first-ever-director-of-music-appointed-mayor-zohran-mamdani",
+      "tags": [],
+      "published": "2026-11-30T11:20:56+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Rachael Pazdan brings more than 15 years of experience in the music industry and live events to the role"
     },
     {
       "source": "NME",
@@ -2744,6 +7660,27 @@
       "excerpt": "A late-year surprise companion piece to May’s The Second Coming Was a Moonrise, A Moonrise Was the Second Coming both enhances and elaborates on its predecessor.  The tracks ae from “the same sonic universe,” but according to Hammock, “we just couldn’t"
     },
     {
+      "source": "DJ Mag",
+      "sourceId": "djmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Elektronisk",
+        "House",
+        "UK Garage",
+        "Techno",
+        "Trance",
+        "Drum & Bass"
+      ],
+      "title": "CARISTA - Everything Is Better With You",
+      "url": "https://djmag.com/reviews/carista-everything-better-you",
+      "tags": [],
+      "published": "2026-11-30T00:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Music Reviews\n            \n          \n          \n            \n              SINGLES-EPs\n            \n          \n        \n\n\n        \n\n            \n              Release date: 30 November 2026 |\n                              \n                  Alice Vyvyan-Jones\n                \n                          \n\n        \n\n\n      \n\n      \n          \n            \n\n\n\n\n      \n      \n\n      \n\n      \n\n         "
+    },
+    {
       "source": "A Closer Listen",
       "sourceId": "acloserlisten.com",
       "sourceType": "editorial",
@@ -2907,7 +7844,7 @@
       "tags": [
         "Latest News",
         "Mastodon",
-        "featured1"
+        "featured2"
       ],
       "published": "2026-11-29T17:09:56+00:00",
       "firstSeen": "2026-11-30T16:50:17.297690+00:00",
@@ -2975,7 +7912,7 @@
         "Rock",
         "Pop"
       ],
-      "title": "KATSEYE Cancel Another Show At The Last Minute",
+      "title": "KATSEYE Cancel Remaining 2026 Shows",
       "url": "https://stereogum.com/2522559/katseye-cancel-another-show-at-the-last-minute-2/news/",
       "tags": [
         "News",
@@ -2985,7 +7922,7 @@
       "firstSeen": "2026-11-30T16:50:17.297690+00:00",
       "kind": "other",
       "verification": "pending",
-      "excerpt": "The post KATSEYE Cancel Another Show At The Last Minute appeared first on Stereogum ."
+      "excerpt": "The post KATSEYE Cancel Remaining 2026 Shows appeared first on Stereogum ."
     },
     {
       "source": "Angry Metal Guy",
@@ -3552,6 +8489,7 @@
       "url": "https://stereogum.com/2522380/mike-love-beach-boys-dead-at-85/news/",
       "tags": [
         "News",
+        "Al Jardine",
         "Brian Wilson",
         "Donald Trump",
         "John Stamos",
@@ -3587,6 +8525,33 @@
       "kind": "other",
       "verification": "pending",
       "excerpt": "The news comes just weeks after the group called off three other shows on the North American leg of their tour, after Megan suffered a concussion."
+    },
+    {
+      "source": "Bandcamp Daily",
+      "sourceId": "daily.bandcamp.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Ambient",
+        "Electronica",
+        "Jazz",
+        "Metal",
+        "Indie",
+        "House",
+        "Techno",
+        "Disco",
+        "Drum & Bass",
+        "UK Garage"
+      ],
+      "title": "This Friday is Bandcamp Friday, Plus An Update On Bandcamp Fridays in 2027",
+      "url": "https://daily.bandcamp.com/features/bandcamp-fridays",
+      "tags": [
+        "Features"
+      ],
+      "published": "2026-11-29T01:01:50+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Read full story on the Bandcamp Daily ."
     },
     {
       "source": "Louder",
@@ -4205,7 +9170,8 @@
       "url": "https://metalinjection.net/editorials/how-rage-against-the-machine-beat-simon-cowell-to-christmas-no-1",
       "tags": [
         "Editorials",
-        "Rage Against The Machine"
+        "Rage Against The Machine",
+        "featured2"
       ],
       "published": "2026-11-28T15:18:17+00:00",
       "firstSeen": "2026-11-29T14:10:29.626042+00:00",
@@ -4375,7 +9341,6 @@
       "url": "https://ukjazznews.com/maggie-nicols-phil-durrant-emil-karlsen-what-remains/",
       "tags": [
         "Albums",
-        "Misc",
         "Reviews"
       ],
       "published": "2026-11-28T13:24:57+00:00",
@@ -8158,6 +13123,69 @@
       "kind": "other",
       "verification": "pending",
       "excerpt": "The native Texan tackled songs like \"Gunpowder & Lead\" and \"Little Red Wagon\" in her first NFL appearance during the annual Thanksgiving tradition"
+    },
+    {
+      "source": "DJ Mag",
+      "sourceId": "djmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Elektronisk",
+        "House",
+        "UK Garage",
+        "Techno",
+        "Trance",
+        "Drum & Bass"
+      ],
+      "title": "MPHO.WAV - the wav",
+      "url": "https://djmag.com/reviews/mphowav-wav",
+      "tags": [],
+      "published": "2026-11-27T00:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Music Reviews\n            \n          \n          \n            \n              ALBUMS\n            \n          \n        \n\n\n        \n\n            \n              Release date: 27 November 2026 |\n                              \n                  DaMs\n                \n                          \n\n        \n\n\n      \n\n      \n          \n            \n\n\n\n\n      \n      \n\n      \n\n      \n\n                  \n         "
+    },
+    {
+      "source": "DJ Mag",
+      "sourceId": "djmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Elektronisk",
+        "House",
+        "UK Garage",
+        "Techno",
+        "Trance",
+        "Drum & Bass"
+      ],
+      "title": "Palms Trax - fabric presents Palms Trax",
+      "url": "https://djmag.com/reviews/palms-trax-fabric-presents-palms-trax",
+      "tags": [],
+      "published": "2026-11-27T00:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Music Reviews\n            \n          \n          \n            \n              COMPILATIONS\n            \n          \n        \n\n\n        \n\n            \n              Release date: 27 November 2026 |\n                              \n                  Megan Venzin\n                \n                          \n\n        \n\n\n      \n\n      \n          \n            \n\n\n\n\n      \n      \n\n      \n\n      \n\n              "
+    },
+    {
+      "source": "DJ Mag",
+      "sourceId": "djmag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Elektronisk",
+        "House",
+        "UK Garage",
+        "Techno",
+        "Trance",
+        "Drum & Bass"
+      ],
+      "title": "NikNak - Azul",
+      "url": "https://djmag.com/reviews/niknak-azul",
+      "tags": [],
+      "published": "2026-11-27T00:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Music Reviews\n            \n          \n          \n            \n              ALBUMS\n            \n          \n        \n\n\n        \n\n            \n              Release date: 27 November 2026 |\n                              \n                  Anna Grubauer\n                \n                          \n\n        \n\n\n      \n\n      \n          \n            \n\n\n\n\n      \n      \n\n      \n\n      \n\n                  \n"
     },
     {
       "source": "Louder",
@@ -33844,6 +38872,29 @@
       "kind": "other",
       "verification": "pending",
       "excerpt": "The festival will also host Two Door Cinema Club, Violet Grohl and Keo among others."
+    },
+    {
+      "source": "DIY",
+      "sourceId": "diymag.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Blu DeTiger — N.Y. Baby",
+      "url": "https://diymag.com/review/album/blu-detiger-ny-baby",
+      "tags": [
+        "Reviews",
+        "Album Reviews",
+        "Blu DeTiger",
+        "Hannah Mylrea"
+      ],
+      "published": "2026-11-06T08:00:00+00:00",
+      "firstSeen": "2026-12-01T23:45:56.025517+00:00",
+      "kind": "review",
+      "verification": "pending",
+      "excerpt": "A glorious celebration of the city that never sleeps."
     },
     {
       "source": "Saving Country Music",
