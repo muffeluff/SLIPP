@@ -1,7 +1,39 @@
 {
-  "updated": "2026-11-30T16:50:42.018401+00:00",
+  "updated": "2026-12-01T23:46:15.798496+00:00",
   "method": "Exact recent iTunes catalog match; editorial endorsement not verified",
   "releases": [
+    {
+      "artist": "Anton Anishchanka",
+      "title": "IMŠARA",
+      "releaseDate": "2026-11-27",
+      "genre": "Traditional Folk",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/a6/44/05a64420-d9f3-2db8-628d-dd2f54634754/859748851418_cover.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/im%C5%A1ara/6823506231?uo=4",
+      "catalogId": 6823506231,
+      "articles": [
+        {
+          "source": "Bandcamp Daily",
+          "sourceId": "daily.bandcamp.com",
+          "sourceType": "editorial",
+          "title": "Anton Anishchanka, “IMŠARA”",
+          "url": "https://daily.bandcamp.com/album-of-the-day/anton-anishchanka-imsara-review",
+          "published": "2026-12-01T15:04:16+00:00",
+          "kind": "review"
+        },
+        {
+          "source": "The Quietus",
+          "sourceId": "thequietus.com",
+          "sourceType": "editorial",
+          "title": "Anton Anishchanka – Imšara",
+          "url": "https://thequietus.com/quietus-reviews/anton-anishchanka-imsara-review/",
+          "published": "2026-11-30T06:00:00+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 2
+    },
     {
       "artist": "Ezra Brooks",
       "title": "Tales From The Ezra Brooks Cycle",
@@ -19,29 +51,6 @@
           "title": "Ezra Brooks – Tales from the Ezra Brooks Cycle Review",
           "url": "https://www.angrymetalguy.com/ezra-brooks-tales-from-the-ezra-brooks-cycle-review/",
           "published": "2026-11-30T12:07:09+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Anton Anishchanka",
-      "title": "IMŠARA",
-      "releaseDate": "2026-11-27",
-      "genre": "Traditional Folk",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/a6/44/05a64420-d9f3-2db8-628d-dd2f54634754/859748851418_cover.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/im%C5%A1ara/6823506231?uo=4",
-      "catalogId": 6823506231,
-      "articles": [
-        {
-          "source": "The Quietus",
-          "sourceId": "thequietus.com",
-          "sourceType": "editorial",
-          "title": "Anton Anishchanka – Imšara",
-          "url": "https://thequietus.com/quietus-reviews/anton-anishchanka-imsara-review/",
-          "published": "2026-11-30T06:00:00+00:00",
           "kind": "review"
         }
       ],
@@ -118,22 +127,22 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "Mystic Prophecy",
-      "title": "In Metal",
-      "releaseDate": "2026-11-27",
+      "artist": "Týr",
+      "title": "Týr",
+      "releaseDate": "2026-11-24",
       "genre": "Metal",
       "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4f/cf/c6/4fcfc644-7078-780c-80ac-3b5f29b85478/4251981719610.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/in-metal/6790513741?uo=4",
-      "catalogId": 6790513741,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dc/98/7e/dc987ec1-d716-50bf-73b4-35af9f174423/5700002320834_cover.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/t%C3%BDr/6825349244?uo=4",
+      "catalogId": 6825349244,
       "articles": [
         {
           "source": "Angry Metal Guy",
           "sourceId": "angrymetalguy.com",
           "sourceType": "editorial",
-          "title": "Mystic Prophecy – In Metal Review",
-          "url": "https://www.angrymetalguy.com/mystic-prophecy-in-metal-review/",
-          "published": "2026-11-24T16:33:53+00:00",
+          "title": "Týr – Týr Review",
+          "url": "https://www.angrymetalguy.com/tyr-tyr-review/",
+          "published": "2026-12-01T16:50:35+00:00",
           "kind": "review"
         }
       ],
@@ -141,22 +150,68 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "Rosetta",
-      "title": "Temporal Lapse",
-      "releaseDate": "2026-11-27",
-      "genre": "Metal",
+      "artist": "Chants",
+      "title": "Echoes",
+      "releaseDate": "2026-11-20",
+      "genre": "Rock",
       "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6c/09/71/6c097105-245a-ceb7-b7e0-cd054a5ec8a5/artwork.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/temporal-lapse/6797384886?uo=4",
-      "catalogId": 6797384886,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/2f/71/532f711a-e934-2fe4-a782-07de5609c493/885000849008.png/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/echoes/6830890187?uo=4",
+      "catalogId": 6830890187,
       "articles": [
         {
-          "source": "Bandcamp Daily",
-          "sourceId": "daily.bandcamp.com",
+          "source": "Angry Metal Guy",
+          "sourceId": "angrymetalguy.com",
           "sourceType": "editorial",
-          "title": "Rosetta, “Temporal Lapse”",
-          "url": "https://daily.bandcamp.com/album-of-the-day/rosetta-temporal-lapse-review",
-          "published": "2026-11-24T14:43:57+00:00",
+          "title": "Chants – Echoes Review",
+          "url": "https://www.angrymetalguy.com/chants-echoes-review/",
+          "published": "2026-12-01T12:05:47+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Inturist",
+      "title": "Beige",
+      "releaseDate": "2026-11-20",
+      "genre": "Alternative",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ba/25/f6/ba25f6ec-fa24-3d29-bdc4-32361839f68b/885288835069.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/beige/6823573903?uo=4",
+      "catalogId": 6823573903,
+      "articles": [
+        {
+          "source": "The Quietus",
+          "sourceId": "thequietus.com",
+          "sourceType": "editorial",
+          "title": "Inturist – Beige",
+          "url": "https://thequietus.com/quietus-reviews/inturist-beige-review/",
+          "published": "2026-12-01T08:29:00+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Gordan",
+      "title": "Gastarbeiter",
+      "releaseDate": "2026-11-20",
+      "genre": "Europe",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bc/ae/44/bcae442e-5541-a75f-af2c-d709b110c525/4030433618677_cover.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/gastarbeiter/6775797999?uo=4",
+      "catalogId": 6775797999,
+      "articles": [
+        {
+          "source": "The Quietus",
+          "sourceId": "thequietus.com",
+          "sourceType": "editorial",
+          "title": "Gordan – Gastarbeiter",
+          "url": "https://thequietus.com/quietus-reviews/gordan-gastarbeiter-review/",
+          "published": "2026-12-01T06:00:00+00:00",
           "kind": "review"
         }
       ],
@@ -256,29 +311,6 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "The Foreshadowing",
-      "title": "Ozymandias",
-      "releaseDate": "2026-11-20",
-      "genre": "Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/47/e5/0347e58e-e30c-37b8-2828-9783baf2365d/820233968850.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/ozymandias/6788080644?uo=4",
-      "catalogId": 6788080644,
-      "articles": [
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "The Foreshadowing – Ozymandias Review",
-          "url": "https://www.angrymetalguy.com/the-foreshadowing-ozymandias-review/",
-          "published": "2026-11-24T12:27:54+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
       "artist": "Elijah Minnelli",
       "title": "Spitting Feathers",
       "releaseDate": "2026-11-13",
@@ -295,29 +327,6 @@
           "title": "Elijah Minnelli – Spitting Feathers",
           "url": "https://thequietus.com/quietus-reviews/elijah-minnelli-spitting-feathers-review/",
           "published": "2026-11-26T05:55:00+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Graviton",
-      "title": "Graviton",
-      "releaseDate": "2026-11-13",
-      "genre": "Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/9c/97/069c977a-bba9-e1ca-3b22-d5198f5c8fd5/artwork.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/graviton/6787368850?uo=4",
-      "catalogId": 6787368850,
-      "articles": [
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "Graviton – Graviton Review",
-          "url": "https://www.angrymetalguy.com/graviton-graviton-review/",
-          "published": "2026-11-23T19:51:38+00:00",
           "kind": "review"
         }
       ],
