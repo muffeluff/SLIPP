@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T23:46:15.798496+00:00",
+  "updated": "2026-12-03T04:54:25.962726+00:00",
   "method": "Exact recent iTunes catalog match; editorial endorsement not verified",
   "releases": [
     {
@@ -33,6 +33,29 @@
       ],
       "editorialVerification": "pending",
       "independentSourceCount": 2
+    },
+    {
+      "artist": "Aodon",
+      "title": "Khamsin",
+      "releaseDate": "2026-11-27",
+      "genre": "Death Metal/Black Metal",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6b/cd/dd/6bcddd1a-3eb8-f9c2-943d-273306153b06/612789666904.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/khamsin/6807106363?uo=4",
+      "catalogId": 6807106363,
+      "articles": [
+        {
+          "source": "Angry Metal Guy",
+          "sourceId": "angrymetalguy.com",
+          "sourceType": "editorial",
+          "title": "Aodon – Khamsin Review",
+          "url": "https://www.angrymetalguy.com/aodon-khamsin-review/",
+          "published": "2026-12-02T17:21:38+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
     },
     {
       "artist": "Ezra Brooks",
@@ -104,29 +127,6 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "Purple Pilgrims",
-      "title": "Given to the Night",
-      "releaseDate": "2026-11-27",
-      "genre": "Alternative",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/06/77/0706775b-34cf-e7ca-240c-208ea5b48425/191400613270.png/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/given-to-the-night/6801585081?uo=4",
-      "catalogId": 6801585081,
-      "articles": [
-        {
-          "source": "Bandcamp Daily",
-          "sourceId": "daily.bandcamp.com",
-          "sourceType": "editorial",
-          "title": "Purple Pilgrims, “Given To The Night”",
-          "url": "https://daily.bandcamp.com/album-of-the-day/purple-pilgrims-given-to-the-night-review",
-          "published": "2026-11-25T13:50:08+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
       "artist": "Týr",
       "title": "Týr",
       "releaseDate": "2026-11-24",
@@ -143,6 +143,52 @@
           "title": "Týr – Týr Review",
           "url": "https://www.angrymetalguy.com/tyr-tyr-review/",
           "published": "2026-12-01T16:50:35+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "D'AAHL",
+      "title": "Descend",
+      "releaseDate": "2026-11-23",
+      "genre": "Death Metal/Black Metal",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ca/ff/04/caff0403-f2c8-9a14-6cc5-b20effc6a931/8447845486668.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/descend/6830214766?uo=4",
+      "catalogId": 6830214766,
+      "articles": [
+        {
+          "source": "Angry Metal Guy",
+          "sourceId": "angrymetalguy.com",
+          "sourceType": "editorial",
+          "title": "Däahl – Descend Review",
+          "url": "https://www.angrymetalguy.com/daahl-descend-review/",
+          "published": "2026-12-02T12:13:37+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Lael Neale",
+      "title": "As Killers Do",
+      "releaseDate": "2026-11-20",
+      "genre": "Alternative",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b9/b9/77/b9b97799-cf81-2bd7-f562-ea56bdc2171f/128936.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/as-killers-do/6794957529?uo=4",
+      "catalogId": 6794957529,
+      "articles": [
+        {
+          "source": "The Quietus",
+          "sourceId": "thequietus.com",
+          "sourceType": "editorial",
+          "title": "Lael Neale – As Killers Do",
+          "url": "https://thequietus.com/quietus-reviews/lael-neale-as-killers-do-review/",
+          "published": "2026-12-02T06:00:00+00:00",
           "kind": "review"
         }
       ],
@@ -242,75 +288,6 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "Golgothan Remains",
-      "title": "Born From Darkness Absolute",
-      "releaseDate": "2026-11-20",
-      "genre": "Death Metal/Black Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/17/ed/3e17eda7-1874-bee8-ad42-8ddc93e1a2e7/769152440729.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/born-from-darkness-absolute/6835655044?uo=4",
-      "catalogId": 6835655044,
-      "articles": [
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "Golgothan Remains – Born from Darkness Absolute Review",
-          "url": "https://www.angrymetalguy.com/golgothan-remains-born-from-darkness-absolute-review/",
-          "published": "2026-11-25T18:48:18+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "in:tides",
-      "title": "in:tides",
-      "releaseDate": "2026-11-20",
-      "genre": "Alternative",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/7c/58/9c7c5825-bcb9-592d-c51f-edb2eb90d2ae/211982.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/in-tides/6833088548?uo=4",
-      "catalogId": 6833088548,
-      "articles": [
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "in:tides – in:tides Review",
-          "url": "https://www.angrymetalguy.com/intides-intides-review/",
-          "published": "2026-11-25T12:48:23+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Kogumaza",
-      "title": "You Found Yourself Where You Found Yourself",
-      "releaseDate": "2026-11-20",
-      "genre": "Rock",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bc/22/ad/bc22ad87-c376-827d-0228-849405a1bfff/17354.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/you-found-yourself-where-you-found-yourself/6818496853?uo=4",
-      "catalogId": 6818496853,
-      "articles": [
-        {
-          "source": "The Quietus",
-          "sourceId": "thequietus.com",
-          "sourceType": "editorial",
-          "title": "Kogumaza – You Found Yourself Where You Found Yourself",
-          "url": "https://thequietus.com/quietus-reviews/kogumaza-you-found-yourself-where-you-found-yourself-review/",
-          "published": "2026-11-25T08:30:00+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
       "artist": "Elijah Minnelli",
       "title": "Spitting Feathers",
       "releaseDate": "2026-11-13",
@@ -327,29 +304,6 @@
           "title": "Elijah Minnelli – Spitting Feathers",
           "url": "https://thequietus.com/quietus-reviews/elijah-minnelli-spitting-feathers-review/",
           "published": "2026-11-26T05:55:00+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Wilder Maker",
-      "title": "Smoking the Bunny",
-      "releaseDate": "2026-11-06",
-      "genre": "Alternative",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/7d/14/237d1495-aaba-cd53-d501-20e27d769d71/68283.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/smoking-the-bunny/6801285678?uo=4",
-      "catalogId": 6801285678,
-      "articles": [
-        {
-          "source": "The Quietus",
-          "sourceId": "thequietus.com",
-          "sourceType": "editorial",
-          "title": "Wilder Maker – Smoking The Bunny",
-          "url": "https://thequietus.com/quietus-reviews/wilder-maker-smoking-the-bunny-review/",
-          "published": "2026-11-25T06:00:00+00:00",
           "kind": "review"
         }
       ],
