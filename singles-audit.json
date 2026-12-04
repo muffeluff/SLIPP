@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-12-04",
   "sources": {
     "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/songs.json": 100,
     "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/songs.json": 100,
@@ -11,55 +11,86 @@
     "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/100/songs.json": 100,
     "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/songs.json": 100,
     "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/songs.json": 100,
-    "https://itunes.apple.com/us/rss/topsongs/limit=100/json": 89,
-    "https://itunes.apple.com/gb/rss/topsongs/limit=100/json": 87,
-    "https://itunes.apple.com/no/rss/topsongs/limit=100/json": 89,
-    "https://itunes.apple.com/se/rss/topsongs/limit=100/json": 94,
-    "https://itunes.apple.com/de/rss/topsongs/limit=100/json": 91,
-    "https://itunes.apple.com/fr/rss/topsongs/limit=100/json": 89,
-    "https://itunes.apple.com/jp/rss/topsongs/limit=100/json": 98,
+    "https://itunes.apple.com/us/rss/topsongs/limit=100/json": 92,
+    "https://itunes.apple.com/gb/rss/topsongs/limit=100/json": 93,
+    "https://itunes.apple.com/no/rss/topsongs/limit=100/json": 92,
+    "https://itunes.apple.com/se/rss/topsongs/limit=100/json": 91,
+    "https://itunes.apple.com/de/rss/topsongs/limit=100/json": 92,
+    "https://itunes.apple.com/fr/rss/topsongs/limit=100/json": 88,
+    "https://itunes.apple.com/jp/rss/topsongs/limit=100/json": 100,
     "https://itunes.apple.com/au/rss/topsongs/limit=100/json": 90,
-    "https://itunes.apple.com/ca/rss/topsongs/limit=100/json": 83,
-    "https://itunes.apple.com/nl/rss/topsongs/limit=100/json": 88,
+    "https://itunes.apple.com/ca/rss/topsongs/limit=100/json": 92,
+    "https://itunes.apple.com/nl/rss/topsongs/limit=100/json": 91,
     "https://www.officialcharts.com/charts/singles-chart/": 0,
     "https://ca.billboard.com/charts/billboard-global-200": 0,
     "https://charts.spotify.com/charts/view/regional-global-daily/latest": "not integrated: authenticated chart download required",
-    "editorial/single-discovery.json": 15,
     "Spotify token": 200,
-    "Spotify candidates": 24
+    "Spotify candidates": 15
   },
   "checked": 5,
   "selected": 5,
-  "targetDate": "2026-11-27",
+  "selectedReleases": [
+    {
+      "artist": "Lana Del Rey",
+      "title": "Calico Christmas",
+      "releaseDate": "2026-12-04",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b273be7a7944cf37e5c6d6eec354"
+    },
+    {
+      "artist": "Ariana Grande",
+      "title": "hate that i made you love me (live from the eternal sunshine tour)",
+      "releaseDate": "2026-12-04",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b2733a1282fb0b6d478734b69231"
+    },
+    {
+      "artist": "SIENNA SPIRO",
+      "title": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
+      "releaseDate": "2026-12-04",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b2737b4556c80ff59de9f48ddcdb"
+    },
+    {
+      "artist": "Teddy Swims, Preservation Hall Jazz Band",
+      "title": "Mr. Know It All (From Preservation Hall)",
+      "releaseDate": "2026-12-04",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b273888167afefbbe8e0f4e394dc"
+    },
+    {
+      "artist": "Nelly Furtado, Timbaland, ShantiiP",
+      "title": "Throw It Back Abow (Promiscuous) (Bass Boosted)",
+      "releaseDate": "2026-12-04",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b2738068788b5311b0e2434352e4"
+    }
+  ],
+  "targetDate": "2026-12-04",
   "rejections": {},
   "details": [
     {
-      "artist": "PAWSA",
-      "title": "WORLDWIDE",
+      "artist": "Lana Del Rey",
+      "title": "Calico Christmas",
       "verified": true,
       "reason": "verified"
     },
     {
-      "artist": "Club Angel",
-      "title": "brokenbruised",
+      "artist": "Ariana Grande",
+      "title": "hate that i made you love me (live from the eternal sunshine tour)",
       "verified": true,
       "reason": "verified"
     },
     {
-      "artist": "Cookin Soul",
-      "title": "ICE WATER",
+      "artist": "SIENNA SPIRO",
+      "title": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
       "verified": true,
       "reason": "verified"
     },
     {
-      "artist": "Daffodils",
-      "title": "Ritual",
+      "artist": "Teddy Swims, Preservation Hall Jazz Band",
+      "title": "Mr. Know It All (From Preservation Hall)",
       "verified": true,
       "reason": "verified"
     },
     {
-      "artist": "Gabzy",
-      "title": "Heartbreaker",
+      "artist": "Nelly Furtado, Timbaland, ShantiiP",
+      "title": "Throw It Back Abow (Promiscuous) (Bass Boosted)",
       "verified": true,
       "reason": "verified"
     }
