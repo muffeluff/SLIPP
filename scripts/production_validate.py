@@ -1,39 +1,61 @@
-import json,datetime,os
-from zoneinfo import ZoneInfo
+import datetime,json,os
 from pathlib import Path
-def read(p):return json.loads(Path(p).read_text())
-def norm(s):return ''.join(c for c in s.casefold() if c.isalnum())
-e=read('edition.json');g=read('genres.json');audit=read('singles-audit.json')
+from zoneinfo import ZoneInfo
+
+GENRES={'Indie','Rock','Pop','Hip-hop','Country','Jazz','Metal','Elektronisk','R&B'}
+def read(p): return json.loads(Path(p).read_text())
+def norm(s): return ''.join(c for c in s.casefold() if c.isalnum())
+def key(a,t): return norm(a),norm(t)
+def rowkey(r): return key(r[0],r[1])
+def optional(p):
+    try:
+        entries=read(p).get('releases',[])
+        return entries if isinstance(entries,list) else []
+    except Exception as exc:
+        print('Optional editorial data unavailable:',p,exc)
+        return []
+
+e=read('edition.json')
+g=read('genres.json')
+audit=read('singles-audit.json')
 today=datetime.datetime.now(ZoneInfo('Europe/Oslo')).date().isoformat()
 target=os.environ['SLIPP_RELEASE_DATE']
-print('Edition date:',e['date'],'Audit date:',audit['date'],'Expected:',today,'Fresh singles:',audit['selected'],flush=True)
-print('Singles source coverage:',json.dumps(audit['sources']),flush=True)
-assert e['date']==target, 'Edition date mismatch'
-assert audit['date'] in (today,target), 'Singles audit date mismatch'
-assert audit['targetDate']==target
-assert 0<=audit['selected']<=5, 'Invalid verified single count'
-assert all(r[5]['releaseDate']==target for r in e['mustListen']['singles'])
-assert set(g)=={'Indie','Rock','Pop','Hip-hop','Country','Jazz','Metal','Elektronisk','R&B','Norsk musikk'} and 1<=len(e['mustListen']['albums'])<=5 and len(e['mustListen']['singles'])==audit['selected']
+assert datetime.date.fromisoformat(target).weekday()==4
+assert e['date']==target and audit['targetDate']==target and audit['date'] in (today,target)
+assert set(g)==GENRES, 'Expected nine public genres'
+albums=e['mustListen']['albums']
+singles=e['mustListen']['singles']
+assert 1<=len(albums)<=5 and 1<=len(singles)<=5
+assert audit['selected']==len(singles)
+assert audit['selectedReleases']==[dict(artist=r[0],title=r[1],releaseDate=r[5]['releaseDate'],artwork=r[4]) for r in singles], 'Singles audit mismatch'
+assert all(len(s['items'])<=5 and s['date']==target for sections in g.values() for s in sections)
+assert all(sum(len(s['items']) for s in sections)<=5 for sections in g.values())
 rows=[r for sections in g.values() for s in sections for r in s['items']]
-assert all(len(s['items'])<=5 for sections in g.values() for s in sections)
-print('Friday album coverage:',{k:sum(len(s['items']) for s in v) for k,v in g.items()})
-core=[r for k,sections in g.items() if k!='Norsk musikk' for s in sections for r in s['items']]
-assert len({(norm(r[0]),norm(r[1])) for r in core})==len(core), 'Duplicate albums'
-assert len({(norm(r[0]),norm(r[1])) for s in g['Norsk musikk'] for r in s['items']})==sum(len(s['items']) for s in g['Norsk musikk'])
-rows=list({(norm(r[0]),norm(r[1])):r for r in rows}.values())
-try:
-    a=read('editorial/articles.json')['articles']
-except Exception as exc:
-    print('Optional editorial data unavailable:',exc)
-    a=[]
-reviews=[]
-for r in rows+e['mustListen']['singles']:
-    matches=[dict(source=x.get('source',x.get('sourceId','')),title=x['title'],url=x['url'],published=x['published'],verified=True,verification='editorial-feed-match') for x in a if x.get('kind')=='review' and x.get('published') and x.get('url','').startswith('https://') and norm(r[0]) in norm(x['title']) and norm(r[1]) in norm(x['title'])]
-    reviews.append(dict(artist=r[0],title=r[1],articles=matches))
-start=(datetime.date.fromisoformat(target)-datetime.timedelta(days=6)).isoformat()
-for r in rows+e['mustListen']['albums']:
-    assert r[4].startswith('https://') and start<=r[5]['releaseDate']<=target
-for r in e['mustListen']['singles']:
-    assert r[4].startswith('https://') and r[5]['releaseDate']==target
-Path('editorial/album-reviews.json').write_text(json.dumps(dict(updated=datetime.datetime.now(datetime.timezone.utc).isoformat(),releases=reviews),ensure_ascii=False,indent=2))
-print('Validated',len(rows),'albums,',audit['selected'],'Friday singles,',sum(len(r['articles']) for r in reviews),'feed-matched reviews')
+assert len({rowkey(r) for r in rows})==len(rows), 'Duplicate genre albums'
+for group in (albums,singles):
+    assert len({rowkey(r) for r in group})==len(group)
+for r in rows+albums+singles:
+    assert r[4].startswith('https://') and r[5]['releaseDate']==target, 'Invalid artwork or release date'
+# The catalog collectors already verify image responses. Only preserve explicitly
+# verified, exact artist/title editorial entries; malformed reviews cannot block publication.
+prior={}
+for p in ('editorial/album-reviews.json','editorial/verified-releases.json'):
+    for x in optional(p):
+        try:
+            k=key(x['artist'],x['title'])
+            for a in x.get('articles',[]):
+                if isinstance(a,dict) and a.get('verified') is True and a.get('kind','review')=='review' and str(a.get('url','')).startswith('https://') and a.get('published') and a.get('title'):
+                    prior.setdefault(k,{})[a['url']]=a
+        except Exception:
+            continue
+unique={rowkey(r):r for r in rows+albums+singles}
+reviews=[dict(artist=r[0],title=r[1],articles=list(prior.get(k,{}).values())) for k,r in unique.items()]
+# Strip unverified inline reviews to avoid displaying optional, unvalidated data.
+for r in rows+albums+singles:
+    r[5]['articles']=list(prior.get(rowkey(r),{}).values())
+for s in e.get('sections',[]):
+    for r in s.get('items',[]):
+        r[5]['articles']=list(prior.get(rowkey(r),{}).values())
+for path,data in [('edition.json',e),('genres.json',g),('editorial/album-reviews.json',dict(updated=datetime.datetime.now(datetime.timezone.utc).isoformat(),releases=reviews))]:
+    Path(path).write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+print('Validated',len(rows),'genre albums,',len(albums),'homepage albums,',len(singles),'singles')

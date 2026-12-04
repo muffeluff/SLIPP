@@ -227,7 +227,7 @@ try:
     for row in out:
         row[5]['articles']=[a for x in reviews if key(x['artist'],x['title'])==key(*row[:2]) and x.get('format') in ('single','song','track') for a in x.get('articles',[]) if a.get('verified') is True]
 except Exception:pass
-Path('singles-audit.json').write_text(json.dumps(dict(date=str(today),sources=audit,checked=checked,selected=len(out),targetDate=str(target),rejections=dict(reject),details=details),indent=2))
+Path('singles-audit.json').write_text(json.dumps(dict(date=str(today),sources=audit,checked=checked,selected=len(out),selectedReleases=[dict(artist=r[0],title=r[1],releaseDate=r[5]['releaseDate'],artwork=r[4]) for r in out],targetDate=str(target),rejections=dict(reject),details=details),indent=2))
 # Do not overwrite the previous edition on total failure.
 if out or os.environ.get('SLIPP_RELEASE_DATE'):
     d.setdefault('mustListen',{})['singles']=out

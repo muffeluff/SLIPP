@@ -8,7 +8,7 @@ def write(p,d):
 today=datetime.datetime.now(ZoneInfo('Europe/Oslo')).date()
 target=os.environ.get('SLIPP_RELEASE_DATE',str(today))
 date=target
-start=str(datetime.date.fromisoformat(target)-datetime.timedelta(days=6))
+start=target
 pop=read('album-popularity.json')
 old=read('edition.json')
 oldg=read('genres.json')
