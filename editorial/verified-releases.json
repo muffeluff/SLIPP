@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T05:53:34.887842+00:00",
+  "updated": "2026-12-05T14:16:53.842753+00:00",
   "method": "Exact recent iTunes catalog match; editorial endorsement not verified",
   "releases": [
     {
@@ -33,6 +33,75 @@
       ],
       "editorialVerification": "pending",
       "independentSourceCount": 2
+    },
+    {
+      "artist": "King Buffalo",
+      "title": "Doomsayer",
+      "releaseDate": "2026-12-04",
+      "genre": "Rock",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/cb/e1/e8cbe184-07d9-1477-0ec9-ffedbbd1938d/859746392555_cover.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/doomsayer/6812951276?uo=4",
+      "catalogId": 6812951276,
+      "articles": [
+        {
+          "source": "Angry Metal Guy",
+          "sourceId": "angrymetalguy.com",
+          "sourceType": "editorial",
+          "title": "King Buffalo – Doomsayer Review",
+          "url": "https://www.angrymetalguy.com/king-buffalo-doomsayer-review/",
+          "published": "2026-12-04T20:46:54+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Sidewinder",
+      "title": "Dominion",
+      "releaseDate": "2026-12-04",
+      "genre": "Rock",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/cb/63/f2cb6332-7f94-018a-b399-db16a48b361d/885000887284.png/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/dominion/6832729222?uo=4",
+      "catalogId": 6832729222,
+      "articles": [
+        {
+          "source": "Angry Metal Guy",
+          "sourceId": "angrymetalguy.com",
+          "sourceType": "editorial",
+          "title": "Sidewinder – Dominion Review",
+          "url": "https://www.angrymetalguy.com/sidewinder-dominion-review/",
+          "published": "2026-12-04T16:49:24+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Morphine",
+      "title": "Cocoon",
+      "releaseDate": "2026-12-04",
+      "genre": "Alternative",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/0d/e6/670de61e-d45c-4265-2479-8a4eadaa03ad/0720841306702_Cover.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/cocoon/6793997982?uo=4",
+      "catalogId": 6793997982,
+      "articles": [
+        {
+          "source": "Bandcamp Daily",
+          "sourceId": "daily.bandcamp.com",
+          "sourceType": "editorial",
+          "title": "Morphine, “Cocoon”",
+          "url": "https://daily.bandcamp.com/album-of-the-day/morphine-cocoon-review",
+          "published": "2026-12-04T14:02:51+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
     },
     {
       "artist": "Damon Locks & D-Composed",
@@ -166,29 +235,6 @@
           "title": "Oakenthrone – Ad Silvam Review",
           "url": "https://www.angrymetalguy.com/oakenthrone-ad-silvam-review/",
           "published": "2026-11-29T14:32:45+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Laura Cannell",
-      "title": "Winter Rites",
-      "releaseDate": "2026-11-27",
-      "genre": "Alternative",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/14/55/08145513-9da7-67ac-8146-4617e32e351c/17536.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/winter-rites/6833061481?uo=4",
-      "catalogId": 6833061481,
-      "articles": [
-        {
-          "source": "The Quietus",
-          "sourceId": "thequietus.com",
-          "sourceType": "editorial",
-          "title": "Laura Cannell – Winter Rites",
-          "url": "https://thequietus.com/quietus-reviews/laura-cannell-winter-rites-review/",
-          "published": "2026-11-27T06:00:00+00:00",
           "kind": "review"
         }
       ],
