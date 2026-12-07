@@ -1,38 +1,29 @@
 {
-  "updated": "2026-12-06T14:21:31.605782+00:00",
+  "updated": "2026-12-07T16:55:14.550253+00:00",
   "method": "Exact recent iTunes catalog match; editorial endorsement not verified",
   "releases": [
     {
-      "artist": "Anton Anishchanka",
-      "title": "IMŠARA",
-      "releaseDate": "2026-11-27",
-      "genre": "Traditional Folk",
+      "artist": "Haxprocess",
+      "title": "Endlessly Flowing Cascades of Grief",
+      "releaseDate": "2026-12-04",
+      "genre": "Death Metal/Black Metal",
       "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/a6/44/05a64420-d9f3-2db8-628d-dd2f54634754/859748851418_cover.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/im%C5%A1ara/6823506231?uo=4",
-      "catalogId": 6823506231,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/52/40/2352407b-f202-0fd7-acd5-76301dbd690b/612789666959.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/endlessly-flowing-cascades-of-grief/6811971881?uo=4",
+      "catalogId": 6811971881,
       "articles": [
         {
-          "source": "Bandcamp Daily",
-          "sourceId": "daily.bandcamp.com",
+          "source": "Angry Metal Guy",
+          "sourceId": "angrymetalguy.com",
           "sourceType": "editorial",
-          "title": "Anton Anishchanka, “IMŠARA”",
-          "url": "https://daily.bandcamp.com/album-of-the-day/anton-anishchanka-imsara-review",
-          "published": "2026-12-01T15:04:16+00:00",
-          "kind": "review"
-        },
-        {
-          "source": "The Quietus",
-          "sourceId": "thequietus.com",
-          "sourceType": "editorial",
-          "title": "Anton Anishchanka – Imšara",
-          "url": "https://thequietus.com/quietus-reviews/anton-anishchanka-imsara-review/",
-          "published": "2026-11-30T06:00:00+00:00",
+          "title": "Haxprocess – Endlessly Flowing Cascades of Grief Review",
+          "url": "https://www.angrymetalguy.com/haxprocess-endlessly-flowing-cascades-of-grief-review/",
+          "published": "2026-12-07T11:43:07+00:00",
           "kind": "review"
         }
       ],
       "editorialVerification": "pending",
-      "independentSourceCount": 2
+      "independentSourceCount": 1
     },
     {
       "artist": "King Buffalo",
@@ -150,22 +141,22 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "Sauf les drones",
-      "title": "somamorphe",
-      "releaseDate": "2026-12-03",
-      "genre": "Alternative",
+      "artist": "La Tène",
+      "title": "Melnetta / Tardive",
+      "releaseDate": "2026-11-27",
+      "genre": "New Age",
       "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/c1/bf/73c1bf9f-4864-9165-ffbd-fb20c1dd1918/artwork.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/somamorphe-ep/6836015089?uo=4",
-      "catalogId": 6836015089,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/7e/9d/117e9d90-169c-bb5d-e82c-c0e222e97d95/4062548152630.png/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/melnetta-tardive/6810694373?uo=4",
+      "catalogId": 6810694373,
       "articles": [
         {
-          "source": "A Closer Listen",
-          "sourceId": "acloserlisten.com",
+          "source": "The Quietus",
+          "sourceId": "thequietus.com",
           "sourceType": "editorial",
-          "title": "Sauf les drones ~ Somamorphe",
-          "url": "https://acloserlisten.com/2026/11/30/sauf-les-drones-somamorphe/",
-          "published": "2026-11-30T12:01:34+00:00",
+          "title": "La Tène – Melnetta / Tardive",
+          "url": "https://thequietus.com/quietus-reviews/la-tene-melnetta-tardive/",
+          "published": "2026-12-07T06:00:00+00:00",
           "kind": "review"
         }
       ],
@@ -196,45 +187,22 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "Ezra Brooks",
-      "title": "Tales From The Ezra Brooks Cycle",
+      "artist": "Anton Anishchanka",
+      "title": "IMŠARA",
       "releaseDate": "2026-11-27",
-      "genre": "Metal",
+      "genre": "Traditional Folk",
       "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/cf/34/36cf34a6-6fb8-fa1a-1061-b032ccb9d483/artwork.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/tales-from-the-ezra-brooks-cycle/6840544999?uo=4",
-      "catalogId": 6840544999,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/a6/44/05a64420-d9f3-2db8-628d-dd2f54634754/859748851418_cover.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/im%C5%A1ara/6823506231?uo=4",
+      "catalogId": 6823506231,
       "articles": [
         {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
+          "source": "Bandcamp Daily",
+          "sourceId": "daily.bandcamp.com",
           "sourceType": "editorial",
-          "title": "Ezra Brooks – Tales from the Ezra Brooks Cycle Review",
-          "url": "https://www.angrymetalguy.com/ezra-brooks-tales-from-the-ezra-brooks-cycle-review/",
-          "published": "2026-11-30T12:07:09+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Oakenthrone",
-      "title": "Ad Silvam",
-      "releaseDate": "2026-11-27",
-      "genre": "Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/f1/7d/a0f17d2b-c7ed-930f-d500-a7b85c57da52/artwork.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/ad-silvam/6801820153?uo=4",
-      "catalogId": 6801820153,
-      "articles": [
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "Oakenthrone – Ad Silvam Review",
-          "url": "https://www.angrymetalguy.com/oakenthrone-ad-silvam-review/",
-          "published": "2026-11-29T14:32:45+00:00",
+          "title": "Anton Anishchanka, “IMŠARA”",
+          "url": "https://daily.bandcamp.com/album-of-the-day/anton-anishchanka-imsara-review",
+          "published": "2026-12-01T15:04:16+00:00",
           "kind": "review"
         }
       ],
@@ -373,29 +341,6 @@
           "title": "Gordan – Gastarbeiter",
           "url": "https://thequietus.com/quietus-reviews/gordan-gastarbeiter-review/",
           "published": "2026-12-01T06:00:00+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Saba Lou",
-      "title": "Nothing But Love",
-      "releaseDate": "2026-11-20",
-      "genre": "Indie Rock",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/f6/c9/68f6c947-a488-79e1-930d-8857a0b0e862/885288316537.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/nothing-but-love/6802387882?uo=4",
-      "catalogId": 6802387882,
-      "articles": [
-        {
-          "source": "Bandcamp Daily",
-          "sourceId": "daily.bandcamp.com",
-          "sourceType": "editorial",
-          "title": "Saba Lou, “Nothing But Love”",
-          "url": "https://daily.bandcamp.com/album-of-the-day/saba-lou-nothing-but-love",
-          "published": "2026-11-30T14:44:23+00:00",
           "kind": "review"
         }
       ],
