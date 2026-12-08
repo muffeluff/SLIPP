@@ -1,7 +1,30 @@
 {
-  "updated": "2026-12-07T16:55:14.550253+00:00",
+  "updated": "2026-12-08T16:37:36.489059+00:00",
   "method": "Exact recent iTunes catalog match; editorial endorsement not verified",
   "releases": [
+    {
+      "artist": "Eleine",
+      "title": "The Water Taste Of Blood",
+      "releaseDate": "2026-12-04",
+      "genre": "Metal",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/e6/f4/5ce6f421-bb4e-07a3-3017-e7b979cd82ea/4251981716367.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/the-water-taste-of-blood/6774806239?uo=4",
+      "catalogId": 6774806239,
+      "articles": [
+        {
+          "source": "Angry Metal Guy",
+          "sourceId": "angrymetalguy.com",
+          "sourceType": "editorial",
+          "title": "Eleine – The Water Taste of Blood Review",
+          "url": "https://www.angrymetalguy.com/eleine-the-water-taste-of-blood-review/",
+          "published": "2026-12-08T12:09:37+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
     {
       "artist": "Haxprocess",
       "title": "Endlessly Flowing Cascades of Grief",
@@ -118,14 +141,37 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "VÉR",
+      "artist": "Scotch Rolex",
+      "title": "崩れた記録 Kuzureta Kiroku",
+      "releaseDate": "2026-12-03",
+      "genre": "Electronic",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/bc/36/cabc365e-40ab-49c3-7ed3-aa8421cdc33c/17471.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/%E5%B4%A9%E3%82%8C%E3%81%9F%E8%A8%98%E9%8C%B2-kuzureta-kiroku/6829827673?uo=4",
+      "catalogId": 6829827673,
+      "articles": [
+        {
+          "source": "Bandcamp Daily",
+          "sourceId": "daily.bandcamp.com",
+          "sourceType": "editorial",
+          "title": "Scotch Rolex, “崩れた記録 Kuzureta Kiroku”",
+          "url": "https://daily.bandcamp.com/album-of-the-day/scotch-rolex-kuzureta-kiroku-review",
+          "published": "2026-12-08T14:47:16+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Vér",
       "title": "A Féreg Pusztulása",
       "releaseDate": "2026-12-03",
       "genre": "Rock",
       "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/cd/95/8ccd95a6-f858-bd86-ef7d-53a63e7c3f1d/859751504530_cover.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/a-f%C3%A9reg-pusztul%C3%A1sa/6836928925?uo=4",
-      "catalogId": 6836928925,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/82/2f/c4/822fc4e4-4e5a-4250-39e0-7cf9f72f2d32/17593.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/a-f%C3%A9reg-pusztul%C3%A1sa/6843990053?uo=4",
+      "catalogId": 6843990053,
       "articles": [
         {
           "source": "Angry Metal Guy",
@@ -187,29 +233,6 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "Anton Anishchanka",
-      "title": "IMŠARA",
-      "releaseDate": "2026-11-27",
-      "genre": "Traditional Folk",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/a6/44/05a64420-d9f3-2db8-628d-dd2f54634754/859748851418_cover.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/im%C5%A1ara/6823506231?uo=4",
-      "catalogId": 6823506231,
-      "articles": [
-        {
-          "source": "Bandcamp Daily",
-          "sourceId": "daily.bandcamp.com",
-          "sourceType": "editorial",
-          "title": "Anton Anishchanka, “IMŠARA”",
-          "url": "https://daily.bandcamp.com/album-of-the-day/anton-anishchanka-imsara-review",
-          "published": "2026-12-01T15:04:16+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
       "artist": "Týr",
       "title": "Týr",
       "releaseDate": "2026-11-24",
@@ -226,6 +249,29 @@
           "title": "Týr – Týr Review",
           "url": "https://www.angrymetalguy.com/tyr-tyr-review/",
           "published": "2026-12-01T16:50:35+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Mohammad Syfkhan",
+      "title": "I Love You Ireland",
+      "releaseDate": "2026-11-23",
+      "genre": "Worldwide",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/66/e2/9466e202-6f26-7970-2a6e-6901ce895ed8/17277.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/i-love-you-ireland/6813014212?uo=4",
+      "catalogId": 6813014212,
+      "articles": [
+        {
+          "source": "The Quietus",
+          "sourceId": "thequietus.com",
+          "sourceType": "editorial",
+          "title": "Mohammad Syfkhan – I Love You Ireland",
+          "url": "https://thequietus.com/quietus-reviews/mohammad-syfkhan-i-love-you-ireland-review/",
+          "published": "2026-12-08T10:23:56+00:00",
           "kind": "review"
         }
       ],
@@ -272,75 +318,6 @@
           "title": "Lael Neale – As Killers Do",
           "url": "https://thequietus.com/quietus-reviews/lael-neale-as-killers-do-review/",
           "published": "2026-12-02T06:00:00+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Chants",
-      "title": "Echoes",
-      "releaseDate": "2026-11-20",
-      "genre": "Rock",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/2f/71/532f711a-e934-2fe4-a782-07de5609c493/885000849008.png/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/echoes/6830890187?uo=4",
-      "catalogId": 6830890187,
-      "articles": [
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "Chants – Echoes Review",
-          "url": "https://www.angrymetalguy.com/chants-echoes-review/",
-          "published": "2026-12-01T12:05:47+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Inturist",
-      "title": "Beige",
-      "releaseDate": "2026-11-20",
-      "genre": "Alternative",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ba/25/f6/ba25f6ec-fa24-3d29-bdc4-32361839f68b/885288835069.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/beige/6823573903?uo=4",
-      "catalogId": 6823573903,
-      "articles": [
-        {
-          "source": "The Quietus",
-          "sourceId": "thequietus.com",
-          "sourceType": "editorial",
-          "title": "Inturist – Beige",
-          "url": "https://thequietus.com/quietus-reviews/inturist-beige-review/",
-          "published": "2026-12-01T08:29:00+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Gordan",
-      "title": "Gastarbeiter",
-      "releaseDate": "2026-11-20",
-      "genre": "Europe",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bc/ae/44/bcae442e-5541-a75f-af2c-d709b110c525/4030433618677_cover.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/gastarbeiter/6775797999?uo=4",
-      "catalogId": 6775797999,
-      "articles": [
-        {
-          "source": "The Quietus",
-          "sourceId": "thequietus.com",
-          "sourceType": "editorial",
-          "title": "Gordan – Gastarbeiter",
-          "url": "https://thequietus.com/quietus-reviews/gordan-gastarbeiter-review/",
-          "published": "2026-12-01T06:00:00+00:00",
           "kind": "review"
         }
       ],
