@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:37:36.489059+00:00",
+  "updated": "2026-12-09T18:53:55.931396+00:00",
   "method": "Exact recent iTunes catalog match; editorial endorsement not verified",
   "releases": [
     {
@@ -210,52 +210,6 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "Aodon",
-      "title": "Khamsin",
-      "releaseDate": "2026-11-27",
-      "genre": "Death Metal/Black Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6b/cd/dd/6bcddd1a-3eb8-f9c2-943d-273306153b06/612789666904.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/khamsin/6807106363?uo=4",
-      "catalogId": 6807106363,
-      "articles": [
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "Aodon – Khamsin Review",
-          "url": "https://www.angrymetalguy.com/aodon-khamsin-review/",
-          "published": "2026-12-02T17:21:38+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Týr",
-      "title": "Týr",
-      "releaseDate": "2026-11-24",
-      "genre": "Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dc/98/7e/dc987ec1-d716-50bf-73b4-35af9f174423/5700002320834_cover.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/t%C3%BDr/6825349244?uo=4",
-      "catalogId": 6825349244,
-      "articles": [
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "Týr – Týr Review",
-          "url": "https://www.angrymetalguy.com/tyr-tyr-review/",
-          "published": "2026-12-01T16:50:35+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
       "artist": "Mohammad Syfkhan",
       "title": "I Love You Ireland",
       "releaseDate": "2026-11-23",
@@ -279,45 +233,22 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "D'AAHL",
-      "title": "Descend",
-      "releaseDate": "2026-11-23",
-      "genre": "Death Metal/Black Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ca/ff/04/caff0403-f2c8-9a14-6cc5-b20effc6a931/8447845486668.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/descend/6830214766?uo=4",
-      "catalogId": 6830214766,
-      "articles": [
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "Däahl – Descend Review",
-          "url": "https://www.angrymetalguy.com/daahl-descend-review/",
-          "published": "2026-12-02T12:13:37+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Lael Neale",
-      "title": "As Killers Do",
-      "releaseDate": "2026-11-20",
+      "artist": "Abstract Concrete",
+      "title": "Guilty Buildings",
+      "releaseDate": "2026-11-19",
       "genre": "Alternative",
       "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b9/b9/77/b9b97799-cf81-2bd7-f562-ea56bdc2171f/128936.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/as-killers-do/6794957529?uo=4",
-      "catalogId": 6794957529,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/8c/a0/e68ca001-361b-c2c8-f113-982aba63791e/cover.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/guilty-buildings/6828509203?uo=4",
+      "catalogId": 6828509203,
       "articles": [
         {
           "source": "The Quietus",
           "sourceId": "thequietus.com",
           "sourceType": "editorial",
-          "title": "Lael Neale – As Killers Do",
-          "url": "https://thequietus.com/quietus-reviews/lael-neale-as-killers-do-review/",
-          "published": "2026-12-02T06:00:00+00:00",
+          "title": "Abstract Concrete – Guilty Buildings",
+          "url": "https://thequietus.com/quietus-reviews/abstract-concrete-guilty-buildings-review/",
+          "published": "2026-12-09T06:00:00+00:00",
           "kind": "review"
         }
       ],
