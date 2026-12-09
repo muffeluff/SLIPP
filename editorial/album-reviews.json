@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T11:10:06.827258+00:00",
+  "updated": "2026-12-09T04:34:19Z",
   "releases": [
     {
       "artist": "Tokio Hotel",
@@ -14,7 +14,19 @@
     {
       "artist": "Morphine",
       "title": "Cocoon",
-      "articles": []
+      "articles": [
+        {
+          "source": "Bandcamp Daily",
+          "sourceId": "daily.bandcamp.com",
+          "sourceType": "editorial",
+          "title": "Morphine, “Cocoon”",
+          "url": "https://daily.bandcamp.com/album-of-the-day/morphine-cocoon-review",
+          "published": "2026-12-04T14:02:51+00:00",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-web-match"
+        }
+      ]
     },
     {
       "artist": "2nd Grade",
@@ -34,7 +46,19 @@
     {
       "artist": "King Buffalo",
       "title": "Doomsayer",
-      "articles": []
+      "articles": [
+        {
+          "source": "Angry Metal Guy",
+          "sourceId": "angrymetalguy.com",
+          "sourceType": "editorial",
+          "title": "King Buffalo – Doomsayer Review",
+          "url": "https://www.angrymetalguy.com/king-buffalo-doomsayer-review/",
+          "published": "2026-12-04T20:46:54+00:00",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-web-match"
+        }
+      ]
     },
     {
       "artist": "STARSET",
@@ -164,7 +188,19 @@
     {
       "artist": "Eleine",
       "title": "The Water Taste Of Blood",
-      "articles": []
+      "articles": [
+        {
+          "source": "Angry Metal Guy",
+          "sourceId": "angrymetalguy.com",
+          "sourceType": "editorial",
+          "title": "Eleine – The Water Taste of Blood Review",
+          "url": "https://www.angrymetalguy.com/eleine-the-water-taste-of-blood-review/",
+          "published": "2026-12-08T12:09:37+00:00",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-web-match"
+        }
+      ]
     },
     {
       "artist": "Catalyst Crime",
