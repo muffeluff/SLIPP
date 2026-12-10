@@ -1,7 +1,53 @@
 {
-  "updated": "2026-12-09T18:53:55.931396+00:00",
+  "updated": "2026-12-10T20:48:35.550971+00:00",
   "method": "Exact recent iTunes catalog match; editorial endorsement not verified",
   "releases": [
+    {
+      "artist": "Jake E",
+      "title": "You Will Never Hear Me Change My Story",
+      "releaseDate": "2026-12-08",
+      "genre": "Metal",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/ac/b8/47acb8f7-c64b-caf5-cf7b-982f56253265/711641112983.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/you-will-never-hear-me-change-my-story-single/6833033192?uo=4",
+      "catalogId": 6833033192,
+      "articles": [
+        {
+          "source": "Decibel",
+          "sourceId": "decibelmagazine.com",
+          "sourceType": "editorial",
+          "title": "Track Premiere: JAKE E – “You Will Never Hear Me Change My Story”",
+          "url": "https://www.decibelmagazine.com/2026/12/10/track-premiere-jake-e-you-will-never-hear-me-change-my-story/",
+          "published": "2026-12-10T17:00:22+00:00",
+          "kind": "premiere"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Shane Butler",
+      "title": "Heavy Debt",
+      "releaseDate": "2026-12-04",
+      "genre": "Alternative",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/c3/4a/18c34a4b-b93c-5fca-199c-f6fcf9600be6/8721554626684.png/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/heavy-debt/6810370783?uo=4",
+      "catalogId": 6810370783,
+      "articles": [
+        {
+          "source": "Bandcamp Daily",
+          "sourceId": "daily.bandcamp.com",
+          "sourceType": "editorial",
+          "title": "Shane Butler, “Heavy Debt”",
+          "url": "https://daily.bandcamp.com/album-of-the-day/shane-butler-heavy-debt-review",
+          "published": "2026-12-10T15:59:34+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
     {
       "artist": "Eleine",
       "title": "The Water Taste Of Blood",
@@ -118,29 +164,6 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "Damon Locks & D-Composed",
-      "title": "Dawning",
-      "releaseDate": "2026-12-04",
-      "genre": "Electronic",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/92/fa/9192fa71-e891-89e0-60a1-b171311213db/129574.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/dawning/6806387275?uo=4",
-      "catalogId": 6806387275,
-      "articles": [
-        {
-          "source": "Bandcamp Daily",
-          "sourceId": "daily.bandcamp.com",
-          "sourceType": "editorial",
-          "title": "Damon Locks & D-Composed, “Dawning”",
-          "url": "https://daily.bandcamp.com/album-of-the-day/damon-locks-d-composed-dawning-review",
-          "published": "2026-12-03T17:55:06+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
       "artist": "Scotch Rolex",
       "title": "崩れた記録 Kuzureta Kiroku",
       "releaseDate": "2026-12-03",
@@ -157,29 +180,6 @@
           "title": "Scotch Rolex, “崩れた記録 Kuzureta Kiroku”",
           "url": "https://daily.bandcamp.com/album-of-the-day/scotch-rolex-kuzureta-kiroku-review",
           "published": "2026-12-08T14:47:16+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Vér",
-      "title": "A Féreg Pusztulása",
-      "releaseDate": "2026-12-03",
-      "genre": "Rock",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/82/2f/c4/822fc4e4-4e5a-4250-39e0-7cf9f72f2d32/17593.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/a-f%C3%A9reg-pusztul%C3%A1sa/6843990053?uo=4",
-      "catalogId": 6843990053,
-      "articles": [
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "Vér – A Féreg Pusztulása Review",
-          "url": "https://www.angrymetalguy.com/ver-a-fereg-pusztulasa-review/",
-          "published": "2026-12-03T17:19:55+00:00",
           "kind": "review"
         }
       ],
