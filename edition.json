@@ -1,99 +1,67 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-11",
   "sections": [
     {
       "source": "SLIPP",
       "title": "Indie · Ukens album",
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "items": [
         [
-          "Tokio Hotel",
-          "ENCORE (Extended Version)",
-          "Indie",
+          "Hammock",
+          "A Moonrise Was the Second Coming",
+          "オルタナティブ",
           "",
-          "https://i.scdn.co/image/ab67616d0000b273a8298b0de524188266ef8575",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/98/e7/0798e72c-6fed-984f-0d0c-9d33e3e3f3b9/68735.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-04",
-            "articles": [],
-            "signals": [],
-            "spotifyUrl": "https://open.spotify.com/album/4kQV2Tiy6DmJuB7ygrXyQv",
-            "verification": "Spotify",
-            "ranking": {
-              "charts": 0.0,
-              "spotify": 15.625,
-              "editorial": 0.0,
-              "freshness": 10.0
-            }
-          }
-        ],
-        [
-          "SOAK",
-          "decembers",
-          "Alternative",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/d4/97/26d497f4-6c61-c629-e089-0fc231cf0f85/191402060676.png/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-04",
+            "releaseDate": "2026-12-11",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
-                "country": "gb",
-                "rank": 29,
-                "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=20/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "de",
-                "rank": 18,
-                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=20/json"
-              },
-              {
-                "source": "iTunes Store purchases",
                 "country": "jp",
-                "rank": 37,
+                "rank": 11,
                 "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=20/json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "ca",
+                "rank": 36,
+                "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=20/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/gb/album/decembers/6810744638?uo=4",
-            "catalogId": "6810744638",
+            "catalogUrl": "https://music.apple.com/jp/album/a-moonrise-was-the-second-coming/6808768280?uo=4",
+            "catalogId": "6808768280",
             "ranking": {
-              "charts": 7.3,
+              "charts": 5.166666666666667,
               "spotify": 0.0,
-              "editorial": 0.0,
+              "editorial": 8.333333333333332,
               "freshness": 10.0
             }
           }
         ],
         [
-          "Morphine",
-          "Cocoon",
+          "Throwing Muses",
+          "Throwing Muses",
           "Alternative",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/0d/e6/670de61e-d45c-4265-2479-8a4eadaa03ad/0720841306702_Cover.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/e0/a7/3ae0a7b8-73b6-4eb1-5672-8fe62f00cc52/191400093850.png/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-04",
+            "releaseDate": "2026-12-11",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
                 "country": "us",
-                "rank": 6,
+                "rank": 25,
                 "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=20/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "gb",
-                "rank": 5,
-                "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=20/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/us/album/cocoon/6793997982?uo=4",
-            "catalogId": "6793997982",
+            "catalogUrl": "https://music.apple.com/us/album/throwing-muses/6825378715?uo=4",
+            "catalogId": "6825378715",
             "ranking": {
-              "charts": 6.366666666666667,
+              "charts": 2.5333333333333337,
               "spotify": 0.0,
               "editorial": 0.0,
               "freshness": 10.0
@@ -101,27 +69,27 @@
           }
         ],
         [
-          "2nd Grade",
-          "Girls and Boys",
+          "Jason Collett",
+          "Daybreaker",
           "オルタナティブ",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/e1/0d/64e10d0d-98dd-255b-851a-d073414f9edc/68475.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/83/8d/c6838df2-9b64-25da-1e10-1f983dfeb500/26SYMIM37885.rgb.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-04",
+            "releaseDate": "2026-12-11",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
                 "country": "jp",
-                "rank": 13,
+                "rank": 42,
                 "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=20/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/jp/album/girls-and-boys/6804806282?uo=4",
-            "catalogId": "6804806282",
+            "catalogUrl": "https://music.apple.com/jp/album/daybreaker/6830853446?uo=4",
+            "catalogId": "6830853446",
             "ranking": {
-              "charts": 2.9333333333333336,
+              "charts": 1.9666666666666666,
               "spotify": 0.0,
               "editorial": 0.0,
               "freshness": 10.0
@@ -129,27 +97,27 @@
           }
         ],
         [
-          "Ghost Funk Orchestra",
-          "Yours In The Ranks Of Death",
+          "Page McConnell",
+          "Dirty Keys",
           "Alternative",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/4f/1d/844f1d3f-00a4-9d9a-f999-b4abab01b29b/68310.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/7f/db/667fdbe7-6de8-00d0-9dd4-286270afdcf4/00880882721053_Cover.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-04",
+            "releaseDate": "2026-12-11",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
-                "country": "de",
-                "rank": 30,
-                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=20/json"
+                "country": "us",
+                "rank": 50,
+                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=20/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/de/album/yours-in-the-ranks-of-death/6801629132?uo=4",
-            "catalogId": "6801629132",
+            "catalogUrl": "https://music.apple.com/us/album/dirty-keys/6839488216?uo=4",
+            "catalogId": "6839488216",
             "ranking": {
-              "charts": 2.3666666666666667,
+              "charts": 1.7000000000000002,
               "spotify": 0.0,
               "editorial": 0.0,
               "freshness": 10.0
@@ -161,89 +129,42 @@
     {
       "source": "SLIPP",
       "title": "R&B · Ukens album",
-      "date": "2026-12-04",
-      "items": [
-        [
-          "Alisia AllDay",
-          "LOVE, ALLEGEDLY",
-          "R&B/Soul",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/f3/fb/79f3fb4b-7f55-8b55-3851-e015d1a6ef53/artwork.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-04",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "us",
-                "rank": 18,
-                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=15/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/us/album/love-allegedly/6840853460?uo=4",
-            "catalogId": "6840853460",
-            "ranking": {
-              "charts": 2.7666666666666666,
-              "spotify": 0.0,
-              "editorial": 0.0,
-              "freshness": 10.0
-            }
-          }
-        ]
-      ]
+      "date": "2026-12-11",
+      "items": []
     },
     {
       "source": "SLIPP",
       "title": "Rock · Ukens album",
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "items": [
         [
-          "King Buffalo",
-          "Doomsayer",
-          "Rock",
+          "Doro",
+          "Wild at Heart",
+          "Hard Rock",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/cb/e1/e8cbe184-07d9-1477-0ec9-ffedbbd1938d/859746392555_cover.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/fa/c7/48fac748-83d7-c2d8-9fbe-7c7b569489c0/cover.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-04",
+            "releaseDate": "2026-12-11",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
-                "country": "us",
-                "rank": 14,
-                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=21/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "gb",
-                "rank": 9,
-                "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=21/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "no",
-                "rank": 2,
-                "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=21/json"
-              },
-              {
-                "source": "iTunes Store purchases",
                 "country": "de",
-                "rank": 41,
+                "rank": 2,
                 "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=21/json"
               },
               {
                 "source": "iTunes Store purchases",
-                "country": "nl",
-                "rank": 4,
-                "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=21/json"
+                "country": "fr",
+                "rank": 12,
+                "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=21/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/us/album/doomsayer/6812951276?uo=4",
-            "catalogId": "6812951276",
+            "catalogUrl": "https://music.apple.com/de/album/wild-at-heart/6815217293?uo=4",
+            "catalogId": "6815217293",
             "ranking": {
-              "charts": 14.5,
+              "charts": 6.2666666666666675,
               "spotify": 0.0,
               "editorial": 0.0,
               "freshness": 10.0
@@ -251,33 +172,27 @@
           }
         ],
         [
-          "STARSET",
-          "r e v e l a t 1 0 n s",
+          "Johnny Hallyday",
+          "L'âme de Johnny",
           "Rock",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/0f/bc/280fbc08-3f98-3d04-b0a1-0d73455920ef/26CRGIM57298.rgb.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/68/84/9b688467-f8bf-357f-241f-bae4a2f52be0/1200220296712.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-04",
+            "releaseDate": "2026-12-11",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
-                "country": "us",
+                "country": "fr",
                 "rank": 1,
-                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=21/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "ca",
-                "rank": 2,
-                "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=21/json"
+                "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=21/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/us/album/r-e-v-e-l-a-t-1-0-n-s/6836062087?uo=4",
-            "catalogId": "6836062087",
+            "catalogUrl": "https://music.apple.com/fr/album/l%C3%A2me-de-johnny/6822355857?uo=4",
+            "catalogId": "6822355857",
             "ranking": {
-              "charts": 6.633333333333333,
+              "charts": 3.333333333333333,
               "spotify": 0.0,
               "editorial": 0.0,
               "freshness": 10.0
@@ -285,28 +200,76 @@
           }
         ],
         [
-          "Hoodoo Gurus & The Melbourne Symphony Orchestra",
-          "Silk Purse",
-          "Rock",
+          "amazarashi",
+          "STAR ISSUE 01",
+          "ロック",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1e/7a/86/1e7a8600-5db4-8a87-ddd6-69020415665d/26UM1IM21623.rgb.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/d8/59/63d8590a-4ced-cf67-9dba-f107834b9957/4547366873030.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-04",
+            "releaseDate": "2026-12-11",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
-                "country": "au",
+                "country": "jp",
                 "rank": 3,
-                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=21/json"
+                "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=21/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/au/album/silk-purse/6820303450?uo=4",
-            "catalogId": "6820303450",
+            "catalogUrl": "https://music.apple.com/jp/album/star-issue-01/6843811492?uo=4",
+            "catalogId": "6843811492",
             "ranking": {
               "charts": 3.2666666666666666,
               "spotify": 0.0,
+              "editorial": 0.0,
+              "freshness": 10.0
+            }
+          }
+        ],
+        [
+          "Alfonzetti",
+          "Going For The Kill",
+          "Arena-Rock",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/a7/9d/53a79d7f-4807-90fa-d1bb-8139c4448c17/885288727227.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-11",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "de",
+                "rank": 7,
+                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=21/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/de/album/going-for-the-kill/6817010520?uo=4",
+            "catalogId": "6817010520",
+            "ranking": {
+              "charts": 3.1333333333333337,
+              "spotify": 0.0,
+              "editorial": 0.0,
+              "freshness": 10.0
+            }
+          }
+        ],
+        [
+          "Duman",
+          "Canlı Kayıtlar Beşiktaş 2019",
+          "Rock",
+          "",
+          "https://i.scdn.co/image/ab67616d0000b2732ace51147a21ccef555bd540",
+          {
+            "releaseDate": "2026-12-11",
+            "articles": [],
+            "signals": [],
+            "spotifyUrl": "https://open.spotify.com/album/7hxmRT85hQ6ZJ40sF3yr5X",
+            "verification": "Spotify",
+            "ranking": {
+              "charts": 0.0,
+              "spotify": 3.125,
               "editorial": 0.0,
               "freshness": 10.0
             }
@@ -317,23 +280,23 @@
     {
       "source": "SLIPP",
       "title": "Country · Ukens album",
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "items": [
         [
-          "The Jack Wharff Band",
-          "Coming Home",
+          "Vince Gill",
+          "50 Years From Home: 50 Years From Home",
           "Country",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/47/9c/ef479c01-1f4d-44e0-f504-60f13a079b5f/26BMR0008478.rgb.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/0c/ca/5d0ccaab-51e0-6f81-b8b3-89d6bb83c131/26UM1IM46376.rgb.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-04",
+            "releaseDate": "2026-12-11",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
                 "country": "us",
-                "rank": 44,
+                "rank": 19,
                 "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=6/json"
               },
               {
@@ -341,24 +304,12 @@
                 "country": "gb",
                 "rank": 3,
                 "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=6/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "de",
-                "rank": 36,
-                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=6/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "ca",
-                "rank": 36,
-                "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=6/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/us/album/coming-home/6825962791?uo=4",
-            "catalogId": "6825962791",
+            "catalogUrl": "https://music.apple.com/us/album/50-years-from-home-50-years-from-home/6842633100?uo=4",
+            "catalogId": "6842633100",
             "ranking": {
-              "charts": 9.5,
+              "charts": 6.0,
               "spotify": 0.0,
               "editorial": 0.0,
               "freshness": 10.0
@@ -366,27 +317,55 @@
           }
         ],
         [
-          "KC Bruner",
-          "Bar Lover’s Daughter",
-          "Country",
+          "The Good Luck Thrift Store Outfit",
+          "The Trees at Last",
+          "Americana",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b1/6d/1a/b16d1a47-796b-9366-b179-6e7ef8e86a51/634607755669.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/cc/65/0bcc6514-da2a-298f-3437-9b64b493b20a/859752001175_cover.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-04",
+            "releaseDate": "2026-12-11",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
                 "country": "gb",
-                "rank": 5,
+                "rank": 18,
                 "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=6/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/gb/album/bar-lovers-daughter/6804247242?uo=4",
-            "catalogId": "6804247242",
+            "catalogUrl": "https://music.apple.com/gb/album/the-trees-at-last/6839525050?uo=4",
+            "catalogId": "6839525050",
             "ranking": {
-              "charts": 3.2,
+              "charts": 2.7666666666666666,
+              "spotify": 0.0,
+              "editorial": 0.0,
+              "freshness": 10.0
+            }
+          }
+        ],
+        [
+          "Bella Mackenzie",
+          "GIRL",
+          "Country",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/fe/fe/02fefe4b-ac25-37c7-8a66-901cb41db9a5/26UM1IM50725.rgb.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-11",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "au",
+                "rank": 22,
+                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=6/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/au/album/girl/6839047876?uo=4",
+            "catalogId": "6839047876",
+            "ranking": {
+              "charts": 2.633333333333333,
               "spotify": 0.0,
               "editorial": 0.0,
               "freshness": 10.0
@@ -398,82 +377,54 @@
     {
       "source": "SLIPP",
       "title": "Pop · Ukens album",
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "items": [
         [
-          "5 Seconds of Summer",
-          "B-Sides & Rarities",
+          "Marco Mengoni",
+          "felice sì, ma tutto sbagliato",
           "Pop",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/42/dd/4342dded-7346-e613-040f-3011a77dbf71/26UM1IM46160.rgb.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/35/0c/0d350c92-c782-ccea-a050-f5eba1201497/196874975190.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-04",
+            "releaseDate": "2026-12-11",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
-                "country": "us",
-                "rank": 5,
-                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=14/json"
+                "country": "gb",
+                "rank": 89,
+                "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=14/json"
               },
               {
                 "source": "iTunes Store purchases",
-                "country": "au",
-                "rank": 2,
-                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=14/json"
+                "country": "se",
+                "rank": 8,
+                "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=14/json"
               },
               {
                 "source": "iTunes Store purchases",
-                "country": "ca",
-                "rank": 4,
-                "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=14/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/us/album/b-sides-rarities/6836766427?uo=4",
-            "catalogId": "6836766427",
-            "ranking": {
-              "charts": 9.733333333333334,
-              "spotify": 0.0,
-              "editorial": 0.0,
-              "freshness": 10.0
-            }
-          }
-        ],
-        [
-          "The Goo Goo Dolls",
-          "Borrowed",
-          "Pop",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/13/d7/4d13d707-2942-1737-b648-11f41e205e35/093624813149.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-04",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "us",
+                "country": "de",
                 "rank": 1,
-                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=14/json"
+                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=14/json"
               },
               {
                 "source": "iTunes Store purchases",
                 "country": "fr",
-                "rank": 6,
+                "rank": 5,
                 "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=14/json"
               },
               {
                 "source": "iTunes Store purchases",
                 "country": "au",
-                "rank": 22,
+                "rank": 73,
                 "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=14/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/us/album/borrowed/6827821934?uo=4",
-            "catalogId": "6827821934",
+            "catalogUrl": "https://music.apple.com/gb/album/felice-s%C3%AC-ma-tutto-sbagliato/6839285906?uo=4",
+            "catalogId": "6839285906",
             "ranking": {
-              "charts": 9.133333333333333,
+              "charts": 10.966666666666667,
               "spotify": 0.0,
               "editorial": 0.0,
               "freshness": 10.0
@@ -481,94 +432,56 @@
           }
         ],
         [
-          "Slayyyter",
-          "WOR$T GIRL IN AMERICA / wor$t man in america",
+          "Victor Aupecle",
+          "Iconoclaste",
           "Pop",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/31/c0/3631c09b-428c-59d9-f2a0-7b93ff0d24a2/196874787007.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/47/76/76477657-87dc-3852-8a29-397271ce03fd/859753251197_cover.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-04",
+            "releaseDate": "2026-12-11",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
-                "source": "Apple Music v2",
+                "source": "iTunes Store purchases",
+                "country": "fr",
+                "rank": 1,
+                "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=14/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/fr/album/iconoclaste/6845409063?uo=4",
+            "catalogId": "6845409063",
+            "ranking": {
+              "charts": 3.333333333333333,
+              "spotify": 0.0,
+              "editorial": 0.0,
+              "freshness": 10.0
+            }
+          }
+        ],
+        [
+          "Eklipse",
+          "Gravity",
+          "Pop",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5d/90/15/5d901502-6096-5c2a-3d12-def0a288622f/cover.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-11",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
                 "country": "gb",
-                "rank": 12,
-                "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/albums.json"
-              },
-              {
-                "source": "Apple Music v2",
-                "country": "de",
-                "rank": 42,
-                "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
-              },
-              {
-                "source": "Apple Music v2",
-                "country": "ca",
-                "rank": 29,
-                "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/albums.json"
+                "rank": 88,
+                "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=14/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/gb/album/wor%24t-girl-in-america-wor%24t-man-in-america/6818244685?uo=4",
-            "catalogId": "6818244685",
+            "catalogUrl": "https://music.apple.com/gb/album/gravity/6839966422?uo=4",
+            "catalogId": "6839966422",
             "ranking": {
-              "charts": 7.333333333333333,
+              "charts": 0.43333333333333335,
               "spotify": 0.0,
-              "editorial": 0.0,
-              "freshness": 10.0
-            }
-          }
-        ],
-        [
-          "Mark Lee",
-          "WINDMILL",
-          "Pop",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b8/a0/b1/b8a0b18b-d442-6ef4-c3a2-e514410e2759/888272189513_Cover.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-04",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "se",
-                "rank": 7,
-                "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=14/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "jp",
-                "rank": 3,
-                "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=14/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/se/album/windmill/6838634324?uo=4",
-            "catalogId": "6838634324",
-            "ranking": {
-              "charts": 6.4,
-              "spotify": 0.0,
-              "editorial": 0.0,
-              "freshness": 10.0
-            }
-          }
-        ],
-        [
-          "Tobias Rahim",
-          "ORANGE26",
-          "Pop",
-          "",
-          "https://i.scdn.co/image/ab67616d0000b273dd1a39916f74abcd4fb96e88",
-          {
-            "releaseDate": "2026-12-04",
-            "articles": [],
-            "signals": [],
-            "spotifyUrl": "https://open.spotify.com/album/1wvmI0cqH4FEAOHLxY3ntn",
-            "verification": "Spotify",
-            "ranking": {
-              "charts": 0.0,
-              "spotify": 6.25,
               "editorial": 0.0,
               "freshness": 10.0
             }
@@ -579,111 +492,30 @@
     {
       "source": "SLIPP",
       "title": "Hip-hop · Ukens album",
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "items": [
         [
-          "Don Toliver",
-          "NITROUS",
-          "Hip-Hop/Rap",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-04",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "Apple Music v2",
-                "country": "gb",
-                "rank": 10,
-                "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/albums.json"
-              },
-              {
-                "source": "Apple Music v2",
-                "country": "de",
-                "rank": 3,
-                "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
-              },
-              {
-                "source": "Apple Music v2",
-                "country": "fr",
-                "rank": 15,
-                "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
-              },
-              {
-                "source": "Apple Music v2",
-                "country": "ca",
-                "rank": 2,
-                "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/albums.json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/gb/album/nitrous/6842594048?uo=4",
-            "catalogId": "6842594048",
-            "ranking": {
-              "charts": 12.466666666666665,
-              "spotify": 0.0,
-              "editorial": 0.0,
-              "freshness": 10.0
-            }
-          }
-        ],
-        [
-          "Bouss",
-          "J'peux pas reculer",
+          "Zamdane",
+          "RAHMA wa SABR",
           "Hip-hop/Rap",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/17/f8/f717f8a4-ce5d-983a-98af-0f7acbe9c7da/cover.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/e8/b4/eae8b4a8-7641-872c-00ec-56c88c8424f1/26SYMIM39135.rgb.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-04",
+            "releaseDate": "2026-12-11",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "Apple Music v2",
                 "country": "fr",
-                "rank": 4,
+                "rank": 23,
                 "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/fr/album/jpeux-pas-reculer/6841193527?uo=4",
-            "catalogId": "6841193527",
-            "spotifyUrl": "https://open.spotify.com/album/2RfovGYjGuShea8XyIdr1g",
+            "catalogUrl": "https://music.apple.com/fr/album/rahma-wa-sabr/6839668673?uo=4",
+            "catalogId": "6839668673",
             "ranking": {
-              "charts": 3.233333333333333,
-              "spotify": 3.125,
-              "editorial": 0.0,
-              "freshness": 10.0
-            }
-          }
-        ],
-        [
-          "Felix Blume",
-          "Golden Era Holiday Tape",
-          "Hip-Hop/Rap",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/96/7e/fc/967efc13-431b-b315-a1ca-a1a8fe514cc8/cover_4062851369893.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-04",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "Apple Music v2",
-                "country": "de",
-                "rank": 13,
-                "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "de",
-                "rank": 1,
-                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=18/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/de/album/golden-era-holiday-tape/6825754278?uo=4",
-            "catalogId": "6825754278",
-            "ranking": {
-              "charts": 6.2666666666666675,
+              "charts": 2.6,
               "spotify": 0.0,
               "editorial": 0.0,
               "freshness": 10.0
@@ -691,33 +523,27 @@
           }
         ],
         [
-          "Laylow",
-          "Intense",
+          "RK",
+          "TOP BOY II",
           "Hip-hop/Rap",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/75/37/697537f1-0084-4cb3-8322-8e815b4e958b/196875048374.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/71/41/61714121-92da-260d-ba20-1c72d3a124c9/cover.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-04",
+            "releaseDate": "2026-12-11",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "Apple Music v2",
                 "country": "fr",
-                "rank": 1,
+                "rank": 36,
                 "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
-              },
-              {
-                "source": "Apple Music v2",
-                "country": "ca",
-                "rank": 27,
-                "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/albums.json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/fr/album/intense/6842044292?uo=4",
-            "catalogId": "6842044292",
+            "catalogUrl": "https://music.apple.com/fr/album/top-boy-ii/6841199519?uo=4",
+            "catalogId": "6841199519",
             "ranking": {
-              "charts": 5.8,
+              "charts": 2.166666666666667,
               "spotify": 0.0,
               "editorial": 0.0,
               "freshness": 10.0
@@ -725,33 +551,55 @@
           }
         ],
         [
-          "Jered Sanders",
-          "THE COOL DAD THEORY",
-          "Hip-Hop/Rap",
+          "Dosseh",
+          "Dieu Donne, J'utilise Part.3",
+          "Hip-hop/Rap",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/95/6f/a0956fef-93be-86c8-ef29-372efa7ee4c0/712132179683_cover.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/86/17/7f/86177fa9-8cb1-b197-379b-d9dc73bf6ed2/cover.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-04",
+            "releaseDate": "2026-12-11",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
-                "source": "iTunes Store purchases",
-                "country": "us",
-                "rank": 6,
-                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=18/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "jp",
-                "rank": 25,
-                "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=18/json"
+                "source": "Apple Music v2",
+                "country": "fr",
+                "rank": 49,
+                "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/us/album/the-cool-dad-theory/6811144411?uo=4",
-            "catalogId": "6811144411",
+            "catalogUrl": "https://music.apple.com/fr/album/dieu-donne-jutilise-part-3/6840040177?uo=4",
+            "catalogId": "6840040177",
             "ranking": {
-              "charts": 5.699999999999999,
+              "charts": 1.7333333333333334,
+              "spotify": 0.0,
+              "editorial": 0.0,
+              "freshness": 10.0
+            }
+          }
+        ],
+        [
+          "Genezio",
+          "LES DENTS DU BONHEUR (Réédition)",
+          "Hip-hop/Rap",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/74/c8/0874c872-dfd7-2cd4-5554-0781c7e86b1e/cover.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-11",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "Apple Music v2",
+                "country": "fr",
+                "rank": 64,
+                "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/fr/album/les-dents-du-bonheur-r%C3%A9%C3%A9dition/6842275334?uo=4",
+            "catalogId": "6842275334",
+            "ranking": {
+              "charts": 1.2333333333333334,
               "spotify": 0.0,
               "editorial": 0.0,
               "freshness": 10.0
@@ -763,148 +611,30 @@
     {
       "source": "SLIPP",
       "title": "Jazz · Ukens album",
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "items": [
         [
-          "ERIC ALEXANDER",
-          "Fifth Quadrant",
-          "ジャズ",
+          "Enrico Pieranunzi & Donny McCaslin",
+          "Turn In The Path",
+          "Jazz",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/3a/11/633a1171-d519-c9cf-bf27-1affcb28ba0c/885288262049.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5a/0c/17/5a0c1723-9ae0-0792-abf6-e5e866ac8f9b/TurnInThePath-cover.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-04",
+            "releaseDate": "2026-12-11",
             "label": "Populært nå",
             "articles": [],
             "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "jp",
-                "rank": 67,
-                "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=11/json"
-              },
               {
                 "source": "iTunes Store purchases",
                 "country": "au",
-                "rank": 48,
+                "rank": 9,
                 "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=11/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/jp/album/fifth-quadrant/6811977649?uo=4",
-            "catalogId": "6811977649",
+            "catalogUrl": "https://music.apple.com/au/album/turn-in-the-path/6809832740?uo=4",
+            "catalogId": "6809832740",
             "ranking": {
-              "charts": 2.9,
-              "spotify": 0.0,
-              "editorial": 0.0,
-              "freshness": 10.0
-            }
-          }
-        ],
-        [
-          "JP サックス",
-          "December",
-          "ジャズ",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/79/b5/e079b577-a0a5-3a0a-a243-869ee96e8b49/193436493659_jpsaxechristmasartGuillermoGoldschmiedAxDCKYGuillermoGoldschmied.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-04",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "jp",
-                "rank": 37,
-                "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=11/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/jp/album/december/6830271759?uo=4",
-            "catalogId": "6830271759",
-            "ranking": {
-              "charts": 2.1333333333333333,
-              "spotify": 0.0,
-              "editorial": 0.0,
-              "freshness": 10.0
-            }
-          }
-        ],
-        [
-          "Steuart Liebig & Mimin",
-          "Salt",
-          "Jazz",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6b/bd/e5/6bbde537-1051-0ab2-9f85-35efe0c4ac2c/130929.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-04",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "ca",
-                "rank": 77,
-                "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=11/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/ca/album/salt/6830389099?uo=4",
-            "catalogId": "6830389099",
-            "ranking": {
-              "charts": 0.8,
-              "spotify": 0.0,
-              "editorial": 0.0,
-              "freshness": 10.0
-            }
-          }
-        ],
-        [
-          "Steuart Liebig & Men-Tot Six",
-          "Long Gone",
-          "Jazz",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/00/e2/ed00e2a2-1395-4a17-002e-9d23e0b97471/130930.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-04",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "ca",
-                "rank": 78,
-                "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=11/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/ca/album/long-gone/6830388440?uo=4",
-            "catalogId": "6830388440",
-            "ranking": {
-              "charts": 0.7666666666666666,
-              "spotify": 0.0,
-              "editorial": 0.0,
-              "freshness": 10.0
-            }
-          }
-        ],
-        [
-          "The Preacher Men & Efraïm Trujillo",
-          "12",
-          "ジャズ",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/b4/4f/6ab44f51-db9c-7b3d-c22a-9113c95be146/5051083234634_cover.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-04",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "jp",
-                "rank": 90,
-                "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=11/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/jp/album/12/6825016063?uo=4",
-            "catalogId": "6825016063",
-            "ranking": {
-              "charts": 0.3666666666666667,
+              "charts": 3.0666666666666664,
               "spotify": 0.0,
               "editorial": 0.0,
               "freshness": 10.0
@@ -916,36 +646,102 @@
     {
       "source": "SLIPP",
       "title": "Elektronisk · Ukens album",
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "items": [
         [
-          "Timecop1983",
-          "Uncoded Memory",
+          "Justice",
+          "Grand Theft Auto VI: Original Score",
           "Electronic",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/20/5f/9f205f0e-d6de-7d1e-5b98-c81b187ec0cd/859750341334_cover.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/6d/08/a06d082b-9322-3ede-f6aa-fe3e7b9b386f/5056556188568_cover.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-04",
+            "releaseDate": "2026-12-11",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
                 "country": "us",
-                "rank": 13,
+                "rank": 1,
                 "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=7/json"
+              },
+              {
+                "source": "Apple Music v2",
+                "country": "gb",
+                "rank": 64,
+                "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/albums.json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "gb",
+                "rank": 2,
+                "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=7/json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "no",
+                "rank": 32,
+                "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=7/json"
+              },
+              {
+                "source": "Apple Music v2",
+                "country": "se",
+                "rank": 32,
+                "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
+              },
+              {
+                "source": "Apple Music v2",
+                "country": "de",
+                "rank": 42,
+                "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "de",
+                "rank": 2,
+                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
+              },
+              {
+                "source": "Apple Music v2",
+                "country": "fr",
+                "rank": 26,
+                "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "fr",
+                "rank": 2,
+                "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=7/json"
+              },
+              {
+                "source": "Apple Music v2",
+                "country": "au",
+                "rank": 29,
+                "url": "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/100/albums.json"
               },
               {
                 "source": "iTunes Store purchases",
                 "country": "au",
-                "rank": 25,
+                "rank": 1,
                 "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=7/json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "ca",
+                "rank": 1,
+                "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=7/json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "nl",
+                "rank": 2,
+                "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=7/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/us/album/uncoded-memory/6830816937?uo=4",
-            "catalogId": "6830816937",
+            "catalogUrl": "https://music.apple.com/us/album/grand-theft-auto-vi-original-score/6827656134?uo=4",
+            "catalogId": "6827656134",
             "ranking": {
-              "charts": 5.466666666666667,
+              "charts": 35.9,
               "spotify": 0.0,
               "editorial": 0.0,
               "freshness": 10.0
@@ -953,33 +749,83 @@
           }
         ],
         [
-          "Years Of Denial",
-          "Suicide Disco Vol. 3",
+          "Kid Cudi, RAGER",
+          "VISIONS IN THE NIGHT",
+          "Elektronisk",
+          "",
+          "https://i.scdn.co/image/ab67616d0000b273f88b47d51a9262f302476610",
+          {
+            "releaseDate": "2026-12-11",
+            "articles": [],
+            "signals": [],
+            "spotifyUrl": "https://open.spotify.com/album/21jesCqY9ohYAtbeigSxu0",
+            "verification": "Spotify",
+            "ranking": {
+              "charts": 0.0,
+              "spotify": 25.0,
+              "editorial": 0.0,
+              "freshness": 10.0
+            }
+          }
+        ],
+        [
+          "Justice",
+          "Grand Theft Auto VI: Original Score (iTunes Exclusive)",
           "Electronic",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/95/16/0f951648-107b-ab25-587d-fd89ed6fd3ec/4070209017228_3000.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/bf/47/4ebf4778-01c5-7ba6-168d-f882ba51030b/5056556194101_cover.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-04",
+            "releaseDate": "2026-12-11",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
+                "country": "us",
+                "rank": 3,
+                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=7/json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "gb",
+                "rank": 1,
+                "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=7/json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "se",
+                "rank": 1,
+                "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=7/json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "de",
+                "rank": 1,
+                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "fr",
+                "rank": 1,
+                "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=7/json"
+              },
+              {
+                "source": "iTunes Store purchases",
                 "country": "au",
-                "rank": 27,
+                "rank": 2,
                 "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=7/json"
               },
               {
                 "source": "iTunes Store purchases",
-                "country": "nl",
-                "rank": 12,
-                "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=7/json"
+                "country": "ca",
+                "rank": 15,
+                "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=7/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/au/album/suicide-disco-vol-3/6829756989?uo=4",
-            "catalogId": "6829756989",
+            "catalogUrl": "https://music.apple.com/us/album/grand-theft-auto-vi-original-score-itunes-exclusive/6845806829?uo=4",
+            "catalogId": "6845806829",
             "ranking": {
-              "charts": 5.433333333333334,
+              "charts": 22.76666666666667,
               "spotify": 0.0,
               "editorial": 0.0,
               "freshness": 10.0
@@ -987,83 +833,33 @@
           }
         ],
         [
-          "DJ Maretimo",
-          "Winter Chillout Lounge 2026 - Smooth Lounge Sounds For The Cold Season",
+          "Shades, Eprom & Alix Perez",
+          "Severed",
           "Electronic",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/76/85/92768507-96c6-04cc-e7a7-93d6939b4490/711641266792.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/03/e5/be03e515-5fcc-c544-cba8-a5d0c3b792d1/193436494991_SHADESCoverArtworkTrans.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-04",
+            "releaseDate": "2026-12-11",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
                 "country": "de",
-                "rank": 8,
+                "rank": 13,
                 "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/de/album/winter-chillout-lounge-2026-smooth-lounge-sounds-for/6832956091?uo=4",
-            "catalogId": "6832956091",
-            "ranking": {
-              "charts": 3.1,
-              "spotify": 0.0,
-              "editorial": 0.0,
-              "freshness": 10.0
-            }
-          }
-        ],
-        [
-          "Ten Walls",
-          "Game",
-          "Electronica",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/02/16/4b0216d6-44cb-360b-57cd-ce9406debde5/cover.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-04",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
+              },
               {
                 "source": "iTunes Store purchases",
-                "country": "gb",
-                "rank": 16,
-                "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=7/json"
+                "country": "nl",
+                "rank": 8,
+                "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=7/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/gb/album/game/6838849203?uo=4",
-            "catalogId": "6838849203",
+            "catalogUrl": "https://music.apple.com/de/album/severed/6835607028?uo=4",
+            "catalogId": "6835607028",
             "ranking": {
-              "charts": 2.833333333333333,
-              "spotify": 0.0,
-              "editorial": 0.0,
-              "freshness": 10.0
-            }
-          }
-        ],
-        [
-          "Hermetic",
-          "Luminous",
-          "Electronic",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/6d/91/9b6d91fa-d394-6b87-61ea-81d9b0f3c899/711641165675.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-04",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "au",
-                "rank": 26,
-                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=7/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/au/album/luminous/6830181780?uo=4",
-            "catalogId": "6830181780",
-            "ranking": {
-              "charts": 2.5,
+              "charts": 6.033333333333334,
               "spotify": 0.0,
               "editorial": 0.0,
               "freshness": 10.0
@@ -1075,70 +871,36 @@
     {
       "source": "SLIPP",
       "title": "Metal · Ukens album",
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "items": [
         [
-          "Bloodlines",
-          "To A Thousand Generations",
+          "Archon Angel",
+          "Beyond The Grave",
           "Metal",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/f6/f1/97f6f106-0e9f-66b5-f345-9c13e4e8f93a/885288410341.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/cc/32/f9cc32bc-4d3f-3926-a603-f294581f7fe3/885288831542.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-04",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "us",
-                "rank": 3,
-                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=1153/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "au",
-                "rank": 1,
-                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=1153/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "ca",
-                "rank": 2,
-                "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=1153/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/us/album/to-a-thousand-generations/6820192724?uo=4",
-            "catalogId": "6820192724",
-            "ranking": {
-              "charts": 9.9,
-              "spotify": 0.0,
-              "editorial": 0.0,
-              "freshness": 10.0
-            }
-          }
-        ],
-        [
-          "Eleine",
-          "The Water Taste Of Blood",
-          "Metal",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/e6/f4/5ce6f421-bb4e-07a3-3017-e7b979cd82ea/4251981716367.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-04",
+            "releaseDate": "2026-12-11",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
                 "country": "de",
-                "rank": 1,
+                "rank": 4,
                 "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=1153/json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "jp",
+                "rank": 10,
+                "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=1153/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/de/album/the-water-taste-of-blood/6774806239?uo=4",
-            "catalogId": "6774806239",
+            "catalogUrl": "https://music.apple.com/de/album/beyond-the-grave/6821758141?uo=4",
+            "catalogId": "6821758141",
             "ranking": {
-              "charts": 3.333333333333333,
+              "charts": 6.2666666666666675,
               "spotify": 0.0,
               "editorial": 0.0,
               "freshness": 10.0
@@ -1146,27 +908,27 @@
           }
         ],
         [
-          "Catalyst Crime",
-          "Acquired Immunity",
-          "Metal",
+          "RYUJIN",
+          "BLACK BRIDE",
+          "メタル",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ca/d4/27/cad42738-826c-06ff-8b06-e27a47ce664a/cover.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/70/35/6570355a-543b-b0ae-0826-26bc7328959e/artwork.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-04",
+            "releaseDate": "2026-12-11",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
-                "country": "nl",
-                "rank": 1,
-                "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=1153/json"
+                "country": "jp",
+                "rank": 14,
+                "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=1153/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/nl/album/acquired-immunity/6819602045?uo=4",
-            "catalogId": "6819602045",
+            "catalogUrl": "https://music.apple.com/jp/album/black-bride/6829271093?uo=4",
+            "catalogId": "6829271093",
             "ranking": {
-              "charts": 3.333333333333333,
+              "charts": 2.9,
               "spotify": 0.0,
               "editorial": 0.0,
               "freshness": 10.0
@@ -1174,27 +936,27 @@
           }
         ],
         [
-          "SikTh",
-          "Death of a Dead Day MMXXVI",
+          "Dreamer",
+          "Autogenesis",
           "Metal",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/94/41/97944175-3fa3-b878-98ff-f5ed76211874/129854.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/aa/1c/fcaa1cb5-aa81-e4c1-47ad-0eef4c435965/859752204866_cover.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-04",
+            "releaseDate": "2026-12-11",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
-                "country": "gb",
-                "rank": 5,
-                "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=1153/json"
+                "country": "au",
+                "rank": 32,
+                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=1153/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/gb/album/death-of-a-dead-day-mmxxvi/6810907842?uo=4",
-            "catalogId": "6810907842",
+            "catalogUrl": "https://music.apple.com/au/album/autogenesis/6840312205?uo=4",
+            "catalogId": "6840312205",
             "ranking": {
-              "charts": 3.2,
+              "charts": 2.3000000000000003,
               "spotify": 0.0,
               "editorial": 0.0,
               "freshness": 10.0
@@ -1205,161 +967,103 @@
     }
   ],
   "mustListen": {
-    "date": "2026-12-04",
+    "date": "2026-12-11",
     "method": "Ukens nye album: redaksjonell omtale, iTunes og Spotify",
     "albums": [
       [
-        "Tokio Hotel",
-        "ENCORE (Extended Version)",
-        "Indie",
+        "Justice",
+        "Grand Theft Auto VI: Original Score",
+        "Electronic",
         "",
-        "https://i.scdn.co/image/ab67616d0000b273a8298b0de524188266ef8575",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/6d/08/a06d082b-9322-3ede-f6aa-fe3e7b9b386f/5056556188568_cover.jpg/100x100bb.jpg",
         {
-          "releaseDate": "2026-12-04",
-          "articles": [],
-          "signals": [],
-          "spotifyUrl": "https://open.spotify.com/album/4kQV2Tiy6DmJuB7ygrXyQv",
-          "verification": "Spotify",
-          "ranking": {
-            "charts": 0.0,
-            "spotify": 15.625,
-            "editorial": 0.0,
-            "freshness": 10.0
-          }
-        }
-      ],
-      [
-        "King Buffalo",
-        "Doomsayer",
-        "Rock",
-        "",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/cb/e1/e8cbe184-07d9-1477-0ec9-ffedbbd1938d/859746392555_cover.jpg/100x100bb.jpg",
-        {
-          "releaseDate": "2026-12-04",
+          "releaseDate": "2026-12-11",
           "label": "Populært nå",
           "articles": [],
           "signals": [
             {
               "source": "iTunes Store purchases",
               "country": "us",
-              "rank": 14,
-              "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=21/json"
+              "rank": 1,
+              "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=7/json"
+            },
+            {
+              "source": "Apple Music v2",
+              "country": "gb",
+              "rank": 64,
+              "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/albums.json"
             },
             {
               "source": "iTunes Store purchases",
               "country": "gb",
-              "rank": 9,
-              "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=21/json"
+              "rank": 2,
+              "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=7/json"
             },
             {
               "source": "iTunes Store purchases",
               "country": "no",
-              "rank": 2,
-              "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=21/json"
+              "rank": 32,
+              "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=7/json"
             },
-            {
-              "source": "iTunes Store purchases",
-              "country": "de",
-              "rank": 41,
-              "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=21/json"
-            },
-            {
-              "source": "iTunes Store purchases",
-              "country": "nl",
-              "rank": 4,
-              "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=21/json"
-            }
-          ],
-          "catalogUrl": "https://music.apple.com/us/album/doomsayer/6812951276?uo=4",
-          "catalogId": "6812951276",
-          "ranking": {
-            "charts": 14.5,
-            "spotify": 0.0,
-            "editorial": 0.0,
-            "freshness": 10.0
-          }
-        }
-      ],
-      [
-        "Don Toliver",
-        "NITROUS",
-        "Hip-Hop/Rap",
-        "",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
-        {
-          "releaseDate": "2026-12-04",
-          "label": "Populært nå",
-          "articles": [],
-          "signals": [
             {
               "source": "Apple Music v2",
-              "country": "gb",
-              "rank": 10,
-              "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/albums.json"
+              "country": "se",
+              "rank": 32,
+              "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
             },
             {
               "source": "Apple Music v2",
               "country": "de",
-              "rank": 3,
+              "rank": 42,
               "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
+            },
+            {
+              "source": "iTunes Store purchases",
+              "country": "de",
+              "rank": 2,
+              "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
             },
             {
               "source": "Apple Music v2",
               "country": "fr",
-              "rank": 15,
+              "rank": 26,
               "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
             },
             {
-              "source": "Apple Music v2",
-              "country": "ca",
-              "rank": 2,
-              "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/albums.json"
-            }
-          ],
-          "catalogUrl": "https://music.apple.com/gb/album/nitrous/6842594048?uo=4",
-          "catalogId": "6842594048",
-          "ranking": {
-            "charts": 12.466666666666665,
-            "spotify": 0.0,
-            "editorial": 0.0,
-            "freshness": 10.0
-          }
-        }
-      ],
-      [
-        "Bloodlines",
-        "To A Thousand Generations",
-        "Metal",
-        "",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/f6/f1/97f6f106-0e9f-66b5-f345-9c13e4e8f93a/885288410341.jpg/100x100bb.jpg",
-        {
-          "releaseDate": "2026-12-04",
-          "label": "Populært nå",
-          "articles": [],
-          "signals": [
-            {
               "source": "iTunes Store purchases",
-              "country": "us",
-              "rank": 3,
-              "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=1153/json"
+              "country": "fr",
+              "rank": 2,
+              "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=7/json"
+            },
+            {
+              "source": "Apple Music v2",
+              "country": "au",
+              "rank": 29,
+              "url": "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/100/albums.json"
             },
             {
               "source": "iTunes Store purchases",
               "country": "au",
               "rank": 1,
-              "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=1153/json"
+              "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=7/json"
             },
             {
               "source": "iTunes Store purchases",
               "country": "ca",
+              "rank": 1,
+              "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=7/json"
+            },
+            {
+              "source": "iTunes Store purchases",
+              "country": "nl",
               "rank": 2,
-              "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=1153/json"
+              "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=7/json"
             }
           ],
-          "catalogUrl": "https://music.apple.com/us/album/to-a-thousand-generations/6820192724?uo=4",
-          "catalogId": "6820192724",
+          "catalogUrl": "https://music.apple.com/us/album/grand-theft-auto-vi-original-score/6827656134?uo=4",
+          "catalogId": "6827656134",
           "ranking": {
-            "charts": 9.9,
+            "charts": 35.9,
             "spotify": 0.0,
             "editorial": 0.0,
             "freshness": 10.0
@@ -1367,39 +1071,169 @@
         }
       ],
       [
-        "5 Seconds of Summer",
-        "B-Sides & Rarities",
-        "Pop",
+        "Kid Cudi, RAGER",
+        "VISIONS IN THE NIGHT",
+        "Elektronisk",
         "",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/42/dd/4342dded-7346-e613-040f-3011a77dbf71/26UM1IM46160.rgb.jpg/100x100bb.jpg",
+        "https://i.scdn.co/image/ab67616d0000b273f88b47d51a9262f302476610",
         {
-          "releaseDate": "2026-12-04",
+          "releaseDate": "2026-12-11",
+          "articles": [],
+          "signals": [],
+          "spotifyUrl": "https://open.spotify.com/album/21jesCqY9ohYAtbeigSxu0",
+          "verification": "Spotify",
+          "ranking": {
+            "charts": 0.0,
+            "spotify": 25.0,
+            "editorial": 0.0,
+            "freshness": 10.0
+          }
+        }
+      ],
+      [
+        "Justice",
+        "Grand Theft Auto VI: Original Score (iTunes Exclusive)",
+        "Electronic",
+        "",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/bf/47/4ebf4778-01c5-7ba6-168d-f882ba51030b/5056556194101_cover.jpg/100x100bb.jpg",
+        {
+          "releaseDate": "2026-12-11",
           "label": "Populært nå",
           "articles": [],
           "signals": [
             {
               "source": "iTunes Store purchases",
               "country": "us",
-              "rank": 5,
-              "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=14/json"
+              "rank": 3,
+              "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=7/json"
+            },
+            {
+              "source": "iTunes Store purchases",
+              "country": "gb",
+              "rank": 1,
+              "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=7/json"
+            },
+            {
+              "source": "iTunes Store purchases",
+              "country": "se",
+              "rank": 1,
+              "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=7/json"
+            },
+            {
+              "source": "iTunes Store purchases",
+              "country": "de",
+              "rank": 1,
+              "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
+            },
+            {
+              "source": "iTunes Store purchases",
+              "country": "fr",
+              "rank": 1,
+              "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=7/json"
             },
             {
               "source": "iTunes Store purchases",
               "country": "au",
               "rank": 2,
-              "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=14/json"
+              "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=7/json"
             },
             {
               "source": "iTunes Store purchases",
               "country": "ca",
-              "rank": 4,
-              "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=14/json"
+              "rank": 15,
+              "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=7/json"
             }
           ],
-          "catalogUrl": "https://music.apple.com/us/album/b-sides-rarities/6836766427?uo=4",
-          "catalogId": "6836766427",
+          "catalogUrl": "https://music.apple.com/us/album/grand-theft-auto-vi-original-score-itunes-exclusive/6845806829?uo=4",
+          "catalogId": "6845806829",
           "ranking": {
-            "charts": 9.733333333333334,
+            "charts": 22.76666666666667,
+            "spotify": 0.0,
+            "editorial": 0.0,
+            "freshness": 10.0
+          }
+        }
+      ],
+      [
+        "Hammock",
+        "A Moonrise Was the Second Coming",
+        "オルタナティブ",
+        "",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/98/e7/0798e72c-6fed-984f-0d0c-9d33e3e3f3b9/68735.jpg/100x100bb.jpg",
+        {
+          "releaseDate": "2026-12-11",
+          "label": "Populært nå",
+          "articles": [],
+          "signals": [
+            {
+              "source": "iTunes Store purchases",
+              "country": "jp",
+              "rank": 11,
+              "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=20/json"
+            },
+            {
+              "source": "iTunes Store purchases",
+              "country": "ca",
+              "rank": 36,
+              "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=20/json"
+            }
+          ],
+          "catalogUrl": "https://music.apple.com/jp/album/a-moonrise-was-the-second-coming/6808768280?uo=4",
+          "catalogId": "6808768280",
+          "ranking": {
+            "charts": 5.166666666666667,
+            "spotify": 0.0,
+            "editorial": 8.333333333333332,
+            "freshness": 10.0
+          }
+        }
+      ],
+      [
+        "Marco Mengoni",
+        "felice sì, ma tutto sbagliato",
+        "Pop",
+        "",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/35/0c/0d350c92-c782-ccea-a050-f5eba1201497/196874975190.jpg/100x100bb.jpg",
+        {
+          "releaseDate": "2026-12-11",
+          "label": "Populært nå",
+          "articles": [],
+          "signals": [
+            {
+              "source": "iTunes Store purchases",
+              "country": "gb",
+              "rank": 89,
+              "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=14/json"
+            },
+            {
+              "source": "iTunes Store purchases",
+              "country": "se",
+              "rank": 8,
+              "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=14/json"
+            },
+            {
+              "source": "iTunes Store purchases",
+              "country": "de",
+              "rank": 1,
+              "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=14/json"
+            },
+            {
+              "source": "iTunes Store purchases",
+              "country": "fr",
+              "rank": 5,
+              "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=14/json"
+            },
+            {
+              "source": "iTunes Store purchases",
+              "country": "au",
+              "rank": 73,
+              "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=14/json"
+            }
+          ],
+          "catalogUrl": "https://music.apple.com/gb/album/felice-s%C3%AC-ma-tutto-sbagliato/6839285906?uo=4",
+          "catalogId": "6839285906",
+          "ranking": {
+            "charts": 10.966666666666667,
             "spotify": 0.0,
             "editorial": 0.0,
             "freshness": 10.0
@@ -1409,81 +1243,81 @@
     ],
     "singles": [
       [
-        "Lana Del Rey",
-        "Calico Christmas",
+        "USHER",
+        "On Me",
         "",
         "",
-        "https://i.scdn.co/image/ab67616d0000b273be7a7944cf37e5c6d6eec354",
+        "https://i.scdn.co/image/ab67616d0000b273309273da6b806f6324359e54",
         {
-          "releaseDate": "2026-12-04",
+          "releaseDate": "2026-12-11",
           "articles": [],
           "signals": [],
           "verification": "Spotify",
-          "spotifyUrl": "https://open.spotify.com/track/6TO72CO67LZnYzVvJZCnxO",
-          "spotifyAlbumId": "2f7JhEmEf2GbjY4DFHYz04"
+          "spotifyUrl": "https://open.spotify.com/track/5NR4YjS8uoKOCA0AUFon86",
+          "spotifyAlbumId": "6IOeaZBc1r8483jsAQmjZM"
         }
       ],
       [
-        "Ariana Grande",
-        "hate that i made you love me (live from the eternal sunshine tour)",
+        "The Kid LAROI",
+        "TEARS IN THE SNOW (CHRISTMAS WITHOUT U)",
         "",
         "",
-        "https://i.scdn.co/image/ab67616d0000b2733a1282fb0b6d478734b69231",
+        "https://i.scdn.co/image/ab67616d0000b2737c316b5d21eccdbd6d3cf1b3",
         {
-          "releaseDate": "2026-12-04",
+          "releaseDate": "2026-12-11",
           "articles": [],
           "signals": [],
           "verification": "Spotify",
-          "spotifyUrl": "https://open.spotify.com/track/2Wwac4OeaFbwkr9jyVYocK",
-          "spotifyAlbumId": "7yjR2B0JiR6Kh9mRJXe9Q7"
+          "spotifyUrl": "https://open.spotify.com/track/2nRr84tbRCJuEIVgG0EHvx",
+          "spotifyAlbumId": "1XSO3UTv1hWYgNdjHJs5mQ"
         }
       ],
       [
-        "SIENNA SPIRO",
-        "The End Of The World (From “Avengers: Doomsday”)",
+        "The Chainsmokers",
+        "I Will Wait For You",
         "",
         "",
-        "https://i.scdn.co/image/ab67616d0000b2737b4556c80ff59de9f48ddcdb",
+        "https://i.scdn.co/image/ab67616d0000b27303463e8aa37428d675a96aa0",
         {
-          "releaseDate": "2026-12-04",
+          "releaseDate": "2026-12-11",
           "articles": [],
           "signals": [],
           "verification": "Spotify",
-          "spotifyUrl": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
-          "spotifyAlbumId": "4ysgmf8CDiFnWhqIEMQdbs"
+          "spotifyUrl": "https://open.spotify.com/track/1Ok9fT7UlX5bdQjdYBpu3b",
+          "spotifyAlbumId": "4o7H2YxsDqUqY8T4egTNex"
         }
       ],
       [
-        "Teddy Swims, Preservation Hall Jazz Band",
-        "Mr. Know It All (From Preservation Hall)",
+        "Tiësto, Reflekt",
+        "Need To Feel Loved (Extended Mix)",
         "",
         "",
-        "https://i.scdn.co/image/ab67616d0000b273888167afefbbe8e0f4e394dc",
+        "https://i.scdn.co/image/ab67616d0000b273dadfec780cee2018dad51b4c",
         {
-          "releaseDate": "2026-12-04",
+          "releaseDate": "2026-12-11",
           "articles": [],
           "signals": [],
           "verification": "Spotify",
-          "spotifyUrl": "https://open.spotify.com/track/1RjB8M0VSqQqwz5ahzpEMf",
-          "spotifyAlbumId": "2zne7ZyXbrUS1Va9Y57l2v"
+          "spotifyUrl": "https://open.spotify.com/track/3GF5WfprUWGEvWfRQsR8co",
+          "spotifyAlbumId": "72VJ08vKSqlXhXTCoyC7Ln"
         }
       ],
       [
-        "Nelly Furtado, Timbaland, ShantiiP",
-        "Throw It Back Abow (Promiscuous) (Bass Boosted)",
+        "Navaan Sandhu, Bajwa",
+        "STT",
         "",
         "",
-        "https://i.scdn.co/image/ab67616d0000b2738068788b5311b0e2434352e4",
+        "https://i.scdn.co/image/ab67616d0000b273758711ae1144bee1a28af159",
         {
-          "releaseDate": "2026-12-04",
+          "releaseDate": "2026-12-11",
           "articles": [],
           "signals": [],
           "verification": "Spotify",
-          "spotifyUrl": "https://open.spotify.com/track/3dPAhz7QoesFK4gxEIEvwv",
-          "spotifyAlbumId": "2VT387QL2wUp6pu4xBcI6Z"
+          "spotifyUrl": "https://open.spotify.com/track/4PI0smI6y2cRiJMcVjgEIb",
+          "spotifyAlbumId": "0ri8untkRB6YLPJJ5iUPYz"
         }
       ]
     ],
-    "singlesDate": "2026-12-04"
+    "singlesDate": "2026-12-11"
   }
 }

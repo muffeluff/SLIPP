@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-11",
   "sources": {
     "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/songs.json": 100,
     "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/songs.json": 100,
@@ -9,88 +9,88 @@
     "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/songs.json": 100,
     "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/songs.json": 100,
     "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/100/songs.json": 100,
-    "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/songs.json": 100,
+    "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/songs.json": "HTTPSConnectionPool(host='rss.marketingtools.apple.com', port=443): Read timed out. (read timeout=15)",
     "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/songs.json": 100,
-    "https://itunes.apple.com/us/rss/topsongs/limit=100/json": 92,
-    "https://itunes.apple.com/gb/rss/topsongs/limit=100/json": 93,
-    "https://itunes.apple.com/no/rss/topsongs/limit=100/json": 92,
-    "https://itunes.apple.com/se/rss/topsongs/limit=100/json": 91,
-    "https://itunes.apple.com/de/rss/topsongs/limit=100/json": 92,
+    "https://itunes.apple.com/us/rss/topsongs/limit=100/json": 90,
+    "https://itunes.apple.com/gb/rss/topsongs/limit=100/json": 90,
+    "https://itunes.apple.com/no/rss/topsongs/limit=100/json": 95,
+    "https://itunes.apple.com/se/rss/topsongs/limit=100/json": 96,
+    "https://itunes.apple.com/de/rss/topsongs/limit=100/json": 95,
     "https://itunes.apple.com/fr/rss/topsongs/limit=100/json": 88,
     "https://itunes.apple.com/jp/rss/topsongs/limit=100/json": 100,
-    "https://itunes.apple.com/au/rss/topsongs/limit=100/json": 90,
-    "https://itunes.apple.com/ca/rss/topsongs/limit=100/json": 92,
-    "https://itunes.apple.com/nl/rss/topsongs/limit=100/json": 91,
+    "https://itunes.apple.com/au/rss/topsongs/limit=100/json": 85,
+    "https://itunes.apple.com/ca/rss/topsongs/limit=100/json": 89,
+    "https://itunes.apple.com/nl/rss/topsongs/limit=100/json": 92,
     "https://www.officialcharts.com/charts/singles-chart/": 0,
     "https://ca.billboard.com/charts/billboard-global-200": 0,
     "https://charts.spotify.com/charts/view/regional-global-daily/latest": "not integrated: authenticated chart download required",
     "Spotify token": 200,
-    "Spotify candidates": 15
+    "Spotify candidates": 11
   },
   "checked": 5,
   "selected": 5,
   "selectedReleases": [
     {
-      "artist": "Lana Del Rey",
-      "title": "Calico Christmas",
-      "releaseDate": "2026-12-04",
-      "artwork": "https://i.scdn.co/image/ab67616d0000b273be7a7944cf37e5c6d6eec354"
+      "artist": "USHER",
+      "title": "On Me",
+      "releaseDate": "2026-12-11",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b273309273da6b806f6324359e54"
     },
     {
-      "artist": "Ariana Grande",
-      "title": "hate that i made you love me (live from the eternal sunshine tour)",
-      "releaseDate": "2026-12-04",
-      "artwork": "https://i.scdn.co/image/ab67616d0000b2733a1282fb0b6d478734b69231"
+      "artist": "The Kid LAROI",
+      "title": "TEARS IN THE SNOW (CHRISTMAS WITHOUT U)",
+      "releaseDate": "2026-12-11",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b2737c316b5d21eccdbd6d3cf1b3"
     },
     {
-      "artist": "SIENNA SPIRO",
-      "title": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
-      "releaseDate": "2026-12-04",
-      "artwork": "https://i.scdn.co/image/ab67616d0000b2737b4556c80ff59de9f48ddcdb"
+      "artist": "The Chainsmokers",
+      "title": "I Will Wait For You",
+      "releaseDate": "2026-12-11",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b27303463e8aa37428d675a96aa0"
     },
     {
-      "artist": "Teddy Swims, Preservation Hall Jazz Band",
-      "title": "Mr. Know It All (From Preservation Hall)",
-      "releaseDate": "2026-12-04",
-      "artwork": "https://i.scdn.co/image/ab67616d0000b273888167afefbbe8e0f4e394dc"
+      "artist": "Ti\u00ebsto, Reflekt",
+      "title": "Need To Feel Loved (Extended Mix)",
+      "releaseDate": "2026-12-11",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b273dadfec780cee2018dad51b4c"
     },
     {
-      "artist": "Nelly Furtado, Timbaland, ShantiiP",
-      "title": "Throw It Back Abow (Promiscuous) (Bass Boosted)",
-      "releaseDate": "2026-12-04",
-      "artwork": "https://i.scdn.co/image/ab67616d0000b2738068788b5311b0e2434352e4"
+      "artist": "Navaan Sandhu, Bajwa",
+      "title": "STT",
+      "releaseDate": "2026-12-11",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b273758711ae1144bee1a28af159"
     }
   ],
-  "targetDate": "2026-12-04",
+  "targetDate": "2026-12-11",
   "rejections": {},
   "details": [
     {
-      "artist": "Lana Del Rey",
-      "title": "Calico Christmas",
+      "artist": "USHER",
+      "title": "On Me",
       "verified": true,
       "reason": "verified"
     },
     {
-      "artist": "Ariana Grande",
-      "title": "hate that i made you love me (live from the eternal sunshine tour)",
+      "artist": "The Kid LAROI",
+      "title": "TEARS IN THE SNOW (CHRISTMAS WITHOUT U)",
       "verified": true,
       "reason": "verified"
     },
     {
-      "artist": "SIENNA SPIRO",
-      "title": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
+      "artist": "The Chainsmokers",
+      "title": "I Will Wait For You",
       "verified": true,
       "reason": "verified"
     },
     {
-      "artist": "Teddy Swims, Preservation Hall Jazz Band",
-      "title": "Mr. Know It All (From Preservation Hall)",
+      "artist": "Ti\u00ebsto, Reflekt",
+      "title": "Need To Feel Loved (Extended Mix)",
       "verified": true,
       "reason": "verified"
     },
     {
-      "artist": "Nelly Furtado, Timbaland, ShantiiP",
-      "title": "Throw It Back Abow (Promiscuous) (Bass Boosted)",
+      "artist": "Navaan Sandhu, Bajwa",
+      "title": "STT",
       "verified": true,
       "reason": "verified"
     }
