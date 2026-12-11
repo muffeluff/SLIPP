@@ -1,50 +1,409 @@
 {
-  "updated": "2026-12-10T20:48:35.550971+00:00",
+  "updated": "2026-12-11T21:54:39.122805+00:00",
   "articles": [
     {
       "article": {
-        "source": "Angry Metal Guy",
-        "sourceId": "angrymetalguy.com",
+        "source": "Stereogum",
+        "sourceId": "stereogum.com",
         "sourceType": "editorial",
         "genres": [
-          "Metal"
+          "Indie",
+          "Rock",
+          "Pop"
         ],
-        "title": "Void Sector Zero – Dead Space Enigma Review",
-        "url": "https://www.angrymetalguy.com/void-sector-zero-dead-space-enigma-review/",
+        "title": "The 5 Best Songs Of The Week",
+        "url": "https://stereogum.com/2534891/the-5-best-songs-of-the-week-655/lists/the-5-best-songs-of-the-week/",
         "tags": [
-          "Reviews",
-          "2026",
-          "Abigail Williams",
-          "Alkaloid",
-          "Coroner",
-          "Dead Space Enigma",
-          "Dec26",
-          "Decrepit Birth",
-          "Empyrean Sanctum",
-          "Eternity's End",
-          "International Metal",
-          "Lividus",
-          "Malignancy",
-          "Megadeth",
-          "Obscura",
-          "Progressive Metal",
-          "Progressive Thrash Metal",
-          "Retromorphosis",
-          "Review",
-          "Revocation",
-          "Season of Mist Records",
-          "Technical Thrash Metal",
-          "Thrash Metal",
-          "Toxik",
-          "Vale of Pnath",
-          "Void Sector Zero",
-          "Voivod"
+          "Lists",
+          "The 5 Best Songs Of The Week",
+          "Clairo",
+          "Daniele Luppi",
+          "Don Toliver",
+          "FKA twigs",
+          "Q-Tip",
+          "Racing Mount Pleasant",
+          "Roc Marciano",
+          "Tame Impala",
+          "Yeule"
         ],
-        "published": "2026-12-10T17:03:04+00:00",
-        "firstSeen": "2026-12-10T20:48:13.279425+00:00",
+        "published": "2026-12-11T19:50:52+00:00",
+        "firstSeen": "2026-12-11T21:54:19.077521+00:00",
+        "kind": "recommendation",
+        "verification": "pending",
+        "excerpt": "The post The 5 Best Songs Of The Week appeared first on Stereogum ."
+      },
+      "reason": "manual_extraction_required"
+    },
+    {
+      "article": {
+        "source": "NME",
+        "sourceId": "nme.com",
+        "sourceType": "editorial",
+        "genres": [
+          "Indie",
+          "Rock",
+          "Pop"
+        ],
+        "title": "Justice – ‘Grand Theft Auto 6: Original Score’ review: vibey ’80s escapism and massive dance bangers",
+        "url": "https://www.nme.com/reviews/album/justice-grand-theft-auto-6-original-score-review-weeknd-djo-tame-impala-3978639",
+        "tags": [
+          "Album Reviews",
+          "Reviews",
+          "Video game music"
+        ],
+        "published": "2026-12-11T16:47:21+00:00",
+        "firstSeen": "2026-12-11T21:54:19.077521+00:00",
         "kind": "review",
         "verification": "pending",
-        "excerpt": "\"Another factor in tech-thrash's small footprint likely comes down to semantics, as it frequently straddles progressive thrash in addition to more expansive cross-genre hybrids (e.g. Lividus ). With this groundwork laid, we set our sights on Void Sector Zero and their debut platter of sci-fi-themed progressive tech-thrash.\" Void Zero Heroes. The post Void Sector Zero – Dead Space Enigma Review app"
+        "excerpt": "The French duo bring together swaggering yacht rock, giddy electronic music and daft funk in this blockbuster video game score The post Justice – ‘Grand Theft Auto 6: Original Score’ review: vibey ’80s escapism and massive dance bangers appeared first on NME ."
+      },
+      "reason": "no_exact_recent_catalog_match"
+    },
+    {
+      "article": {
+        "source": "Mixmag",
+        "sourceId": "mixmag.net",
+        "sourceType": "editorial",
+        "genres": [
+          "Elektronisk",
+          "House",
+          "UK Garage",
+          "Techno",
+          "Trance",
+          "Disco"
+        ],
+        "title": "The standout electronic music gear and tech trends of 2026",
+        "url": "https://mixmag.net/feature/best-electronic-music-gear-hardware-software-tech-trends-2026",
+        "tags": [],
+        "published": "2026-12-11T16:31:00+00:00",
+        "firstSeen": "2026-12-11T21:54:19.077521+00:00",
+        "kind": "recommendation",
+        "verification": "pending",
+        "excerpt": "A selective snapshot of 2026 through electronic music software and hardware Continue reading..."
+      },
+      "reason": "manual_extraction_required"
+    },
+    {
+      "article": {
+        "source": "No Depression",
+        "sourceId": "nodepression.com",
+        "sourceType": "editorial",
+        "genres": [
+          "Country"
+        ],
+        "title": "ALBUM REVIEW: Willow Avalon Raises a Smoking 'Pink Pocket Pistol' With a Forked Tongue",
+        "url": "https://nodepression.org/album-review-willow-avalon-raises-a-smoking-pink-pocket-pistol-with-a-forked-tongue/",
+        "tags": [
+          "Album Reviews"
+        ],
+        "published": "2026-12-11T15:25:03+00:00",
+        "firstSeen": "2026-12-11T21:54:19.077521+00:00",
+        "kind": "review",
+        "verification": "pending",
+        "excerpt": "Editor’s Note : There’s too much great roots music in a year for us to cover it all here at No Depression . So in December, when new releases slow down, we ask writers to review some of the best albums we missed throughout the year in an"
+      },
+      "reason": "manual_extraction_required"
+    },
+    {
+      "article": {
+        "source": "Saving Country Music",
+        "sourceId": "savingcountrymusic.com",
+        "sourceType": "editorial",
+        "genres": [
+          "Country"
+        ],
+        "title": "Album Review – Waylon Jennings – “Diamonds”",
+        "url": "https://savingcountrymusic.com/album-review-waylon-jennings-diamonds/",
+        "tags": [
+          "Reviews",
+          "Bee Gees",
+          "Glen Campbell",
+          "Hank Williams Jr.",
+          "J.J. Cale",
+          "Jessi Colter",
+          "John Scott Sherrill",
+          "Leon Russell",
+          "Review",
+          "Richie Albright",
+          "Shooter Jennings",
+          "Tony Joe White",
+          "Waylon Jennings"
+        ],
+        "published": "2026-12-11T15:09:15+00:00",
+        "firstSeen": "2026-12-11T21:54:19.077521+00:00",
+        "kind": "review",
+        "verification": "pending",
+        "excerpt": "Waylon's worst has always been better than many people's best. \"Diamonds\" might not go on to define the Waylon Jennings legacy. But it definitely adds a few new cool songs to it. The post Album Review – Waylon Jennings – “Diamonds” first appeared on Saving Country Music ."
+      },
+      "reason": "no_exact_recent_catalog_match"
+    },
+    {
+      "article": {
+        "source": "PopMatters",
+        "sourceId": "popmatters.com",
+        "sourceType": "editorial",
+        "genres": [
+          "Pop",
+          "Indie",
+          "Jazz"
+        ],
+        "title": "The 40 Best Electronic Albums of 2026",
+        "url": "https://www.popmatters.com/best-electronic-albums-2026",
+        "tags": [
+          "Music",
+          "Featured: Top of Home Page",
+          "Features",
+          "Music Features",
+          "PopMatters Picks",
+          "The Best Music of 2026",
+          "andy stott",
+          "arca",
+          "Barry Can't Swim",
+          "basic rhythm",
+          "best electronic",
+          "best music of 2026",
+          "bonobo",
+          "da cruz",
+          "Danny L Harle",
+          "Daphni",
+          "DJ Plead",
+          "DJ Seinfeld",
+          "E.vax",
+          "electronic",
+          "electropop",
+          "ellen allien",
+          "Fcukers",
+          "HAAi",
+          "ibibio sound machine",
+          "Jenny on Holiday",
+          "Kill Alters",
+          "Loidis",
+          "Miss Grit",
+          "nthng",
+          "Odd Okoddo",
+          "Ogoya Nengo",
+          "Overmono",
+          "Pick a Piper",
+          "Sassy 009",
+          "Shy One",
+          "synthpop",
+          "Taroug",
+          "Translate",
+          "underscores"
+        ],
+        "published": "2026-12-11T11:50:00+00:00",
+        "firstSeen": "2026-12-11T21:54:19.077521+00:00",
+        "kind": "recommendation",
+        "verification": "pending",
+        "excerpt": "The best electronic music refuses to stay in one lane, from steely techno and ghostly dub to hyperpop, synthpop and club music rooted in Africa and South America."
+      },
+      "reason": "manual_extraction_required"
+    },
+    {
+      "article": {
+        "source": "The Quietus",
+        "sourceId": "thequietus.com",
+        "sourceType": "editorial",
+        "genres": [
+          "Indie",
+          "Rock",
+          "Electronica",
+          "Ambient"
+        ],
+        "title": "Tom Mudd – Cord Collisions",
+        "url": "https://thequietus.com/quietus-reviews/tom-mudd-cord-collisions/",
+        "tags": [
+          "Reviews"
+        ],
+        "published": "2026-12-11T09:30:00+00:00",
+        "firstSeen": "2026-12-11T21:54:19.077521+00:00",
+        "kind": "review",
+        "verification": "pending",
+        "excerpt": "Tom Mudd Cord Collisions The British computer music wizard recreates the guitar from scratch – as software PP-19: Cord Collisions by Tom Mudd A throughline in much of the AI slop I’ve encountered over the past few years is an obsession amongst evangelists over its perceived resemblance to ‘the real thing’. But, to the extent that mimicking something else and making it look like ‘the real thing’ ha"
+      },
+      "reason": "no_exact_recent_catalog_match"
+    },
+    {
+      "article": {
+        "source": "The Quietus",
+        "sourceId": "thequietus.com",
+        "sourceType": "editorial",
+        "genres": [
+          "Indie",
+          "Rock",
+          "Electronica",
+          "Ambient"
+        ],
+        "title": "Bruce Gilbert – London Orbital",
+        "url": "https://thequietus.com/quietus-reviews/bruce-gilbert-london-orbital-review/",
+        "tags": [
+          "Reviews"
+        ],
+        "published": "2026-12-11T06:00:00+00:00",
+        "firstSeen": "2026-12-11T21:54:19.077521+00:00",
+        "kind": "review",
+        "verification": "pending",
+        "excerpt": "Bruce Gilbert London Orbital The Wire co-founder's soundtrack to Chris Petit's psychogeographical film from 2002 feels eerily prescient of our own boring future London Orbital by Bruce Gilbert Anyone who has been eagerly awaiting the release of Bruce Gilbert’s soundtrack to Chris Petit 2002’s film London Orbital will, if still alive after a full quarter century’s patience, be both delighted and di"
+      },
+      "reason": "no_exact_recent_catalog_match"
+    },
+    {
+      "article": {
+        "source": "Pitchfork",
+        "sourceId": "pitchfork.com",
+        "sourceType": "editorial",
+        "genres": [
+          "Indie",
+          "Pop",
+          "Hip-hop",
+          "Rock",
+          "Electronica",
+          "Metal"
+        ],
+        "title": "pb band live 25 at power station",
+        "url": "https://pitchfork.com/reviews/albums/panda-bear-pb-band-live-25-at-power-station/",
+        "tags": [
+          "Reviews / Albums"
+        ],
+        "published": "2026-12-11T05:03:00+00:00",
+        "firstSeen": "2026-12-11T21:54:19.077521+00:00",
+        "kind": "review",
+        "verification": "pending",
+        "excerpt": "Panda Bear gathers his new five-piece stage ensemble for a live-in-the-studio album that doubles as a galvanizing career retrospective. It rips."
+      },
+      "reason": "manual_extraction_required"
+    },
+    {
+      "article": {
+        "source": "Pitchfork",
+        "sourceId": "pitchfork.com",
+        "sourceType": "editorial",
+        "genres": [
+          "Indie",
+          "Pop",
+          "Hip-hop",
+          "Rock",
+          "Electronica",
+          "Metal"
+        ],
+        "title": "Concern and Simplicity Volume 1: Original Recordings, 1981–1986",
+        "url": "https://pitchfork.com/reviews/albums/lotti-tauber-concern-and-simplicity-volume-1-original-recordings-1981-1986/",
+        "tags": [
+          "Reviews / Albums"
+        ],
+        "published": "2026-12-11T05:02:00+00:00",
+        "firstSeen": "2026-12-11T21:54:19.077521+00:00",
+        "kind": "review",
+        "verification": "pending",
+        "excerpt": "A new archival release gathers pieces from the late Swiss pianist, a prolific but relatively unknown artist whose captivating music fuses 20th-century minimalism with homegrown spiritualism."
+      },
+      "reason": "manual_extraction_required"
+    },
+    {
+      "article": {
+        "source": "Pitchfork",
+        "sourceId": "pitchfork.com",
+        "sourceType": "editorial",
+        "genres": [
+          "Indie",
+          "Pop",
+          "Hip-hop",
+          "Rock",
+          "Electronica",
+          "Metal"
+        ],
+        "title": "Furthermore",
+        "url": "https://pitchfork.com/reviews/albums/team-dresch-furthermore/",
+        "tags": [
+          "Reviews / Albums"
+        ],
+        "published": "2026-12-11T05:01:00+00:00",
+        "firstSeen": "2026-12-11T21:54:19.077521+00:00",
+        "kind": "review",
+        "verification": "pending",
+        "excerpt": "On their first new record in three decades, the queercore trailblazers return to their well-honed mix of righteous fury and reassurance in a set of buoyant, melodic punk songs."
+      },
+      "reason": "manual_extraction_required"
+    },
+    {
+      "article": {
+        "source": "Pitchfork",
+        "sourceId": "pitchfork.com",
+        "sourceType": "editorial",
+        "genres": [
+          "Indie",
+          "Pop",
+          "Hip-hop",
+          "Rock",
+          "Electronica",
+          "Metal"
+        ],
+        "title": "Impossible Moose",
+        "url": "https://pitchfork.com/reviews/albums/cute-door-impossible-moose/",
+        "tags": [
+          "Reviews / Albums"
+        ],
+        "published": "2026-12-11T05:00:00+00:00",
+        "firstSeen": "2026-12-11T21:54:19.077521+00:00",
+        "kind": "review",
+        "verification": "pending",
+        "excerpt": "The New York singer and visual artist fuses deadpan comedy and surreal horror on a set of oddly compelling club tracks."
+      },
+      "reason": "manual_extraction_required"
+    },
+    {
+      "article": {
+        "source": "A Closer Listen",
+        "sourceId": "acloserlisten.com",
+        "sourceType": "editorial",
+        "genres": [
+          "Ambient",
+          "Electronica"
+        ],
+        "title": "ACL 2026 ~ Top Ten Ambient",
+        "url": "https://acloserlisten.com/2026/12/11/acl-2026-top-ten-ambient/",
+        "tags": [
+          "Ambient",
+          "Featured Articles",
+          "ACL 2026",
+          "Aerial Roots",
+          "Ai Yamamoto",
+          "Air Signs",
+          "anthéne",
+          "Cantus for Winter in Six Parts",
+          "Carmen Villain",
+          "Constellation Tatsu",
+          "Dalot & Sound Awakener",
+          "Dronarivm",
+          "helllhound",
+          "Here in the Valley",
+          "Ianos",
+          "InFine",
+          "Ithā Sajā",
+          "Juliana Barwick & Mary Lattimore",
+          "kayla painter",
+          "Khaled Kurbeh",
+          "Memoria",
+          "Mo Farnaneh",
+          "Past Inside The Present",
+          "Quiet Details",
+          "Research Records",
+          "Richard Allen",
+          "Seasons",
+          "shimmering moods",
+          "Smalltown Supersound",
+          "Someone Good",
+          "tectonic particles",
+          "The Year's Best Ambient",
+          "Top Ten Ambient",
+          "tragic magic",
+          "zakè"
+        ],
+        "published": "2026-12-11T00:01:02+00:00",
+        "firstSeen": "2026-12-11T21:54:19.077521+00:00",
+        "kind": "review",
+        "verification": "pending",
+        "excerpt": "192 releases were nominated for our seven top lists, demonstrating the breadth of quality music on the market.  The 70 releases we’ll be listing over the next seven days represent artists from at least 33 nations. On the eighth day,"
       },
       "reason": "no_exact_recent_catalog_match"
     },
@@ -64,6 +423,7 @@
           "Doom Metal",
           "hard rock",
           "home featured",
+          "premiere",
           "The Obsessed"
         ],
         "published": "2026-12-10T15:00:43+00:00",
@@ -391,41 +751,6 @@
         "kind": "review",
         "verification": "pending",
         "excerpt": "2026 produced no runaway favorite on par with last year’s Sinners, which leaves the field wide open.  This year’s best film scores are indie-heavy, and include some selections that never made it to the multiplex. While we haven’t heard all"
-      },
-      "reason": "no_exact_recent_catalog_match"
-    },
-    {
-      "article": {
-        "source": "Angry Metal Guy",
-        "sourceId": "angrymetalguy.com",
-        "sourceType": "editorial",
-        "genres": [
-          "Metal"
-        ],
-        "title": "Critical Fear – Dark Fate Review",
-        "url": "https://www.angrymetalguy.com/critical-fear-dark-fate-review/",
-        "tags": [
-          "Reviews",
-          "2026",
-          "3.0",
-          "Brazilian Metal",
-          "Death Metal",
-          "Dec26",
-          "Demolition Hammer",
-          "Hammerheart Records",
-          "Kreator",
-          "Review",
-          "Slayer",
-          "Sodom",
-          "Thrash Metal",
-          "Vendetta",
-          "Vio-lence"
-        ],
-        "published": "2026-12-09T19:40:45+00:00",
-        "firstSeen": "2026-12-10T20:48:13.279425+00:00",
-        "kind": "review",
-        "verification": "pending",
-        "excerpt": "\"Brazilian thrash crew Critical Fear clearly love the sounds of the sweaty, bulletbelted. high-top beshoed 80s. On third full-length, Dark Fate , they're out to bring 80s-flavored speed back into the public zeitgeist by any means necessary. Taking influences from both the American and German thrash scenes while seasoning the material with OSDM tricks and tropes, Critical Fear go for the throat and"
       },
       "reason": "no_exact_recent_catalog_match"
     },
@@ -1127,36 +1452,6 @@
     },
     {
       "article": {
-        "source": "Angry Metal Guy",
-        "sourceId": "angrymetalguy.com",
-        "sourceType": "editorial",
-        "genres": [
-          "Metal"
-        ],
-        "title": "Umbra Conscientia – The Shine of Thagirion Review",
-        "url": "https://www.angrymetalguy.com/umbra-conscientia-the-shine-of-thagirion-review/",
-        "tags": [
-          "Reviews",
-          "2.5",
-          "2026",
-          "Black Metal",
-          "Costa Rican Metal",
-          "Dec26",
-          "Review",
-          "Terratur Possessions",
-          "The Shine of Thagirion",
-          "Umbra Conscientia"
-        ],
-        "published": "2026-12-07T16:19:03+00:00",
-        "firstSeen": "2026-12-07T16:54:45.381936+00:00",
-        "kind": "review",
-        "verification": "pending",
-        "excerpt": "\"According to Kabbalistic teaching, Thagirion is the Shadow of Tiphareth, or the Divine Beauty of God. Thagirion isn't ugliness, but false beauty—where Tiphareth is giving and harmonizing, Thagirion complicates, distorts, de-centers, and fragments everything around it, hoarding all adoration for itself and offering nothing in return. To quote the sage wisdom of Peter Griffin, \"It insists upon itse"
-      },
-      "reason": "no_exact_recent_catalog_match"
-    },
-    {
-      "article": {
         "source": "Stereogum",
         "sourceId": "stereogum.com",
         "sourceType": "editorial",
@@ -1780,431 +2075,6 @@
         "kind": "review",
         "verification": "pending",
         "excerpt": "2026 was yet another horrible year for Ukrainian security, which makes the emergence of so much vibrant music not only a miracle, but a statement. Gianmarco continues to cover the scene monthly in Ukrainian Field Notes, which this year yielded"
-      },
-      "reason": "no_exact_recent_catalog_match"
-    },
-    {
-      "article": {
-        "source": "Stereogum",
-        "sourceId": "stereogum.com",
-        "sourceType": "editorial",
-        "genres": [
-          "Indie",
-          "Rock",
-          "Pop"
-        ],
-        "title": "The 5 Best Songs Of The Week",
-        "url": "https://stereogum.com/2525424/the-5-best-songs-of-the-week-654/lists/the-5-best-songs-of-the-week/",
-        "tags": [
-          "Lists",
-          "The 5 Best Songs Of The Week",
-          "Ethel Cain",
-          "Justice",
-          "Michael McDonald",
-          "Nine Perfect Lives",
-          "Ovven",
-          "Soul Glo"
-        ],
-        "published": "2026-12-04T19:48:08+00:00",
-        "firstSeen": "2026-12-05T14:16:29.212650+00:00",
-        "kind": "recommendation",
-        "verification": "pending",
-        "excerpt": "The post The 5 Best Songs Of The Week appeared first on Stereogum ."
-      },
-      "reason": "manual_extraction_required"
-    },
-    {
-      "article": {
-        "source": "Saving Country Music",
-        "sourceId": "savingcountrymusic.com",
-        "sourceType": "editorial",
-        "genres": [
-          "Country"
-        ],
-        "title": "Album Review – Wynonna’s “The Hard Truth”",
-        "url": "https://savingcountrymusic.com/album-review-wynonnas-the-hard-truth/",
-        "tags": [
-          "Reviews",
-          "Catus Moser",
-          "Iron & Wine",
-          "Naomi Judd",
-          "Patterson Hood",
-          "Review",
-          "Shania Twain",
-          "The Judds",
-          "The War and Treaty",
-          "Wynonna Judd"
-        ],
-        "published": "2026-12-04T15:09:54+00:00",
-        "firstSeen": "2026-12-05T14:16:29.212650+00:00",
-        "kind": "review",
-        "verification": "pending",
-        "excerpt": "In the aftermath of the tragic passing of her mother in 2022, Wynonna Judd can finally emerge from that shadow---and as it turns out, that darkness---to truly find her own path, to tell her own story, and with her own voice. The post Album Review – Wynonna’s “The Hard Truth” first appeared on Saving Country Music ."
-      },
-      "reason": "no_exact_recent_catalog_match"
-    },
-    {
-      "article": {
-        "source": "Metal Injection",
-        "sourceId": "metalinjection.net",
-        "sourceType": "editorial",
-        "genres": [
-          "Metal"
-        ],
-        "title": "Calva Louise, Savage Lands, Mastodon & More Added to Metal Injection's Top Tracks of the Week",
-        "url": "https://metalinjection.net/playlist/top-tracks-of-the-week-playlist/tracks-of-the-week-december-4",
-        "tags": [
-          "Top Tracks Of The Week",
-          "Ozzy Osbourne",
-          "PARKWAY DRIVE",
-          "Mastodon",
-          "fred durst",
-          "MGLA",
-          "bloodlines",
-          "Ingested",
-          "Savage Lands",
-          "till lindemann",
-          "Currents",
-          "No Warning",
-          "The Halo Effect",
-          "Calva Louise",
-          "RAIN CITY DRIVE",
-          "eleine",
-          "barbarians of california",
-          "tropic gold",
-          "Downstater",
-          "Bitter Breath",
-          "blacktoothed",
-          "Annisokay"
-        ],
-        "published": "2026-12-04T14:35:08+00:00",
-        "firstSeen": "2026-12-05T14:16:29.212650+00:00",
-        "kind": "recommendation",
-        "verification": "pending",
-        "excerpt": "Featuring picks from No Warning, Ozzy Osbourne, and Ingested. The post Calva Louise, Savage Lands, Mastodon & More Added to Metal Injection's Top Tracks of the Week appeared first on Metal Injection ."
-      },
-      "reason": "manual_extraction_required"
-    },
-    {
-      "article": {
-        "source": "No Depression",
-        "sourceId": "nodepression.com",
-        "sourceType": "editorial",
-        "genres": [
-          "Country"
-        ],
-        "title": "ALBUM REVIEW: Rhiannon Giddens Takes Us on a Journey With 'Hope Is the Thing with Feathers'",
-        "url": "https://nodepression.org/album-review-rhiannon-giddens-takes-us-on-a-journey-with-hope-is-the-thing-with-feathers/",
-        "tags": [
-          "Album Reviews"
-        ],
-        "published": "2026-12-04T14:06:00+00:00",
-        "firstSeen": "2026-12-05T14:16:29.212650+00:00",
-        "kind": "review",
-        "verification": "pending",
-        "excerpt": "Editor’s Note : There’s too much great roots music in a year for us to cover it all here at No Depression . So in December, when new releases slow down, we ask writers to review some of the best albums we missed throughout the year in an"
-      },
-      "reason": "manual_extraction_required"
-    },
-    {
-      "article": {
-        "source": "PopMatters",
-        "sourceId": "popmatters.com",
-        "sourceType": "editorial",
-        "genres": [
-          "Pop",
-          "Indie",
-          "Jazz"
-        ],
-        "title": "The 10 Best Psychedelic Albums of 2026",
-        "url": "https://www.popmatters.com/best-psychedelic-albums-2026",
-        "tags": [
-          "Music",
-          "Feature Sub Head",
-          "Featured: Top of Home Page",
-          "Features",
-          "Music Features",
-          "PopMatters Picks",
-          "The Best Music of 2026",
-          "Abronia",
-          "Bees Made Honey in the Vein Tree",
-          "best music of 2026",
-          "best of 2026",
-          "death valley girls",
-          "garage rock",
-          "neo-psychedelia",
-          "Outer World",
-          "post-punk",
-          "psychedelic pop",
-          "psychedelic rock",
-          "shoegaze",
-          "Slift",
-          "The Cult of Dom Keller",
-          "the early years",
-          "the olivia tremor control",
-          "Tijuana Taxi",
-          "TV Star"
-        ],
-        "published": "2026-12-04T11:13:12+00:00",
-        "firstSeen": "2026-12-05T14:16:29.212650+00:00",
-        "kind": "recommendation",
-        "verification": "pending",
-        "excerpt": "The best psychedelic albums of 2026 trade sunshine pop for darker, heavier, more romantic trips through post-rock, dream pop and doom."
-      },
-      "reason": "manual_extraction_required"
-    },
-    {
-      "article": {
-        "source": "The Quietus",
-        "sourceId": "thequietus.com",
-        "sourceType": "editorial",
-        "genres": [
-          "Indie",
-          "Rock",
-          "Electronica",
-          "Ambient"
-        ],
-        "title": "Fixer Uppers Music: Worst Man in America by Slayyyter",
-        "url": "https://thequietus.com/quietus-reviews/album-of-the-week/slayyyter-worst-man-in-america-review/",
-        "tags": [
-          "Album of the Week"
-        ],
-        "published": "2026-12-04T06:04:00+00:00",
-        "firstSeen": "2026-12-05T14:16:29.212650+00:00",
-        "kind": "review",
-        "verification": "pending",
-        "excerpt": "The trashy hedonism of the Kirkwood, Missouri, singer-songwriter marks a refreshing and invigorating break from the clean girls and high school plastics dominating the current pop scene, finds Kate French-Morris Who is the worst man in America? For many of us, a pouting, petulant, orange-tinted, downright mean-looking face might spring to mind. But Slayyyter’s new album, Worst Man in America, isn’"
-      },
-      "reason": "manual_extraction_required"
-    },
-    {
-      "article": {
-        "source": "The Quietus",
-        "sourceId": "thequietus.com",
-        "sourceType": "editorial",
-        "genres": [
-          "Indie",
-          "Rock",
-          "Electronica",
-          "Ambient"
-        ],
-        "title": "Crys Cole – Testing The Waters",
-        "url": "https://thequietus.com/quietus-reviews/crys-cole-testing-the-waters-review/",
-        "tags": [
-          "Reviews"
-        ],
-        "published": "2026-12-04T05:55:00+00:00",
-        "firstSeen": "2026-12-05T14:16:29.212650+00:00",
-        "kind": "review",
-        "verification": "pending",
-        "excerpt": "Crys Cole Testing The Waters Originally conceived as a 2023 radio commission from Germany’s WDR 3, the new album from the Berlin-based Canadian sound artist rewards deep engagement from its listeners Testing the Waters by crys cole Crys Cole has always had an instinct for fashioning intricate microcosms out of skeletal material. Working with contact mics, voice and mundane field recordings modifie"
-      },
-      "reason": "no_exact_recent_catalog_match"
-    },
-    {
-      "article": {
-        "source": "Pitchfork",
-        "sourceId": "pitchfork.com",
-        "sourceType": "editorial",
-        "genres": [
-          "Indie",
-          "Pop",
-          "Hip-hop",
-          "Rock",
-          "Electronica",
-          "Metal"
-        ],
-        "title": "wor$t man in america",
-        "url": "https://pitchfork.com/reviews/albums/slayyyter-worst-man-in-america/",
-        "tags": [
-          "Reviews / Albums"
-        ],
-        "published": "2026-12-04T05:03:00+00:00",
-        "firstSeen": "2026-12-04T05:53:17.122613+00:00",
-        "kind": "review",
-        "verification": "pending",
-        "excerpt": "The companion to WOR$T GIRL IN AMERICA ups the ante on everything that made Slayyyter’s breakout year so compelling. It is softer and more sentimental than its predecessor but every bit as thrilling."
-      },
-      "reason": "manual_extraction_required"
-    },
-    {
-      "article": {
-        "source": "Pitchfork",
-        "sourceId": "pitchfork.com",
-        "sourceType": "editorial",
-        "genres": [
-          "Indie",
-          "Pop",
-          "Hip-hop",
-          "Rock",
-          "Electronica",
-          "Metal"
-        ],
-        "title": "sentinel EP",
-        "url": "https://pitchfork.com/reviews/albums/serpentwithfeet-sentinel-ep/",
-        "tags": [
-          "Reviews / Albums"
-        ],
-        "published": "2026-12-04T05:02:00+00:00",
-        "firstSeen": "2026-12-04T05:53:17.122613+00:00",
-        "kind": "review",
-        "verification": "pending",
-        "excerpt": "After two albums of joyous R&B, the singer and producer returns to more experimental terrain on an EP dedicated to the lovers who watch over us."
-      },
-      "reason": "manual_extraction_required"
-    },
-    {
-      "article": {
-        "source": "Pitchfork",
-        "sourceId": "pitchfork.com",
-        "sourceType": "editorial",
-        "genres": [
-          "Indie",
-          "Pop",
-          "Hip-hop",
-          "Rock",
-          "Electronica",
-          "Metal"
-        ],
-        "title": "Push",
-        "url": "https://pitchfork.com/reviews/albums/eterna-push/",
-        "tags": [
-          "Reviews / Albums"
-        ],
-        "published": "2026-12-04T05:01:00+00:00",
-        "firstSeen": "2026-12-04T05:53:17.122613+00:00",
-        "kind": "review",
-        "verification": "pending",
-        "excerpt": "On his third album of lonesome, languid rock songs, Guillem Peeters sinks into a mode of extreme introversion, probing feelings of dissociation and disconnection."
-      },
-      "reason": "manual_extraction_required"
-    },
-    {
-      "article": {
-        "source": "Pitchfork",
-        "sourceId": "pitchfork.com",
-        "sourceType": "editorial",
-        "genres": [
-          "Indie",
-          "Pop",
-          "Hip-hop",
-          "Rock",
-          "Electronica",
-          "Metal"
-        ],
-        "title": "Girls and Boys",
-        "url": "https://pitchfork.com/reviews/albums/2nd-grade-girls-and-boys/",
-        "tags": [
-          "Reviews / Albums"
-        ],
-        "published": "2026-12-04T05:00:00+00:00",
-        "firstSeen": "2026-12-04T05:53:17.122613+00:00",
-        "kind": "review",
-        "verification": "pending",
-        "excerpt": "The Philadelphia power-pop band sticks to its strengths on a conceptual, 20-song album that scales back the quirk without losing the charm."
-      },
-      "reason": "manual_extraction_required"
-    },
-    {
-      "article": {
-        "source": "Billboard",
-        "sourceId": "billboard.com",
-        "sourceType": "editorial",
-        "genres": [
-          "Pop",
-          "Hip-hop",
-          "Country"
-        ],
-        "title": "Luis Miguel Drops ‘Mi Gran Amor,’ His First New Song Since 2017: Listen",
-        "url": "https://www.billboard.com/music/latin/luis-miguel-mi-gran-amor-new-song-2027-tour-1236394505/",
-        "tags": [
-          "Latin",
-          "Music",
-          "genre latin",
-          "new music friday",
-          "New Music Latin"
-        ],
-        "published": "2026-12-04T00:08:25+00:00",
-        "firstSeen": "2026-12-04T05:53:17.122613+00:00",
-        "kind": "recommendation",
-        "verification": "pending",
-        "excerpt": "The new track also sets the stage for his highly anticipated 2027 world tour."
-      },
-      "reason": "manual_extraction_required"
-    },
-    {
-      "article": {
-        "source": "A Closer Listen",
-        "sourceId": "acloserlisten.com",
-        "sourceType": "editorial",
-        "genres": [
-          "Ambient",
-          "Electronica"
-        ],
-        "title": "ACL 2026 ~ The Happiest Music of the Year",
-        "url": "https://acloserlisten.com/2026/12/04/acl-2026-the-happiest-music-of-the-year/",
-        "tags": [
-          "Featured Articles",
-          "Abby Lee Tee",
-          "ACL 2026",
-          "Ai Yamamoto",
-          "Answers",
-          "Bibio & Dorian Concept",
-          "Brazzamatazz",
-          "Clausura",
-          "Crank Up the Pressure",
-          "Dancing With Latency",
-          "Filippo Ansaldi & Simone Sims Longo",
-          "Friends of Friends",
-          "Hannah Peel & Beibei Wong",
-          "InFine",
-          "Jeune Obi",
-          "Megaptera",
-          "Nature's Engineers",
-          "Real World",
-          "Richard Allen",
-          "Rone",
-          "Season V",
-          "Seasons",
-          "Shelf Nunny",
-          "Solo Sueno",
-          "Someone Good",
-          "The Endless Dance",
-          "The Happiest Music of the Year",
-          "The Vegetable Orchestra",
-          "umor rex",
-          "Warp"
-        ],
-        "published": "2026-12-04T00:01:30+00:00",
-        "firstSeen": "2026-12-04T05:53:17.122613+00:00",
-        "kind": "review",
-        "verification": "pending",
-        "excerpt": "Sometimes we don’t know we need happy music until we need happy music.  This has been that kind of year.  Fortunately, many recording artists have responded with expressions of joy: reminders that life, despite daily struggles with war and pain, is still"
-      },
-      "reason": "no_exact_recent_catalog_match"
-    },
-    {
-      "article": {
-        "source": "NME",
-        "sourceId": "nme.com",
-        "sourceType": "editorial",
-        "genres": [
-          "Indie",
-          "Rock",
-          "Pop"
-        ],
-        "title": "Slayyyter – ‘Wor$t Man In America’ review: a glittering, bruised, second act",
-        "url": "https://www.nme.com/reviews/album/slayyyter-worst-man-in-america-review-3977350",
-        "tags": [
-          "Album Reviews",
-          "Reviews",
-          "Pop"
-        ],
-        "published": "2026-12-04T00:01:20+00:00",
-        "firstSeen": "2026-12-04T05:53:17.122613+00:00",
-        "kind": "review",
-        "verification": "pending",
-        "excerpt": "Trading self-destruction for melancholic release, the ‘Wor$t Girl In America’ companion shows Slayyyter has more than one viral moment in her The post Slayyyter – ‘Wor$t Man In America’ review: a glittering, bruised, second act appeared first on NME ."
       },
       "reason": "no_exact_recent_catalog_match"
     }

@@ -1,7 +1,122 @@
 {
-  "updated": "2026-12-10T20:48:35.550971+00:00",
+  "updated": "2026-12-11T21:54:39.122805+00:00",
   "method": "Exact recent iTunes catalog match; editorial endorsement not verified",
   "releases": [
+    {
+      "artist": "Nordjevel",
+      "title": "Damnous",
+      "releaseDate": "2026-12-11",
+      "genre": "Death Metal/Black Metal",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/fb/ab/5dfbab60-d987-42e8-644c-71a43db267db/822603021554.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/damnous/6809918284?uo=4",
+      "catalogId": 6809918284,
+      "articles": [
+        {
+          "source": "Angry Metal Guy",
+          "sourceId": "angrymetalguy.com",
+          "sourceType": "editorial",
+          "title": "Nordjevel – Damnous Review",
+          "url": "https://www.angrymetalguy.com/nordjevel-damnous-review/",
+          "published": "2026-12-11T16:51:55+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Justice",
+      "title": "Grand Theft Auto VI: Original Score",
+      "releaseDate": "2026-12-11",
+      "genre": "Electronic",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/d4/e7/26d4e790-b43a-8ad9-9e1f-4b392e7a2ae5/5056556193326_cover.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/grand-theft-auto-vi-original-score/6844984231?uo=4",
+      "catalogId": 6844984231,
+      "articles": [
+        {
+          "source": "Bandcamp Daily",
+          "sourceId": "daily.bandcamp.com",
+          "sourceType": "editorial",
+          "title": "Justice, “Grand Theft Auto VI: Original Score”",
+          "url": "https://daily.bandcamp.com/album-of-the-day/justice-grand-theft-auto-vi-original-score-review",
+          "published": "2026-12-11T13:34:17+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Void Sector Zero",
+      "title": "Dead Space Enigma",
+      "releaseDate": "2026-12-11",
+      "genre": "Death Metal/Black Metal",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/89/f6/f589f6b8-3698-6618-9d64-7cdd6966406d/822603021356.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/dead-space-enigma/6804730833?uo=4",
+      "catalogId": 6804730833,
+      "articles": [
+        {
+          "source": "Angry Metal Guy",
+          "sourceId": "angrymetalguy.com",
+          "sourceType": "editorial",
+          "title": "Void Sector Zero – Dead Space Enigma Review",
+          "url": "https://www.angrymetalguy.com/void-sector-zero-dead-space-enigma-review/",
+          "published": "2026-12-10T17:03:04+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Critical Fear",
+      "title": "Dark Fate",
+      "releaseDate": "2026-12-11",
+      "genre": "Metal",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/1d/16/af1d16c4-b6d5-0202-3f87-32113e1a8e10/8715392265945.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/dark-fate/6815325438?uo=4",
+      "catalogId": 6815325438,
+      "articles": [
+        {
+          "source": "Angry Metal Guy",
+          "sourceId": "angrymetalguy.com",
+          "sourceType": "editorial",
+          "title": "Critical Fear – Dark Fate Review",
+          "url": "https://www.angrymetalguy.com/critical-fear-dark-fate-review/",
+          "published": "2026-12-09T19:40:45+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Umbra Conscientia",
+      "title": "The Shine of Thagirion",
+      "releaseDate": "2026-12-09",
+      "genre": "Metal",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0d/32/74/0d3274ed-289c-f8d8-7389-4b8ebc0b27cf/artwork.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/the-shine-of-thagirion/6838922443?uo=4",
+      "catalogId": 6838922443,
+      "articles": [
+        {
+          "source": "Angry Metal Guy",
+          "sourceId": "angrymetalguy.com",
+          "sourceType": "editorial",
+          "title": "Umbra Conscientia – The Shine of Thagirion Review",
+          "url": "https://www.angrymetalguy.com/umbra-conscientia-the-shine-of-thagirion-review/",
+          "published": "2026-12-07T16:19:03+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
     {
       "artist": "Jake E",
       "title": "You Will Never Hear Me Change My Story",
@@ -95,75 +210,6 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "King Buffalo",
-      "title": "Doomsayer",
-      "releaseDate": "2026-12-04",
-      "genre": "Rock",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/cb/e1/e8cbe184-07d9-1477-0ec9-ffedbbd1938d/859746392555_cover.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/doomsayer/6812951276?uo=4",
-      "catalogId": 6812951276,
-      "articles": [
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "King Buffalo – Doomsayer Review",
-          "url": "https://www.angrymetalguy.com/king-buffalo-doomsayer-review/",
-          "published": "2026-12-04T20:46:54+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Sidewinder",
-      "title": "Dominion",
-      "releaseDate": "2026-12-04",
-      "genre": "Rock",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/cb/63/f2cb6332-7f94-018a-b399-db16a48b361d/885000887284.png/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/dominion/6832729222?uo=4",
-      "catalogId": 6832729222,
-      "articles": [
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "Sidewinder – Dominion Review",
-          "url": "https://www.angrymetalguy.com/sidewinder-dominion-review/",
-          "published": "2026-12-04T16:49:24+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Morphine",
-      "title": "Cocoon",
-      "releaseDate": "2026-12-04",
-      "genre": "Alternative",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/0d/e6/670de61e-d45c-4265-2479-8a4eadaa03ad/0720841306702_Cover.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/cocoon/6793997982?uo=4",
-      "catalogId": 6793997982,
-      "articles": [
-        {
-          "source": "Bandcamp Daily",
-          "sourceId": "daily.bandcamp.com",
-          "sourceType": "editorial",
-          "title": "Morphine, “Cocoon”",
-          "url": "https://daily.bandcamp.com/album-of-the-day/morphine-cocoon-review",
-          "published": "2026-12-04T14:02:51+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
       "artist": "Scotch Rolex",
       "title": "崩れた記録 Kuzureta Kiroku",
       "releaseDate": "2026-12-03",
@@ -180,6 +226,29 @@
           "title": "Scotch Rolex, “崩れた記録 Kuzureta Kiroku”",
           "url": "https://daily.bandcamp.com/album-of-the-day/scotch-rolex-kuzureta-kiroku-review",
           "published": "2026-12-08T14:47:16+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Contrarian",
+      "title": "Escaping Depravity",
+      "releaseDate": "2026-11-27",
+      "genre": "Metal",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/c3/5f/63c35fab-78e5-9ff5-70bd-8256fa30b0bf/26UM1IM21517.rgb.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/escaping-depravity/6831394213?uo=4",
+      "catalogId": 6831394213,
+      "articles": [
+        {
+          "source": "Angry Metal Guy",
+          "sourceId": "angrymetalguy.com",
+          "sourceType": "editorial",
+          "title": "Contrarian – Escaping Depravity Review",
+          "url": "https://www.angrymetalguy.com/contrarian-escaping-depravity-review/",
+          "published": "2026-12-11T20:51:26+00:00",
           "kind": "review"
         }
       ],
