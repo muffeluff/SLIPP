@@ -1,6 +1,87 @@
 {
-  "updated": "2026-12-11T21:54:39.122805+00:00",
+  "updated": "2026-12-12T20:40:52.354569+00:00",
   "articles": [
+    {
+      "article": {
+        "source": "Pitchfork",
+        "sourceId": "pitchfork.com",
+        "sourceType": "editorial",
+        "genres": [
+          "Indie",
+          "Pop",
+          "Hip-hop",
+          "Rock",
+          "Electronica",
+          "Metal"
+        ],
+        "title": "Firewater (30th Anniversary Edition)",
+        "url": "https://pitchfork.com/reviews/albums/silkworm-firewater-30th-anniversary-edition/",
+        "tags": [
+          "Reviews / Albums"
+        ],
+        "published": "2026-12-12T05:00:00+00:00",
+        "firstSeen": "2026-12-12T20:40:33.361367+00:00",
+        "kind": "review",
+        "verification": "pending",
+        "excerpt": "Full of dazzling guitarwork and murky barfly narratives, the Montana band’s fourth album was the peak of a career-long exploration of indie rock sensibilities and old-school rock’n’roll debauchery."
+      },
+      "reason": "manual_extraction_required"
+    },
+    {
+      "article": {
+        "source": "A Closer Listen",
+        "sourceId": "acloserlisten.com",
+        "sourceType": "editorial",
+        "genres": [
+          "Ambient",
+          "Electronica"
+        ],
+        "title": "ACL 2026 ~ Top Ten Drone",
+        "url": "https://acloserlisten.com/2026/12/12/acl-2026-top-ten-drone/",
+        "tags": [
+          "Drone",
+          "Featured Articles",
+          "ACL 2026",
+          "Aho Ssan",
+          "Although Changed I Arise the Same",
+          "AWOS",
+          "Best Drone Music 2026",
+          "Black Knoll",
+          "Born Erased",
+          "Calum Builder",
+          "Critique of Everyday Life",
+          "Elevator Bath",
+          "Emile Zener",
+          "Gibrana Cervantes",
+          "Giulio Aldinucci",
+          "Ian Wellman",
+          "Karlrecords",
+          "Late Music",
+          "Materia",
+          "Midira",
+          "Particularly Dangerous Situation",
+          "Points of Inaccessibility",
+          "Rafael Anton Irisarri",
+          "Richard Allen",
+          "Sarah Davachi",
+          "Subtext",
+          "Sumatra Method",
+          "thanatosis",
+          "The Sun Turned Black",
+          "The Will of Tongues",
+          "Tide Requiem for the Low Sea",
+          "Top Ten Drone",
+          "Verdad y Error",
+          "What You Destroy I Love"
+        ],
+        "published": "2026-12-12T00:01:19+00:00",
+        "firstSeen": "2026-12-12T20:40:33.361367+00:00",
+        "kind": "review",
+        "verification": "pending",
+        "excerpt": "One can feel the darkness in these releases, whose themes range from commentaries on war and famine to indictments of the response.  The drone genre is no stranger to darkness; in fact, these artists embrace the sound.  And yet, embedded"
+      },
+      "reason": "no_exact_recent_catalog_match"
+    },
     {
       "article": {
         "source": "Stereogum",
@@ -1950,131 +2031,6 @@
         "kind": "review",
         "verification": "pending",
         "excerpt": "In a time of spiritual deficit, there is great consolation in the fact that devotional music is on the rise.  More importantly, devotional music is shifting in form, ever amorphous, like a vision or visitation.  None of the ten albums"
-      },
-      "reason": "no_exact_recent_catalog_match"
-    },
-    {
-      "article": {
-        "source": "Saving Country Music",
-        "sourceId": "savingcountrymusic.com",
-        "sourceType": "editorial",
-        "genres": [
-          "Country"
-        ],
-        "title": "Album Review – Whitey Morgan and the 78’s – “Hell on the Highway”",
-        "url": "https://savingcountrymusic.com/album-review-whitey-morgan-and-the-78s-hell-on-the-highway/",
-        "tags": [
-          "Reviews",
-          "Ben Chapman",
-          "Dan Dugmore",
-          "Justin Francis",
-          "Kendell Marvel",
-          "Sam Morrow",
-          "Shooter Jennings",
-          "Whitey Morgan",
-          "Whitey Morgan and the 78's"
-        ],
-        "published": "2026-12-05T16:38:19+00:00",
-        "firstSeen": "2026-12-06T14:21:09.143831+00:00",
-        "kind": "review",
-        "verification": "pending",
-        "excerpt": "Some artists love to highlight their careers by keeping fans on their toes, being unpredictable, and crossing over into unexpected territory. For Whitey, it's all about refusing to come off the mountain, to slow down, or to change his sound. The post Album Review – Whitey Morgan and the 78’s – “Hell on the Highway” first appeared on Saving Country Music ."
-      },
-      "reason": "no_exact_recent_catalog_match"
-    },
-    {
-      "article": {
-        "source": "Louder",
-        "sourceId": "loudersound.com",
-        "sourceType": "editorial",
-        "genres": [
-          "Rock",
-          "Metal"
-        ],
-        "title": "Vote for the best metal song of 2026",
-        "url": "https://www.loudersound.com/music/tracks-singles/vote-for-the-best-metal-song-of-2026",
-        "tags": [
-          "Tracks & Singles",
-          "Music"
-        ],
-        "published": "2026-12-05T10:00:00+00:00",
-        "firstSeen": "2026-12-05T14:16:29.212650+00:00",
-        "kind": "recommendation",
-        "verification": "pending",
-        "excerpt": "From weekly champs Charlotte Wessels and Black Veil Brides, to massive names like Ghost, Megadeth and Bring Me The Horizon, we want to know which new songs ruled your listening habits in 2026"
-      },
-      "reason": "manual_extraction_required"
-    },
-    {
-      "article": {
-        "source": "Pitchfork",
-        "sourceId": "pitchfork.com",
-        "sourceType": "editorial",
-        "genres": [
-          "Indie",
-          "Pop",
-          "Hip-hop",
-          "Rock",
-          "Electronica",
-          "Metal"
-        ],
-        "title": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-        "url": "https://pitchfork.com/reviews/albums/various-artists-grand-theft-auto-vi-the-album-deluxe-edition/",
-        "tags": [
-          "Reviews / Albums"
-        ],
-        "published": "2026-12-05T05:00:00+00:00",
-        "firstSeen": "2026-12-05T14:16:29.212650+00:00",
-        "kind": "review",
-        "verification": "pending",
-        "excerpt": "Lana Del Rey, Travis Scott, 100 gecs, and many more contribute unreleased songs to soundtrack the monocultural event of the year. It’s a snapshot of what’s popular now and what will be popular for years to come."
-      },
-      "reason": "manual_extraction_required"
-    },
-    {
-      "article": {
-        "source": "A Closer Listen",
-        "sourceId": "acloserlisten.com",
-        "sourceType": "editorial",
-        "genres": [
-          "Ambient",
-          "Electronica"
-        ],
-        "title": "ACL 2026 ~ The Year’s Best Ukrainian Music",
-        "url": "https://acloserlisten.com/2026/12/05/acl-2026-the-years-best-ukrainian-music/",
-        "tags": [
-          "Featured Articles",
-          "Alexander Stratonov",
-          "broadcast",
-          "Daniela Mars",
-          "Falt",
-          "fluid audio",
-          "I Shall Sing Until My Land Is Free",
-          "Intervals Suite No. 5 Op 13",
-          "ken=en",
-          "Kirill Nikolai",
-          "kyrvite",
-          "Natalia Tsupryk",
-          "npocmiu",
-          "Perseverantia",
-          "Protected",
-          "Protected from the Homeland",
-          "Ptastvo",
-          "Records from Mars",
-          "Solemnelle",
-          "Staalplaat",
-          "The Grit",
-          "Travis Goes Deep",
-          "Travis or Alice",
-          "ummsbiaus",
-          "Vadim Neselovskyi",
-          "Vil'na"
-        ],
-        "published": "2026-12-05T00:01:27+00:00",
-        "firstSeen": "2026-12-05T14:16:29.212650+00:00",
-        "kind": "review",
-        "verification": "pending",
-        "excerpt": "2026 was yet another horrible year for Ukrainian security, which makes the emergence of so much vibrant music not only a miracle, but a statement. Gianmarco continues to cover the scene monthly in Ukrainian Field Notes, which this year yielded"
       },
       "reason": "no_exact_recent_catalog_match"
     }
