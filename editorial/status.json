@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-13T19:52:24.254771+00:00",
-  "total": 3483,
-  "candidates": 75,
+  "updated": "2026-12-14T22:25:41.502161+00:00",
+  "total": 3620,
+  "candidates": 71,
   "sources": [
     {
       "id": "pitchfork.com",
@@ -120,8 +120,8 @@
     },
     {
       "id": "decibelmagazine.com",
-      "count": 10,
-      "status": "ok"
+      "count": 0,
+      "status": "no_feed"
     },
     {
       "id": "metalinjection.net",
@@ -175,8 +175,8 @@
     },
     {
       "id": "drumandbass.nl",
-      "count": 0,
-      "status": "Empty feed"
+      "count": 10,
+      "status": "ok"
     },
     {
       "id": "acloserlisten.com",
