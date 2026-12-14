@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T19:52:44.013902+00:00",
+  "updated": "2026-12-14T22:26:02.825746+00:00",
   "method": "Exact recent iTunes catalog match; editorial endorsement not verified",
   "releases": [
     {
@@ -95,29 +95,6 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "Umbra Conscientia",
-      "title": "The Shine of Thagirion",
-      "releaseDate": "2026-12-09",
-      "genre": "Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0d/32/74/0d3274ed-289c-f8d8-7389-4b8ebc0b27cf/artwork.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/the-shine-of-thagirion/6838922443?uo=4",
-      "catalogId": 6838922443,
-      "articles": [
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "Umbra Conscientia – The Shine of Thagirion Review",
-          "url": "https://www.angrymetalguy.com/umbra-conscientia-the-shine-of-thagirion-review/",
-          "published": "2026-12-07T16:19:03+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
       "artist": "Jake E",
       "title": "You Will Never Hear Me Change My Story",
       "releaseDate": "2026-12-08",
@@ -187,29 +164,6 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "Haxprocess",
-      "title": "Endlessly Flowing Cascades of Grief",
-      "releaseDate": "2026-12-04",
-      "genre": "Death Metal/Black Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/52/40/2352407b-f202-0fd7-acd5-76301dbd690b/612789666959.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/endlessly-flowing-cascades-of-grief/6811971881?uo=4",
-      "catalogId": 6811971881,
-      "articles": [
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "Haxprocess – Endlessly Flowing Cascades of Grief Review",
-          "url": "https://www.angrymetalguy.com/haxprocess-endlessly-flowing-cascades-of-grief-review/",
-          "published": "2026-12-07T11:43:07+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
       "artist": "Scotch Rolex",
       "title": "崩れた記録 Kuzureta Kiroku",
       "releaseDate": "2026-12-03",
@@ -249,29 +203,6 @@
           "title": "Contrarian – Escaping Depravity Review",
           "url": "https://www.angrymetalguy.com/contrarian-escaping-depravity-review/",
           "published": "2026-12-11T20:51:26+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "La Tène",
-      "title": "Melnetta / Tardive",
-      "releaseDate": "2026-11-27",
-      "genre": "New Age",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/7e/9d/117e9d90-169c-bb5d-e82c-c0e222e97d95/4062548152630.png/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/melnetta-tardive/6810694373?uo=4",
-      "catalogId": 6810694373,
-      "articles": [
-        {
-          "source": "The Quietus",
-          "sourceId": "thequietus.com",
-          "sourceType": "editorial",
-          "title": "La Tène – Melnetta / Tardive",
-          "url": "https://thequietus.com/quietus-reviews/la-tene-melnetta-tardive/",
-          "published": "2026-12-07T06:00:00+00:00",
           "kind": "review"
         }
       ],
