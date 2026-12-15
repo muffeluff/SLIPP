@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T04:30:00Z",
+  "updated": "2026-12-15T04:34:08Z",
   "releases": [
     {
       "artist": "Hammock",
@@ -134,7 +134,17 @@
     {
       "artist": "Archon Angel",
       "title": "Beyond The Grave",
-      "articles": []
+      "articles": [
+        {
+          "source": "MelodicRock.it",
+          "title": "Archon Angel – Beyond the Grave – Recensione",
+          "url": "https://www.melodicrock.it/2026/12/archon-angel-beyond-the-grave-recensione/",
+          "published": "2026-12-11",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-web-match"
+        }
+      ]
     },
     {
       "artist": "RYUJIN",
