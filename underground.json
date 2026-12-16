@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:28:37.760079+00:00",
+  "updated": "2026-12-16T16:16:15.553230+00:00",
   "releaseDate": "2026-12-11",
   "windowStart": "2026-12-05",
   "genres": {
@@ -94,16 +94,32 @@
         "url": "https://music.apple.com/de/album/bastard-happiness-ep/6794110554?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/f6/6e/31f66e57-e20c-f840-6601-0caa057b98d4/cover_10370257.jpg/170x170bb.png",
-        "rank": 8,
+        "rank": 9,
         "country": "de",
         "signals": {
-          "de": 93
+          "de": 92
         },
-        "score": 93,
+        "score": 92,
         "articles": []
       }
     ],
     "House": [
+      {
+        "artist": "Nira",
+        "title": "Hors saison",
+        "releaseDate": "2026-12-05",
+        "url": "https://music.apple.com/us/album/hors-saison/6843315504?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/72/d7/e672d7a9-dc21-7d77-ebb8-7ed1f5d1cb2e/7333613322171.jpg/170x170bb.png",
+        "rank": 18,
+        "country": "us",
+        "signals": {
+          "us": 83,
+          "de": 80
+        },
+        "score": 163,
+        "articles": []
+      },
       {
         "artist": "Ronare",
         "title": "Signature - EP",
@@ -115,9 +131,9 @@
         "country": "fr",
         "signals": {
           "fr": 80,
-          "jp": 60
+          "jp": 49
         },
-        "score": 140,
+        "score": 129,
         "articles": []
       },
       {
@@ -127,13 +143,13 @@
         "url": "https://music.apple.com/gb/album/trance/6835881234?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/71/27/ef712760-2d6e-06a8-a5cd-7bbcd6480e88/4069472019367_3000.jpg/170x170bb.png",
-        "rank": 60,
+        "rank": 64,
         "country": "gb",
         "signals": {
-          "gb": 41,
-          "de": 75
+          "gb": 37,
+          "de": 64
         },
-        "score": 116,
+        "score": 101,
         "articles": []
       },
       {
@@ -143,42 +159,27 @@
         "url": "https://music.apple.com/no/album/built-on-this/6835542243?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/20/15/0e2015bb-f861-b416-564e-288145a49887/708208670475_cover.jpg/170x170bb.png",
-        "rank": 1,
+        "rank": 2,
         "country": "no",
         "signals": {
-          "no": 100
+          "no": 99
         },
-        "score": 100,
+        "score": 99,
         "articles": []
       },
       {
-        "artist": "dannylovesfriday",
-        "title": "MMXV: I",
-        "releaseDate": "2026-12-10",
-        "url": "https://music.apple.com/no/album/mmxv-i/6837042642?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/78/16/af7816d7-ea1a-4f35-30f4-55a3a2631caf/artwork.jpg/170x170bb.png",
-        "rank": 6,
-        "country": "no",
-        "signals": {
-          "no": 95
-        },
-        "score": 95,
-        "articles": []
-      },
-      {
-        "artist": "Various Artists",
-        "title": "Poker Flat Selected Cuts, Vol. 01",
+        "artist": "Korey (UK)",
+        "title": "Like the Way - EP",
         "releaseDate": "2026-12-11",
-        "url": "https://music.apple.com/se/album/poker-flat-selected-cuts-vol-01/6836389933?uo=2",
+        "url": "https://music.apple.com/jp/album/like-the-way-ep/6842427909?uo=2",
         "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/b0/b8/ddb0b838-69b2-a767-5e8d-7ac22538e35a/cover.jpg/170x170bb.png",
-        "rank": 8,
-        "country": "se",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/2c/f8/9a2cf8c6-f066-bbb7-778b-aaacd79bff17/cover.jpg/170x170bb.png",
+        "rank": 5,
+        "country": "jp",
         "signals": {
-          "se": 93
+          "jp": 96
         },
-        "score": 93,
+        "score": 96,
         "articles": []
       }
     ],
@@ -194,10 +195,10 @@
         "country": "us",
         "signals": {
           "us": 93,
-          "gb": 90,
+          "gb": 88,
           "jp": 98
         },
-        "score": 281,
+        "score": 279,
         "articles": []
       },
       {
@@ -211,9 +212,9 @@
         "country": "us",
         "signals": {
           "us": 80,
-          "gb": 98
+          "gb": 96
         },
-        "score": 178,
+        "score": 176,
         "articles": []
       },
       {
@@ -270,14 +271,14 @@
         "url": "https://music.apple.com/us/album/vega/6807538696?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/f0/e0/58f0e0bb-e814-09c6-a2a7-69eb11de8778/5050580881372.png/170x170bb.png",
-        "rank": 66,
+        "rank": 71,
         "country": "us",
         "signals": {
-          "us": 35,
-          "gb": 74,
+          "us": 30,
+          "gb": 71,
           "fr": 93
         },
-        "score": 202,
+        "score": 194,
         "articles": []
       },
       {
@@ -287,13 +288,13 @@
         "url": "https://music.apple.com/us/album/securing-the-trajectory/6839231687?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/25/2e/40/252e4050-21a2-3ff4-e5ad-956f2fdfb042/8721639894885.png/170x170bb.png",
-        "rank": 25,
+        "rank": 30,
         "country": "us",
         "signals": {
-          "us": 76,
-          "de": 83
+          "us": 71,
+          "de": 80
         },
-        "score": 159,
+        "score": 151,
         "articles": []
       },
       {
@@ -303,12 +304,12 @@
         "url": "https://music.apple.com/gb/album/crowdx003-swarm-intelligence/6842410283?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/88/3d/bf883de9-6af7-6310-af35-b12e38acf985/711641380450.jpg/170x170bb.png",
-        "rank": 12,
+        "rank": 15,
         "country": "gb",
         "signals": {
-          "gb": 89
+          "gb": 86
         },
-        "score": 89,
+        "score": 86,
         "articles": []
       },
       {
@@ -318,12 +319,12 @@
         "url": "https://music.apple.com/gb/album/mty-x-le-tour-du-monde-en-80-jours/6836843525?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/41/80/48418011-bbad-043b-cbfe-06503baeda54/cover.jpg/170x170bb.png",
-        "rank": 13,
+        "rank": 16,
         "country": "gb",
         "signals": {
-          "gb": 88
+          "gb": 85
         },
-        "score": 88,
+        "score": 85,
         "articles": []
       },
       {
@@ -333,12 +334,12 @@
         "url": "https://music.apple.com/gb/album/backside-ep/6827507501?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/6a/ad/506aad50-fb33-4fa5-67fa-49aab5ecc9d3/8721639478078.png/170x170bb.png",
-        "rank": 17,
+        "rank": 20,
         "country": "gb",
         "signals": {
-          "gb": 84
+          "gb": 81
         },
-        "score": 84,
+        "score": 81,
         "articles": []
       }
     ],
@@ -350,15 +351,15 @@
         "url": "https://music.apple.com/us/album/this-one-is-for-all-the-ravers-ep/6840031004?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/6e/0f/8a6e0f40-e61c-cadc-eae7-59d8a3b52af3/823375629924_Cover.jpg/170x170bb.png",
-        "rank": 13,
+        "rank": 21,
         "country": "us",
         "signals": {
-          "us": 88,
-          "gb": 100,
-          "de": 83,
-          "jp": 49
+          "us": 80,
+          "gb": 98,
+          "de": 81,
+          "jp": 47
         },
-        "score": 320,
+        "score": 306,
         "articles": []
       },
       {
@@ -368,12 +369,12 @@
         "url": "https://music.apple.com/gb/album/the-path-ep/6836891803?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/db/a9/bfdba9ed-2928-958a-1254-492def93c601/cover.jpg/170x170bb.png",
-        "rank": 8,
+        "rank": 10,
         "country": "gb",
         "signals": {
-          "gb": 93
+          "gb": 91
         },
-        "score": 93,
+        "score": 91,
         "articles": []
       },
       {
@@ -383,27 +384,12 @@
         "url": "https://music.apple.com/jp/album/jewel-box-of-new-ideas/6844263070?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c3/52/50/c3525001-a37c-eaeb-856e-6f2f065d31d7/5063857899765_cover.jpg/170x170bb.png",
-        "rank": 30,
+        "rank": 32,
         "country": "jp",
         "signals": {
-          "jp": 71
+          "jp": 69
         },
-        "score": 71,
-        "articles": []
-      },
-      {
-        "artist": "ScrappyVibes",
-        "title": "giving up was never an option.",
-        "releaseDate": "2026-12-08",
-        "url": "https://music.apple.com/us/album/giving-up-was-never-an-option/6846134257?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/52/fa/3852fa2b-370d-dafd-0f3e-3781d148c876/717400047855_cover.jpg/170x170bb.png",
-        "rank": 38,
-        "country": "us",
-        "signals": {
-          "us": 63
-        },
-        "score": 63,
+        "score": 69,
         "articles": []
       },
       {
@@ -413,12 +399,27 @@
         "url": "https://music.apple.com/jp/album/what-i-am/6836307701?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/f9/72/9bf97290-9e86-bcdf-f125-9bbbab6208e1/5063857874540_cover.jpg/170x170bb.png",
-        "rank": 39,
+        "rank": 41,
         "country": "jp",
         "signals": {
-          "jp": 62
+          "jp": 60
         },
-        "score": 62,
+        "score": 60,
+        "articles": []
+      },
+      {
+        "artist": "ScrappyVibes",
+        "title": "giving up was never an option.",
+        "releaseDate": "2026-12-08",
+        "url": "https://music.apple.com/us/album/giving-up-was-never-an-option/6846134257?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/52/fa/3852fa2b-370d-dafd-0f3e-3781d148c876/717400047855_cover.jpg/170x170bb.png",
+        "rank": 45,
+        "country": "us",
+        "signals": {
+          "us": 56
+        },
+        "score": 56,
         "articles": []
       }
     ],
@@ -430,17 +431,17 @@
         "url": "https://music.apple.com/us/album/room-for-the-elephant/6833570173?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d1/5c/5a/d15c5a34-d509-61aa-11dc-7aa317f6e6a7/4069472018117_3000.jpg/170x170bb.png",
-        "rank": 4,
+        "rank": 20,
         "country": "us",
         "signals": {
-          "us": 97,
-          "gb": 95,
+          "us": 81,
+          "gb": 92,
           "se": 98,
-          "de": 99,
-          "fr": 96,
-          "au": 100
+          "de": 98,
+          "fr": 92,
+          "au": 99
         },
-        "score": 585,
+        "score": 560,
         "articles": []
       },
       {
@@ -450,15 +451,33 @@
         "url": "https://music.apple.com/us/album/schattenstimme-soundtrack-for-a-missing-movie/6827087233?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/c0/f4/43c0f45b-2e3e-9f40-cfca-ca74a658c912/4251804155717_cover.jpg/170x170bb.png",
-        "rank": 91,
+        "rank": 7,
         "country": "us",
         "signals": {
-          "us": 10,
-          "gb": 81,
-          "fr": 87,
-          "jp": 88
+          "us": 94,
+          "gb": 78,
+          "fr": 99,
+          "jp": 81
         },
-        "score": 266,
+        "score": 352,
+        "articles": []
+      },
+      {
+        "artist": "Alva Noto",
+        "title": "Lichtstimme (Soundtrack For A Missing Movie)",
+        "releaseDate": "2026-12-11",
+        "url": "https://music.apple.com/us/album/lichtstimme-soundtrack-for-a-missing-movie/6827938985?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/0d/39/960d39db-ab37-e2dd-ab11-0a228245faca/4251804155687_cover.jpg/170x170bb.png",
+        "rank": 6,
+        "country": "us",
+        "signals": {
+          "us": 95,
+          "gb": 76,
+          "fr": 96,
+          "jp": 80
+        },
+        "score": 347,
         "articles": []
       },
       {
@@ -472,26 +491,9 @@
         "country": "no",
         "signals": {
           "no": 94,
-          "de": 89
+          "de": 86
         },
-        "score": 183,
-        "articles": []
-      },
-      {
-        "artist": "Alva Noto",
-        "title": "Lichtstimme (Soundtrack For A Missing Movie)",
-        "releaseDate": "2026-12-11",
-        "url": "https://music.apple.com/us/album/lichtstimme-soundtrack-for-a-missing-movie/6827938985?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/0d/39/960d39db-ab37-e2dd-ab11-0a228245faca/4251804155687_cover.jpg/170x170bb.png",
-        "rank": 90,
-        "country": "us",
-        "signals": {
-          "us": 11,
-          "gb": 79,
-          "jp": 87
-        },
-        "score": 177,
+        "score": 180,
         "articles": []
       },
       {
@@ -512,18 +514,33 @@
     ],
     "Downtempo": [
       {
+        "artist": "Teamfight Tactics Music, DJ Sona & Lofi Girl",
+        "title": "Prismatic Tour (Lofi Girl Remixes) - EP",
+        "releaseDate": "2026-12-09",
+        "url": "https://music.apple.com/de/album/prismatic-tour-lofi-girl-remixes-ep/6842391338?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/3e/d9/713ed9dd-8749-3b06-25c6-53e74fc7b8fb/ticket.bhwlrvrj.jpg/170x170bb.png",
+        "rank": 3,
+        "country": "de",
+        "signals": {
+          "de": 98
+        },
+        "score": 98,
+        "articles": []
+      },
+      {
         "artist": "Dawn Again",
         "title": "All Day I Dream About Schooners - EP",
         "releaseDate": "2026-12-11",
         "url": "https://music.apple.com/de/album/all-day-i-dream-about-schooners-ep/6815582103?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/1f/5b/d01f5b87-11c5-c6a3-d774-e9e96fe42c7b/4070335102768.jpg/170x170bb.png",
-        "rank": 16,
+        "rank": 17,
         "country": "de",
         "signals": {
-          "de": 85
+          "de": 84
         },
-        "score": 85,
+        "score": 84,
         "articles": []
       },
       {
@@ -548,12 +565,12 @@
         "url": "https://music.apple.com/us/album/natteravn/6843171984?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/7e/43/9e7e4327-4c0b-4dcf-12e7-6dc939e94e53/artwork.jpg/170x170bb.png",
-        "rank": 41,
+        "rank": 49,
         "country": "us",
         "signals": {
-          "us": 60
+          "us": 52
         },
-        "score": 60,
+        "score": 52,
         "articles": []
       },
       {
@@ -563,12 +580,12 @@
         "url": "https://music.apple.com/us/album/organic-structures/6842742855?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/f7/81/d7f7812e-b8cf-d045-8500-43f198f95b83/artwork.jpg/170x170bb.png",
-        "rank": 73,
+        "rank": 79,
         "country": "us",
         "signals": {
-          "us": 28
+          "us": 22
         },
-        "score": 28,
+        "score": 22,
         "articles": []
       }
     ],
@@ -580,13 +597,13 @@
         "url": "https://music.apple.com/gb/album/instrumentals-ii/6840068653?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/c5/09/8bc50942-3f3a-c584-22d6-6f85a4120932/artwork.jpg/170x170bb.png",
-        "rank": 24,
+        "rank": 26,
         "country": "gb",
         "signals": {
-          "gb": 77,
-          "de": 73
+          "gb": 75,
+          "de": 72
         },
-        "score": 150,
+        "score": 147,
         "articles": []
       },
       {
@@ -626,27 +643,27 @@
         "url": "https://music.apple.com/jp/album/y4k2-ep/6838204138?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/b8/62/f7b862dc-e5b9-53b9-44d8-38f1feece76b/4500000097728.jpg/170x170bb.png",
-        "rank": 4,
+        "rank": 9,
         "country": "jp",
         "signals": {
-          "jp": 97
+          "jp": 92
         },
-        "score": 97,
+        "score": 92,
         "articles": []
       },
       {
-        "artist": "UwU Underground",
-        "title": "APT Tales Vol IV: The State Eats, The People Are Meat",
-        "releaseDate": "2026-12-07",
-        "url": "https://music.apple.com/us/album/apt-tales-vol-iv-the-state-eats-the-people-are-meat/6844730655?uo=2",
+        "artist": "ハレトキドキ",
+        "title": "Y4K - EP",
+        "releaseDate": "2026-12-09",
+        "url": "https://music.apple.com/jp/album/y4k-ep/6838200570?uo=2",
         "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/f9/66/45f966a8-00c4-2c6d-4f8f-21a1769dda14/artwork.jpg/170x170bb.png",
-        "rank": 5,
-        "country": "us",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/f2/4c/d7f24c65-40c8-35c3-e45f-07ecad8788d7/4500000097711.jpg/170x170bb.png",
+        "rank": 10,
+        "country": "jp",
         "signals": {
-          "us": 96
+          "jp": 91
         },
-        "score": 96,
+        "score": 91,
         "articles": []
       }
     ],
@@ -658,12 +675,12 @@
         "url": "https://music.apple.com/de/album/klimax/6844232786?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/fb/82/3ffb8262-3d35-d9a6-8f17-57d1f810571d/cover_4068992895796.jpg/170x170bb.png",
-        "rank": 2,
+        "rank": 4,
         "country": "de",
         "signals": {
-          "de": 99
+          "de": 97
         },
-        "score": 99,
+        "score": 97,
         "articles": []
       }
     ],
@@ -675,12 +692,12 @@
         "url": "https://music.apple.com/us/album/private-firmament-lifelight-ep/6842108551?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/ca/c5/55cac55f-7c7c-89d5-88a4-ecb523991ca8/823375636175_Cover.jpg/170x170bb.png",
-        "rank": 1,
+        "rank": 4,
         "country": "us",
         "signals": {
-          "us": 100
+          "us": 97
         },
-        "score": 100,
+        "score": 97,
         "articles": []
       }
     ],
@@ -707,12 +724,12 @@
         "url": "https://music.apple.com/us/album/brok-the-nomad-season-1-soundtracks-ep/6844247387?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/82/e0/2482e029-a7e8-26d9-7d84-cccf37b7dd83/artwork.jpg/170x170bb.png",
-        "rank": 6,
+        "rank": 10,
         "country": "us",
         "signals": {
-          "us": 95
+          "us": 91
         },
-        "score": 95,
+        "score": 91,
         "articles": []
       }
     ],
@@ -724,12 +741,12 @@
         "url": "https://music.apple.com/us/album/certified-stomper-vol-1-ep/6833565297?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/b4/84/acb48483-e09d-27a2-f23f-965f5486d5ad/708208626458_cover.jpg/170x170bb.png",
-        "rank": 1,
+        "rank": 2,
         "country": "us",
         "signals": {
-          "us": 100
+          "us": 99
         },
-        "score": 100,
+        "score": 99,
         "articles": []
       },
       {
@@ -739,12 +756,12 @@
         "url": "https://music.apple.com/us/album/ultimate-acemas-trax/6843203101?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/2f/cf/452fcfc8-a886-9039-c763-34d0f603b6aa/7333613317238.jpg/170x170bb.png",
-        "rank": 6,
+        "rank": 8,
         "country": "us",
         "signals": {
-          "us": 95
+          "us": 93
         },
-        "score": 95,
+        "score": 93,
         "articles": []
       },
       {
@@ -754,12 +771,12 @@
         "url": "https://music.apple.com/us/album/ultimate-electro-acemas/6844954964?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/53/3f/34533f34-a883-a32a-65a4-c70d5e4994ff/7333613397438.jpg/170x170bb.png",
-        "rank": 10,
+        "rank": 12,
         "country": "us",
         "signals": {
-          "us": 91
+          "us": 89
         },
-        "score": 91,
+        "score": 89,
         "articles": []
       }
     ]
@@ -785,7 +802,7 @@
     },
     "House": {
       "successfulCharts": 8,
-      "eligible": 17,
+      "eligible": 20,
       "selected": 5,
       "matched": 0
     },
@@ -797,7 +814,7 @@
     },
     "Techno": {
       "successfulCharts": 8,
-      "eligible": 11,
+      "eligible": 9,
       "selected": 5,
       "matched": 0
     },
@@ -815,8 +832,8 @@
     },
     "Downtempo": {
       "successfulCharts": 8,
-      "eligible": 4,
-      "selected": 4,
+      "eligible": 5,
+      "selected": 5,
       "matched": 0
     },
     "Electronica": {
