@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-16T01:05:06.030513+00:00",
-  "total": 3789,
-  "candidates": 74,
+  "updated": "2026-12-16T15:56:03.158434+00:00",
+  "total": 3892,
+  "candidates": 75,
   "sources": [
     {
       "id": "pitchfork.com",
@@ -150,8 +150,8 @@
     },
     {
       "id": "electronicsound.co.uk",
-      "count": 10,
-      "status": "ok"
+      "count": 0,
+      "status": "Empty feed"
     },
     {
       "id": "daily.bandcamp.com",
@@ -175,8 +175,8 @@
     },
     {
       "id": "drumandbass.nl",
-      "count": 10,
-      "status": "ok"
+      "count": 0,
+      "status": "Empty feed"
     },
     {
       "id": "acloserlisten.com",
