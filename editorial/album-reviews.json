@@ -1,10 +1,20 @@
 {
-  "updated": "2026-12-15T04:34:08Z",
+  "updated": "2026-12-16T04:25:21Z",
   "releases": [
     {
       "artist": "Hammock",
       "title": "A Moonrise Was the Second Coming",
-      "articles": []
+      "articles": [
+        {
+          "source": "Sputnikmusic",
+          "title": "Hammock – A Moonrise Was the Second Coming",
+          "url": "https://www.sputnikmusic.com/review/91626/Hammock-A-Moonrise-Was-the-Second-Coming/",
+          "published": "2026-12-12",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-web-match"
+        }
+      ]
     },
     {
       "artist": "Throwing Muses",
