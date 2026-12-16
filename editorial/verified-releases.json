@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:05:28.071469+00:00",
+  "updated": "2026-12-16T15:56:32.901040+00:00",
   "method": "Exact recent iTunes catalog match; editorial endorsement not verified",
   "releases": [
     {
@@ -180,29 +180,6 @@
           "title": "Pharaoh Overlord – 7",
           "url": "https://thequietus.com/quietus-reviews/pharaoh-overlord-7-review/",
           "published": "2026-12-15T06:00:00+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Abstract Concrete",
-      "title": "Guilty Buildings",
-      "releaseDate": "2026-11-19",
-      "genre": "Alternative",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/8c/a0/e68ca001-361b-c2c8-f113-982aba63791e/cover.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/guilty-buildings/6828509203?uo=4",
-      "catalogId": 6828509203,
-      "articles": [
-        {
-          "source": "The Quietus",
-          "sourceId": "thequietus.com",
-          "sourceType": "editorial",
-          "title": "Abstract Concrete – Guilty Buildings",
-          "url": "https://thequietus.com/quietus-reviews/abstract-concrete-guilty-buildings-review/",
-          "published": "2026-12-09T06:00:00+00:00",
           "kind": "review"
         }
       ],
