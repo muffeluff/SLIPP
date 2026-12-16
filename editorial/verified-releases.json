@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T22:26:02.825746+00:00",
+  "updated": "2026-12-16T01:05:28.071469+00:00",
   "method": "Exact recent iTunes catalog match; editorial endorsement not verified",
   "releases": [
     {
@@ -141,52 +141,6 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "Eleine",
-      "title": "The Water Taste Of Blood",
-      "releaseDate": "2026-12-04",
-      "genre": "Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/e6/f4/5ce6f421-bb4e-07a3-3017-e7b979cd82ea/4251981716367.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/the-water-taste-of-blood/6774806239?uo=4",
-      "catalogId": 6774806239,
-      "articles": [
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "Eleine – The Water Taste of Blood Review",
-          "url": "https://www.angrymetalguy.com/eleine-the-water-taste-of-blood-review/",
-          "published": "2026-12-08T12:09:37+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Scotch Rolex",
-      "title": "崩れた記録 Kuzureta Kiroku",
-      "releaseDate": "2026-12-03",
-      "genre": "Electronic",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/bc/36/cabc365e-40ab-49c3-7ed3-aa8421cdc33c/17471.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/%E5%B4%A9%E3%82%8C%E3%81%9F%E8%A8%98%E9%8C%B2-kuzureta-kiroku/6829827673?uo=4",
-      "catalogId": 6829827673,
-      "articles": [
-        {
-          "source": "Bandcamp Daily",
-          "sourceId": "daily.bandcamp.com",
-          "sourceType": "editorial",
-          "title": "Scotch Rolex, “崩れた記録 Kuzureta Kiroku”",
-          "url": "https://daily.bandcamp.com/album-of-the-day/scotch-rolex-kuzureta-kiroku-review",
-          "published": "2026-12-08T14:47:16+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
       "artist": "Contrarian",
       "title": "Escaping Depravity",
       "releaseDate": "2026-11-27",
@@ -210,22 +164,22 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "Mohammad Syfkhan",
-      "title": "I Love You Ireland",
-      "releaseDate": "2026-11-23",
-      "genre": "Worldwide",
+      "artist": "Pharaoh Overlord",
+      "title": "7",
+      "releaseDate": "2026-11-20",
+      "genre": "Rock",
       "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/66/e2/9466e202-6f26-7970-2a6e-6901ce895ed8/17277.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/i-love-you-ireland/6813014212?uo=4",
-      "catalogId": 6813014212,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/41/e1/3841e1aa-815b-8ef4-8f0a-3ea8301216c0/17151.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/7/6804660032?uo=4",
+      "catalogId": 6804660032,
       "articles": [
         {
           "source": "The Quietus",
           "sourceId": "thequietus.com",
           "sourceType": "editorial",
-          "title": "Mohammad Syfkhan – I Love You Ireland",
-          "url": "https://thequietus.com/quietus-reviews/mohammad-syfkhan-i-love-you-ireland-review/",
-          "published": "2026-12-08T10:23:56+00:00",
+          "title": "Pharaoh Overlord – 7",
+          "url": "https://thequietus.com/quietus-reviews/pharaoh-overlord-7-review/",
+          "published": "2026-12-15T06:00:00+00:00",
           "kind": "review"
         }
       ],
