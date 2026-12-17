@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:56:32.901040+00:00",
+  "updated": "2026-12-17T11:38:18.520709+00:00",
   "method": "Exact recent iTunes catalog match; editorial endorsement not verified",
   "releases": [
     {
@@ -72,29 +72,6 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "Critical Fear",
-      "title": "Dark Fate",
-      "releaseDate": "2026-12-11",
-      "genre": "Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/1d/16/af1d16c4-b6d5-0202-3f87-32113e1a8e10/8715392265945.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/dark-fate/6815325438?uo=4",
-      "catalogId": 6815325438,
-      "articles": [
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "Critical Fear – Dark Fate Review",
-          "url": "https://www.angrymetalguy.com/critical-fear-dark-fate-review/",
-          "published": "2026-12-09T19:40:45+00:00",
-          "kind": "review"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
       "artist": "Jake E",
       "title": "You Will Never Hear Me Change My Story",
       "releaseDate": "2026-12-08",
@@ -118,6 +95,29 @@
       "independentSourceCount": 1
     },
     {
+      "artist": "Mayo Thompson",
+      "title": "Quiet Days in Cliché",
+      "releaseDate": "2026-12-04",
+      "genre": "Classical",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/b1/c0/fcb1c040-adcd-a5e4-8783-a2242fd649f9/781484078722.png/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/quiet-days-in-clich%C3%A9/6801711543?uo=4",
+      "catalogId": 6801711543,
+      "articles": [
+        {
+          "source": "The Quietus",
+          "sourceId": "thequietus.com",
+          "sourceType": "editorial",
+          "title": "Mayo Thompson – Quiet Days in Cliché",
+          "url": "https://thequietus.com/quietus-reviews/mayo-thompson-quiet-days-in-cliche-review/",
+          "published": "2026-12-17T06:00:00+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
+    {
       "artist": "Shane Butler",
       "title": "Heavy Debt",
       "releaseDate": "2026-12-04",
@@ -134,6 +134,29 @@
           "title": "Shane Butler, “Heavy Debt”",
           "url": "https://daily.bandcamp.com/album-of-the-day/shane-butler-heavy-debt-review",
           "published": "2026-12-10T15:59:34+00:00",
+          "kind": "review"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "NikNak",
+      "title": "Azul",
+      "releaseDate": "2026-11-27",
+      "genre": "Electronic",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/d9/d0/68d9d07a-ac5a-4e22-bc8c-3f6d77ee60e3/4062548151084.png/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/azul/6817385217?uo=4",
+      "catalogId": 6817385217,
+      "articles": [
+        {
+          "source": "The Quietus",
+          "sourceId": "thequietus.com",
+          "sourceType": "editorial",
+          "title": "NikNak – Azul",
+          "url": "https://thequietus.com/quietus-reviews/niknak-azul/",
+          "published": "2026-12-17T09:44:00+00:00",
           "kind": "review"
         }
       ],
