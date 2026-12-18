@@ -24,7 +24,7 @@ class FridayTests(unittest.TestCase):
             dict(artist='Artist',title='Title',artwork=self.row[4],releaseDate=self.date)])
         self.data=self.e,self.g,self.a
         self.before=Path('edition.json').read_bytes()
-        env=patch.dict(os.environ,REHEARSAL='false')
+        env=patch.dict(os.environ,REHEARSAL='false',INITIAL_RANKING='false')
         env.start()
         self.addCleanup(env.stop)
 
