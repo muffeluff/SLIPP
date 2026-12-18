@@ -1,7 +1,155 @@
 {
-  "updated": "2026-12-17T11:38:18.520709+00:00",
+  "updated": "2026-12-18T10:22:42.805307+00:00",
   "method": "Exact iTunes match; only individual verified review links are approved",
   "releases": [
+    {
+      "artist": "Neuroticfish",
+      "title": "Disorder",
+      "releaseDate": "2026-12-18",
+      "genre": "Electronic",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/b4/87/15b4871b-c620-315b-288d-b5f00962e6b5/cover_4068992864426.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/disorder/6830235128?uo=4",
+      "catalogId": 6830235128,
+      "articles": [
+        {
+          "source": "Reflections of Darkness",
+          "sourceId": "reflectionsofdarkness.com",
+          "sourceType": "editorial",
+          "title": "CD Review: Neuroticfish - Disorder",
+          "url": "https://www.reflectionsofdarkness.com/artists-k-o/24835-cd-review-neuroticfish-disorder",
+          "published": "2026-12-17T12:56:06+00:00",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
+        }
+      ],
+      "editorialVerification": "verified",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Knife",
+      "title": "Into Your Nightmare",
+      "releaseDate": "2026-12-18",
+      "genre": "Metal",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/65/b1/ed65b179-fc82-dbcd-4f11-a6f96672f442/810226381070.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/into-your-nightmare/6809503527?uo=4",
+      "catalogId": 6809503527,
+      "articles": [
+        {
+          "source": "Angry Metal Guy",
+          "sourceId": "angrymetalguy.com",
+          "sourceType": "editorial",
+          "title": "Knife – Into Your Nightmare Review",
+          "url": "https://www.angrymetalguy.com/knife-into-your-nightmare-review/",
+          "published": "2026-12-15T16:09:53+00:00",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
+        }
+      ],
+      "editorialVerification": "verified",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Iron Altar",
+      "title": "Psychosis",
+      "releaseDate": "2026-12-15",
+      "genre": "Metal",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/b2/98/63b298d4-203a-7204-0b7e-c0e9f58d7e8c/artwork.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/psychosis-single/6843670438?uo=4",
+      "catalogId": 6843670438,
+      "articles": [
+        {
+          "source": "Decibel",
+          "sourceId": "decibelmagazine.com",
+          "sourceType": "editorial",
+          "title": "Track Premiere: Iron Altar – “Psychosis”",
+          "url": "https://www.decibelmagazine.com/2026/12/14/track-premiere-iron-altar-psychosis/",
+          "published": "2026-12-14T20:00:48+00:00",
+          "kind": "premiere"
+        }
+      ],
+      "editorialVerification": "pending",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "On Fillmore",
+      "title": "Inferno",
+      "releaseDate": "2026-12-11",
+      "genre": "IDM/Experimental",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/cf/1b/22cf1b72-af57-4159-a690-eab21e66ec43/1278.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/inferno/6819718287?uo=4",
+      "catalogId": 6819718287,
+      "articles": [
+        {
+          "source": "The Quietus",
+          "sourceId": "thequietus.com",
+          "sourceType": "editorial",
+          "title": "On Fillmore – Inferno",
+          "url": "https://thequietus.com/quietus-reviews/on-fillmore-inferno-review/",
+          "published": "2026-12-18T06:00:00+00:00",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
+        }
+      ],
+      "editorialVerification": "verified",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Seid",
+      "title": "Dystopolis",
+      "releaseDate": "2026-12-11",
+      "genre": "Metal",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/10/03/38100396-c614-c404-be7b-9573937c3fb7/199890255628_cover.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/dystopolis/6821085505?uo=4",
+      "catalogId": 6821085505,
+      "articles": [
+        {
+          "source": "Angry Metal Guy",
+          "sourceId": "angrymetalguy.com",
+          "sourceType": "editorial",
+          "title": "Seid – Dystopolis Review",
+          "url": "https://www.angrymetalguy.com/seid-dystopolis-review/",
+          "published": "2026-12-17T13:17:07+00:00",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
+        }
+      ],
+      "editorialVerification": "verified",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Oklou & Rob",
+      "title": "In Waves (Original Soundtrack)",
+      "releaseDate": "2026-12-11",
+      "genre": "Soundtrack",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8f/a8/41/8fa8415b-7765-2f67-d4a7-c2fc21e289ea/075679551658.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/in-waves-original-soundtrack/6831750292?uo=4",
+      "catalogId": 6831750292,
+      "articles": [
+        {
+          "source": "Pitchfork",
+          "sourceId": "pitchfork.com",
+          "sourceType": "editorial",
+          "title": "In Waves (Original Soundtrack)",
+          "url": "https://pitchfork.com/reviews/albums/oklou-rob-in-waves-original-soundtrack/",
+          "published": "2026-12-15T05:02:00+00:00",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
+        }
+      ],
+      "editorialVerification": "verified",
+      "independentSourceCount": 1
+    },
     {
       "artist": "Nordjevel",
       "title": "Damnous",
@@ -53,54 +201,6 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "Void Sector Zero",
-      "title": "Dead Space Enigma",
-      "releaseDate": "2026-12-11",
-      "genre": "Death Metal/Black Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/89/f6/f589f6b8-3698-6618-9d64-7cdd6966406d/822603021356.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/dead-space-enigma/6804730833?uo=4",
-      "catalogId": 6804730833,
-      "articles": [
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "Void Sector Zero – Dead Space Enigma Review",
-          "url": "https://www.angrymetalguy.com/void-sector-zero-dead-space-enigma-review/",
-          "published": "2026-12-10T17:03:04+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Jake E",
-      "title": "You Will Never Hear Me Change My Story",
-      "releaseDate": "2026-12-08",
-      "genre": "Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/ac/b8/47acb8f7-c64b-caf5-cf7b-982f56253265/711641112983.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/you-will-never-hear-me-change-my-story-single/6833033192?uo=4",
-      "catalogId": 6833033192,
-      "articles": [
-        {
-          "source": "Decibel",
-          "sourceId": "decibelmagazine.com",
-          "sourceType": "editorial",
-          "title": "Track Premiere: JAKE E – “You Will Never Hear Me Change My Story”",
-          "url": "https://www.decibelmagazine.com/2026/12/10/track-premiere-jake-e-you-will-never-hear-me-change-my-story/",
-          "published": "2026-12-10T17:00:22+00:00",
-          "kind": "premiere"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
       "artist": "Mayo Thompson",
       "title": "Quiet Days in Cliché",
       "releaseDate": "2026-12-04",
@@ -126,22 +226,47 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "Shane Butler",
-      "title": "Heavy Debt",
+      "artist": "Silkworm",
+      "title": "Firewater (30th Anniversary Edition)",
       "releaseDate": "2026-12-04",
       "genre": "Alternative",
       "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/c3/4a/18c34a4b-b93c-5fca-199c-f6fcf9600be6/8721554626684.png/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/heavy-debt/6810370783?uo=4",
-      "catalogId": 6810370783,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/a8/dd/3ea8ddae-9131-a1ea-2255-a0c2a49cebc7/191401228374.png/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/firewater-30th-anniversary-edition/6844194306?uo=4",
+      "catalogId": 6844194306,
       "articles": [
         {
-          "source": "Bandcamp Daily",
-          "sourceId": "daily.bandcamp.com",
+          "source": "Pitchfork",
+          "sourceId": "pitchfork.com",
           "sourceType": "editorial",
-          "title": "Shane Butler, “Heavy Debt”",
-          "url": "https://daily.bandcamp.com/album-of-the-day/shane-butler-heavy-debt-review",
-          "published": "2026-12-10T15:59:34+00:00",
+          "title": "Firewater (30th Anniversary Edition)",
+          "url": "https://pitchfork.com/reviews/albums/silkworm-firewater-30th-anniversary-edition/",
+          "published": "2026-12-12T05:00:00+00:00",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
+        }
+      ],
+      "editorialVerification": "verified",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Don Toliver",
+      "title": "NITROUS",
+      "releaseDate": "2026-12-03",
+      "genre": "Hip-Hop/Rap",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/72/ff/6a72ffb8-10dc-4bea-5c33-31364776a3e2/075679547286.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/nitrous/6844289979?uo=4",
+      "catalogId": 6844289979,
+      "articles": [
+        {
+          "source": "Pitchfork",
+          "sourceId": "pitchfork.com",
+          "sourceType": "editorial",
+          "title": "NITROUS",
+          "url": "https://pitchfork.com/reviews/albums/don-toliver-nitrous/",
+          "published": "2026-12-16T05:02:00+00:00",
           "kind": "review",
           "verified": true,
           "verification": "editorial-feed-match"
@@ -217,6 +342,31 @@
           "title": "Pharaoh Overlord – 7",
           "url": "https://thequietus.com/quietus-reviews/pharaoh-overlord-7-review/",
           "published": "2026-12-15T06:00:00+00:00",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
+        }
+      ],
+      "editorialVerification": "verified",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Papillon de Nuit",
+      "title": "aporia",
+      "releaseDate": "2026-11-19",
+      "genre": "Alternative",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/7e/d6/6a7ed69b-d5c6-936a-fecc-eea0b892174e/artwork.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/aporia-single/6837039571?uo=4",
+      "catalogId": 6837039571,
+      "articles": [
+        {
+          "source": "Reflections of Darkness",
+          "sourceId": "reflectionsofdarkness.com",
+          "sourceType": "editorial",
+          "title": "CD Review: Papillon De Nuit - Aporia",
+          "url": "https://www.reflectionsofdarkness.com/artists-p-t/24817-cd-review-papillon-de-nuit-aporia",
+          "published": "2026-12-14T19:13:36+00:00",
           "kind": "review",
           "verified": true,
           "verification": "editorial-feed-match"
