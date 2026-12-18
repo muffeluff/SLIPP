@@ -3,6 +3,7 @@ on:
   schedule:
     - cron: '17 * * * 5'
     - cron: '17 22,23 * * 4'
+    - cron: '30 3,4 * * 5'
   workflow_dispatch:
     inputs:
       rehearsal:
@@ -26,81 +27,13 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Check Oslo schedule
-        id: gate
+          fetch-depth: 0
+      - name: Stage, publish and check live edition
         env:
-          EVENT: ${{ github.event_name }}
-          REHEARSAL_INPUT: ${{ inputs.rehearsal }}
+          REHEARSAL: ${{ inputs.rehearsal || false }}
         run: |
-          if [ "$EVENT" = workflow_dispatch ] && [ "$REHEARSAL_INPUT" = true ]; then
-            echo "go=true" >> "$GITHUB_OUTPUT"
-            echo "SLIPP_RELEASE_DATE=$(python -c 'import datetime as d; t=d.date.today(); print(t-d.timedelta(days=(t.weekday()-4)%7))')" >> "$GITHUB_ENV"
-            echo "REHEARSAL=true" >> "$GITHUB_ENV"
-          elif [ "$(date +%u)" = 5 ]; then
-            echo "go=true" >> "$GITHUB_OUTPUT"
-            echo "SLIPP_RELEASE_DATE=$(date +%F)" >> "$GITHUB_ENV"
-          elif [ "$EVENT" = workflow_dispatch ]; then
-            echo 'Live publication is only allowed on Oslo Fridays'
-            exit 1
-          fi
-      - name: Collect and validate Friday releases
-        if: steps.gate.outputs.go == 'true'
-        run: |
-          if [ "${REHEARSAL:-false}" != true ] && python -c 'import json,os; e=json.load(open("edition.json")); a=json.load(open("singles-audit.json")); g=json.load(open("genres.json")); s=json.load(open("staging/edition.json")); import sys; ready=e["date"]==a["targetDate"]==s["date"]==os.environ["SLIPP_RELEASE_DATE"] and len(g)==9 and "R&B" in g and "Norsk musikk" not in g and 1<=a["selected"]<=5 and a.get("selectedReleases"); sys.exit(0 if ready else 1)'; then
-            echo 'Current Friday already published'
-            exit 0
-          fi
-          pip install requests beautifulsoup4 feedparser
-          mkdir -p "$RUNNER_TEMP/slipp-prior"
-          cp edition.json genres.json "$RUNNER_TEMP/slipp-prior/"
-          cp archive/index.json "$RUNNER_TEMP/slipp-prior/index.json"
-          python scripts/production_album_feeds.py
-          python scripts/production_editorial.py || echo 'Optional editorial collection failed; continuing'
-          albums_status=0
-          singles_status=0
-          python scripts/production_albums.py || albums_status=$?
-          python scripts/production_singles.py || singles_status=$?
-          if [ "$albums_status" -ne 0 ] || [ "$singles_status" -ne 0 ]; then
-            echo "::error::Collection failed (albums=$albums_status singles=$singles_status). Previous edition preserved."
-            exit 1
-          fi
-          python - <<'PY'
-          import json
-          from pathlib import Path
-          g=json.loads(Path('genres.json').read_text())
-          g.pop('Norsk musikk',None)
-          Path('genres.json').write_text(json.dumps(g,ensure_ascii=False,indent=2)+'\n')
-          e=json.loads(Path('edition.json').read_text())
-          e['sections']=[s for s in e['sections'] if not s['title'].startswith('Norsk musikk')]
-          Path('edition.json').write_text(json.dumps(e,ensure_ascii=False,indent=2)+'\n')
-          PY
-          python scripts/production_validate.py
-          mkdir -p staging
-          cp edition.json genres.json singles-audit.json staging/
-          cp editorial/album-reviews.json staging/
-          if [ "${REHEARSAL:-false}" = true ]; then
-            echo 'Rehearsal only: no production push'
-            exit 0
-          fi
-          python - <<'PY'
-          import json,os,shutil,subprocess
-          from pathlib import Path
-          prior=Path(os.environ['RUNNER_TEMP'])/'slipp-prior'
-          old=json.loads((prior/'edition.json').read_text())
-          new=json.loads(Path('edition.json').read_text())
-          index=json.loads((prior/'index.json').read_text())
-          if old['date']!=new['date']:
-              stamp=old['date']
-              ep='archive/'+stamp+'.json'
-              gp='archive/'+stamp+'-genres.json'
-              shutil.copyfile(prior/'edition.json',ep)
-              shutil.copyfile(prior/'genres.json',gp)
-              index=[x for x in index if x['date']!=stamp]+[dict(date=stamp,edition=ep,genres=gp)]
-              subprocess.run(['git','add',ep,gp],check=True)
-          Path('archive/index.json').write_text(json.dumps(index,ensure_ascii=False,indent=2)+'\n')
-          PY
+          python scripts/test_friday.py
           git config user.name "SLIPP staging"
           git config user.email "actions@users.noreply.github.com"
-          git add staging/edition.json staging/genres.json staging/singles-audit.json staging/album-reviews.json edition.json genres.json singles-audit.json editorial/album-reviews.json archive/index.json
-          git diff --cached --quiet || git commit -m "Publish verified Friday edition"
-          git push origin HEAD:main
+          python -m pip install requests beautifulsoup4 feedparser
+          python scripts/friday.py

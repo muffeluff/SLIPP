@@ -1,0 +1,79 @@
+import datetime as dt
+import json,os,tempfile,unittest
+from pathlib import Path
+from unittest.mock import patch
+import friday as f
+
+class FridayTests(unittest.TestCase):
+    def setUp(self):
+        tmp=tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.addCleanup(os.chdir,os.getcwd())
+        os.chdir(tmp.name)
+        for d in ('archive','editorial','staging'):Path(d).mkdir()
+        Path('archive/index.json').write_text('[]')
+        Path('edition.json').write_text('{"date":"2026-12-11"}')
+        Path('genres.json').write_text('{}')
+        self.date='2026-12-18'
+        self.row=['Artist','Title','Pop','','https://i.scdn.co/example',{'releaseDate':self.date}]
+        self.g={g:[dict(date=self.date,items=[self.row] if g=='Pop' else [])] for g in
+                ['Indie','R&B','Rock','Country','Pop','Hip-hop','Jazz','Elektronisk','Metal']}
+        self.e=dict(date=self.date,sections=[dict(v[0],title=g+' · Ukens album') for g,v in self.g.items()],
+                    mustListen=dict(date=self.date,albums=[self.row],singles=[self.row]))
+        self.a=dict(date=self.date,targetDate=self.date,selected=1,selectedReleases=[
+            dict(artist='Artist',title='Title',artwork=self.row[4],releaseDate=self.date)])
+        self.data=self.e,self.g,self.a
+        self.before=Path('edition.json').read_bytes()
+        env=patch.dict(os.environ,REHEARSAL='false')
+        env.start()
+        self.addCleanup(env.stop)
+
+    def stage(self):
+        for p,d in zip(f.FILES,self.data):(f.STAGE/p).write_text(json.dumps(d))
+
+    def test_promote_once(self):
+        self.stage()
+        f.promote(self.date)
+        self.assertEqual(Path('archive/2026-12-11.json').read_bytes(),self.before)
+        with self.assertRaises(ValueError):f.promote(self.date)
+        self.assertEqual(len(f.read('archive/index.json')),1)
+
+    def test_mismatch(self):
+        self.e['sections']=[]
+        with self.assertRaises(ValueError):f.check(*self.data,self.date)
+
+    def test_missing_album(self):
+        self.g['Pop'][0]['items']=[]
+        self.e['sections'][4]['items']=[]
+        with self.assertRaises(ValueError):f.check(*self.data,self.date)
+
+    def test_wrong_day(self):
+        self.row[5]['releaseDate']='2026-12-11'
+        with self.assertRaises(ValueError):f.check(*self.data,self.date)
+
+    def test_wrong_audit(self):
+        self.a['selected']=2
+        with self.assertRaises(ValueError):f.check(*self.data,self.date)
+
+    def test_bad_art(self):
+        with self.assertRaises(ValueError):f.image('https://example.invalid/broken')
+
+    def test_failure_preserves_live(self):
+        with patch.object(f,'now',return_value=dt.datetime(2026,12,18,6)),patch.object(f,'build',side_effect=RuntimeError):
+            with self.assertRaises(RuntimeError):f.main()
+        self.assertEqual(Path('edition.json').read_bytes(),self.before)
+        self.assertEqual(f.read('archive/index.json'),[])
+
+    def test_schedule_and_replay(self):
+        self.stage()
+        with patch.object(f,'now') as clock,patch.object(f,'commit') as commit,patch.object(f,'verify_site') as site,patch.object(f,'artwork'):
+            clock.return_value=dt.datetime(2026,12,18,5,17)
+            f.main()
+            commit.assert_not_called()
+            clock.return_value=dt.datetime(2026,12,18,5,30)
+            f.main()
+            f.main()
+            commit.assert_called_once()
+            self.assertEqual(site.call_count,2)
+
+if __name__=='__main__':unittest.main()

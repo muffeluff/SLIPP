@@ -1,0 +1,26 @@
+name: Friday publication tests
+on:
+  push:
+    paths: ['worker.mjs', 'scripts/**', '.github/workflows/*friday*', '.github/workflows/full-rehearsal.yml']
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python -m compileall -q scripts
+      - run: python scripts/test_friday.py -v
+      - run: node --check worker.mjs
+      - name: Compare published Friday files with slipp.info
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import friday as f
+          t=f.now()
+          if t.weekday()==4 and f.read('edition.json')['date']==str(t.date()):
+              f.verify_site(str(t.date()))
+          PY
