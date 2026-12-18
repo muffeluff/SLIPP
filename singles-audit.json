@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-18",
   "sources": {
     "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/songs.json": 100,
     "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/songs.json": 100,
@@ -9,88 +9,88 @@
     "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/songs.json": 100,
     "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/songs.json": 100,
     "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/100/songs.json": 100,
-    "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/songs.json": "HTTPSConnectionPool(host='rss.marketingtools.apple.com', port=443): Read timed out. (read timeout=15)",
+    "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/songs.json": 100,
     "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/songs.json": 100,
-    "https://itunes.apple.com/us/rss/topsongs/limit=100/json": 90,
-    "https://itunes.apple.com/gb/rss/topsongs/limit=100/json": 90,
-    "https://itunes.apple.com/no/rss/topsongs/limit=100/json": 95,
-    "https://itunes.apple.com/se/rss/topsongs/limit=100/json": 96,
-    "https://itunes.apple.com/de/rss/topsongs/limit=100/json": 95,
-    "https://itunes.apple.com/fr/rss/topsongs/limit=100/json": 88,
-    "https://itunes.apple.com/jp/rss/topsongs/limit=100/json": 100,
-    "https://itunes.apple.com/au/rss/topsongs/limit=100/json": 85,
-    "https://itunes.apple.com/ca/rss/topsongs/limit=100/json": 89,
-    "https://itunes.apple.com/nl/rss/topsongs/limit=100/json": 92,
+    "https://itunes.apple.com/us/rss/topsongs/limit=100/json": 93,
+    "https://itunes.apple.com/gb/rss/topsongs/limit=100/json": 94,
+    "https://itunes.apple.com/no/rss/topsongs/limit=100/json": 96,
+    "https://itunes.apple.com/se/rss/topsongs/limit=100/json": 88,
+    "https://itunes.apple.com/de/rss/topsongs/limit=100/json": 93,
+    "https://itunes.apple.com/fr/rss/topsongs/limit=100/json": 93,
+    "https://itunes.apple.com/jp/rss/topsongs/limit=100/json": 98,
+    "https://itunes.apple.com/au/rss/topsongs/limit=100/json": 89,
+    "https://itunes.apple.com/ca/rss/topsongs/limit=100/json": 91,
+    "https://itunes.apple.com/nl/rss/topsongs/limit=100/json": 86,
     "https://www.officialcharts.com/charts/singles-chart/": 0,
     "https://ca.billboard.com/charts/billboard-global-200": 0,
     "https://charts.spotify.com/charts/view/regional-global-daily/latest": "not integrated: authenticated chart download required",
     "Spotify token": 200,
-    "Spotify candidates": 11
+    "Spotify candidates": 21
   },
   "checked": 5,
   "selected": 5,
   "selectedReleases": [
     {
-      "artist": "USHER",
-      "title": "On Me",
-      "releaseDate": "2026-12-11",
-      "artwork": "https://i.scdn.co/image/ab67616d0000b273309273da6b806f6324359e54"
+      "artist": "Faouzia, Anyma",
+      "title": "UNETHICAL (Anyma Remix)",
+      "releaseDate": "2026-12-18",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b273cfc58a607ba649426eb2b1fb"
     },
     {
-      "artist": "The Kid LAROI",
-      "title": "TEARS IN THE SNOW (CHRISTMAS WITHOUT U)",
-      "releaseDate": "2026-12-11",
-      "artwork": "https://i.scdn.co/image/ab67616d0000b2737c316b5d21eccdbd6d3cf1b3"
+      "artist": "Jason Derulo, Suleymer, DJ Goja",
+      "title": "Hipnotique",
+      "releaseDate": "2026-12-18",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b273e824407e7ded104cca86fd39"
     },
     {
-      "artist": "The Chainsmokers",
-      "title": "I Will Wait For You",
-      "releaseDate": "2026-12-11",
-      "artwork": "https://i.scdn.co/image/ab67616d0000b27303463e8aa37428d675a96aa0"
+      "artist": "OneRepublic",
+      "title": "Lean (PUBG MOBILE 2026 THEME SONG)",
+      "releaseDate": "2026-12-18",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b27370b8567b1d1d57dacfadc75e"
     },
     {
-      "artist": "Ti\u00ebsto, Reflekt",
-      "title": "Need To Feel Loved (Extended Mix)",
-      "releaseDate": "2026-12-11",
-      "artwork": "https://i.scdn.co/image/ab67616d0000b273dadfec780cee2018dad51b4c"
+      "artist": "David Guetta, Seth Hills",
+      "title": "Gimme That Shit Hard",
+      "releaseDate": "2026-12-18",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b273af3e23d3699fcae97ee7095f"
     },
     {
-      "artist": "Navaan Sandhu, Bajwa",
-      "title": "STT",
-      "releaseDate": "2026-12-11",
-      "artwork": "https://i.scdn.co/image/ab67616d0000b273758711ae1144bee1a28af159"
+      "artist": "Madonna, KAYTRANADA",
+      "title": "School (KAYTRANADA Remix)",
+      "releaseDate": "2026-12-18",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b273daca7e58428e9b1e05450bb9"
     }
   ],
-  "targetDate": "2026-12-11",
+  "targetDate": "2026-12-18",
   "rejections": {},
   "details": [
     {
-      "artist": "USHER",
-      "title": "On Me",
+      "artist": "Faouzia, Anyma",
+      "title": "UNETHICAL (Anyma Remix)",
       "verified": true,
       "reason": "verified"
     },
     {
-      "artist": "The Kid LAROI",
-      "title": "TEARS IN THE SNOW (CHRISTMAS WITHOUT U)",
+      "artist": "Jason Derulo, Suleymer, DJ Goja",
+      "title": "Hipnotique",
       "verified": true,
       "reason": "verified"
     },
     {
-      "artist": "The Chainsmokers",
-      "title": "I Will Wait For You",
+      "artist": "OneRepublic",
+      "title": "Lean (PUBG MOBILE 2026 THEME SONG)",
       "verified": true,
       "reason": "verified"
     },
     {
-      "artist": "Ti\u00ebsto, Reflekt",
-      "title": "Need To Feel Loved (Extended Mix)",
+      "artist": "David Guetta, Seth Hills",
+      "title": "Gimme That Shit Hard",
       "verified": true,
       "reason": "verified"
     },
     {
-      "artist": "Navaan Sandhu, Bajwa",
-      "title": "STT",
+      "artist": "Madonna, KAYTRANADA",
+      "title": "School (KAYTRANADA Remix)",
       "verified": true,
       "reason": "verified"
     }
