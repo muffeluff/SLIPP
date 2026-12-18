@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T09:47:26.504895+00:00",
+  "updated": "2026-12-18T11:33:53.441020+00:00",
   "releaseDate": "2026-12-18",
   "windowStart": "2026-12-12",
   "genres": {
@@ -57,14 +57,14 @@
         "signals": {
           "us": 100,
           "gb": 100,
-          "de": 99,
-          "jp": 98,
+          "de": 96,
+          "jp": 97,
           "au": 99
         },
         "ranking": {
-          "iTunes": 19.944
+          "iTunes": 19.888
         },
-        "score": 19.944,
+        "score": 19.888,
         "articles": []
       },
       {
@@ -74,16 +74,16 @@
         "url": "https://music.apple.com/gb/album/bedrock-collection-2026/6835553324?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/b8/a8/d6b8a800-cb0a-b76b-c0a0-3beb7e8f1672/cover.jpg/170x170bb.png",
-        "rank": 2,
+        "rank": 3,
         "country": "gb",
         "signals": {
-          "gb": 99,
+          "gb": 98,
           "se": 100
         },
         "ranking": {
-          "iTunes": 15.786
+          "iTunes": 15.772
         },
-        "score": 15.786,
+        "score": 15.772,
         "articles": []
       },
       {
@@ -111,15 +111,15 @@
         "url": "https://music.apple.com/jp/album/singing-fish/6847932519?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/c6/d5/aac6d514-7e87-b2ba-151c-09ee36de1402/artwork.jpg/170x170bb.png",
-        "rank": 7,
+        "rank": 8,
         "country": "jp",
         "signals": {
-          "jp": 94
+          "jp": 93
         },
         "ranking": {
-          "iTunes": 13.536
+          "iTunes": 13.392
         },
-        "score": 13.536,
+        "score": 13.392,
         "articles": []
       },
       {
@@ -129,26 +129,45 @@
         "url": "https://music.apple.com/de/album/funky-house-selection/6832397264?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/16/da/29/16da291e-b832-bd6f-4b96-53e0bb5a8d99/cover.jpg/170x170bb.png",
-        "rank": 13,
+        "rank": 16,
         "country": "de",
         "signals": {
-          "de": 88
+          "de": 85
         },
         "ranking": {
-          "iTunes": 12.672
+          "iTunes": 12.24
         },
-        "score": 12.672,
+        "score": 12.24,
         "articles": []
       }
     ],
     "Jungle/Drum & Bass": [
       {
-        "artist": "Reviver",
-        "title": "Leap of Faith",
-        "releaseDate": "2026-12-18",
-        "url": "https://music.apple.com/gb/album/leap-of-faith/6843990317?uo=2",
+        "artist": "Tim Reaper",
+        "title": "Farlands - EP",
+        "releaseDate": "2026-12-17",
+        "url": "https://music.apple.com/gb/album/farlands-ep/6841314123?uo=2",
         "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/2a/40/5f2a40d2-8841-97c7-3872-aaa10bfedf36/5063817018199_cover.jpg/170x170bb.png",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/2a/b9/da2ab9a9-3375-c80d-ff56-27359f32c912/823375606369_Cover.jpg/170x170bb.png",
+        "rank": 4,
+        "country": "gb",
+        "signals": {
+          "gb": 97,
+          "de": 100
+        },
+        "ranking": {
+          "iTunes": 15.758
+        },
+        "score": 15.758,
+        "articles": []
+      },
+      {
+        "artist": "Dom & Roland & Benny L",
+        "title": "Dom & Benny L - EP",
+        "releaseDate": "2026-12-18",
+        "url": "https://music.apple.com/gb/album/dom-benny-l-ep/6844041997?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/d1/c1/31d1c194-3d2a-534b-691d-7e2c2266e93d/5063817018212_cover.jpg/170x170bb.png",
         "rank": 1,
         "country": "gb",
         "signals": {
@@ -161,30 +180,12 @@
         "articles": []
       },
       {
-        "artist": "Tim Reaper",
-        "title": "Farlands - EP",
-        "releaseDate": "2026-12-17",
-        "url": "https://music.apple.com/de/album/farlands-ep/6841314123?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/2a/b9/da2ab9a9-3375-c80d-ff56-27359f32c912/823375606369_Cover.jpg/170x170bb.png",
-        "rank": 1,
-        "country": "de",
-        "signals": {
-          "de": 100
-        },
-        "ranking": {
-          "iTunes": 14.4
-        },
-        "score": 14.4,
-        "articles": []
-      },
-      {
-        "artist": "Chronicle",
-        "title": "Inner Life - EP",
+        "artist": "Reviver",
+        "title": "Leap of Faith",
         "releaseDate": "2026-12-18",
-        "url": "https://music.apple.com/gb/album/inner-life-ep/6843989415?uo=2",
+        "url": "https://music.apple.com/gb/album/leap-of-faith/6843990317?uo=2",
         "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/fc/72/89fc7250-7a56-0bc8-1835-d118838c9f35/5063817018205_cover.jpg/170x170bb.png",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/2a/40/5f2a40d2-8841-97c7-3872-aaa10bfedf36/5063817018199_cover.jpg/170x170bb.png",
         "rank": 2,
         "country": "gb",
         "signals": {
@@ -197,39 +198,39 @@
         "articles": []
       },
       {
+        "artist": "Chronicle",
+        "title": "Inner Life - EP",
+        "releaseDate": "2026-12-18",
+        "url": "https://music.apple.com/gb/album/inner-life-ep/6843989415?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/fc/72/89fc7250-7a56-0bc8-1835-d118838c9f35/5063817018205_cover.jpg/170x170bb.png",
+        "rank": 3,
+        "country": "gb",
+        "signals": {
+          "gb": 98
+        },
+        "ranking": {
+          "iTunes": 14.112
+        },
+        "score": 14.112,
+        "articles": []
+      },
+      {
         "artist": "Prdk",
         "title": "PARASITE EP",
         "releaseDate": "2026-12-17",
         "url": "https://music.apple.com/gb/album/parasite-ep/6842975926?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/b1/d2/62b1d2df-557c-8c5e-abad-5c9d7fd89f4e/artwork.jpg/170x170bb.png",
-        "rank": 6,
+        "rank": 8,
         "country": "gb",
         "signals": {
-          "gb": 95
+          "gb": 93
         },
         "ranking": {
-          "iTunes": 13.68
+          "iTunes": 13.392
         },
-        "score": 13.68,
-        "articles": []
-      },
-      {
-        "artist": "Parham Donyai",
-        "title": "Liquid Dance",
-        "releaseDate": "2026-12-15",
-        "url": "https://music.apple.com/gb/album/liquid-dance/6847847539?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/04/a8/0c04a807-339e-9876-d404-19308e8c5fd6/7333613548199.jpg/170x170bb.png",
-        "rank": 7,
-        "country": "gb",
-        "signals": {
-          "gb": 94
-        },
-        "ranking": {
-          "iTunes": 13.536
-        },
-        "score": 13.536,
+        "score": 13.392,
         "articles": []
       }
     ],
@@ -241,15 +242,15 @@
         "url": "https://music.apple.com/jp/album/ekato-ep/6841446055?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/83/2f/47832fd5-64fc-52e9-15e2-80886a632625/cover.jpg/170x170bb.png",
-        "rank": 15,
+        "rank": 16,
         "country": "jp",
         "signals": {
-          "jp": 86
+          "jp": 85
         },
         "ranking": {
-          "iTunes": 12.384
+          "iTunes": 12.24
         },
-        "score": 12.384,
+        "score": 12.24,
         "articles": []
       },
       {
@@ -279,15 +280,15 @@
         "url": "https://music.apple.com/de/album/tektones-19-selected-by-t78/6841640744?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/8d/70/d58d707e-6479-2acb-931b-f1e668a8bc43/cover.jpg/170x170bb.png",
-        "rank": 10,
+        "rank": 12,
         "country": "de",
         "signals": {
-          "de": 91
+          "de": 89
         },
         "ranking": {
-          "iTunes": 13.104
+          "iTunes": 12.816
         },
-        "score": 13.104,
+        "score": 12.816,
         "articles": []
       },
       {
@@ -317,15 +318,15 @@
         "url": "https://music.apple.com/us/album/sacred-rivers-of-light/6847646930?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/4a/40/dd4a402c-3c5b-7378-9da3-31daca1b9721/859753672220_cover.jpg/170x170bb.png",
-        "rank": 71,
+        "rank": 72,
         "country": "us",
         "signals": {
-          "us": 30
+          "us": 29
         },
         "ranking": {
-          "iTunes": 4.32
+          "iTunes": 4.176
         },
-        "score": 4.32,
+        "score": 4.176,
         "articles": []
       }
     ],
@@ -337,15 +338,15 @@
         "url": "https://music.apple.com/us/album/2026-new-mexico-christmas-ep/6847919966?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/78/c1/1c78c153-1509-bfe5-da75-8bb8b915d3a2/artwork.jpg/170x170bb.png",
-        "rank": 6,
+        "rank": 7,
         "country": "us",
         "signals": {
-          "us": 95
+          "us": 94
         },
         "ranking": {
-          "iTunes": 13.68
+          "iTunes": 13.536
         },
-        "score": 13.68,
+        "score": 13.536,
         "articles": []
       },
       {
@@ -355,24 +356,6 @@
         "url": "https://music.apple.com/us/album/petit-planet-main-theme-ep/6847214797?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c8/23/36/c82336d9-ecc8-9e92-2152-6fb4cea6f3c5/artwork.jpg/170x170bb.png",
-        "rank": 19,
-        "country": "us",
-        "signals": {
-          "us": 82
-        },
-        "ranking": {
-          "iTunes": 11.808
-        },
-        "score": 11.808,
-        "articles": []
-      },
-      {
-        "artist": "Cafe De Anatolia",
-        "title": "Elysium (DJ Mix)",
-        "releaseDate": "2026-12-17",
-        "url": "https://music.apple.com/us/album/elysium-dj-mix/6837986726?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/09/34/370934af-8893-5fc3-0394-e65761ab1b9a/00_Cover_Art.jpg/170x170bb.png",
         "rank": 20,
         "country": "us",
         "signals": {
@@ -385,21 +368,39 @@
         "articles": []
       },
       {
+        "artist": "Cafe De Anatolia",
+        "title": "Elysium (DJ Mix)",
+        "releaseDate": "2026-12-17",
+        "url": "https://music.apple.com/us/album/elysium-dj-mix/6837986726?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/09/34/370934af-8893-5fc3-0394-e65761ab1b9a/00_Cover_Art.jpg/170x170bb.png",
+        "rank": 21,
+        "country": "us",
+        "signals": {
+          "us": 80
+        },
+        "ranking": {
+          "iTunes": 11.52
+        },
+        "score": 11.52,
+        "articles": []
+      },
+      {
         "artist": "Hakuuro & GameChops",
         "title": "Poké Tape 6",
         "releaseDate": "2026-12-15",
         "url": "https://music.apple.com/us/album/pok%C3%A9-tape-6/6820722005?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/c7/ca/30c7cac6-27c5-e9c4-f006-1368e6c7332e/artwork.jpg/170x170bb.png",
-        "rank": 22,
+        "rank": 23,
         "country": "us",
         "signals": {
-          "us": 79
+          "us": 78
         },
         "ranking": {
-          "iTunes": 11.376
+          "iTunes": 11.232
         },
-        "score": 11.376,
+        "score": 11.232,
         "articles": []
       },
       {
@@ -409,15 +410,15 @@
         "url": "https://music.apple.com/us/album/exit-paths/6841740137?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/88/a3/1c/88a31cc9-add7-664b-2264-62becd626c42/artwork.jpg/170x170bb.png",
-        "rank": 34,
+        "rank": 35,
         "country": "us",
         "signals": {
-          "us": 67
+          "us": 66
         },
         "ranking": {
-          "iTunes": 9.648
+          "iTunes": 9.504
         },
-        "score": 9.648,
+        "score": 9.504,
         "articles": []
       }
     ],
@@ -429,24 +430,24 @@
         "url": "https://music.apple.com/jp/album/rivages/6828009720?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/c7/77/9fc77789-99e1-c61d-d6e8-b94912cc16a3/cover.jpg/170x170bb.png",
-        "rank": 2,
+        "rank": 4,
         "country": "jp",
         "signals": {
-          "jp": 99
+          "jp": 97
         },
         "ranking": {
-          "iTunes": 14.256
+          "iTunes": 13.968
         },
-        "score": 14.256,
+        "score": 13.968,
         "articles": []
       },
       {
-        "artist": "Windows 96",
-        "title": "A.M.",
+        "artist": "Jeremiah Kane",
+        "title": "STREET LEGENDS",
         "releaseDate": "2026-12-18",
-        "url": "https://music.apple.com/us/album/a-m/6838558695?uo=2",
+        "url": "https://music.apple.com/us/album/street-legends/6845711887?uo=2",
         "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/ea/0e/44ea0e51-422a-dd2a-6ccd-60b05673711f/7333613059718.jpg/170x170bb.png",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/90/f2/59/90f259b7-a030-ebf0-6825-ee978ee7cd00/artwork.jpg/170x170bb.png",
         "rank": 5,
         "country": "us",
         "signals": {
@@ -459,21 +460,39 @@
         "articles": []
       },
       {
+        "artist": "Windows 96",
+        "title": "A.M.",
+        "releaseDate": "2026-12-18",
+        "url": "https://music.apple.com/us/album/a-m/6838558695?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/ea/0e/44ea0e51-422a-dd2a-6ccd-60b05673711f/7333613059718.jpg/170x170bb.png",
+        "rank": 6,
+        "country": "us",
+        "signals": {
+          "us": 95
+        },
+        "ranking": {
+          "iTunes": 13.68
+        },
+        "score": 13.68,
+        "articles": []
+      },
+      {
         "artist": "Hinsonlabs",
         "title": "Decades Past",
         "releaseDate": "2026-12-17",
         "url": "https://music.apple.com/us/album/decades-past/6847355262?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4b/4b/15/4b4b152f-b461-2db5-7c76-074a91374a72/artwork.jpg/170x170bb.png",
-        "rank": 26,
+        "rank": 27,
         "country": "us",
         "signals": {
-          "us": 75
+          "us": 74
         },
         "ranking": {
-          "iTunes": 10.8
+          "iTunes": 10.656
         },
-        "score": 10.8,
+        "score": 10.656,
         "articles": []
       }
     ],
@@ -509,7 +528,7 @@
     },
     "Jungle/Drum & Bass": {
       "successfulCharts": 8,
-      "eligible": 7,
+      "eligible": 8,
       "selected": 5,
       "matched": 0
     },
@@ -539,8 +558,8 @@
     },
     "Electronica": {
       "successfulCharts": 8,
-      "eligible": 3,
-      "selected": 3,
+      "eligible": 4,
+      "selected": 4,
       "matched": 0
     },
     "IDM/Experimental": {
