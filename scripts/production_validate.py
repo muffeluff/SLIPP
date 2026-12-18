@@ -64,6 +64,9 @@ def main():
     g.pop('Norsk musikk',None)
     e['sections']=[s for s in e['sections'] if not s['title'].startswith('Norsk musikk')]
     rows,albums,singles=check(e,g,audit,target)
+    from album_quality import Quality
+    quality=Quality.load(target)
+    require(e['mustListen'].get('albumFilter')==1 and all(quality.accept(r) for r in rows+albums),'Unqualified album')
     # The catalog collectors already verify image responses. Only preserve explicitly
     # verified, exact artist/title editorial entries; malformed reviews cannot block publication.
     prior={}

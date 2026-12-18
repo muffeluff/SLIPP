@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-18T09:52:45.696525+00:00",
+  "updated": "2026-12-18T10:02:53.823826+00:00",
   "date": "2026-12-18",
   "coverage": {
     "Indie": {
-      "total": 3,
-      "matched": 0
-    },
-    "R&B": {
-      "total": 5,
-      "matched": 0
-    },
-    "Rock": {
-      "total": 3,
-      "matched": 0
-    },
-    "Country": {
-      "total": 5,
-      "matched": 0
-    },
-    "Pop": {
-      "total": 4,
-      "matched": 0
-    },
-    "Hip-hop": {
-      "total": 5,
-      "matched": 0
-    },
-    "Jazz": {
       "total": 2,
       "matched": 0
     },
+    "R&B": {
+      "total": 2,
+      "matched": 0
+    },
+    "Rock": {
+      "total": 2,
+      "matched": 0
+    },
+    "Country": {
+      "total": 1,
+      "matched": 0
+    },
+    "Pop": {
+      "total": 2,
+      "matched": 0
+    },
+    "Hip-hop": {
+      "total": 4,
+      "matched": 0
+    },
+    "Jazz": {
+      "total": 0,
+      "matched": 0
+    },
     "Elektronisk": {
-      "total": 3,
+      "total": 1,
       "matched": 1
     },
     "Metal": {
@@ -44,13 +44,6 @@
     }
   },
   "releases": [
-    {
-      "artist": "Stimme des Volkes",
-      "title": "Was bleibt, ist unsere Stimme ! Zwischen Erinnerung, Sehnsucht und Hoffnung",
-      "format": "album",
-      "releaseDate": "2026-12-13",
-      "articles": []
-    },
     {
       "artist": "スパイク",
       "title": "Thunder Underground",
@@ -73,31 +66,10 @@
       "articles": []
     },
     {
-      "artist": "KIM JI WOONG",
-      "title": "NOISE IN BLUE",
-      "format": "album",
-      "releaseDate": "2026-12-14",
-      "articles": []
-    },
-    {
       "artist": "ジェレミー・パッション",
       "title": "Little Moments",
       "format": "album",
       "releaseDate": "2026-12-16",
-      "articles": []
-    },
-    {
-      "artist": "Twinsight Music",
-      "title": "Night Shift Love Notes",
-      "format": "album",
-      "releaseDate": "2026-12-14",
-      "articles": []
-    },
-    {
-      "artist": "Jeremih",
-      "title": "Jeremih: The 5 Senses of Rhythm",
-      "format": "album",
-      "releaseDate": "2026-12-18",
       "articles": []
     },
     {
@@ -108,13 +80,6 @@
       "articles": []
     },
     {
-      "artist": "Rock'n'Roll Madness",
-      "title": "First Fill",
-      "format": "album",
-      "releaseDate": "2026-12-18",
-      "articles": []
-    },
-    {
       "artist": "Folk'd Up",
       "title": "Rebels, Rogues & Folk 'N' Roll",
       "format": "album",
@@ -122,38 +87,10 @@
       "articles": []
     },
     {
-      "artist": "Dust n' Steel",
-      "title": "Wild as the Years",
-      "format": "album",
-      "releaseDate": "2026-12-13",
-      "articles": []
-    },
-    {
       "artist": "Northshore & Rivers",
       "title": "Run the Bridge",
       "format": "album",
       "releaseDate": "2026-12-16",
-      "articles": []
-    },
-    {
-      "artist": "Blake Sheridan",
-      "title": "Reason For The Season",
-      "format": "album",
-      "releaseDate": "2026-12-15",
-      "articles": []
-    },
-    {
-      "artist": "Tyler Creed",
-      "title": "Battles Never Won (Album)",
-      "format": "album",
-      "releaseDate": "2026-12-17",
-      "articles": []
-    },
-    {
-      "artist": "DJ Nixclusiv",
-      "title": "Diesel, Trucks und Countrysound",
-      "format": "album",
-      "releaseDate": "2026-12-13",
       "articles": []
     },
     {
@@ -168,20 +105,6 @@
       "title": "HAWIYYA",
       "format": "album",
       "releaseDate": "2026-12-15",
-      "articles": []
-    },
-    {
-      "artist": "Fjordmafia",
-      "title": "Criminal Record",
-      "format": "album",
-      "releaseDate": "2026-12-15",
-      "articles": []
-    },
-    {
-      "artist": "Pablo Alborán",
-      "title": "Sinfønico",
-      "format": "album",
-      "releaseDate": "2026-12-18",
       "articles": []
     },
     {
@@ -213,27 +136,6 @@
       "articles": []
     },
     {
-      "artist": "Smul",
-      "title": "digitale fotspor",
-      "format": "album",
-      "releaseDate": "2026-12-18",
-      "articles": []
-    },
-    {
-      "artist": "Abimbola Aina",
-      "title": "Running Fingers",
-      "format": "album",
-      "releaseDate": "2026-12-15",
-      "articles": []
-    },
-    {
-      "artist": "Muse Petal",
-      "title": "A Little Holiday Magic",
-      "format": "album",
-      "releaseDate": "2026-12-13",
-      "articles": []
-    },
-    {
       "artist": "Neuroticfish",
       "title": "Disorder",
       "format": "album",
@@ -251,20 +153,6 @@
           "verification": "editorial-page-checked"
         }
       ]
-    },
-    {
-      "artist": "Aoide & Hatsune Miku",
-      "title": "U (:1.0)",
-      "format": "album",
-      "releaseDate": "2026-12-14",
-      "articles": []
-    },
-    {
-      "artist": "V A E L O R A",
-      "title": "Remnants",
-      "format": "album",
-      "releaseDate": "2026-12-13",
-      "articles": []
     },
     {
       "artist": "David Guetta, Seth Hills",

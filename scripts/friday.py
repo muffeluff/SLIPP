@@ -43,6 +43,15 @@ def build(tmp,target,outage=False):
         (tmp/p).parent.mkdir(exist_ok=True)
         shutil.copyfile(p,tmp/p)
     shutil.copytree('editorial',tmp/'editorial')
+    history=[]
+    for entry in read('archive/index.json'):
+        if not 0<(dt.date.fromisoformat(target)-dt.date.fromisoformat(entry['date'])).days<=30:continue
+        try:
+            for parts in read(entry['genres']).values():
+                for part in parts:
+                    history.extend(dict(artist=r[0],title=r[1],date=r[5]['releaseDate']) for r in part['items'])
+        except (OSError,ValueError,KeyError,TypeError,IndexError):continue
+    (tmp/'history.json').write_text(json.dumps(history))
     def run(name):
         return subprocess.run([sys.executable,str(Path('scripts/production_'+name+'.py').resolve())],
                               cwd=tmp,env=dict(os.environ,SLIPP_RELEASE_DATE=target)).returncode
@@ -71,9 +80,11 @@ def stage(tmp):
     STAGE.mkdir(exist_ok=True)
     for p in FILES:shutil.copyfile(tmp/p,STAGE/p)
     shutil.copyfile(tmp/REVIEWS,STAGE/REVIEWS.name)
+    if (tmp/'album-checks.json').exists():shutil.copyfile(tmp/'album-checks.json',STAGE/'album-checks.json')
 
 def promote(target):
     data=load_bundle(STAGE,target)
+    require(data[0]['mustListen'].get('albumFilter')==1,'Unfiltered staging')
     stamp=read('edition.json')['date']
     require(dt.date.fromisoformat(stamp)<dt.date.fromisoformat(target),'Refusing to overwrite same or newer edition')
     index=read('archive/index.json')
@@ -95,6 +106,7 @@ def promote(target):
 
 def commit(paths,target,live,refresh=False):
     def git(*args,**kw):return subprocess.run(['git',*args],check=True,**kw)
+    if (STAGE/'album-checks.json').exists():paths.append('staging/album-checks.json')
     git('add','--',*paths)
     git('commit','-m',('Publish' if live else 'Stage')+' verified Friday edition '+target)
     # Only replay across unrelated changes. Never force a push or resolve editorial conflicts automatically.
@@ -139,7 +151,7 @@ def refresh(target,stamp):
     with tempfile.TemporaryDirectory() as folder:
         tmp=Path(folder)
         data=build(tmp,target)
-        require(all(len(data[1][g][0]['items'])>=len(old[1][g][0]['items']) for g in old[1]),'Lost genre coverage')
+        require(data[0]['mustListen'].get('albumFilter')==1,'Missing album filter')
         require(len(data[0]['mustListen']['singles'])>=len(old[0]['mustListen']['singles']),'Lost singles')
         if os.getenv('INITIAL_RANKING')!='true':data[0]['rankedOn']=stamp
         (tmp/'edition.json').write_text(json.dumps(data[0],ensure_ascii=False,indent=2)+'\n')
@@ -175,7 +187,9 @@ def main():
     due=(current.hour,current.minute)>=(5,30)
     staged=None
     if not rehearsal:
-        try:staged=load_bundle(STAGE,target)
+        try:
+            staged=load_bundle(STAGE,target)
+            if staged[0]['mustListen'].get('albumFilter')!=1:staged=None
         except (OSError,ValueError,KeyError,TypeError,IndexError):pass
     paths=[]
     if staged and due:

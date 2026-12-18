@@ -21,11 +21,13 @@ def check(job):
         def label(x,k):return x.get(k,{}).get('label','')
         parsed=[dict(rank=i+1,artist=x.get('artistName') or label(x,'im:artist'),title=x.get('name') or label(x,'im:name'),date=x.get('releaseDate') or label(x,'im:releaseDate'),genre=x.get('genres') or x.get('category',{}).get('attributes',{}),id=x.get('id') if isinstance(x.get('id'),str) else x.get('id',{}).get('attributes',{}).get('im:id')) for i,x in enumerate(rows)]
         cutoff=(datetime.date.today()-datetime.timedelta(days=30)).isoformat()
+        out['month']=[dict(artist=x['artist'],title=x['title'],date=x['date'][:10]) for x in parsed if x['artist'] and x['title'] and cutoff<=x['date'][:10]<=target]
         recent=[x for x in parsed if (datetime.date.fromisoformat(target)-datetime.timedelta(days=6)).isoformat()<=x['date'][:10]<=target]
         out.update(count=len(parsed),recentCount=len(recent),sample=parsed[:3],recentSample=recent,feedTitle=feed.get('title'),status='returned_rows' if parsed else 'empty')
     except Exception as e:out.update(status='error',error=str(e))
     return out
 with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool: results=list(pool.map(check,jobs))
+month=[x for feed in results for x in feed.pop('month',[])]
 Path('album-feed-audit.json').write_text(json.dumps(dict(updated=datetime.datetime.now(datetime.timezone.utc).isoformat(),results=results),indent=2,ensure_ascii=False))
 import re,unicodedata
 def norm(s):return re.sub(r'[^\w]+','',unicodedata.normalize('NFKC',s or '').casefold())
@@ -61,5 +63,5 @@ for feed in results:
         row['signals'].append(dict(source=feed['source'],country='no',rank=a['rank'],url=feed['url']))
         row['score']+=101-a['rank']
 ranked['Norsk musikk']=sorted(norway.values(),key=lambda x:-x['score'])
-Path('album-popularity.json').write_text(json.dumps(dict(updated=datetime.datetime.now(datetime.timezone.utc).isoformat(),method='Sum of 101 minus rank per source and country; purchase and streaming scores separate; not a global official chart',genres=ranked),indent=2,ensure_ascii=False))
+Path('album-popularity.json').write_text(json.dumps(dict(updated=datetime.datetime.now(datetime.timezone.utc).isoformat(),method='Sum of 101 minus rank per source and country; purchase and streaming scores separate; not a global official chart',genres=ranked,month=month),indent=2,ensure_ascii=False))
 for r in results:print(r['country'],r['source'],r['genre'],r['status'],r.get('count'),r.get('recentCount'))

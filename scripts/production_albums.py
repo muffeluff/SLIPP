@@ -8,6 +8,7 @@ def write(p,d):
 today=datetime.datetime.now(ZoneInfo('Europe/Oslo')).date()
 target=os.environ.get('SLIPP_RELEASE_DATE',str(today))
 date=target
+from album_quality import Quality
 from reviews import extract
 from ranking import Board,start as window_start,order,WEIGHTS,excluded_album
 board=Board(target,'album')
@@ -207,7 +208,7 @@ for genre in ['Indie','Rock','Pop','Hip-hop','Country','Jazz','Metal','Elektroni
         seen_titles.add((norm(row[0]),norm(row[1])))
         if row[5].get('catalogId'):seen_ids.add(row[5]['catalogId'])
         seen.add(norm(row[0])+'|'+norm(row[1]));ranked.append((score,row));selected.append(row)
-        if len(selected)==5:break
+
     items=selected
     genres[genre]=[dict(source='SLIPP',title='Ukens album',date=date,items=items)]
 genres={g:genres[g] for g in ['Indie','R&B','Rock','Country','Pop','Hip-hop','Jazz','Elektronisk','Metal']}
@@ -317,13 +318,13 @@ if old['date']==target:
         for section in oldg.get(genre,[]):
             for row in section['items']:
                 if 'dancehall' in row[2].lower() or not start<=row[5]['releaseDate']<=target or excluded_album(row[0],row[1]) or duplicate(row):continue
-                row[5]['signals']=[] if pop.get('genres',{}).get(genre) else row[5].get('signals',[])
+                # Keep prior verified chart positions during a temporary source outage.
                 board.rank(row)
                 seen_titles.add((norm(row[0]),norm(row[1])))
                 genres[genre][0]['items'].append(row)
 ranked=[]
 for genre,sections in genres.items():
-    items=sorted(sections[0]['items'],key=order)[:5]
+    items=sections[0]['items']
     sections[0]['items']=items
     ranked.extend(items)
 if not lookup and not sp and old['date']==target:raise RuntimeError('No current album sources; preserving edition')
@@ -331,5 +332,8 @@ if not ranked:raise RuntimeError('No verified catalog results; existing edition 
 new=dict(date=date,sections=[dict(s[0],title=g+' · Ukens album') for g,s in genres.items()],
          mustListen=dict(date=date,windowStart=start,weights=WEIGHTS,method='SLIPP · listeplasseringer og redaksjonelle anmeldelser',
                          albums=sorted(ranked,key=order)[:5],singles=[]))
+history=(read('history.json') if Path('history.json').exists() else [])+pop.get('month',[])+[dict(artist=r[0],title=r[1],date=r[5]['releaseDate']) for r in ranked]
+quality=Quality.load(target,history)
+quality.apply(new,genres)
 write('genres.json',genres);write('edition.json',new)
 print({g:len(s[0]['items']) for g,s in genres.items()})

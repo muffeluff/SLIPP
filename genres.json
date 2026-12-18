@@ -6,34 +6,6 @@
       "date": "2026-12-18",
       "items": [
         [
-          "Stimme des Volkes",
-          "Was bleibt, ist unsere Stimme ! Zwischen Erinnerung, Sehnsucht und Hoffnung",
-          "Indie-Pop",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/d6/cd/55d6cded-5557-3ac7-6417-407472adfb5c/7333613496025.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-13",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "de",
-                "rank": 19,
-                "size": 100,
-                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=20/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/de/album/was-bleibt-ist-unsere-stimme-zwischen-erinnerung-sehnsucht/6846833513?uo=4",
-            "catalogId": "6846833513",
-            "ranking": {
-              "iTunes": 11.808
-            },
-            "score": 11.808,
-            "editorialSources": []
-          }
-        ],
-        [
           "スパイク",
           "Thunder Underground",
           "パンク",
@@ -58,7 +30,8 @@
               "iTunes": 10.512
             },
             "score": 10.512,
-            "editorialSources": []
+            "editorialSources": [],
+            "evidencePriority": 1
           }
         ],
         [
@@ -86,7 +59,8 @@
               "iTunes": 7.488
             },
             "score": 7.488,
-            "editorialSources": []
+            "editorialSources": [],
+            "evidencePriority": 0
           }
         ]
       ]
@@ -137,49 +111,8 @@
               "iTunes": 16.464
             },
             "score": 16.464,
-            "editorialSources": []
-          }
-        ],
-        [
-          "KIM JI WOONG",
-          "NOISE IN BLUE",
-          "R&B/Soul",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/f8/68/46f8680b-531c-a94c-9ee1-65727db216ab/888272194883_Cover.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-14",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "us",
-                "rank": 25,
-                "size": 100,
-                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=15/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "jp",
-                "rank": 17,
-                "size": 100,
-                "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=15/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "au",
-                "rank": 9,
-                "size": 100,
-                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=15/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/us/album/noise-in-blue/6845439402?uo=4",
-            "catalogId": "6845439402",
-            "ranking": {
-              "iTunes": 15.488
-            },
-            "score": 15.488,
-            "editorialSources": []
+            "editorialSources": [],
+            "evidencePriority": 1
           }
         ],
         [
@@ -207,53 +140,8 @@
               "iTunes": 12.24
             },
             "score": 12.24,
-            "editorialSources": []
-          }
-        ],
-        [
-          "Twinsight Music",
-          "Night Shift Love Notes",
-          "R&B/Soul",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/07/87/7c078786-7c08-6b7e-095a-80e08922220e/859753348477_cover.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-14",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "ca",
-                "rank": 31,
-                "size": 100,
-                "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=15/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/ca/album/night-shift-love-notes/6846001310?uo=4",
-            "catalogId": "6846001310",
-            "ranking": {
-              "iTunes": 10.08
-            },
-            "score": 10.08,
-            "editorialSources": []
-          }
-        ],
-        [
-          "Jeremih",
-          "Jeremih: The 5 Senses of Rhythm",
-          "R&B",
-          "",
-          "https://i.scdn.co/image/ab67616d0000b27341f498169b84a6cec8537a11",
-          {
-            "releaseDate": "2026-12-18",
-            "articles": [],
-            "signals": [],
-            "spotifyUrl": "https://open.spotify.com/album/2I0SAecOwRo1luRvR95r1v",
-            "verification": "Spotify",
-            "genreSource": "Deezer 1170880642",
-            "ranking": {},
-            "score": 0,
-            "editorialSources": []
+            "editorialSources": [],
+            "evidencePriority": 1
           }
         ]
       ]
@@ -290,35 +178,8 @@
               "Apple Music": 16.38
             },
             "score": 16.38,
-            "editorialSources": []
-          }
-        ],
-        [
-          "Rock'n'Roll Madness",
-          "First Fill",
-          "Hard Rock",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/1b/fa/4b1bfad2-90de-534e-fa0c-637ff2911a27/cover.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-18",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "de",
-                "rank": 19,
-                "size": 100,
-                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=21/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/de/album/first-fill/6842101064?uo=4",
-            "catalogId": "6842101064",
-            "ranking": {
-              "iTunes": 11.808
-            },
-            "score": 11.808,
-            "editorialSources": []
+            "editorialSources": [],
+            "evidencePriority": 1
           }
         ],
         [
@@ -346,7 +207,8 @@
               "iTunes": 6.192
             },
             "score": 6.192,
-            "editorialSources": []
+            "editorialSources": [],
+            "evidencePriority": 0
           }
         ]
       ]
@@ -358,34 +220,6 @@
       "title": "Ukens album",
       "date": "2026-12-18",
       "items": [
-        [
-          "Dust n' Steel",
-          "Wild as the Years",
-          "Country",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/74/84/f7748439-47ad-4316-7d8c-8a947fbf2f88/artwork.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-13",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "de",
-                "rank": 26,
-                "size": 100,
-                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=6/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/de/album/wild-as-the-years/6842724703?uo=4",
-            "catalogId": "6842724703",
-            "ranking": {
-              "iTunes": 10.8
-            },
-            "score": 10.8,
-            "editorialSources": []
-          }
-        ],
         [
           "Northshore & Rivers",
           "Run the Bridge",
@@ -411,91 +245,8 @@
               "iTunes": 9.072
             },
             "score": 9.072,
-            "editorialSources": []
-          }
-        ],
-        [
-          "Blake Sheridan",
-          "Reason For The Season",
-          "Country",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/b0/ba/b7b0baf2-766a-31ea-9280-e782e4cf095d/artwork.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-15",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "de",
-                "rank": 50,
-                "size": 100,
-                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=6/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/de/album/reason-for-the-season/6846373731?uo=4",
-            "catalogId": "6846373731",
-            "ranking": {
-              "iTunes": 7.344
-            },
-            "score": 7.344,
-            "editorialSources": []
-          }
-        ],
-        [
-          "Tyler Creed",
-          "Battles Never Won (Album)",
-          "Country",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/2b/de/d42bde5c-79c4-43f3-6ee0-4c4b84d3acf3/artwork.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-17",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "gb",
-                "rank": 77,
-                "size": 100,
-                "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=6/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/gb/album/battles-never-won-album/6838179827?uo=4",
-            "catalogId": "6838179827",
-            "ranking": {
-              "iTunes": 3.456
-            },
-            "score": 3.456,
-            "editorialSources": []
-          }
-        ],
-        [
-          "DJ Nixclusiv",
-          "Diesel, Trucks und Countrysound",
-          "Alternative Country-Musik",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/39/58/63/39586343-87b2-4872-046f-b7077b758dcc/cover_10376943.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-13",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "de",
-                "rank": 85,
-                "size": 100,
-                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=6/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/de/album/diesel-trucks-und-countrysound/6839277128?uo=4",
-            "catalogId": "6839277128",
-            "ranking": {
-              "iTunes": 2.304
-            },
-            "score": 2.304,
-            "editorialSources": []
+            "editorialSources": [],
+            "evidencePriority": 1
           }
         ]
       ]
@@ -532,7 +283,8 @@
               "iTunes": 9.936
             },
             "score": 9.936,
-            "editorialSources": []
+            "editorialSources": [],
+            "evidencePriority": 0
           }
         ],
         [
@@ -560,53 +312,8 @@
               "Apple Music": 9.72
             },
             "score": 9.72,
-            "editorialSources": []
-          }
-        ],
-        [
-          "Fjordmafia",
-          "Criminal Record",
-          "Pop",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/9b/ea/739beabc-1023-18e6-2730-8a4cc014bfa3/artwork.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-15",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "no",
-                "rank": 45,
-                "size": 100,
-                "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=14/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/no/album/criminal-record/6846932631?uo=4",
-            "catalogId": "6846932631",
-            "ranking": {
-              "iTunes": 8.064
-            },
-            "score": 8.064,
-            "editorialSources": []
-          }
-        ],
-        [
-          "Pablo Alborán",
-          "Sinfønico",
-          "Pop",
-          "",
-          "https://i.scdn.co/image/ab67616d0000b2734681a41a9e4719b3233a0c1f",
-          {
-            "releaseDate": "2026-12-18",
-            "articles": [],
-            "signals": [],
-            "spotifyUrl": "https://open.spotify.com/album/0xokRoQ4cfPh8uiRNacrEa",
-            "verification": "Spotify",
-            "genreSource": "Deezer 1159995111",
-            "ranking": {},
-            "score": 0,
-            "editorialSources": []
+            "editorialSources": [],
+            "evidencePriority": 0
           }
         ]
       ]
@@ -651,7 +358,8 @@
               "iTunes": 14.4
             },
             "score": 31.68,
-            "editorialSources": []
+            "editorialSources": [],
+            "evidencePriority": 0
           }
         ],
         [
@@ -687,7 +395,8 @@
               "iTunes": 14.256
             },
             "score": 30.096,
-            "editorialSources": []
+            "editorialSources": [],
+            "evidencePriority": 0
           }
         ],
         [
@@ -723,7 +432,8 @@
               "iTunes": 14.256
             },
             "score": 26.676,
-            "editorialSources": []
+            "editorialSources": [],
+            "evidencePriority": 0
           }
         ],
         [
@@ -751,35 +461,8 @@
               "Apple Music": 17.28
             },
             "score": 17.28,
-            "editorialSources": []
-          }
-        ],
-        [
-          "Smul",
-          "digitale fotspor",
-          "Hip-Hop/Rap",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/a8/6b/58a86b51-5e60-d7f9-2325-f543ab0ee8ab/1200220584703.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-18",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "no",
-                "rank": 1,
-                "size": 100,
-                "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=18/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/no/album/digitale-fotspor/6842598164?uo=4",
-            "catalogId": "6842598164",
-            "ranking": {
-              "iTunes": 14.4
-            },
-            "score": 14.4,
-            "editorialSources": []
+            "editorialSources": [],
+            "evidencePriority": 1
           }
         ]
       ]
@@ -790,64 +473,7 @@
       "source": "SLIPP",
       "title": "Ukens album",
       "date": "2026-12-18",
-      "items": [
-        [
-          "Abimbola Aina",
-          "Running Fingers",
-          "Jazz",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/0d/9b/da0d9bec-0168-a8da-062b-bbf81dd242f5/859753106565_cover.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-15",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "us",
-                "rank": 28,
-                "size": 100,
-                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=11/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/us/album/running-fingers/6844553082?uo=4",
-            "catalogId": "6844553082",
-            "ranking": {
-              "iTunes": 10.512
-            },
-            "score": 10.512,
-            "editorialSources": []
-          }
-        ],
-        [
-          "Muse Petal",
-          "A Little Holiday Magic",
-          "Jazz",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/c6/24/4cc62472-998c-e949-4577-febf28db291f/artwork.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-13",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "de",
-                "rank": 67,
-                "size": 100,
-                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=11/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/de/album/a-little-holiday-magic/6843730815?uo=4",
-            "catalogId": "6843730815",
-            "ranking": {
-              "iTunes": 4.896
-            },
-            "score": 4.896,
-            "editorialSources": []
-          }
-        ]
-      ]
+      "items": []
     }
   ],
   "Elektronisk": [
@@ -896,63 +522,8 @@
             "score": 21.612,
             "editorialSources": [
               "reflectionsofdarkness.com"
-            ]
-          }
-        ],
-        [
-          "Aoide & Hatsune Miku",
-          "U (:1.0)",
-          "Electronic",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/fe/fc/24fefcc0-cb07-fca8-db95-7cf9a306e5b7/711641502036.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-14",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "au",
-                "rank": 5,
-                "size": 100,
-                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=7/json"
-              }
             ],
-            "catalogUrl": "https://music.apple.com/au/album/u-1-0/6844090487?uo=4",
-            "catalogId": "6844090487",
-            "ranking": {
-              "iTunes": 13.824
-            },
-            "score": 13.824,
-            "editorialSources": []
-          }
-        ],
-        [
-          "V A E L O R A",
-          "Remnants",
-          "Electronic",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/09/16/30/09163057-e9ce-cd83-737a-660743248d33/859753629897_cover.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-13",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "au",
-                "rank": 29,
-                "size": 100,
-                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=7/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/au/album/remnants/6847516143?uo=4",
-            "catalogId": "6847516143",
-            "ranking": {
-              "iTunes": 10.368
-            },
-            "score": 10.368,
-            "editorialSources": []
+            "evidencePriority": 1
           }
         ]
       ]
