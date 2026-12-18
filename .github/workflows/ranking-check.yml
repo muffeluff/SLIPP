@@ -1,0 +1,34 @@
+name: Ranking source check
+on:
+  workflow_dispatch:
+  push:
+    paths: [.github/workflows/ranking-check.yml]
+permissions:
+  contents: read
+jobs:
+  sources:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: pip install requests beautifulsoup4
+      - run: |
+          python - <<'PY'
+          import requests,bs4
+          for u in ['https://topplista.no/topplista?liste=albums','https://ca.billboard.com/charts/billboard-200','https://www.officialcharts.com/charts/albums-chart/','https://www.officialcharts.com/charts/singles-chart/']:
+              try:
+                  r=requests.get(u,timeout=20)
+                  print(u,r.status_code)
+                  if not r.ok:continue
+                  s=bs4.BeautifulSoup(r.text,'html.parser')
+                  print('rows:',[(q,len(s.select(q))) for q in ['tr','.chart-item','.o-chart-results-list-row-container','[class*=chart-row]']])
+                  if 'topplista' in u:
+                      print([a.get('src','')[:90] for a in s.find_all('script')][:15])
+                      print([a.get('id') for a in s.find_all('script')][:15])
+                  for q in ['.chart-item','.o-chart-results-list-row-container','tbody tr','[class*=chart-row]']:
+                      if s.select_one(q):print(s.select_one(q).prettify()[:1600])
+                  if 'billboard' in u:print(str(s.find(string=lambda x:x and x.strip()=='1').parent.parent)[:650])
+              except Exception as e:print(type(e).__name__)
+          PY
