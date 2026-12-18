@@ -65,6 +65,7 @@ def main():
     # The catalog collectors already verify image responses. Only preserve explicitly
     # verified, exact artist/title editorial entries; malformed reviews cannot block publication.
     prior={}
+    single_keys=set(map(rowkey,singles))
     for p in ('editorial/album-reviews.json','editorial/verified-releases.json'):
         for x in optional(p):
             try:

@@ -55,6 +55,9 @@ def build(tmp,target,outage=False):
     singles=run('singles')
     require(not (albums or singles),'Collection failed: albums=%s singles=%s'%(albums,singles))
     require(run('validate')==0,'Invalid candidate')
+    try:
+        subprocess.run([sys.executable,str(Path('scripts/reviews.py').resolve())],cwd=tmp,check=True,timeout=45)
+    except subprocess.SubprocessError:print('::warning::Optional review linking failed')
     data=load_bundle(tmp,target)
     artwork(data,target)
     return data

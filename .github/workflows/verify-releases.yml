@@ -7,21 +7,41 @@ on:
     types: [completed]
   push:
     branches: [main]
-    paths: [.github/workflows/verify-releases.yml]
+    paths: [.github/workflows/verify-releases.yml, scripts/reviews.py, editorial/review-links.json]
 permissions:
   contents: write
 concurrency:
   group: verify-editorial
   cancel-in-progress: false
 jobs:
-  verify:
+  link-current:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - run: python scripts/test_reviews.py
+      - run: python scripts/reviews.py
+      - run: |
+          git config user.name "SLIPP reviews"
+          git config user.email "actions@users.noreply.github.com"
+          git add editorial/album-reviews.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Link verified reviews for current edition"
+            git push origin HEAD:main
+          fi
+  verify:
+    if: github.event_name == 'workflow_dispatch' || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
       - run: pip install requests
       - run: |
           python - <<'PY'
@@ -37,15 +57,10 @@ jobs:
               return ''.join(c for c in unicodedata.normalize('NFKD',s.casefold()) if c.isalnum())
           def clean(s):
               return re.sub(r'\s*[-–]\s*(single|ep)$','',s,flags=re.I).strip(' “”,‘’"')
-          def extract(a):
-              t=a['title']
-              t=re.sub(r'^(Track|Song|Album|Single|EP) Premiere:\s*','',t,flags=re.I)
-              t=re.sub(r'\s+Review$','',t,flags=re.I)
-              if ' ~ ' in t or ' – ' in t or ' — ' in t:
-                  return re.split(r' (?:~|–|—) ',t,maxsplit=1)
-              m=re.match(r'^(.+?),\s*[“"](.+?)[”"]$',t)
-              if m:return list(m.groups())
-              return None
+          import sys
+          sys.path.insert(0,'scripts')
+          from reviews import extract,match as review_match,key as review_key
+          allowed={s['id'] for s in json.load(open('sources.json'))['sources'] if s.get('type')=='editorial'}
           def lookup(artist,title):
               key=(norm(artist),norm(title))
               if key in cache:return cache[key]
@@ -69,6 +84,9 @@ jobs:
                       return cache[key]
               cache[key]=None
           for a in rows:
+              if any(x.get('reason')=='catalog_error' and '429' in x.get('detail','') for x in unresolved):
+                  unresolved.append(dict(article=a,reason='rate_limited'))
+                  continue
               pair=extract(a)
               if not pair:
                   unresolved.append(dict(article=a,reason='manual_extraction_required'))
@@ -83,12 +101,18 @@ jobs:
                   continue
               key=(norm(match['artist']),norm(match['title']),match['format'])
               g=groups.setdefault(key,dict(**match,articles=[],editorialVerification='pending'))
-              g['articles'].append({k:a.get(k) for k in ['source','sourceId','sourceType','title','url','published','kind']})
+              article={k:a.get(k) for k in ['source','sourceId','sourceType','title','url','published','kind']}
+              if review_match(a,allowed,match['releaseDate'],match['format'])==review_key(match['artist'],match['title']):
+                  article.update(verified=True,verification='editorial-feed-match')
+                  g['editorialVerification']='verified'
+              g['articles'].append(article)
           releases=list(groups.values())
           for g in releases:
               g['independentSourceCount']=len({a['sourceId'] for a in g['articles'] if a['sourceType']=='editorial'})
           releases.sort(key=lambda g:(g['independentSourceCount'],g['releaseDate']),reverse=True)
-          Path('editorial/verified-releases.json').write_text(json.dumps(dict(updated=now.isoformat(),method='Exact recent iTunes catalog match; editorial endorsement not verified',releases=releases),ensure_ascii=False,indent=2))
+          if not releases and any(a['reason']=='catalog_error' for a in unresolved):
+              raise RuntimeError('Catalog unavailable; preserving previous matches')
+          Path('editorial/verified-releases.json').write_text(json.dumps(dict(updated=now.isoformat(),method='Exact iTunes match; only individual verified review links are approved',releases=releases),ensure_ascii=False,indent=2))
           Path('editorial/unresolved.json').write_text(json.dumps(dict(updated=now.isoformat(),articles=unresolved),ensure_ascii=False,indent=2))
           print('Catalog matches:',len(releases),'Unresolved articles:',len(unresolved))
           PY
@@ -96,6 +120,7 @@ jobs:
           git config user.name "SLIPP verification bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add editorial/verified-releases.json editorial/unresolved.json
+          git diff --cached --quiet && exit 0
           git commit -m "Verify release catalog matches"
-          git pull --rebase -X theirs origin main
+          git pull --rebase origin main
           git push

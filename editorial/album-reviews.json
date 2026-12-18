@@ -1,49 +1,122 @@
 {
-  "updated": "2026-12-18T05:02:54.693381+00:00",
+  "updated": "2026-12-18T09:28:03.747324+00:00",
+  "date": "2026-12-18",
+  "coverage": {
+    "Indie": {
+      "total": 0,
+      "matched": 0
+    },
+    "R&B": {
+      "total": 0,
+      "matched": 0
+    },
+    "Rock": {
+      "total": 1,
+      "matched": 0
+    },
+    "Country": {
+      "total": 0,
+      "matched": 0
+    },
+    "Pop": {
+      "total": 1,
+      "matched": 0
+    },
+    "Hip-hop": {
+      "total": 1,
+      "matched": 0
+    },
+    "Jazz": {
+      "total": 0,
+      "matched": 0
+    },
+    "Elektronisk": {
+      "total": 1,
+      "matched": 1
+    },
+    "Metal": {
+      "total": 0,
+      "matched": 0
+    },
+    "Singler": {
+      "total": 5,
+      "matched": 0
+    }
+  },
   "releases": [
     {
       "artist": "Folk'd Up",
       "title": "Rebels, Rogues & Folk 'N' Roll",
+      "format": "album",
+      "releaseDate": "2026-12-18",
       "articles": []
     },
     {
       "artist": "Pablo Alborán",
       "title": "Sinfønico",
+      "format": "album",
+      "releaseDate": "2026-12-18",
       "articles": []
     },
     {
       "artist": "MACAN",
       "title": "I AM 2",
+      "format": "album",
+      "releaseDate": "2026-12-18",
       "articles": []
     },
     {
       "artist": "Neuroticfish",
       "title": "Disorder",
-      "articles": []
+      "format": "album",
+      "releaseDate": "2026-12-18",
+      "articles": [
+        {
+          "source": "Reflections of Darkness",
+          "sourceId": "reflectionsofdarkness.com",
+          "sourceType": "editorial",
+          "title": "CD Review: Neuroticfish - Disorder",
+          "url": "https://www.reflectionsofdarkness.com/artists-k-o/24835-cd-review-neuroticfish-disorder",
+          "published": "2026-12-17",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        }
+      ]
     },
     {
       "artist": "Faouzia, Anyma",
       "title": "UNETHICAL (Anyma Remix)",
+      "format": "single",
+      "releaseDate": "2026-12-18",
       "articles": []
     },
     {
       "artist": "Jason Derulo, Suleymer, DJ Goja",
       "title": "Hipnotique",
+      "format": "single",
+      "releaseDate": "2026-12-18",
       "articles": []
     },
     {
       "artist": "OneRepublic",
       "title": "Lean (PUBG MOBILE 2026 THEME SONG)",
+      "format": "single",
+      "releaseDate": "2026-12-18",
       "articles": []
     },
     {
       "artist": "David Guetta, Seth Hills",
       "title": "Gimme That Shit Hard",
+      "format": "single",
+      "releaseDate": "2026-12-18",
       "articles": []
     },
     {
       "artist": "Madonna, KAYTRANADA",
       "title": "School (KAYTRANADA Remix)",
+      "format": "single",
+      "releaseDate": "2026-12-18",
       "articles": []
     }
   ]

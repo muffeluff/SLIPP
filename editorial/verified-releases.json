@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-17T11:38:18.520709+00:00",
-  "method": "Exact recent iTunes catalog match; editorial endorsement not verified",
+  "method": "Exact iTunes match; only individual verified review links are approved",
   "releases": [
     {
       "artist": "Nordjevel",
@@ -19,10 +19,12 @@
           "title": "Nordjevel – Damnous Review",
           "url": "https://www.angrymetalguy.com/nordjevel-damnous-review/",
           "published": "2026-12-11T16:51:55+00:00",
-          "kind": "review"
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
         }
       ],
-      "editorialVerification": "pending",
+      "editorialVerification": "verified",
       "independentSourceCount": 1
     },
     {
@@ -42,10 +44,12 @@
           "title": "Justice, “Grand Theft Auto VI: Original Score”",
           "url": "https://daily.bandcamp.com/album-of-the-day/justice-grand-theft-auto-vi-original-score-review",
           "published": "2026-12-11T13:34:17+00:00",
-          "kind": "review"
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
         }
       ],
-      "editorialVerification": "pending",
+      "editorialVerification": "verified",
       "independentSourceCount": 1
     },
     {
@@ -65,10 +69,12 @@
           "title": "Void Sector Zero – Dead Space Enigma Review",
           "url": "https://www.angrymetalguy.com/void-sector-zero-dead-space-enigma-review/",
           "published": "2026-12-10T17:03:04+00:00",
-          "kind": "review"
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
         }
       ],
-      "editorialVerification": "pending",
+      "editorialVerification": "verified",
       "independentSourceCount": 1
     },
     {
@@ -111,10 +117,12 @@
           "title": "Mayo Thompson – Quiet Days in Cliché",
           "url": "https://thequietus.com/quietus-reviews/mayo-thompson-quiet-days-in-cliche-review/",
           "published": "2026-12-17T06:00:00+00:00",
-          "kind": "review"
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
         }
       ],
-      "editorialVerification": "pending",
+      "editorialVerification": "verified",
       "independentSourceCount": 1
     },
     {
@@ -134,10 +142,12 @@
           "title": "Shane Butler, “Heavy Debt”",
           "url": "https://daily.bandcamp.com/album-of-the-day/shane-butler-heavy-debt-review",
           "published": "2026-12-10T15:59:34+00:00",
-          "kind": "review"
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
         }
       ],
-      "editorialVerification": "pending",
+      "editorialVerification": "verified",
       "independentSourceCount": 1
     },
     {
@@ -157,10 +167,12 @@
           "title": "NikNak – Azul",
           "url": "https://thequietus.com/quietus-reviews/niknak-azul/",
           "published": "2026-12-17T09:44:00+00:00",
-          "kind": "review"
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
         }
       ],
-      "editorialVerification": "pending",
+      "editorialVerification": "verified",
       "independentSourceCount": 1
     },
     {
@@ -180,10 +192,12 @@
           "title": "Contrarian – Escaping Depravity Review",
           "url": "https://www.angrymetalguy.com/contrarian-escaping-depravity-review/",
           "published": "2026-12-11T20:51:26+00:00",
-          "kind": "review"
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
         }
       ],
-      "editorialVerification": "pending",
+      "editorialVerification": "verified",
       "independentSourceCount": 1
     },
     {
@@ -203,10 +217,12 @@
           "title": "Pharaoh Overlord – 7",
           "url": "https://thequietus.com/quietus-reviews/pharaoh-overlord-7-review/",
           "published": "2026-12-15T06:00:00+00:00",
-          "kind": "review"
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
         }
       ],
-      "editorialVerification": "pending",
+      "editorialVerification": "verified",
       "independentSourceCount": 1
     }
   ]
