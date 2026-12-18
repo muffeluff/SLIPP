@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17T11:37:57.845487+00:00",
-  "total": 4000,
-  "candidates": 75,
+  "updated": "2026-12-18T10:22:02.933365+00:00",
+  "total": 4177,
+  "candidates": 89,
   "sources": [
     {
       "id": "pitchfork.com",
@@ -15,8 +15,8 @@
     },
     {
       "id": "pastemagazine.com",
-      "count": 0,
-      "status": "no_feed"
+      "count": 39,
+      "status": "ok"
     },
     {
       "id": "nme.com",
@@ -120,8 +120,8 @@
     },
     {
       "id": "decibelmagazine.com",
-      "count": 0,
-      "status": "no_feed"
+      "count": 10,
+      "status": "ok"
     },
     {
       "id": "metalinjection.net",
@@ -150,8 +150,8 @@
     },
     {
       "id": "electronicsound.co.uk",
-      "count": 10,
-      "status": "ok"
+      "count": 0,
+      "status": "no_feed"
     },
     {
       "id": "daily.bandcamp.com",
@@ -175,8 +175,8 @@
     },
     {
       "id": "drumandbass.nl",
-      "count": 10,
-      "status": "ok"
+      "count": 0,
+      "status": "no_feed"
     },
     {
       "id": "acloserlisten.com",
@@ -235,6 +235,11 @@
     },
     {
       "id": "rapreviews.com",
+      "count": 6,
+      "status": "ok"
+    },
+    {
+      "id": "reflectionsofdarkness.com",
       "count": 6,
       "status": "ok"
     },
