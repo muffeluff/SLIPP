@@ -164,9 +164,11 @@ async function fridayHealth(env,when) {
     info.albums=albums.length;
     info.singles=singles.length;
     const genres=['Indie','R&B','Rock','Country','Pop','Hip-hop','Jazz','Elektronisk','Metal'];
+    const start=new Date(Date.parse(date+'T00:00:00Z')-6*86400000).toISOString().slice(0,10);
+    const inWindow=r=>r[5].releaseDate>=start && r[5].releaseDate<=date;
     info.ok=e.date===date && a.targetDate===date && singles.length===a.selected &&
-      [albums,singles].every(rows=>rows.length>0 && rows.length<=5 && rows.every(r=>r[5].releaseDate===date)) &&
-      Object.keys(g).length===9 && genres.every(k=>g[k]?.[0]?.date===date) &&
+      [albums,singles].every(rows=>rows.length>0 && rows.length<=5) && albums.every(inWindow) && singles.every(r=>r[5].releaseDate===date) &&
+      Object.keys(g).length===9 && genres.every(k=>g[k]?.[0]?.date===date && g[k][0].items.every(inWindow)) &&
       a.selectedReleases.length===singles.length && singles.every((r,i)=>{
         const x=a.selectedReleases[i];
         return x.artist===r[0] && x.title===r[1] && x.releaseDate===date && x.artwork===r[4];

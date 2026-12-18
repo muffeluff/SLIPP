@@ -50,6 +50,11 @@ def build(tmp,target,outage=False):
         for p in ('articles','candidates','verified-releases','album-reviews'):
             (tmp/'editorial'/(p+'.json')).unlink(missing_ok=True)
     elif run('editorial'):print('::warning::Optional editorial collection failed')
+    if Path('billboard.json').exists():shutil.copyfile('billboard.json',tmp/'billboard.json')
+    prior=read('edition.json')
+    if prior['date']==target:
+        (tmp/'prior-singles.json').write_text(json.dumps(prior['mustListen']['singles']))
+    if run('charts'):print('::warning::Optional national charts unavailable')
     feeds=run('album_feeds')
     albums=feeds or run('albums')
     singles=run('singles')
@@ -88,13 +93,13 @@ def promote(target):
     require(load_bundle('.',target)==data,'Publication mismatch')
     return [ep,gp,'archive/index.json',*FILES,str(REVIEWS)]
 
-def commit(paths,target,live):
+def commit(paths,target,live,refresh=False):
     def git(*args,**kw):return subprocess.run(['git',*args],check=True,**kw)
     git('add','--',*paths)
     git('commit','-m',('Publish' if live else 'Stage')+' verified Friday edition '+target)
     # Only replay across unrelated changes. Never force a push or resolve editorial conflicts automatically.
     for attempt in range(3):
-        require(now().date().isoformat()==target,'Oslo date changed during collection')
+        require((now().date()-dt.date.fromisoformat(target)).days in (range(4) if refresh else [0]),'Publication window closed')
         if not subprocess.run(['git','push','origin','HEAD:main']).returncode:return
         git('fetch','origin','main')
         if not subprocess.run(['git','merge-base','--is-ancestor','HEAD','FETCH_HEAD']).returncode:return
@@ -123,18 +128,50 @@ def verify_site(target):
             if attempt==6:raise
             time.sleep(30)
 
+def slot(current):
+    day=(current.weekday()-4)%7
+    if day>3 or current.hour<(18 if day==0 else 8):return None
+    return current.date().isoformat()
+
+def refresh(target,stamp):
+    old=load_bundle('.',target)
+    if old[0].get('rankedOn','')>=stamp:return
+    with tempfile.TemporaryDirectory() as folder:
+        tmp=Path(folder)
+        data=build(tmp,target)
+        require(all(len(data[1][g][0]['items'])>=len(old[1][g][0]['items']) for g in old[1]),'Lost genre coverage')
+        require(len(data[0]['mustListen']['singles'])>=len(old[0]['mustListen']['singles']),'Lost singles')
+        if os.getenv('INITIAL_RANKING')!='true':data[0]['rankedOn']=stamp
+        (tmp/'edition.json').write_text(json.dumps(data[0],ensure_ascii=False,indent=2)+'\n')
+        stage(tmp)
+        for p in (*FILES,REVIEWS):shutil.copyfile(tmp/p,p)
+    require(load_bundle('.',target)==data,'Refresh mismatch')
+    paths=[*FILES,str(REVIEWS),*[str(STAGE/p) for p in (*FILES,REVIEWS.name)]]
+    commit(paths,target,True,refresh=True)
+    verify_site(target)
+
 def main():
     current=now()
+    if os.getenv('INITIAL_RANKING')=='true':
+        live=read('edition.json')
+        if live['date']!=str(current.date()) or 'weights' in live['mustListen']:return
     rehearsal=os.getenv('REHEARSAL')=='true'
-    if current.weekday()!=4 and not rehearsal:
+    if current.weekday()!=4 and not rehearsal and not slot(current):
         print('Outside Oslo Friday')
         return
     target=str(current.date()-dt.timedelta(days=(current.weekday()-4)%7))
     if not rehearsal and read('edition.json')['date']==target:
+        if os.getenv('INITIAL_RANKING')=='true' and 'weights' not in read('edition.json')['mustListen']:
+            refresh(target,target)
+            return
+        if slot(current) and read('edition.json').get('rankedOn','')<slot(current):
+            refresh(target,slot(current))
+            return
         load_bundle('.',target)
         print('Already published. Checking deployed files only.')
         verify_site(target)
         return
+    if current.weekday()!=4 and not rehearsal:raise RuntimeError('No published Friday edition to refresh')
     due=(current.hour,current.minute)>=(5,30)
     staged=None
     if not rehearsal:

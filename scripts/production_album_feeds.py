@@ -42,7 +42,7 @@ for genre,gid in genres.items():
             if not a['artist'] or not title:continue
             key=norm(a['artist'])+'|'+norm(title)
             row=albums.setdefault(key,dict(artist=a['artist'],title=title,releaseDate=a['date'][:10],catalogId=a['id'],signals=[]))
-            signal=dict(source=feed['source'],country=feed['country'],rank=a['rank'],url=feed['url'])
+            signal=dict(source=feed['source'],country=feed['country'],rank=a['rank'],size=100,url=feed['url'])
             old=next((x for x in row['signals'] if x['source']==signal['source'] and x['country']==signal['country']),None)
             if old is None:row['signals'].append(signal)
             elif old['rank']>signal['rank']:old.update(signal)

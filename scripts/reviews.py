@@ -87,7 +87,7 @@ def main():
         if not isinstance(a,dict) or a.get('kind')!='review':continue
         for fmt in ('album','single'):
             k=match(a,allowed,e['date'],fmt)
-            if k in releases and releases[k][1]==fmt:
+            if k in releases and releases[k][1]==fmt and match(a,allowed,releases[k][0][5]['releaseDate'],fmt)==k:
                 item={p:a[p] for p in ('title','source','sourceId','sourceType','url','published','kind')}
                 linked[k].setdefault(a['url'],dict(item,verified=True,verification='editorial-feed-match'))
     out=[]

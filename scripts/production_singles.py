@@ -50,21 +50,11 @@ for c in ['us','gb','no','se','de','fr','jp','au','ca','nl']:
                 add(x['im:artist']['label'],x['im:name']['label'],'iTunes purchases',i,url,True)
         audit[url]=len(rows)
     except Exception as e:audit[url]=str(e)
-for provider,url in [('Official Charts','https://www.officialcharts.com/charts/singles-chart/'),('Billboard','https://ca.billboard.com/charts/billboard-global-200')]:
-    try:
-        r=get(url);r.raise_for_status();s=BeautifulSoup(r.text,'html.parser');n=0
-        if provider=='Official Charts':
-            for row in s.select('.chart-item'):
-                a=row.select_one('.artist');t=row.select_one('.title');rank=row.select_one('.position')
-                if a and t and rank and rank.get_text(strip=True).isdigit():
-                    add(a.get_text(strip=True),t.get_text(strip=True),provider,int(rank.get_text(strip=True)),url);n+=1
-        else:
-            for row in s.select('.o-chart-results-list-row-container'):
-                t=row.select_one('h3');a=row.select_one('h3 + span');rank=row.select_one('.c-label')
-                if a and t and rank and rank.get_text(strip=True).isdigit():
-                    add(a.get_text(strip=True),t.get_text(strip=True),provider,int(rank.get_text(strip=True)),url);n+=1
-        audit[url]=n
-    except Exception as e:audit[url]=str(e)
+from ranking import Board,points,order
+board=Board(str(target),'single')
+for x in json.loads(Path('weekly-charts.json').read_text())['single'] if Path('weekly-charts.json').exists() else []:
+    k=key(x['artist'],x['title'])
+    names.setdefault(k,(x['artist'],x['title']))
 # Spotify chart access is not assumed; add only when an official CSV endpoint is accessible.
 url='https://charts.spotify.com/charts/view/regional-global-daily/latest'
 audit[url]='not integrated: authenticated chart download required'
@@ -74,9 +64,9 @@ if seeds.get('date')==str(target):
         add(x['artist'],x['title'],'New release discovery',i,x['url'])
     audit['editorial/single-discovery.json']=len(seeds.get('items',[]))
 def score(k):
-    ss=signals[k];others={x['source'] for x in ss if not x['apple']}
-    best={p:min(x['rank'] for x in ss if x['source']==p) for p in others}
-    return (len(others),sum(201-r for r in best.values()),sum(101-x['rank'] for x in ss if x['apple']))
+    from reviews import key as normalized
+    pair=normalized(*names.get(k,k))
+    return sum(points(signals[k]+board.charts[pair],board.media[pair]).values())
 ordered=sorted(names,key=lambda k:(any(x['source'] in ('New release discovery','iTunes purchases') for x in signals[k]),score(k)),reverse=True)
 last_catalog=0
 apple_blocked=False
@@ -176,7 +166,7 @@ def spotify_candidates():
     audit['Spotify candidates']=len(candidates)
     def priority(item):
         k,e=item
-        return (score(k),e['editorial'],len(e['markets']),-e['rank'])
+        return (score(k),e['editorial'],k)
     rows=[]
     for k,e in sorted(candidates.items(),key=priority,reverse=True)[:25]:
         a=e['album'];artist=', '.join(x['name'] for x in a['artists']);title=a['name']
@@ -209,8 +199,9 @@ try:
         if norm(row[0]) not in artists:out.append(row);artists.add(norm(row[0]))
 except Exception as e:audit['Spotify error']=type(e).__name__
 checked=len(details)
-for k in ordered[:40]:
-    if len(out)>=5:break
+for k in ordered[:20]:
+    if norm(names[k][0]) in artists:continue
+    if len(out)>=10:break
     if not any(x['source'] in ('New release discovery','iTunes purchases') for x in signals[k]):continue
     before=reject.copy()
     row=verify_apple(k) or verify_mb(k);checked+=1
@@ -218,19 +209,34 @@ for k in ordered[:40]:
     print(json.dumps(details[-1],ensure_ascii=False),flush=True)
     if row and norm(row[0]) not in artists:
         artists.add(norm(row[0]));out.append(row)
-    if len(out)>=5:break
+    if len(out)>=10:break
     time.sleep(.35)
 p=Path('edition.json');d=json.loads(p.read_text())
+if Path('prior-singles.json').exists():
+    for row in json.loads(Path('prior-singles.json').read_text()):
+        if row[5]['releaseDate']==str(target) and key(*row[:2]) not in {key(*x[:2]) for x in out}:
+            out.append(row)
+for row in out:
+    row[5]['signals']=signals[key(*row[:2])]
+    board.rank(row)
+artists=set()
+chosen=[]
+for row in sorted(out,key=order):
+    if norm(row[0]) not in artists:
+        artists.add(norm(row[0]))
+        chosen.append(row)
+out=chosen[:5]
+audit['Ranking coverage']=json.loads(Path('weekly-charts.json').read_text())['coverage'] if Path('weekly-charts.json').exists() else {}
 # Only attach reviews explicitly verified by editorial research, never mere catalog matches.
 try:
     reviews=json.loads(Path('editorial/verified-releases.json').read_text())['releases']
     for row in out:
         row[5]['articles']=[a for x in reviews if key(x['artist'],x['title'])==key(*row[:2]) and x.get('format') in ('single','song','track') for a in x.get('articles',[]) if a.get('verified') is True]
 except Exception:pass
-Path('singles-audit.json').write_text(json.dumps(dict(date=str(today),sources=audit,checked=checked,selected=len(out),selectedReleases=[dict(artist=r[0],title=r[1],releaseDate=r[5]['releaseDate'],artwork=r[4]) for r in out],targetDate=str(target),rejections=dict(reject),details=details),indent=2))
+Path('singles-audit.json').write_text(json.dumps(dict(date=str(target),sources=audit,checked=checked,selected=len(out),selectedReleases=[dict(artist=r[0],title=r[1],releaseDate=r[5]['releaseDate'],artwork=r[4]) for r in out],targetDate=str(target),rejections=dict(reject),details=details),indent=2))
 # Do not overwrite the previous edition on total failure.
 if out or os.environ.get('SLIPP_RELEASE_DATE'):
     d.setdefault('mustListen',{})['singles']=out
-    d['mustListen']['singlesDate']=str(today)
+    d['mustListen']['singlesDate']=str(target)
     p.write_text(json.dumps(d,ensure_ascii=False,indent=2))
 print('Verified singles:',len(out), 'checked:',checked)

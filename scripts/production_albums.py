@@ -8,7 +8,9 @@ def write(p,d):
 today=datetime.datetime.now(ZoneInfo('Europe/Oslo')).date()
 target=os.environ.get('SLIPP_RELEASE_DATE',str(today))
 date=target
-start=target
+from ranking import Board,start as window_start,order,WEIGHTS
+board=Board(target,'album')
+start=window_start(target)
 pop=read('album-popularity.json')
 old=read('edition.json')
 oldg=read('genres.json')
@@ -17,54 +19,51 @@ headers={'User-Agent':'SLIPP music catalog verification/1.0'}
 def get(url,**kw):return requests.get(url,headers=headers,timeout=15,**kw)
 def norm(s):return ''.join(c for c in s.casefold() if c.isalnum())
 def excluded(title):
-    return bool(re.search(r'\b(deluxe|edition|collection|compilation|remaster\w*|anniversary|greatest hits|archives?|demos?|live|concert|essentials|reissue|re-recorded)\b',title,re.I))
+    return bool(re.search(r'\b(single|EP|deluxe|edition|collection|compilation|remaster\w*|anniversary|greatest hits|archives?|demos?|live|concert|essentials|reissue|re-recorded)\b',title,re.I))
+# Batch lookup by storefront. Preserve separate editions and local availability.
+import time
+lookup={}
+def preload():
+    countries={}
+    for genre,rows in pop['genres'].items():
+        if genre=='Norsk musikk':continue
+        for a in rows[:60]:
+            if not a.get('catalogId') or not start<=a.get('releaseDate','')<=target or excluded(a['title']):continue
+            countries.setdefault(a['signals'][0]['country'],set()).add(str(a['catalogId']))
+    for country,ids in countries.items():
+        ids=sorted(ids)
+        for i in range(0,len(ids),25):
+            batch=ids[i:i+25]
+            try:
+                time.sleep(3.2)
+                res=get('https://itunes.apple.com/lookup',params={'id':','.join(batch),'country':country})
+                if res.status_code in (403,429):
+                    print('Apple batch HTTP',res.status_code)
+                    return
+                res.raise_for_status()
+                for x in res.json()['results']:
+                    if x.get('collectionType')=='Album':lookup[str(x['collectionId'])]=x
+            except Exception as exc:print('Batch unavailable',country,type(exc).__name__)
+    print('Apple verified metadata:',len(lookup))
+preload()
 def check(a):
     if excluded(a['title']):return
     if re.search(r'\b(deluxe|edition|collection|compilation|remaster\w*|anniversary|single|EP|greatest hits|christmas|self covers)\b',a['title'],re.I) or a['artist']=='Various Artists':return
-    for country in dict.fromkeys([s['country'] for s in a['signals']]+['us']):
-        try:
-            res=get('https://itunes.apple.com/lookup',params={'id':a['catalogId'],'country':country,'entity':'album'}).json()
-            for x in res.get('results',[]):
-                if x.get('collectionType')!='Album' or norm(x.get('artistName',''))!=norm(a['artist']) or norm(x.get('collectionName',''))!=norm(a['title']):continue
-                if x.get('trackCount',0)<7:continue
-                rd=x.get('releaseDate','')[:10]
-                if not start<=rd<=target:continue
-                art=x.get('artworkUrl100','')
-                if not art:continue
-                im=get(art,stream=True)
-                ok=im.ok and im.headers.get('Content-Type','').startswith('image/')
-                im.close()
-                if not ok:continue
-                return (a,x,rd,art)
-        except Exception as exc:print('Apple lookup',a['catalogId'],country,type(exc).__name__)
-    print('No verified Apple match:',a['artist'],a['title'])
-def diagnose(a):
+    x=lookup.get(str(a['catalogId']))
+    if not x or norm(x.get('artistName',''))!=norm(a['artist']) or norm(x.get('collectionName',''))!=norm(a['title']):return
+    rd=x.get('releaseDate','')[:10]
+    art=x.get('artworkUrl100','')
+    if x.get('trackCount',0)<7 or not start<=rd<=target or not art.startswith('https://'):return
     try:
-        r=get(a['url'])
-        return dict(url=a['url'],status=r.status_code,finalUrl=r.url,contentType=r.headers.get('Content-Type'),bytes=len(r.content),titlePresent=norm(a['title']) in norm(r.text),preview=re.sub(r'\s+',' ',r.text[:500]))
-    except Exception as e:return dict(url=a['url'],error=str(e))
-try:
-    candidates=read('editorial/candidates.json')['articles']
-except Exception as exc:
-    print('Optional editorial candidates unavailable:',exc)
-    candidates=[]
-with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
-    diagnostics=list(pool.map(diagnose,candidates[:30]))
-write('editorial/article-access-audit.json',dict(date=date,results=diagnostics))
+        with get(art,stream=True) as im:
+            if im.ok and im.headers.get('Content-Type','').startswith('image/'):return a,x,rd,art
+    except requests.RequestException:pass
 # Merge independent catalog and editorial signals before selecting each genre.
 try: articles=read('editorial/articles.json')['articles']
 except Exception: articles=[]
 def coverage(artist,title):
     if norm(artist)==norm(title) or len(norm(title))<4:return []
     return [dict(source=x.get('source',x.get('sourceId','')),title=x['title'],url=x['url'],published=x['published'],kind=x.get('kind'),verified=True,verification='editorial-feed-match') for x in articles if x.get('kind') in ('review','news','feature','interview') and x.get('published') and x.get('url','').startswith('https://') and norm(artist) in norm(x.get('title','')) and norm(title) in norm(x.get('title',''))]
-def ranking(row,score,visibility):
-    a=row[5]['articles']
-    reviews=len({x['source'] for x in a if x['kind']=='review'})
-    mentions=len({x['source'] for x in a if x['kind']!='review'})
-    age=(datetime.date.fromisoformat(target)-datetime.date.fromisoformat(row[5]['releaseDate'])).days
-    parts=dict(charts=40*min(score/1200,1),spotify=25*min(visibility/8,1),editorial=25*min((reviews+0.5*mentions)/3,1),freshness=10*(7-age)/7)
-    row[5]['ranking']=parts
-    return sum(parts.values())
 def genre_of(s):
     for g,p in [('Metal','metal'),('Hip-hop','hip.hop|rap'),('Elektronisk','electronic|dance|house|techno|ambient'),('Country','country|americana|bluegrass'),('Jazz','jazz'),('Indie','alternative|indie'),('Rock','rock'),('R&B',r'r&b|rnb|rhythm and blues|soul'),('Pop','pop')]:
         if re.search(p,s,re.I):return g
@@ -91,7 +90,7 @@ def catalog(url,params):
 def resolve_genre(e):
     artist,title=e['artist'],e['title']
     def matches(a,t,rd):
-        return norm(a)==norm(artist) and norm(t)==norm(title) and rd[:10]==target
+        return norm(a)==norm(artist) and norm(t)==norm(title) and rd[:10]==e['album']['release_date']
     term=artist+' '+title
     for market in dict.fromkeys(['US']+sorted(e['markets'])[:2]+['GB']):
         data=catalog('https://itunes.apple.com/search',dict(term=term,entity='album',country=market,limit=25))
@@ -160,7 +159,7 @@ def duplicate(row):
 ranked=[]
 for genre in ['Indie','Rock','Pop','Hip-hop','Country','Jazz','Metal','Elektronisk','R&B']:
     items=[]
-    print(genre,'Friday chart candidates:',sum(a.get('releaseDate')==target for a in pop['genres'].get(genre,[])))
+    print(genre,'Weekly chart candidates:',sum(start<=a.get('releaseDate','')<=target for a in pop['genres'].get(genre,[])))
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
         results=list(pool.map(check,[a for a in pop['genres'].get(genre,[]) if not a.get('releaseDate') or start<=a['releaseDate']<=target][:60]))
     for result in results:
@@ -176,7 +175,7 @@ for genre in ['Indie','Rock','Pop','Hip-hop','Country','Jazz','Metal','Elektroni
         entry=sp.get(key)
         if entry:
             row[5]['spotifyUrl']=entry['album'].get('external_urls',{}).get('spotify','')
-        items.append((ranking(row,a['score'],len(entry['markets']) if entry else 0),row))
+        items.append((board.rank(row),row))
     # Require independent catalog or editorial genre evidence.
     for k,entry in sp.items():
         if k in seen or any(norm(r[0])+'|'+norm(r[1])==k for _,r in items):continue
@@ -197,9 +196,9 @@ for genre in ['Indie','Rock','Pop','Hip-hop','Country','Jazz','Metal','Elektroni
             print('Artwork unavailable:',artist,title,type(exc).__name__)
             continue
         row=[artist,title,genre,'',art,dict(releaseDate=a['release_date'],articles=matched,signals=[],spotifyUrl=a.get('external_urls',{}).get('spotify',''),verification='Spotify',genreSource=entry.get('genreSource') if genre_of(entry.get('genre',''))==genre else 'editorial')]
-        items.append((ranking(row,0,len(entry['markets'])),row))
+        items.append((board.rank(row),row))
     selected=[]
-    for score,row in sorted(items,key=lambda x:x[0],reverse=True):
+    for score,row in sorted(items,key=lambda x:order(x[1])):
         if duplicate(row):continue
         seen_titles.add((norm(row[0]),norm(row[1])))
         if row[5].get('catalogId'):seen_ids.add(row[5]['catalogId'])
@@ -207,36 +206,7 @@ for genre in ['Indie','Rock','Pop','Hip-hop','Country','Jazz','Metal','Elektroni
         if len(selected)==5:break
     items=selected
     genres[genre]=[dict(source='SLIPP',title='Ukens album',date=date,items=items)]
-# Norway is a cross-genre category: market presence alone is not nationality.
-import time
-from functools import lru_cache
-@lru_cache(maxsize=100)
-def norwegian(artist):
-    time.sleep(2)
-    try:
-        query='artist:"'+artist.replace('"','')+'" AND country:NO'
-        res=requests.get('https://musicbrainz.org/ws/2/artist',params={'query':query,'fmt':'json','limit':10},headers={'User-Agent':'SLIPP/1.0 (https://slipp.info)'},timeout=15)
-        if not res.ok:return False
-        return any(norm(a.get('name',''))==norm(artist) and a.get('country')=='NO' and int(a.get('score',0))>=90 for a in res.json().get('artists',[]))
-    except Exception:return False
-norway_items=[]
-for a in pop['genres'].get('Norsk musikk',[])[:40]:
-    result=check(a)
-    if not result:continue
-    a,x,rd,art=result
-    if not norwegian(a['artist']):continue
-    row=[a['artist'],a['title'],x.get('primaryGenreName',''),'',
-         art,dict(releaseDate=rd,articles=coverage(a['artist'],a['title']),signals=a['signals'],catalogUrl=x.get('collectionViewUrl',''),catalogId=str(a['catalogId']),artistCountry='NO')]
-    entry=sp.get(norm(row[0])+'|'+norm(row[1]))
-    if entry:row[5]['spotifyUrl']=entry['album'].get('external_urls',{}).get('spotify','')
-    norway_items.append((ranking(row,a['score'],len(entry['markets']) if entry else 0),row))
-for score,row in ranked:
-    if norwegian(row[0]):norway_items.append((score,row))
-unique={}
-for score,row in sorted(norway_items,key=lambda x:-x[0]):
-    unique.setdefault((norm(row[0]),norm(row[1])),row)
-genres['Norsk musikk']=[dict(source='SLIPP',title='Ukens album',date=date,items=list(unique.values())[:5])]
-genres={g:genres[g] for g in ['Indie','Norsk musikk','R&B','Rock','Country','Pop','Hip-hop','Jazz','Elektronisk','Metal']}
+genres={g:genres[g] for g in ['Indie','R&B','Rock','Country','Pop','Hip-hop','Jazz','Elektronisk','Metal']}
 # Targeted discovery for underfilled categories, independent of chart placement.
 def mb_search(entity,query,limit=40):
     for delay in (2,5,12):
@@ -268,7 +238,6 @@ def targeted(genre,existing):
         k=(norm(artist),norm(title))
         if not all(k) or k in keys or k in checked or excluded(title):continue
         checked.add(k)
-        if genre=='Norsk musikk' and not norwegian(artist):continue
         try:
             time.sleep(2)
             res=get('https://itunes.apple.com/search',params=dict(term=artist+' '+title,entity='album',country='NO' if genre=='Norsk musikk' else 'US',limit=15))
@@ -289,12 +258,12 @@ def targeted(genre,existing):
                 entry=sp.get(norm(artist)+'|'+norm(title))
                 if entry:row[5]['spotifyUrl']=entry['album'].get('external_urls',{}).get('spotify','')
                 if genre=='Country' and duplicate(row):continue
-                found.append((ranking(row,0,len(entry['markets']) if entry else 0),row))
+                found.append((board.rank(row),row))
                 break
         except Exception:continue
     print('Targeted discovery',genre,'checked',len(checked),'verified',len(found))
     return sorted(found,key=lambda x:-x[0])
-for genre in ['Country','Norsk musikk']:
+for genre in ['Country']:
     items=genres[genre][0]['items']
     if len(items)>=5:continue
     for score,row in targeted(genre,items):
@@ -326,7 +295,6 @@ def editorial_discovery(genre,existing):
         artist=seed.get('artist','');title=seed.get('title','');k=(norm(artist),norm(title))
         if not all(k) or k in checked or k in existing_keys or excluded(title):continue
         checked.add(k)
-        if genre=='Norsk musikk' and not norwegian(artist):continue
         try:
             time.sleep(2)
             res=get('https://itunes.apple.com/search',params=dict(term=artist+' '+title,entity='album',country='NO' if genre=='Norsk musikk' else 'US',limit=15))
@@ -342,7 +310,7 @@ def editorial_discovery(genre,existing):
                 row=[artist,title,primary,'',art,dict(releaseDate=rd,articles=coverage(artist,title),signals=[],catalogId=str(x.get('collectionId','')),catalogUrl=x.get('collectionViewUrl',''),discoveryUrl=seed['url'])]
                 entry=sp.get(norm(artist)+'|'+norm(title))
                 if entry:row[5]['spotifyUrl']=entry['album'].get('external_urls',{}).get('spotify','')
-                found.append((ranking(row,0,len(entry['markets']) if entry else 0),row));break
+                found.append((board.rank(row),row));break
         except Exception:continue
     print('Editorial discovery',genre,'seeds',len(seeds),'checked',len(checked),'verified',len(found))
     return sorted(found,key=lambda x:-x[0])
@@ -357,14 +325,25 @@ for genre in genres:
             if row[5].get('catalogId'):seen_ids.add(row[5]['catalogId'])
             ranked.append((score,row))
         items.append(row)
+# Merge verified releases from this same edition so a partial outage cannot empty a genre.
+if old['date']==target:
+    for genre in genres:
+        for section in oldg.get(genre,[]):
+            for row in section['items']:
+                if not start<=row[5]['releaseDate']<=target or excluded(row[1]) or duplicate(row):continue
+                row[5]['signals']=[] if pop.get('genres',{}).get(genre) else row[5].get('signals',[])
+                board.rank(row)
+                seen_titles.add((norm(row[0]),norm(row[1])))
+                genres[genre][0]['items'].append(row)
+ranked=[]
+for genre,sections in genres.items():
+    items=sorted(sections[0]['items'],key=order)[:5]
+    sections[0]['items']=items
+    ranked.extend(items)
+if not lookup and not sp and old['date']==target:raise RuntimeError('No current album sources; preserving edition')
 if not ranked:raise RuntimeError('No verified catalog results; existing edition preserved')
-stamp=old['date']
-ep='archive/'+stamp+'-pretest.json'
-gp='archive/'+stamp+'-pretest-genres.json'
-if not Path(ep).exists():
-    write(ep,old);write(gp,oldg)
-    if not any(a['date']==stamp for a in archive):archive.append(dict(date=stamp,edition=ep,genres=gp))
-    write('archive/index.json',archive)
-new=dict(date=date,sections=[dict(s[0],title=g+' · Ukens album') for g,s in genres.items()],mustListen=dict(date=date,method='Ukens nye album: redaksjonell omtale, iTunes og Spotify',albums=[r for _,r in sorted(ranked,key=lambda x:x[0],reverse=True)[:5]],singles=old.get('mustListen',{}).get('singles',[])))
+new=dict(date=date,sections=[dict(s[0],title=g+' · Ukens album') for g,s in genres.items()],
+         mustListen=dict(date=date,windowStart=start,weights=WEIGHTS,method='SLIPP · listeplasseringer og redaksjonelle anmeldelser',
+                         albums=sorted(ranked,key=order)[:5],singles=[]))
 write('genres.json',genres);write('edition.json',new)
 print({g:len(s[0]['items']) for g,s in genres.items()})

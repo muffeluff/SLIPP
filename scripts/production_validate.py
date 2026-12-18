@@ -31,8 +31,9 @@ def check(e,g,audit,target):
     require(audit['selected']==len(singles) and audit['selectedReleases']==[
         dict(artist=r[0],title=r[1],releaseDate=r[5]['releaseDate'],artwork=r[4]) for r in singles
     ],'Singles audit mismatch')
+    first=str(datetime.date.fromisoformat(target)-datetime.timedelta(days=6))
     def signature(r):
-        require(all(rowkey(r)) and r[4].startswith('https://') and r[5]['releaseDate']==target,'Invalid release')
+        require(all(rowkey(r)) and r[4].startswith('https://') and first<=r[5]['releaseDate']<=target,'Invalid release')
         return rowkey(r),r[4]
     sections=e['sections']
     require(len(sections)==len(GENRES),'Missing or duplicate sections')
@@ -48,6 +49,7 @@ def check(e,g,audit,target):
     for group in (rows,albums,singles):
         require(len(set(map(rowkey,group)))==len(group),'Duplicate release')
     require(set(map(signature,albums))<=set(map(signature,rows)),'Homepage album missing from genres')
+    require(all(r[5]['releaseDate']==target for r in singles),'Singles must be released on Friday')
     list(map(signature,singles))
     return rows,albums,singles
 
@@ -65,6 +67,7 @@ def main():
     # The catalog collectors already verify image responses. Only preserve explicitly
     # verified, exact artist/title editorial entries; malformed reviews cannot block publication.
     prior={}
+    dates={rowkey(r):r[5]['releaseDate'] for r in rows+albums+singles}
     single_keys=set(map(rowkey,singles))
     for p in ('editorial/album-reviews.json','editorial/verified-releases.json'):
         for x in optional(p):

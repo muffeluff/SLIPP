@@ -1,9 +1,14 @@
 name: Friday edition staging
 on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/friday-staging.yml]
   schedule:
     - cron: '17 * * * 5'
     - cron: '17 22,23 * * 4'
     - cron: '30 3,4 * * 5'
+    - cron: '0 16,17 * * 5'
+    - cron: '0 6,7,10,16 * * 0,1,6'
   workflow_dispatch:
     inputs:
       rehearsal:
@@ -30,10 +35,11 @@ jobs:
           fetch-depth: 0
       - name: Stage, publish and check live edition
         env:
+          INITIAL_RANKING: ${{ github.event_name == 'push' }}
           REHEARSAL: ${{ inputs.rehearsal || false }}
         run: |
           python scripts/test_friday.py
           git config user.name "SLIPP staging"
           git config user.email "actions@users.noreply.github.com"
-          python -m pip install requests beautifulsoup4 feedparser
+          python -m pip install requests beautifulsoup4 feedparser billboard.py
           python scripts/friday.py

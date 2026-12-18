@@ -47,6 +47,34 @@ class FridayTests(unittest.TestCase):
         self.e['sections'][4]['items']=[]
         with self.assertRaises(ValueError):f.check(*self.data,self.date)
 
+    def test_window(self):
+        import copy
+        self.e['mustListen']['singles']=[copy.deepcopy(self.row)]
+        self.row[5]['releaseDate']='2026-12-12'
+        f.check(*self.data,self.date)
+        self.row[5]['releaseDate']='2026-12-19'
+        with self.assertRaises(ValueError):f.check(*self.data,self.date)
+        self.row[5]['releaseDate']=self.date
+        self.e['mustListen']['singles'][0][5]['releaseDate']='2026-12-17'
+        self.a['selectedReleases'][0]['releaseDate']='2026-12-17'
+        with self.assertRaises(ValueError):f.check(*self.data,self.date)
+
+    def test_slots(self):
+        for day,hour,expected in [(18,17,False),(18,18,True),(19,7,False),(19,8,True),(20,8,True),(21,8,True),(22,8,False)]:
+            self.assertEqual(bool(f.slot(dt.datetime(2026,12,day,hour))),expected)
+
+    def test_scoring(self):
+        from ranking import points,WEIGHTS,start
+        self.assertEqual(start('2027-01-01'),'2026-12-26')
+        self.assertEqual(sum(WEIGHTS.values()),100)
+        x=dict(source='Topplista',rank=1,size=40)
+        self.assertEqual(points([x,x],[]),{'Topplista':15})
+        self.assertEqual(points([dict(x,size=100)],[]),points([x],[]))
+        self.assertEqual(points([dict(x,source='Spotify')],[]),{})
+        self.assertEqual(points([],['Pitchfork','Pitchfork']),{'Editorial':7.5})
+        y=dict(source='Apple Music',country='no',rank=1)
+        self.assertGreater(points([y,dict(y,country='us')],[])['Apple Music'],points([y,y],[])['Apple Music'])
+
     def test_wrong_day(self):
         self.row[5]['releaseDate']='2026-12-11'
         with self.assertRaises(ValueError):f.check(*self.data,self.date)
