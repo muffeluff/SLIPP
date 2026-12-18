@@ -199,10 +199,11 @@ try:
         if norm(row[0]) not in artists:out.append(row);artists.add(norm(row[0]))
 except Exception as e:audit['Spotify error']=type(e).__name__
 checked=len(details)
-for k in ordered[:20]:
+# Keep the verification budget bounded even if the biggest charts mostly contain older titles.
+for k in ordered[:12]:
     if norm(names[k][0]) in artists:continue
     if len(out)>=10:break
-    if not any(x['source'] in ('New release discovery','iTunes purchases') for x in signals[k]):continue
+    if not any(x['source'] in ('New release discovery','iTunes purchases') for x in signals[k]) and not board.charts[k]:continue
     before=reject.copy()
     row=verify_apple(k) or verify_mb(k);checked+=1
     details.append(dict(artist=names[k][0],title=names[k][1],verified=bool(row),rejections=dict(reject-before)))

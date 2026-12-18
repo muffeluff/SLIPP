@@ -1,6 +1,8 @@
 import datetime as dt, json, re, unicodedata, os
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from ranking import Board,points
+from reviews import key as review_key
 from zoneinfo import ZoneInfo
 import requests
 
@@ -51,6 +53,7 @@ def main():
         results=list(pool.map(fetch,[(g,i,c) for g,i in GENRES.items() for c in COUNTRIES]))
     articles=json.loads(Path('editorial/articles.json').read_text())['articles']
     ranked={};audit={}
+    boards={fmt:Board(str(end),fmt) for fmt in ('album','single')}
     for g in GENRES:
         rows={};success=0
         for genre,country,items,error in results:
@@ -63,7 +66,11 @@ def main():
                 row['signals'][country]=max(row['signals'].get(country,0),101-x['rank'])
         if not success: raise RuntimeError('No successful charts for '+g)
         for row in rows.values():
-            row['score']=sum(row['signals'].values())
+            title=re.sub(r'\s+-\s+(EP|Single)$','',row['title'],flags=re.I)
+            board=boards['single' if re.search(r'\s+-\s+Single$',row['title'],re.I) else 'album']
+            media=board.media[review_key(row['artist'],title)]
+            row['ranking']=points([dict(source='iTunes',rank=101-value,country=c) for c,value in row['signals'].items()],media)
+            row['score']=sum(row['ranking'].values())
             row['articles']=match(row,articles)
         ranked[g]=sorted(rows.values(),key=lambda r:(-r['score'],r['artist'],r['title']))[:5]
         audit[g]={'successfulCharts':success,'eligible':len(rows),'selected':len(ranked[g]),'matched':sum(bool(r['articles']) for r in ranked[g])}
