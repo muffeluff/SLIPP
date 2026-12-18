@@ -2,6 +2,7 @@
 import datetime as dt
 import json, os, shutil, subprocess, sys, tempfile, time
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 from concurrent.futures import ThreadPoolExecutor
@@ -106,14 +107,16 @@ def verify_site(target):
             data=[]
             for p in FILES:
                 with urlopen(Request('https://slipp.info/'+p+'?check='+str(time.time_ns()),
-                                     headers={'Cache-Control':'no-cache'}),timeout=10) as res:
+                                     headers={'Cache-Control':'no-cache','Accept':'application/json',
+                                              'User-Agent':'SLIPP/1.0 (+https://slipp.info; GitHub Actions publication check)'}),timeout=10) as res:
                     data.append(json.load(res))
             check(*data,target)
             require(tuple(data)==expected,'Live files differ from main')
             print('Verified slipp.info',target)
             return
         except Exception as exc:
-            print('Waiting for deployment:',exc)
+            print('Waiting for deployment:',p,exc,flush=True)
+            if isinstance(exc,HTTPError) and exc.code in (401,403):raise
             if attempt==6:raise
             time.sleep(30)
 
