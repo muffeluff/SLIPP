@@ -46,7 +46,7 @@ jobs:
       - name: Collect and validate Friday releases
         if: steps.gate.outputs.go == 'true'
         run: |
-          if [ "${REHEARSAL:-false}" != true ] && python -c 'import json,os; e=json.load(open("edition.json")); a=json.load(open("singles-audit.json")); g=json.load(open("genres.json")); s=json.load(open("staging/edition.json")); assert e["date"]==a["targetDate"]==s["date"]==os.environ["SLIPP_RELEASE_DATE"]; assert len(g)==9 and "R&B" in g and "Norsk musikk" not in g; assert 1<=a["selected"]<=5 and a.get("selectedReleases")'; then
+          if [ "${REHEARSAL:-false}" != true ] && python -c 'import json,os; e=json.load(open("edition.json")); a=json.load(open("singles-audit.json")); g=json.load(open("genres.json")); s=json.load(open("staging/edition.json")); import sys; ready=e["date"]==a["targetDate"]==s["date"]==os.environ["SLIPP_RELEASE_DATE"] and len(g)==9 and "R&B" in g and "Norsk musikk" not in g and 1<=a["selected"]<=5 and a.get("selectedReleases"); sys.exit(0 if ready else 1)'; then
             echo 'Current Friday already published'
             exit 0
           fi
@@ -56,8 +56,14 @@ jobs:
           cp archive/index.json "$RUNNER_TEMP/slipp-prior/index.json"
           python scripts/production_album_feeds.py
           python scripts/production_editorial.py || echo 'Optional editorial collection failed; continuing'
-          python scripts/production_albums.py
-          python scripts/production_singles.py
+          albums_status=0
+          singles_status=0
+          python scripts/production_albums.py || albums_status=$?
+          python scripts/production_singles.py || singles_status=$?
+          if [ "$albums_status" -ne 0 ] || [ "$singles_status" -ne 0 ]; then
+            echo "::error::Collection failed (albums=$albums_status singles=$singles_status). Previous edition preserved."
+            exit 1
+          fi
           python - <<'PY'
           import json
           from pathlib import Path
