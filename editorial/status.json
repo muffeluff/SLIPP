@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18T10:22:02.933365+00:00",
-  "total": 4177,
-  "candidates": 89,
+  "updated": "2026-12-18T11:14:41.542512+00:00",
+  "total": 4203,
+  "candidates": 90,
   "sources": [
     {
       "id": "pitchfork.com",
@@ -150,13 +150,13 @@
     },
     {
       "id": "electronicsound.co.uk",
-      "count": 0,
-      "status": "no_feed"
+      "count": 10,
+      "status": "ok"
     },
     {
       "id": "daily.bandcamp.com",
-      "count": 39,
-      "status": "ok"
+      "count": 0,
+      "status": "no_feed"
     },
     {
       "id": "xlr8r.com",
@@ -176,7 +176,7 @@
     {
       "id": "drumandbass.nl",
       "count": 0,
-      "status": "no_feed"
+      "status": "Empty feed"
     },
     {
       "id": "acloserlisten.com",
@@ -195,7 +195,7 @@
     },
     {
       "id": "thewire.co.uk",
-      "count": 90,
+      "count": 91,
       "status": "ok"
     },
     {
@@ -241,6 +241,16 @@
     {
       "id": "reflectionsofdarkness.com",
       "count": 6,
+      "status": "ok"
+    },
+    {
+      "id": "idieyoudie.com",
+      "count": 0,
+      "status": "HTTPSConnectionPool(host='www.idieyoudie.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.idieyoudie.com', port=443) at 0x7f5dbeb58050>, 'Connection to www.idieyoudie.com timed out. (connect timeout=20)'))"
+    },
+    {
+      "id": "peoplebelarabi.com",
+      "count": 20,
       "status": "ok"
     },
     {
