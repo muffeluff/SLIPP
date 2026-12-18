@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T10:22:42.805307+00:00",
+  "updated": "2026-12-18T11:15:25.443869+00:00",
   "articles": [
     {
       "article": {
@@ -1142,6 +1142,27 @@
         "kind": "recommendation",
         "verification": "pending",
         "excerpt": "YouTube has been submitting streaming data to Billboard since 2013, and a well-timed music video has often been able to help push a song to the top of the Hot 100 (or close to it). Google paused sending its YouTube statistics to Billboard for most of 2026, however, as they negotiated an update to Billboard’s […]"
+      },
+      "reason": "manual_extraction_required"
+    },
+    {
+      "article": {
+        "source": "People بالعربي",
+        "sourceId": "peoplebelarabi.com",
+        "sourceType": "editorial",
+        "genres": [
+          "Pop"
+        ],
+        "title": "«هوية».. الشامي يتجاوز حدود أسلوبه ويكشف عن شخصيتين موسيقيتين في ألبوم واحد",
+        "url": "https://www.peoplebelarabi.com/post/al-shami-hawiyyah-album-review-2026",
+        "tags": [
+          "عالم الترفيه"
+        ],
+        "published": "2026-12-15T16:26:18+00:00",
+        "firstSeen": "2026-12-18T11:14:41.542512+00:00",
+        "kind": "review",
+        "verification": "pending",
+        "excerpt": "قراءة فنية من بيبول بالعربي في ألبوم الشامي الأول «هوية»، بين دفء الأغاني الرومانسية وعنفوان البوب الجبلي وجرأة التجديد الموسيقي."
       },
       "reason": "manual_extraction_required"
     },
