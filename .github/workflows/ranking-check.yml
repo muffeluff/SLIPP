@@ -16,19 +16,12 @@ jobs:
       - run: pip install requests beautifulsoup4
       - run: |
           python - <<'PY'
-          import requests,bs4
-          for u in ['https://topplista.no/topplista?liste=albums','https://ca.billboard.com/charts/billboard-200','https://www.officialcharts.com/charts/albums-chart/','https://www.officialcharts.com/charts/singles-chart/']:
-              try:
-                  r=requests.get(u,timeout=20)
-                  print(u,r.status_code)
-                  if not r.ok:continue
-                  s=bs4.BeautifulSoup(r.text,'html.parser')
-                  print('rows:',[(q,len(s.select(q))) for q in ['tr','.chart-item','.o-chart-results-list-row-container','[class*=chart-row]']])
-                  if 'topplista' in u:
-                      print([a.get('src','')[:90] for a in s.find_all('script')][:15])
-                      print([a.get('id') for a in s.find_all('script')][:15])
-                  for q in ['.chart-item','.o-chart-results-list-row-container','tbody tr','[class*=chart-row]']:
-                      if s.select_one(q):print(s.select_one(q).prettify()[:1600])
-                  if 'billboard' in u:print(str(s.find(string=lambda x:x and x.strip()=='1').parent.parent)[:650])
-              except Exception as e:print(type(e).__name__)
+          import subprocess,bs4
+          for name in ['albums','singles']:
+              r=subprocess.run(['google-chrome','--headless','--disable-gpu','--virtual-time-budget=15000','--dump-dom','https://topplista.no/topplista?liste='+name],capture_output=True,timeout=60)
+              s=bs4.BeautifulSoup(r.stdout,'html.parser')
+              print(name,r.returncode,s.get_text(' ',strip=True)[:350])
+              x=s.find(string=lambda x:x and x.strip()=='1')
+              if x:print(x.parent.parent.parent.prettify()[:1300])
+              print(r.stderr.decode()[-140:])
           PY
