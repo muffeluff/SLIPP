@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-18T09:28:03.747324+00:00",
+  "updated": "2026-12-18T09:50:55.719072+00:00",
   "date": "2026-12-18",
   "coverage": {
     "Indie": {
-      "total": 0,
+      "total": 4,
       "matched": 0
     },
     "R&B": {
-      "total": 0,
+      "total": 5,
       "matched": 0
     },
     "Rock": {
-      "total": 1,
+      "total": 3,
       "matched": 0
     },
     "Country": {
-      "total": 0,
+      "total": 5,
       "matched": 0
     },
     "Pop": {
-      "total": 1,
+      "total": 5,
       "matched": 0
     },
     "Hip-hop": {
-      "total": 1,
+      "total": 5,
       "matched": 0
     },
     "Jazz": {
-      "total": 0,
+      "total": 2,
       "matched": 0
     },
     "Elektronisk": {
-      "total": 1,
+      "total": 5,
       "matched": 1
     },
     "Metal": {
@@ -45,10 +45,150 @@
   },
   "releases": [
     {
+      "artist": "Stimme des Volkes",
+      "title": "Was bleibt, ist unsere Stimme ! Zwischen Erinnerung, Sehnsucht und Hoffnung",
+      "format": "album",
+      "releaseDate": "2026-12-13",
+      "articles": []
+    },
+    {
+      "artist": "スパイク",
+      "title": "Thunder Underground",
+      "format": "album",
+      "releaseDate": "2026-12-16",
+      "articles": []
+    },
+    {
+      "artist": "Mountains in the Sea",
+      "title": "Between the Waves (528 Hz)",
+      "format": "album",
+      "releaseDate": "2026-12-18",
+      "articles": []
+    },
+    {
+      "artist": "Zoé",
+      "title": "Memo Rex Commander y el Corazón Atómico de la Vía Láctea (Revisitado)",
+      "format": "album",
+      "releaseDate": "2026-12-17",
+      "articles": []
+    },
+    {
+      "artist": "Estella Yun",
+      "title": "1983",
+      "format": "album",
+      "releaseDate": "2026-12-17",
+      "articles": []
+    },
+    {
+      "artist": "KIM JI WOONG",
+      "title": "NOISE IN BLUE",
+      "format": "album",
+      "releaseDate": "2026-12-14",
+      "articles": []
+    },
+    {
+      "artist": "ジェレミー・パッション",
+      "title": "Little Moments",
+      "format": "album",
+      "releaseDate": "2026-12-16",
+      "articles": []
+    },
+    {
+      "artist": "Twinsight Music",
+      "title": "Night Shift Love Notes",
+      "format": "album",
+      "releaseDate": "2026-12-14",
+      "articles": []
+    },
+    {
+      "artist": "Jeremih",
+      "title": "Jeremih: The 5 Senses of Rhythm",
+      "format": "album",
+      "releaseDate": "2026-12-18",
+      "articles": []
+    },
+    {
+      "artist": "Bialystocks",
+      "title": "Savanna",
+      "format": "album",
+      "releaseDate": "2026-12-16",
+      "articles": []
+    },
+    {
+      "artist": "Rock'n'Roll Madness",
+      "title": "First Fill",
+      "format": "album",
+      "releaseDate": "2026-12-18",
+      "articles": []
+    },
+    {
       "artist": "Folk'd Up",
       "title": "Rebels, Rogues & Folk 'N' Roll",
       "format": "album",
       "releaseDate": "2026-12-18",
+      "articles": []
+    },
+    {
+      "artist": "Dust n' Steel",
+      "title": "Wild as the Years",
+      "format": "album",
+      "releaseDate": "2026-12-13",
+      "articles": []
+    },
+    {
+      "artist": "Northshore & Rivers",
+      "title": "Run the Bridge",
+      "format": "album",
+      "releaseDate": "2026-12-16",
+      "articles": []
+    },
+    {
+      "artist": "Blake Sheridan",
+      "title": "Reason For The Season",
+      "format": "album",
+      "releaseDate": "2026-12-15",
+      "articles": []
+    },
+    {
+      "artist": "Tyler Creed",
+      "title": "Battles Never Won (Album)",
+      "format": "album",
+      "releaseDate": "2026-12-17",
+      "articles": []
+    },
+    {
+      "artist": "DJ Nixclusiv",
+      "title": "Diesel, Trucks und Countrysound",
+      "format": "album",
+      "releaseDate": "2026-12-13",
+      "articles": []
+    },
+    {
+      "artist": "Stray Kids",
+      "title": "SKZ-REPLAY 2026 Pt.2",
+      "format": "album",
+      "releaseDate": "2026-12-17",
+      "articles": []
+    },
+    {
+      "artist": "Σάκης Ρουβάς",
+      "title": "Karma",
+      "format": "album",
+      "releaseDate": "2026-12-18",
+      "articles": []
+    },
+    {
+      "artist": "AL SHAMI",
+      "title": "HAWIYYA",
+      "format": "album",
+      "releaseDate": "2026-12-15",
+      "articles": []
+    },
+    {
+      "artist": "Fjordmafia",
+      "title": "Criminal Record",
+      "format": "album",
+      "releaseDate": "2026-12-15",
       "articles": []
     },
     {
@@ -59,10 +199,52 @@
       "articles": []
     },
     {
-      "artist": "MACAN",
-      "title": "I AM 2",
+      "artist": "Haftbefehl",
+      "title": "Gottlos",
+      "format": "album",
+      "releaseDate": "2026-12-17",
+      "articles": []
+    },
+    {
+      "artist": "TIF",
+      "title": "2FIK",
       "format": "album",
       "releaseDate": "2026-12-18",
+      "articles": []
+    },
+    {
+      "artist": "Haftbefehl",
+      "title": "Licht",
+      "format": "album",
+      "releaseDate": "2026-12-17",
+      "articles": []
+    },
+    {
+      "artist": "Josman",
+      "title": "MEMENTO MORI",
+      "format": "album",
+      "releaseDate": "2026-12-12",
+      "articles": []
+    },
+    {
+      "artist": "Smul",
+      "title": "digitale fotspor",
+      "format": "album",
+      "releaseDate": "2026-12-18",
+      "articles": []
+    },
+    {
+      "artist": "Abimbola Aina",
+      "title": "Running Fingers",
+      "format": "album",
+      "releaseDate": "2026-12-15",
+      "articles": []
+    },
+    {
+      "artist": "Muse Petal",
+      "title": "A Little Holiday Magic",
+      "format": "album",
+      "releaseDate": "2026-12-13",
       "articles": []
     },
     {
@@ -85,6 +267,41 @@
       ]
     },
     {
+      "artist": "Aoide & Hatsune Miku",
+      "title": "U (:1.0)",
+      "format": "album",
+      "releaseDate": "2026-12-14",
+      "articles": []
+    },
+    {
+      "artist": "V A E L O R A",
+      "title": "Remnants",
+      "format": "album",
+      "releaseDate": "2026-12-13",
+      "articles": []
+    },
+    {
+      "artist": "Verschiedene Interpret:innen",
+      "title": "Pina Colada Records the Best of 2026",
+      "format": "album",
+      "releaseDate": "2026-12-17",
+      "articles": []
+    },
+    {
+      "artist": "Vybz Kartel",
+      "title": "The Sun",
+      "format": "album",
+      "releaseDate": "2026-12-18",
+      "articles": []
+    },
+    {
+      "artist": "David Guetta, Seth Hills",
+      "title": "Gimme That Shit Hard",
+      "format": "single",
+      "releaseDate": "2026-12-18",
+      "articles": []
+    },
+    {
       "artist": "Faouzia, Anyma",
       "title": "UNETHICAL (Anyma Remix)",
       "format": "single",
@@ -99,22 +316,15 @@
       "articles": []
     },
     {
-      "artist": "OneRepublic",
-      "title": "Lean (PUBG MOBILE 2026 THEME SONG)",
-      "format": "single",
-      "releaseDate": "2026-12-18",
-      "articles": []
-    },
-    {
-      "artist": "David Guetta, Seth Hills",
-      "title": "Gimme That Shit Hard",
-      "format": "single",
-      "releaseDate": "2026-12-18",
-      "articles": []
-    },
-    {
       "artist": "Madonna, KAYTRANADA",
       "title": "School (KAYTRANADA Remix)",
+      "format": "single",
+      "releaseDate": "2026-12-18",
+      "articles": []
+    },
+    {
+      "artist": "OneRepublic",
+      "title": "Lean (PUBG MOBILE 2026 THEME SONG)",
       "format": "single",
       "releaseDate": "2026-12-18",
       "articles": []

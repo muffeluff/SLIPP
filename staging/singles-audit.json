@@ -11,25 +11,37 @@
     "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/100/songs.json": 100,
     "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/songs.json": 100,
     "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/songs.json": 100,
-    "https://itunes.apple.com/us/rss/topsongs/limit=100/json": 93,
-    "https://itunes.apple.com/gb/rss/topsongs/limit=100/json": 94,
-    "https://itunes.apple.com/no/rss/topsongs/limit=100/json": 96,
-    "https://itunes.apple.com/se/rss/topsongs/limit=100/json": 88,
-    "https://itunes.apple.com/de/rss/topsongs/limit=100/json": 93,
-    "https://itunes.apple.com/fr/rss/topsongs/limit=100/json": 93,
-    "https://itunes.apple.com/jp/rss/topsongs/limit=100/json": 98,
-    "https://itunes.apple.com/au/rss/topsongs/limit=100/json": 89,
-    "https://itunes.apple.com/ca/rss/topsongs/limit=100/json": 91,
-    "https://itunes.apple.com/nl/rss/topsongs/limit=100/json": 86,
-    "https://www.officialcharts.com/charts/singles-chart/": 0,
-    "https://ca.billboard.com/charts/billboard-global-200": 0,
+    "https://itunes.apple.com/us/rss/topsongs/limit=100/json": 92,
+    "https://itunes.apple.com/gb/rss/topsongs/limit=100/json": 93,
+    "https://itunes.apple.com/no/rss/topsongs/limit=100/json": 95,
+    "https://itunes.apple.com/se/rss/topsongs/limit=100/json": 89,
+    "https://itunes.apple.com/de/rss/topsongs/limit=100/json": 91,
+    "https://itunes.apple.com/fr/rss/topsongs/limit=100/json": 91,
+    "https://itunes.apple.com/jp/rss/topsongs/limit=100/json": 96,
+    "https://itunes.apple.com/au/rss/topsongs/limit=100/json": 87,
+    "https://itunes.apple.com/ca/rss/topsongs/limit=100/json": 92,
+    "https://itunes.apple.com/nl/rss/topsongs/limit=100/json": 84,
     "https://charts.spotify.com/charts/view/regional-global-daily/latest": "not integrated: authenticated chart download required",
     "Spotify token": 200,
-    "Spotify candidates": 21
+    "Spotify candidates": 24,
+    "Ranking coverage": {
+      "Official Charts album": 97,
+      "Billboard album": 25,
+      "Topplista album": 100,
+      "Official Charts single": 96,
+      "Billboard single": 100,
+      "Topplista single": 100
+    }
   },
   "checked": 5,
   "selected": 5,
   "selectedReleases": [
+    {
+      "artist": "David Guetta, Seth Hills",
+      "title": "Gimme That Shit Hard",
+      "releaseDate": "2026-12-18",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b273af3e23d3699fcae97ee7095f"
+    },
     {
       "artist": "Faouzia, Anyma",
       "title": "UNETHICAL (Anyma Remix)",
@@ -43,54 +55,48 @@
       "artwork": "https://i.scdn.co/image/ab67616d0000b273e824407e7ded104cca86fd39"
     },
     {
-      "artist": "OneRepublic",
-      "title": "Lean (PUBG MOBILE 2026 THEME SONG)",
-      "releaseDate": "2026-12-18",
-      "artwork": "https://i.scdn.co/image/ab67616d0000b27370b8567b1d1d57dacfadc75e"
-    },
-    {
-      "artist": "David Guetta, Seth Hills",
-      "title": "Gimme That Shit Hard",
-      "releaseDate": "2026-12-18",
-      "artwork": "https://i.scdn.co/image/ab67616d0000b273af3e23d3699fcae97ee7095f"
-    },
-    {
       "artist": "Madonna, KAYTRANADA",
       "title": "School (KAYTRANADA Remix)",
       "releaseDate": "2026-12-18",
       "artwork": "https://i.scdn.co/image/ab67616d0000b273daca7e58428e9b1e05450bb9"
+    },
+    {
+      "artist": "OneRepublic",
+      "title": "Lean (PUBG MOBILE 2026 THEME SONG)",
+      "releaseDate": "2026-12-18",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b27370b8567b1d1d57dacfadc75e"
     }
   ],
   "targetDate": "2026-12-18",
   "rejections": {},
   "details": [
     {
-      "artist": "Faouzia, Anyma",
-      "title": "UNETHICAL (Anyma Remix)",
+      "artist": "Wir sind Helden, Oliver Koletzki",
+      "title": "Von hier an blind (Oliver Koletzki Remix)",
       "verified": true,
       "reason": "verified"
     },
     {
-      "artist": "Jason Derulo, Suleymer, DJ Goja",
-      "title": "Hipnotique",
+      "artist": "The Killers, Solomun",
+      "title": "Somebody Told Me (Solomun Remix)",
       "verified": true,
       "reason": "verified"
     },
     {
-      "artist": "OneRepublic",
-      "title": "Lean (PUBG MOBILE 2026 THEME SONG)",
+      "artist": "Simone Sommerland, Karsten Gl\u00fcck, Die Kita-Fr\u00f6sche",
+      "title": "Ich w\u00fcnsch mir Frieden auf der Welt",
       "verified": true,
       "reason": "verified"
     },
     {
-      "artist": "David Guetta, Seth Hills",
-      "title": "Gimme That Shit Hard",
+      "artist": "Ruben, Hver gang vi m\u00f8tes",
+      "title": "Lenge leve livet",
       "verified": true,
       "reason": "verified"
     },
     {
-      "artist": "Madonna, KAYTRANADA",
-      "title": "School (KAYTRANADA Remix)",
+      "artist": "Robin Schulz, Barbara Thalheim",
+      "title": "Eines Tages (feat. Barbara Thalheim)",
       "verified": true,
       "reason": "verified"
     }
