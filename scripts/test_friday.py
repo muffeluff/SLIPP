@@ -63,6 +63,13 @@ class FridayTests(unittest.TestCase):
         for day,hour,expected in [(18,17,False),(18,18,True),(19,7,False),(19,8,True),(20,8,True),(21,8,True),(22,8,False)]:
             self.assertEqual(bool(f.slot(dt.datetime(2026,12,day,hour))),expected)
 
+    def test_reissues(self):
+        from ranking import excluded_album
+        self.assertTrue(excluded_album('Stray Kids','SKZ-REPLAY 2026 Pt.2'))
+        self.assertTrue(excluded_album('Verschiedene Interpret:innen','Album'))
+        self.assertTrue(excluded_album('Zoé','Record (Revisitado)'))
+        self.assertFalse(excluded_album('Artist','Record'))
+
     def test_scoring(self):
         from ranking import points,WEIGHTS,start
         self.assertEqual(start('2027-01-01'),'2026-12-26')

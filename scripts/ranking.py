@@ -68,3 +68,9 @@ class Board:
 
 def order(row):
     return (-row[5]['score'],-len(row[5]['ranking']),-dt.date.fromisoformat(row[5]['releaseDate']).toordinal(),key(*row[:2]))
+
+def excluded_album(artist,title):
+    # SKZ-REPLAY is a digital best-of series per the label, including Pt.2.
+    if key(artist,'x')[0]=='straykids' and re.match(r'^SKZ[- ]REPLAY\b',title,re.I):return True
+    if re.fullmatch(r'various artists|verschiedene interpret:innen|verschiedene interpreten|varios artistas|artistes divers|diverse artister|ヴァリアス・アーティスト',artist,re.I):return True
+    return bool(re.search(r'\b(single|EP|deluxe|edition|collection|compilation|remaster\w*|anniversary|greatest hits|best of|archives?|demos?|live|concert|essentials|reissue|re-recorded|revisited|revisitado|ao vivo|en vivo)\b',title,re.I))

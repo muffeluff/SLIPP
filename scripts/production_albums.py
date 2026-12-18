@@ -9,7 +9,7 @@ today=datetime.datetime.now(ZoneInfo('Europe/Oslo')).date()
 target=os.environ.get('SLIPP_RELEASE_DATE',str(today))
 date=target
 from reviews import extract
-from ranking import Board,start as window_start,order,WEIGHTS
+from ranking import Board,start as window_start,order,WEIGHTS,excluded_album
 board=Board(target,'album')
 start=window_start(target)
 pop=read('album-popularity.json')
@@ -19,8 +19,6 @@ archive=read('archive/index.json')
 headers={'User-Agent':'SLIPP music catalog verification/1.0'}
 def get(url,**kw):return requests.get(url,headers=headers,timeout=15,**kw)
 def norm(s):return ''.join(c for c in s.casefold() if c.isalnum())
-def excluded(title):
-    return bool(re.search(r'\b(single|EP|deluxe|edition|collection|compilation|remaster\w*|anniversary|greatest hits|archives?|demos?|live|concert|essentials|reissue|re-recorded)\b',title,re.I))
 # Batch lookup by storefront. Preserve separate editions and local availability.
 import time
 lookup={}
@@ -29,7 +27,7 @@ def preload():
     for genre,rows in pop['genres'].items():
         if genre=='Norsk musikk':continue
         for a in rows[:60]:
-            if not a.get('catalogId') or not start<=a.get('releaseDate','')<=target or excluded(a['title']):continue
+            if not a.get('catalogId') or not start<=a.get('releaseDate','')<=target or excluded_album(a['artist'],a['title']):continue
             countries.setdefault(a['signals'][0]['country'],set()).add(str(a['catalogId']))
     for country,ids in countries.items():
         ids=sorted(ids)
@@ -48,7 +46,7 @@ def preload():
     print('Apple verified metadata:',len(lookup))
 preload()
 def check(a):
-    if excluded(a['title']):return
+    if excluded_album(a['artist'],a['title']):return
     if re.search(r'\b(deluxe|edition|collection|compilation|remaster\w*|anniversary|single|EP|greatest hits|christmas|self covers)\b',a['title'],re.I) or a['artist']=='Various Artists':return
     x=lookup.get(str(a['catalogId']))
     if not x or norm(x.get('artistName',''))!=norm(a['artist']) or norm(x.get('collectionName',''))!=norm(a['title']):return
@@ -66,7 +64,7 @@ def coverage(artist,title):
     if norm(artist)==norm(title) or len(norm(title))<4:return []
     return [dict(source=x.get('source',x.get('sourceId','')),title=x['title'],url=x['url'],published=x['published'],kind=x.get('kind'),verified=True,verification='editorial-feed-match') for x in articles if x.get('kind') in ('review','news','feature','interview') and x.get('published') and x.get('url','').startswith('https://') and norm(artist) in norm(x.get('title','')) and norm(title) in norm(x.get('title',''))]
 def genre_of(s):
-    for g,p in [('Metal','metal'),('Hip-hop','hip.hop|rap'),('Elektronisk','electronic|dance|house|techno|ambient'),('Country','country|americana|bluegrass'),('Jazz','jazz'),('Indie','alternative|indie'),('Rock','rock'),('R&B',r'r&b|rnb|rhythm and blues|soul'),('Pop','pop')]:
+    for g,p in [('Metal','metal'),('Hip-hop','hip.hop|rap'),('Elektronisk','electronic|dance(?!hall)|house|techno|ambient'),('Country','country|americana|bluegrass'),('Jazz','jazz'),('Indie','alternative|indie'),('Rock','rock'),('R&B',r'r&b|rnb|rhythm and blues|soul'),('Pop','pop')]:
         if re.search(p,s,re.I):return g
     return None
 import time
@@ -138,7 +136,7 @@ def spotify():
             for a in (res.json().get('albums') or {}).get('items',[]):
                 if not a or a.get('album_type')!='album' or a.get('total_tracks',0)<7 or a.get('release_date_precision')!='day' or not start<=a.get('release_date','')<=target:continue
                 artist=', '.join(x['name'] for x in a['artists']);title=a['name']
-                if re.search(r'\b(single|EP|christmas|self covers)\b',title,re.I) or excluded(title) or artist=='Various Artists' or re.search(r'\b(deluxe|edition|collection|compilation|remaster\w*|anniversary|greatest hits)\b',title,re.I):continue
+                if re.search(r'\b(single|EP|christmas|self covers)\b',title,re.I) or excluded_album(artist,title) or artist=='Various Artists' or re.search(r'\b(deluxe|edition|collection|compilation|remaster\w*|anniversary|greatest hits)\b',title,re.I):continue
                 k=norm(artist)+'|'+norm(title)
                 e=found.setdefault(k,dict(album=a,markets=set(),artist=artist,title=title))
                 e['markets'].add(market)
@@ -175,7 +173,7 @@ for genre in ['Indie','Rock','Pop','Hip-hop','Country','Jazz','Metal','Elektroni
         if key in seen:continue
         primary=x.get('primaryGenreName','')
         if genre=='Rock' and re.search('metal',primary,re.I):continue
-        if genre=='Elektronisk' and not re.search('electronic|dance|house|techno|ambient',primary,re.I):continue
+        if genre=='Elektronisk' and not re.search('electronic|dance(?!hall)|house|techno|ambient',primary,re.I):continue
         row=[a['artist'],a['title'],primary or genre,'',art,dict(releaseDate=rd,label='Populært nå',articles=[],signals=a['signals'],catalogUrl=x.get('collectionViewUrl',''),catalogId=str(a['catalogId']))]
         row[5]['articles']=coverage(*row[:2])
         entry=sp.get(key)
@@ -234,7 +232,7 @@ def targeted(genre,existing):
         title=group.get('title','')
         artist=''.join(x.get('name',x.get('artist',{}).get('name',''))+x.get('joinphrase','') for x in group.get('artist-credit',[]))
         k=(norm(artist),norm(title))
-        if not all(k) or k in keys or k in checked or excluded(title):continue
+        if not all(k) or k in keys or k in checked or excluded_album(artist,title):continue
         checked.add(k)
         try:
             if 'itunes.apple.com' in blocked:break
@@ -287,7 +285,7 @@ def editorial_discovery(genre,existing):
     found=[];checked=set();existing_keys={(norm(r[0]),norm(r[1])) for r in existing}
     for seed in seeds[:12]:
         artist=seed.get('artist','');title=seed.get('title','');k=(norm(artist),norm(title))
-        if not all(k) or k in checked or k in existing_keys or excluded(title):continue
+        if not all(k) or k in checked or k in existing_keys or excluded_album(artist,title):continue
         checked.add(k)
         try:
             if 'itunes.apple.com' in blocked:break
@@ -318,7 +316,7 @@ if old['date']==target:
     for genre in genres:
         for section in oldg.get(genre,[]):
             for row in section['items']:
-                if not start<=row[5]['releaseDate']<=target or excluded(row[1]) or duplicate(row):continue
+                if 'dancehall' in row[2].lower() or not start<=row[5]['releaseDate']<=target or excluded_album(row[0],row[1]) or duplicate(row):continue
                 row[5]['signals']=[] if pop.get('genres',{}).get(genre) else row[5].get('signals',[])
                 board.rank(row)
                 seen_titles.add((norm(row[0]),norm(row[1])))

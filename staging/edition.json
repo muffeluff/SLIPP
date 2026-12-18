@@ -89,24 +89,6 @@
             "score": 7.488,
             "editorialSources": []
           }
-        ],
-        [
-          "Zoé",
-          "Memo Rex Commander y el Corazón Atómico de la Vía Láctea (Revisitado)",
-          "Indie",
-          "",
-          "https://i.scdn.co/image/ab67616d0000b273bf545c607896cc73d21107bb",
-          {
-            "releaseDate": "2026-12-17",
-            "articles": [],
-            "signals": [],
-            "spotifyUrl": "https://open.spotify.com/album/1xZPF0L6AxIxnsoemmOYTy",
-            "verification": "Spotify",
-            "genreSource": "iTunes US",
-            "ranking": {},
-            "score": 0,
-            "editorialSources": []
-          }
         ]
       ]
     },
@@ -518,147 +500,6 @@
       "title": "Pop · Ukens album",
       "date": "2026-12-18",
       "items": [
-        [
-          "Stray Kids",
-          "SKZ-REPLAY 2026 Pt.2",
-          "K-Pop",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/28/3a/8b283a10-46ec-fb86-b8d1-1ffc4d67f386/8809928959849_Cover.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-17",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "us",
-                "rank": 1,
-                "size": 100,
-                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=14/json"
-              },
-              {
-                "source": "Apple Music v2",
-                "country": "gb",
-                "rank": 80,
-                "size": 100,
-                "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/albums.json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "gb",
-                "rank": 2,
-                "size": 100,
-                "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=14/json"
-              },
-              {
-                "source": "Apple Music v2",
-                "country": "no",
-                "rank": 41,
-                "size": 100,
-                "url": "https://rss.marketingtools.apple.com/api/v2/no/music/most-played/100/albums.json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "no",
-                "rank": 1,
-                "size": 100,
-                "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=14/json"
-              },
-              {
-                "source": "Apple Music v2",
-                "country": "se",
-                "rank": 34,
-                "size": 100,
-                "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "se",
-                "rank": 2,
-                "size": 100,
-                "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=14/json"
-              },
-              {
-                "source": "Apple Music v2",
-                "country": "de",
-                "rank": 22,
-                "size": 100,
-                "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "de",
-                "rank": 1,
-                "size": 100,
-                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=14/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "fr",
-                "rank": 2,
-                "size": 100,
-                "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=14/json"
-              },
-              {
-                "source": "Apple Music v2",
-                "country": "jp",
-                "rank": 4,
-                "size": 100,
-                "url": "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/albums.json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "jp",
-                "rank": 1,
-                "size": 100,
-                "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=14/json"
-              },
-              {
-                "source": "Apple Music v2",
-                "country": "au",
-                "rank": 55,
-                "size": 100,
-                "url": "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/100/albums.json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "au",
-                "rank": 1,
-                "size": 100,
-                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=14/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "ca",
-                "rank": 1,
-                "size": 100,
-                "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=14/json"
-              },
-              {
-                "source": "Apple Music v2",
-                "country": "nl",
-                "rank": 28,
-                "size": 100,
-                "url": "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/albums.json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "nl",
-                "rank": 1,
-                "size": 100,
-                "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=14/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/us/album/skz-replay-2026-pt-2/6844828720?uo=4",
-            "catalogId": "6844828720",
-            "ranking": {
-              "iTunes": 20.0,
-              "Apple Music": 22.3425
-            },
-            "score": 42.3425,
-            "editorialSources": []
-          }
-        ],
         [
           "Σάκης Ρουβάς",
           "Karma",
@@ -1100,52 +941,6 @@
             "score": 10.368,
             "editorialSources": []
           }
-        ],
-        [
-          "Verschiedene Interpret:innen",
-          "Pina Colada Records the Best of 2026",
-          "Electronic",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/6c/35/eb6c35e0-ef28-20f7-72da-6a799cef7bbc/cover.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-17",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "de",
-                "rank": 86,
-                "size": 100,
-                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/de/album/pina-colada-records-the-best-of-2026/6832396065?uo=4",
-            "catalogId": "6832396065",
-            "ranking": {
-              "iTunes": 2.16
-            },
-            "score": 2.16,
-            "editorialSources": []
-          }
-        ],
-        [
-          "Vybz Kartel",
-          "The Sun",
-          "Elektronisk",
-          "",
-          "https://i.scdn.co/image/ab67616d0000b273c85768f685449df5235ea5cc",
-          {
-            "releaseDate": "2026-12-18",
-            "articles": [],
-            "signals": [],
-            "spotifyUrl": "https://open.spotify.com/album/2cBNHFQqBjSUYB9pwQ2taU",
-            "verification": "Spotify",
-            "genreSource": "Deezer 1111620422",
-            "ranking": {},
-            "score": 0,
-            "editorialSources": []
-          }
         ]
       ]
     },
@@ -1169,147 +964,6 @@
     },
     "method": "SLIPP · listeplasseringer og redaksjonelle anmeldelser",
     "albums": [
-      [
-        "Stray Kids",
-        "SKZ-REPLAY 2026 Pt.2",
-        "K-Pop",
-        "",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/28/3a/8b283a10-46ec-fb86-b8d1-1ffc4d67f386/8809928959849_Cover.jpg/100x100bb.jpg",
-        {
-          "releaseDate": "2026-12-17",
-          "label": "Populært nå",
-          "articles": [],
-          "signals": [
-            {
-              "source": "iTunes Store purchases",
-              "country": "us",
-              "rank": 1,
-              "size": 100,
-              "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=14/json"
-            },
-            {
-              "source": "Apple Music v2",
-              "country": "gb",
-              "rank": 80,
-              "size": 100,
-              "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/albums.json"
-            },
-            {
-              "source": "iTunes Store purchases",
-              "country": "gb",
-              "rank": 2,
-              "size": 100,
-              "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=14/json"
-            },
-            {
-              "source": "Apple Music v2",
-              "country": "no",
-              "rank": 41,
-              "size": 100,
-              "url": "https://rss.marketingtools.apple.com/api/v2/no/music/most-played/100/albums.json"
-            },
-            {
-              "source": "iTunes Store purchases",
-              "country": "no",
-              "rank": 1,
-              "size": 100,
-              "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=14/json"
-            },
-            {
-              "source": "Apple Music v2",
-              "country": "se",
-              "rank": 34,
-              "size": 100,
-              "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
-            },
-            {
-              "source": "iTunes Store purchases",
-              "country": "se",
-              "rank": 2,
-              "size": 100,
-              "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=14/json"
-            },
-            {
-              "source": "Apple Music v2",
-              "country": "de",
-              "rank": 22,
-              "size": 100,
-              "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
-            },
-            {
-              "source": "iTunes Store purchases",
-              "country": "de",
-              "rank": 1,
-              "size": 100,
-              "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=14/json"
-            },
-            {
-              "source": "iTunes Store purchases",
-              "country": "fr",
-              "rank": 2,
-              "size": 100,
-              "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=14/json"
-            },
-            {
-              "source": "Apple Music v2",
-              "country": "jp",
-              "rank": 4,
-              "size": 100,
-              "url": "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/albums.json"
-            },
-            {
-              "source": "iTunes Store purchases",
-              "country": "jp",
-              "rank": 1,
-              "size": 100,
-              "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=14/json"
-            },
-            {
-              "source": "Apple Music v2",
-              "country": "au",
-              "rank": 55,
-              "size": 100,
-              "url": "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/100/albums.json"
-            },
-            {
-              "source": "iTunes Store purchases",
-              "country": "au",
-              "rank": 1,
-              "size": 100,
-              "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=14/json"
-            },
-            {
-              "source": "iTunes Store purchases",
-              "country": "ca",
-              "rank": 1,
-              "size": 100,
-              "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=14/json"
-            },
-            {
-              "source": "Apple Music v2",
-              "country": "nl",
-              "rank": 28,
-              "size": 100,
-              "url": "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/albums.json"
-            },
-            {
-              "source": "iTunes Store purchases",
-              "country": "nl",
-              "rank": 1,
-              "size": 100,
-              "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=14/json"
-            }
-          ],
-          "catalogUrl": "https://music.apple.com/us/album/skz-replay-2026-pt-2/6844828720?uo=4",
-          "catalogId": "6844828720",
-          "ranking": {
-            "iTunes": 20.0,
-            "Apple Music": 22.3425
-          },
-          "score": 42.3425,
-          "editorialSources": []
-        }
-      ],
       [
         "Haftbefehl",
         "Gottlos",
@@ -1459,6 +1113,34 @@
           "editorialSources": [
             "reflectionsofdarkness.com"
           ]
+        }
+      ],
+      [
+        "Josman",
+        "MEMENTO MORI",
+        "Hip-hop/Rap",
+        "",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/1d/ca/d71dcad5-8be2-d8f5-d1b1-a562bc292612/196875043904.jpg/100x100bb.jpg",
+        {
+          "releaseDate": "2026-12-12",
+          "label": "Populært nå",
+          "articles": [],
+          "signals": [
+            {
+              "source": "Apple Music v2",
+              "country": "fr",
+              "rank": 5,
+              "size": 100,
+              "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
+            }
+          ],
+          "catalogUrl": "https://music.apple.com/fr/album/memento-mori/6841008494?uo=4",
+          "catalogId": "6841008494",
+          "ranking": {
+            "Apple Music": 17.28
+          },
+          "score": 17.28,
+          "editorialSources": []
         }
       ]
     ],
