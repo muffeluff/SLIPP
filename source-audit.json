@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T09:29:17.627302+00:00",
+  "updated": "2026-12-18T10:22:58.610174+00:00",
   "sources": [
     {
       "id": "pitchfork.com",
@@ -13,14 +13,13 @@
         "Electronica",
         "Metal"
       ],
-      "checked": "2026-12-18T09:29:05.422229+00:00",
+      "checked": "2026-12-18T10:22:11.596223+00:00",
       "websiteStatus": 200,
       "feed": "https://pitchfork.com/feed/feed-album-reviews/rss",
       "entryCount": 30,
       "datedEntries": 30,
       "reviewCandidates": [
-        "https://pitchfork.com/reviews/albums/",
-        "https://pitchfork.com/reviews/albums/moodymann-black-mahogani"
+        "https://pitchfork.com/reviews/albums/"
       ],
       "errors": [],
       "sample": [
@@ -62,7 +61,7 @@
         "Rock",
         "Pop"
       ],
-      "checked": "2026-12-18T09:29:05.423309+00:00",
+      "checked": "2026-12-18T10:22:11.596643+00:00",
       "websiteStatus": 200,
       "feed": "https://stereogum.com/feed",
       "entryCount": 40,
@@ -119,7 +118,7 @@
         "Rock",
         "Country"
       ],
-      "checked": "2026-12-18T09:29:05.424062+00:00",
+      "checked": "2026-12-18T10:22:11.596980+00:00",
       "websiteStatus": 200,
       "feed": "https://www.pastemagazine.com/rss.xml",
       "entryCount": 39,
@@ -171,7 +170,7 @@
         "Rock",
         "Pop"
       ],
-      "checked": "2026-12-18T09:29:05.424583+00:00",
+      "checked": "2026-12-18T10:22:11.598786+00:00",
       "websiteStatus": 200,
       "feed": "https://nme.com/feed/",
       "entryCount": 10,
@@ -185,11 +184,26 @@
         "https://www.nme.com/reviews/album/stars-revenge-stars-revenge-ii-review-3976985",
         "https://www.nme.com/reviews/live",
         "https://www.nme.com/reviews/live/clockenflap-2026-festival-review-3978141",
-        "https://www.nme.com/news/film/avengers-doomsday-one-of-the-worst-reviewed-marvel-movie-3979065",
-        "https://www.nme.com/news/film/avngers-doomsday-mixed-reviews-chris-evans-robert-downey-hemsworth-3978914"
+        "https://www.nme.com/news/music/michael-stipe-previews-new-song-im-the-charge-as-r-e-m-icon-launches-website-for-debut-solo-album-3979246",
+        "https://www.nme.com/news/film/avengers-doomsday-one-of-the-worst-reviewed-marvel-movie-3979065"
       ],
       "errors": [],
       "sample": [
+        {
+          "title": "Watch Elton John bring out Lola Young for intimate Spotify Billions show in London",
+          "url": "https://www.nme.com/news/music/watch-elton-john-bring-out-lola-young-intimate-spotify-billions-show-london-setlist-footage-3979256",
+          "date": "Fri, 18 Dec 2026 10:20:52 +0000"
+        },
+        {
+          "title": "‘Harry Potter’ series is better than the films, say first reactions: “If you’re a fan, you’re going to be very happy”",
+          "url": "https://www.nme.com/news/tv/harry-potter-hbo-series-first-reactions-better-than-films-3979259",
+          "date": "Fri, 18 Dec 2026 10:19:39 +0000"
+        },
+        {
+          "title": "Michael Stipe previews new song ‘I’m The Charge’ as R.E.M. icon launches website for debut solo album",
+          "url": "https://www.nme.com/news/music/michael-stipe-previews-new-song-im-the-charge-as-r-e-m-icon-launches-website-for-debut-solo-album-3979246",
+          "date": "Fri, 18 Dec 2026 09:56:18 +0000"
+        },
         {
           "title": "Go behind-the-scenes of Paul McCartney’s fab and nostalgic ‘Chelsea Boots’ video",
           "url": "https://www.nme.com/news/music/go-behind-the-scenes-of-paul-mccartneys-fab-and-nostalgic-chelsea-boots-video-3979213",
@@ -199,21 +213,6 @@
           "title": "The 50 best albums of 2026",
           "url": "https://www.nme.com/lists/end-of-year/best-albums-2026-3979017",
           "date": "Fri, 18 Dec 2026 08:30:54 +0000"
-        },
-        {
-          "title": "Can artists really afford to take their music off Spotify?",
-          "url": "https://www.nme.com/news/music/can-artists-afford-to-live-without-spotify-income-reach-benefits-3978973",
-          "date": "Fri, 18 Dec 2026 08:00:50 +0000"
-        },
-        {
-          "title": "Today’s Wordle answer and hints for #2008 on December 18",
-          "url": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
-          "date": "Fri, 18 Dec 2026 00:01:34 +0000"
-        },
-        {
-          "title": "‘Connections’ answers and hints for today, December 18",
-          "url": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
-          "date": "Fri, 18 Dec 2026 00:00:27 +0000"
         }
       ],
       "status": "feed_available",
@@ -228,8 +227,8 @@
         "Rock",
         "Metal"
       ],
-      "checked": "2026-12-18T09:29:05.425159+00:00",
-      "websiteStatus": 403,
+      "checked": "2026-12-18T10:22:11.600080+00:00",
+      "websiteStatus": 200,
       "feed": "https://brooklynvegan.com/feed/",
       "entryCount": 15,
       "datedEntries": 15,
@@ -273,7 +272,7 @@
         "Indie",
         "Pop"
       ],
-      "checked": "2026-12-18T09:29:05.425743+00:00",
+      "checked": "2026-12-18T10:22:11.600375+00:00",
       "websiteStatus": 200,
       "feed": "https://thelineofbestfit.com/feed/",
       "entryCount": 10,
@@ -320,7 +319,7 @@
         "Electronica",
         "Ambient"
       ],
-      "checked": "2026-12-18T09:29:05.722815+00:00",
+      "checked": "2026-12-18T10:22:11.974528+00:00",
       "websiteStatus": 200,
       "feed": "https://thequietus.com/feed/",
       "entryCount": 32,
@@ -376,7 +375,7 @@
         "Rock",
         "Metal"
       ],
-      "checked": "2026-12-18T09:29:05.812756+00:00",
+      "checked": "2026-12-18T10:22:12.111465+00:00",
       "websiteStatus": 200,
       "feed": "https://www.kerrang.com/feed.rss",
       "entryCount": 1,
@@ -396,9 +395,9 @@
       "errors": [],
       "sample": [
         {
-          "title": "“It’s gratifying to be feeling the love from your shores”: Shudder To Think announce first UK and Europe shows since the ‘90s",
-          "url": "https://www.kerrang.com/shudder-to-think-announce-first-uk-europe-shows-since-90s-supersonic-yes-machine",
-          "date": "Thu, 17 Dec 2026 18:29:00 +0000"
+          "title": "Native James, SNOT, Silly Goose and more join Takedown’s 2027 line-up",
+          "url": "https://www.kerrang.com/native-james-snot-silly-goose-and-more-join-takedowns-2027-line-up-portsmouth-guildhall-nova-twins-unpeople",
+          "date": "Fri, 18 Dec 2026 10:00:00 +0000"
         }
       ],
       "status": "feed_available",
@@ -412,7 +411,7 @@
         "Rock",
         "Metal"
       ],
-      "checked": "2026-12-18T09:29:06.046935+00:00",
+      "checked": "2026-12-18T10:22:12.244647+00:00",
       "websiteStatus": 200,
       "feed": "https://www.loudersound.com/feeds.xml",
       "entryCount": 50,
@@ -422,6 +421,11 @@
       ],
       "errors": [],
       "sample": [
+        {
+          "title": "How Dune became heavy metal’s favourite sci-fi epic",
+          "url": "https://www.loudersound.com/features/how-dune-became-heavy-metals-favourite-sci-fi-saga",
+          "date": "Fri, 18 Dec 2026 10:00:00 +0000"
+        },
         {
           "title": "UK rockers Tax The Heat call it quits after frustrating year. \"We have tried to make some magic happen but have continuously been greeted by a shut door\"",
           "url": "https://www.loudersound.com/bands-artists/tax-the-heat-call-it-quits",
@@ -441,11 +445,6 @@
           "title": "Dan Reed and Tommy Thayer have a new band, and they're not afraid of some social commentary",
           "url": "https://www.loudersound.com/bands-artists/dan-reed-tommy-thayer-shogun-mojo-interview",
           "date": "Fri, 18 Dec 2026 02:10:40 +0000"
-        },
-        {
-          "title": "New trailer for Scorpions' Wind Of Change movie released",
-          "url": "https://www.loudersound.com/culture/films-tv-shows/new-trailer-for-scorpions-wind-of-change-movie",
-          "date": "Fri, 18 Dec 2026 01:06:32 +0000"
         }
       ],
       "status": "feed_available",
@@ -461,7 +460,7 @@
         "Country",
         "Hip-hop"
       ],
-      "checked": "2026-12-18T09:29:06.065978+00:00",
+      "checked": "2026-12-18T10:22:12.352467+00:00",
       "websiteStatus": 200,
       "feed": "https://www.rollingstone.com/feed/rss/",
       "entryCount": 10,
@@ -511,7 +510,7 @@
       "genres": [
         "Country"
       ],
-      "checked": "2026-12-18T09:29:06.161549+00:00",
+      "checked": "2026-12-18T10:22:12.574634+00:00",
       "websiteStatus": 200,
       "feed": null,
       "entryCount": 0,
@@ -542,7 +541,7 @@
       "genres": [
         "Country"
       ],
-      "checked": "2026-12-18T09:29:06.340289+00:00",
+      "checked": "2026-12-18T10:22:12.603818+00:00",
       "websiteStatus": 200,
       "feed": "https://savingcountrymusic.com/feed/",
       "entryCount": 38,
@@ -592,7 +591,7 @@
       "genres": [
         "Country"
       ],
-      "checked": "2026-12-18T09:29:06.509107+00:00",
+      "checked": "2026-12-18T10:22:12.756493+00:00",
       "websiteStatus": 200,
       "feed": "https://nodepression.org/rss/",
       "entryCount": 15,
@@ -649,7 +648,7 @@
         "Hip-hop",
         "Country"
       ],
-      "checked": "2026-12-18T09:29:06.608119+00:00",
+      "checked": "2026-12-18T10:22:12.794995+00:00",
       "websiteStatus": 200,
       "feed": "https://www.billboard.com/feed/rss/",
       "entryCount": 10,
@@ -697,15 +696,24 @@
         "Indie",
         "Jazz"
       ],
-      "checked": "2026-12-18T09:29:06.625739+00:00",
-      "websiteStatus": 403,
-      "feed": "https://popmatters.com/rss",
+      "checked": "2026-12-18T10:22:13.004153+00:00",
+      "websiteStatus": 200,
+      "feed": "https://www.popmatters.com/feed",
       "entryCount": 200,
       "datedEntries": 200,
-      "reviewCandidates": [],
-      "errors": [
-        "403 Client Error: Forbidden for url: https://www.popmatters.com/feed/"
+      "reviewCandidates": [
+        "https://www.popmatters.com/category/reviews",
+        "https://www.popmatters.com/category/film-review",
+        "https://www.popmatters.com/category/music-reviews",
+        "https://www.popmatters.com/category/reviews",
+        "https://www.popmatters.com/category/music-reviews",
+        "https://www.popmatters.com/category/reviews",
+        "https://www.popmatters.com/category/reviews",
+        "https://www.popmatters.com/category/reviews",
+        "https://www.popmatters.com/category/reviews",
+        "https://www.popmatters.com/submit-an-essay-review-interview-or-list-to-popmatters"
       ],
+      "errors": [],
       "sample": [
         {
           "title": "The 20 Best Folk Albums of 2026",
@@ -743,7 +751,7 @@
       "genres": [
         "Pop"
       ],
-      "checked": "2026-12-18T09:29:06.924859+00:00",
+      "checked": "2026-12-18T10:22:13.170141+00:00",
       "websiteStatus": 200,
       "feed": null,
       "entryCount": 0,
@@ -751,7 +759,10 @@
       "reviewCandidates": [],
       "errors": [
         "403 Client Error: Forbidden for url: https://www.popjustice.com/feed/",
-        "403 Client Error: Forbidden for url: https://popjustice.com/feed/"
+        "403 Client Error: Forbidden for url: https://www.popjustice.com/comments/feed/",
+        "403 Client Error: Forbidden for url: https://popjustice.com/feed/",
+        "403 Client Error: Forbidden for url: https://www.popjustice.com/feed/",
+        "404 Client Error: Not Found for url: https://www.popjustice.com/rss.xml"
       ],
       "status": "website_only",
       "editorialVerification": "manual_review_required"
@@ -763,7 +774,7 @@
       "genres": [
         "Hip-hop"
       ],
-      "checked": "2026-12-18T09:29:06.947621+00:00",
+      "checked": "2026-12-18T10:22:13.344658+00:00",
       "websiteStatus": 200,
       "feed": "https://www.xxlmag.com/feed/",
       "entryCount": 35,
@@ -807,8 +818,8 @@
       "genres": [
         "Hip-hop"
       ],
-      "checked": "2026-12-18T09:29:07.001331+00:00",
-      "websiteStatus": 429,
+      "checked": "2026-12-18T10:22:13.350222+00:00",
+      "websiteStatus": 200,
       "feed": null,
       "entryCount": 0,
       "datedEntries": 0,
@@ -818,7 +829,7 @@
         "410 Client Error: Gone for url: https://hiphopdx.com/rss",
         "404 Client Error: Not Found for url: https://hiphopdx.com/rss.xml"
       ],
-      "status": "needs_review",
+      "status": "website_only",
       "editorialVerification": "manual_review_required"
     },
     {
@@ -830,7 +841,7 @@
         "Pop",
         "Indie"
       ],
-      "checked": "2026-12-18T09:29:07.650599+00:00",
+      "checked": "2026-12-18T10:22:13.382977+00:00",
       "websiteStatus": 200,
       "feed": "https://thefader.com/feed/",
       "entryCount": 20,
@@ -874,7 +885,7 @@
       "genres": [
         "Jazz"
       ],
-      "checked": "2026-12-18T09:29:07.655494+00:00",
+      "checked": "2026-12-18T10:22:13.610158+00:00",
       "websiteStatus": 200,
       "feed": null,
       "entryCount": 0,
@@ -899,7 +910,7 @@
       "genres": [
         "Jazz"
       ],
-      "checked": "2026-12-18T09:29:07.771334+00:00",
+      "checked": "2026-12-18T10:22:14.309223+00:00",
       "websiteStatus": 403,
       "feed": null,
       "entryCount": 0,
@@ -920,7 +931,7 @@
       "genres": [
         "Jazz"
       ],
-      "checked": "2026-12-18T09:29:07.918192+00:00",
+      "checked": "2026-12-18T10:22:14.612802+00:00",
       "websiteStatus": 200,
       "feed": "https://www.allaboutjazz.com/rss_reviews.xml",
       "entryCount": 20,
@@ -929,6 +940,7 @@
         "https://www.allaboutjazz.com/reviews/",
         "https://www.allaboutjazz.com/articles?type=featured",
         "https://www.allaboutjazz.com/reviews/",
+        "https://www.allaboutjazz.com/hidden-gems-giving-great-stories-another-time-to-shine-by-michael-ricci",
         "https://www.allaboutjazz.com/a-guide-to-getting-your-music-reviewed-at-all-about-jazz"
       ],
       "errors": [],
@@ -969,7 +981,7 @@
       "genres": [
         "Jazz"
       ],
-      "checked": "2026-12-18T09:29:08.157502+00:00",
+      "checked": "2026-12-18T10:22:14.905503+00:00",
       "websiteStatus": 200,
       "feed": "https://ukjazznews.com/feed/",
       "entryCount": 10,
@@ -1024,7 +1036,7 @@
       "genres": [
         "Metal"
       ],
-      "checked": "2026-12-18T09:29:08.243189+00:00",
+      "checked": "2026-12-18T10:22:15.176766+00:00",
       "websiteStatus": 200,
       "feed": "https://www.decibelmagazine.com/feed/",
       "entryCount": 10,
@@ -1068,7 +1080,7 @@
       "genres": [
         "Metal"
       ],
-      "checked": "2026-12-18T09:29:08.537275+00:00",
+      "checked": "2026-12-18T10:22:15.559519+00:00",
       "websiteStatus": 403,
       "feed": "https://metalinjection.net/feed/",
       "entryCount": 25,
@@ -1112,7 +1124,7 @@
       "genres": [
         "Metal"
       ],
-      "checked": "2026-12-18T09:29:08.675490+00:00",
+      "checked": "2026-12-18T10:22:15.721092+00:00",
       "websiteStatus": 200,
       "feed": "https://www.angrymetalguy.com/feed/",
       "entryCount": 10,
@@ -1172,7 +1184,7 @@
         "UK Garage",
         "Ambient"
       ],
-      "checked": "2026-12-18T09:29:08.699042+00:00",
+      "checked": "2026-12-18T10:22:15.981152+00:00",
       "websiteStatus": 403,
       "feed": null,
       "entryCount": 0,
@@ -1197,7 +1209,7 @@
         "Trance",
         "Disco"
       ],
-      "checked": "2026-12-18T09:29:09.403479+00:00",
+      "checked": "2026-12-18T10:22:16.135242+00:00",
       "websiteStatus": 200,
       "feed": "https://mixmag.net/rss.xml",
       "entryCount": 80,
@@ -1246,7 +1258,7 @@
         "Trance",
         "Drum & Bass"
       ],
-      "checked": "2026-12-18T09:29:09.912852+00:00",
+      "checked": "2026-12-18T10:22:16.167756+00:00",
       "websiteStatus": 200,
       "feed": "https://djmag.com/feed/",
       "entryCount": 30,
@@ -1297,14 +1309,45 @@
         "Ambient",
         "Elektronisk"
       ],
-      "checked": "2026-12-18T09:29:09.968706+00:00",
+      "checked": "2026-12-18T10:22:16.290345+00:00",
       "websiteStatus": 200,
-      "feed": null,
-      "entryCount": 0,
-      "datedEntries": 0,
-      "reviewCandidates": [],
+      "feed": "https://www.electronicsound.co.uk/feed/",
+      "entryCount": 10,
+      "datedEntries": 10,
+      "reviewCandidates": [
+        "https://www.electronicsound.co.uk/category/reviews/",
+        "https://www.electronicsound.co.uk/category/reviews/",
+        "https://www.electronicsound.co.uk/category/reviews/"
+      ],
       "errors": [],
-      "status": "website_only",
+      "sample": [
+        {
+          "title": "Bowers & Wilkins 801 D5 Floorstanding Speakers – Stealth Black",
+          "url": "https://www.electronicsound.co.uk/features/bowers-wilkins-801-d5-floorstanding-speakers-stealth-black/",
+          "date": "Fri, 11 Dec 2026 10:00:00 +0000"
+        },
+        {
+          "title": "Herbert ‘100 Lbs’ (Phono, 1996)",
+          "url": "https://www.electronicsound.co.uk/features/buried-treasure/herbert-100-lbs-phono-1996/",
+          "date": "Thu, 10 Dec 2026 10:00:00 +0000"
+        },
+        {
+          "title": "‘Eine Akustischer Zeitraffer’",
+          "url": "https://www.electronicsound.co.uk/columns/school-of-electronic-music/eine-akustischer-zeitraffer/",
+          "date": "Thu, 10 Dec 2026 10:00:00 +0000"
+        },
+        {
+          "title": "Chuck Chillout’s Christmas 1986",
+          "url": "https://www.electronicsound.co.uk/columns/needs-must/chuck-chillouts-christmas-1986/",
+          "date": "Thu, 10 Dec 2026 10:00:00 +0000"
+        },
+        {
+          "title": "Secret Pig Desire",
+          "url": "https://www.electronicsound.co.uk/columns/banging-on/secret-pig-desire/",
+          "date": "Thu, 10 Dec 2026 10:00:00 +0000"
+        }
+      ],
+      "status": "feed_available",
       "editorialVerification": "manual_review_required"
     },
     {
@@ -1323,41 +1366,19 @@
         "Drum & Bass",
         "UK Garage"
       ],
-      "checked": "2026-12-18T09:29:10.222307+00:00",
-      "websiteStatus": 200,
-      "feed": "https://daily.bandcamp.com/feed/",
-      "entryCount": 39,
-      "datedEntries": 39,
+      "checked": "2026-12-18T10:22:16.359767+00:00",
+      "websiteStatus": null,
+      "feed": null,
+      "entryCount": 0,
+      "datedEntries": 0,
       "reviewCandidates": [],
-      "errors": [],
-      "sample": [
-        {
-          "title": "The Best Video Game Music of 2026",
-          "url": "https://daily.bandcamp.com/best-of-2026/the-best-video-game-music-of-2026",
-          "date": "Thu, 17 Dec 2026 14:59:12 -0000"
-        },
-        {
-          "title": "The Best Metal Albums of 2026",
-          "url": "https://daily.bandcamp.com/best-of-2026/the-best-metal-albums-of-2026",
-          "date": "Thu, 17 Dec 2026 14:59:05 -0000"
-        },
-        {
-          "title": "The Best Contemporary Classical Music of 2026",
-          "url": "https://daily.bandcamp.com/best-of-2026/the-best-contemporary-classical-music-of-2026",
-          "date": "Thu, 17 Dec 2026 14:58:56 -0000"
-        },
-        {
-          "title": "Underground Medicine #10 – Best of 2026",
-          "url": "https://daily.bandcamp.com/underground-medicine/underground-medicine-10-best-of-2026",
-          "date": "Wed, 16 Dec 2026 14:55:34 -0000"
-        },
-        {
-          "title": "The Best Hip-Hop of 2026",
-          "url": "https://daily.bandcamp.com/best-of-2026/the-best-hip-hop-of-2026",
-          "date": "Wed, 16 Dec 2026 14:55:21 -0000"
-        }
+      "errors": [
+        "HTTPSConnectionPool(host='daily.bandcamp.com', port=443): Read timed out. (read timeout=12)",
+        "HTTPSConnectionPool(host='daily.bandcamp.com', port=443): Read timed out. (read timeout=10)",
+        "HTTPSConnectionPool(host='daily.bandcamp.com', port=443): Read timed out. (read timeout=10)",
+        "HTTPSConnectionPool(host='daily.bandcamp.com', port=443): Read timed out. (read timeout=10)"
       ],
-      "status": "feed_available",
+      "status": "needs_review",
       "editorialVerification": "manual_review_required"
     },
     {
@@ -1369,7 +1390,7 @@
         "House",
         "Techno"
       ],
-      "checked": "2026-12-18T09:29:10.286872+00:00",
+      "checked": "2026-12-18T10:22:16.847200+00:00",
       "websiteStatus": 200,
       "feed": "https://xlr8r.com/feed/",
       "entryCount": 10,
@@ -1425,7 +1446,7 @@
         "UK Garage",
         "Drum & Bass"
       ],
-      "checked": "2026-12-18T09:29:10.451306+00:00",
+      "checked": "2026-12-18T10:22:16.900427+00:00",
       "websiteStatus": 200,
       "feed": "https://ukf.com/feed/",
       "entryCount": 10,
@@ -1471,7 +1492,7 @@
         "House",
         "Electronica"
       ],
-      "checked": "2026-12-18T09:29:10.499330+00:00",
+      "checked": "2026-12-18T10:22:17.079207+00:00",
       "websiteStatus": 200,
       "feed": "https://groove.de/feed/",
       "entryCount": 10,
@@ -1523,14 +1544,41 @@
       "genres": [
         "Drum & Bass"
       ],
-      "checked": "2026-12-18T09:29:10.809996+00:00",
+      "checked": "2026-12-18T10:22:17.429542+00:00",
       "websiteStatus": 200,
-      "feed": null,
-      "entryCount": 0,
-      "datedEntries": 0,
+      "feed": "https://www.drumandbass.nl/feed/",
+      "entryCount": 10,
+      "datedEntries": 10,
       "reviewCandidates": [],
       "errors": [],
-      "status": "website_only",
+      "sample": [
+        {
+          "title": "Friday 18.12 – Ruby Circuit & Luma",
+          "url": "https://www.drumandbass.nl/friday-18-12-ruby-circuit-luma/",
+          "date": "Thu, 17 Dec 2026 19:47:42 +0000"
+        },
+        {
+          "title": "Friday 11.12 – Shotyoudown",
+          "url": "https://www.drumandbass.nl/friday-11-12-shotyoudown/",
+          "date": "Fri, 11 Dec 2026 17:36:23 +0000"
+        },
+        {
+          "title": "Sunday 25.10 – Infest & Jesh",
+          "url": "https://www.drumandbass.nl/sunday-25-10-infest-jesh/",
+          "date": "Sat, 24 Oct 2026 13:34:48 +0000"
+        },
+        {
+          "title": "Saturday 24.10 – Summit & Friends",
+          "url": "https://www.drumandbass.nl/saturday-24-10-summit-friends/",
+          "date": "Sat, 24 Oct 2026 13:20:07 +0000"
+        },
+        {
+          "title": "Friday 11.09 – Stepping Through radio 48Past & Selwyn",
+          "url": "https://www.drumandbass.nl/friday-11-09-stepping-through-radio/",
+          "date": "Fri, 28 Aug 2026 21:31:19 +0000"
+        }
+      ],
+      "status": "feed_available",
       "editorialVerification": "manual_review_required"
     },
     {
@@ -1541,7 +1589,7 @@
         "Ambient",
         "Electronica"
       ],
-      "checked": "2026-12-18T09:29:10.950050+00:00",
+      "checked": "2026-12-18T10:22:18.066749+00:00",
       "websiteStatus": 200,
       "feed": "https://acloserlisten.com/feed/",
       "entryCount": 8,
@@ -1590,7 +1638,7 @@
         "UK Garage",
         "Drum & Bass"
       ],
-      "checked": "2026-12-18T09:29:11.131468+00:00",
+      "checked": "2026-12-18T10:22:18.241615+00:00",
       "websiteStatus": 403,
       "feed": null,
       "entryCount": 0,
@@ -1612,7 +1660,7 @@
         "Disco",
         "House"
       ],
-      "checked": "2026-12-18T09:29:11.520516+00:00",
+      "checked": "2026-12-18T10:22:18.432973+00:00",
       "websiteStatus": 200,
       "feed": null,
       "entryCount": 0,
@@ -1631,7 +1679,7 @@
         "Electronica",
         "Jazz"
       ],
-      "checked": "2026-12-18T09:29:12.103892+00:00",
+      "checked": "2026-12-18T10:22:18.467917+00:00",
       "websiteStatus": 200,
       "feed": "https://thewire.co.uk/rss",
       "entryCount": 90,
@@ -1688,7 +1736,7 @@
         "Country",
         "Ambient"
       ],
-      "checked": "2026-12-18T09:29:12.193787+00:00",
+      "checked": "2026-12-18T10:22:18.611453+00:00",
       "websiteStatus": 200,
       "feed": "https://aquariumdrunkard.com/feed/",
       "entryCount": 15,
@@ -1739,7 +1787,7 @@
         "Hip-hop",
         "Elektronisk"
       ],
-      "checked": "2026-12-18T09:29:12.487881+00:00",
+      "checked": "2026-12-18T10:22:18.755913+00:00",
       "websiteStatus": 200,
       "feed": "https://clashmusic.com/feed/",
       "entryCount": 10,
@@ -1750,29 +1798,29 @@
       "errors": [],
       "sample": [
         {
-          "title": "The Distillers Announce New Album ‘Prey’ – Their First In 24 Years",
-          "url": "https://www.clashmusic.com/news/the-distillers-announce-new-album-prey-their-first-in-24-years/",
-          "date": "Thu, 03 Dec 2026 17:54:50 +0000"
+          "title": "‘The Hayley Williams Show’ To Headline Outbreak Fest",
+          "url": "https://www.clashmusic.com/live/the-hayley-williams-show-to-headline-outbreak-fest/",
+          "date": "Mon, 16 Nov 2026 19:16:11 +0000"
         },
         {
-          "title": "Massive Attack, Dinosaur Jr For Oslo’s Øya Festival",
-          "url": "https://www.clashmusic.com/live/massive-attack-dinosaur-jr-for-oslos-oya-festival/",
-          "date": "Thu, 03 Dec 2026 16:51:41 +0000"
+          "title": "nimino Confirms New EP ‘Keep Me Awake’",
+          "url": "https://www.clashmusic.com/news/nimino-confirms-new-ep-keep-me-awake/",
+          "date": "Mon, 16 Nov 2026 18:35:37 +0000"
         },
         {
-          "title": "Watch @ Perform ‘Autosmile’ Songs In A Disused Mine",
-          "url": "https://www.clashmusic.com/news/watch-perform-autosmile-songs-in-a-disused-mine/",
-          "date": "Thu, 03 Dec 2026 16:35:01 +0000"
+          "title": "Desire Shares New Single ‘Deep End’",
+          "url": "https://www.clashmusic.com/news/desire-shares-new-single-deep-end/",
+          "date": "Mon, 16 Nov 2026 18:15:47 +0000"
         },
         {
-          "title": "Dana Falconberry Returns To Music With ‘From The Fire Came The Forest’",
-          "url": "https://www.clashmusic.com/news/dana-falconberry-returns-to-music-with-from-the-fire-came-the-forest/",
-          "date": "Thu, 03 Dec 2026 15:15:30 +0000"
+          "title": "RÓIS Shares New Song ‘PORT NA H-EALA’",
+          "url": "https://www.clashmusic.com/news/rois-shares-new-song-port-na-h-eala/",
+          "date": "Mon, 16 Nov 2026 17:47:26 +0000"
         },
         {
-          "title": "PLTFRM: Capo Lee",
-          "url": "https://www.clashmusic.com/features/pltfrm-capo-lee/",
-          "date": "Thu, 03 Dec 2026 14:52:37 +0000"
+          "title": "bdrmm Channel Industrial Paranoia On New Single ‘Amuse Yourself’",
+          "url": "https://www.clashmusic.com/news/bdrmm-channel-industrial-paranoia-on-new-single-amuse-yourself/",
+          "date": "Mon, 16 Nov 2026 17:21:01 +0000"
         }
       ],
       "status": "feed_available",
@@ -1788,7 +1836,7 @@
         "Metal",
         "Pop"
       ],
-      "checked": "2026-12-18T09:29:12.573039+00:00",
+      "checked": "2026-12-18T10:22:19.283032+00:00",
       "websiteStatus": 200,
       "feed": "https://consequence.net/feed/",
       "entryCount": 15,
@@ -1845,7 +1893,7 @@
         "Indie",
         "Pop"
       ],
-      "checked": "2026-12-18T09:29:12.727845+00:00",
+      "checked": "2026-12-18T10:22:19.453078+00:00",
       "websiteStatus": 200,
       "feed": "https://spin.com/feed/",
       "entryCount": 10,
@@ -1895,7 +1943,7 @@
         "Rock",
         "Pop"
       ],
-      "checked": "2026-12-18T09:29:13.031365+00:00",
+      "checked": "2026-12-18T10:22:19.796836+00:00",
       "websiteStatus": 200,
       "feed": "https://diymag.com/feeds/all",
       "entryCount": 50,
@@ -1943,7 +1991,7 @@
         "House",
         "Disco"
       ],
-      "checked": "2026-12-18T09:29:13.700582+00:00",
+      "checked": "2026-12-18T10:22:20.208562+00:00",
       "websiteStatus": 200,
       "feed": null,
       "entryCount": 0,
@@ -1964,7 +2012,7 @@
       "genres": [
         "Rock"
       ],
-      "checked": "2026-12-18T09:29:13.903491+00:00",
+      "checked": "2026-12-18T10:22:20.986209+00:00",
       "websiteStatus": 403,
       "feed": null,
       "entryCount": 0,
@@ -1986,7 +2034,7 @@
       "genres": [
         "Hip-hop"
       ],
-      "checked": "2026-12-18T09:29:13.919633+00:00",
+      "checked": "2026-12-18T10:22:21.160040+00:00",
       "websiteStatus": 200,
       "feed": "https://www.rapreviews.com/feed/",
       "entryCount": 6,
@@ -2044,7 +2092,7 @@
         "Techno",
         "Ambient"
       ],
-      "checked": "2026-12-18T09:29:13.970369+00:00",
+      "checked": "2026-12-18T10:22:21.282655+00:00",
       "websiteStatus": 200,
       "feed": "https://inverted-audio.com/feed/",
       "entryCount": 10,
@@ -2093,7 +2141,7 @@
         "Rock",
         "Metal"
       ],
-      "checked": "2026-12-18T09:29:14.081755+00:00",
+      "checked": "2026-12-18T10:22:22.068839+00:00",
       "websiteStatus": 200,
       "feed": "https://www.reflectionsofdarkness.com/?format=feed&type=rss",
       "entryCount": 6,
@@ -2136,6 +2184,104 @@
           "title": "Interview: Vazum - December 2026",
           "url": "https://www.reflectionsofdarkness.com/news/24816-interview-vazum-december-2026",
           "date": "Mon, 14 Dec 2026 19:36:42 +0100"
+        }
+      ],
+      "status": "feed_available",
+      "editorialVerification": "manual_review_required"
+    },
+    {
+      "id": "idieyoudie.com",
+      "name": "I Die: You Die",
+      "type": "editorial",
+      "genres": [
+        "Elektronisk"
+      ],
+      "checked": "2026-12-18T10:22:22.226896+00:00",
+      "websiteStatus": 200,
+      "feed": "https://www.idieyoudie.com/feed/",
+      "entryCount": 10,
+      "datedEntries": 10,
+      "reviewCandidates": [
+        "https://www.idieyoudie.com/category/reviews/",
+        "https://www.idieyoudie.com/category/reviews/",
+        "https://www.idieyoudie.com/review-categories/",
+        "https://www.idieyoudie.com/category/reviews/",
+        "https://www.idieyoudie.com/category/reviews/",
+        "https://www.idieyoudie.com/category/reviews/",
+        "https://www.idieyoudie.com/category/reviews/",
+        "https://www.idieyoudie.com/category/reviews/",
+        "https://idieyoudie.com/category/reviews/"
+      ],
+      "errors": [],
+      "sample": [
+        {
+          "title": "I Die: You Die Top 5 of 2026",
+          "url": "https://www.idieyoudie.com/2026/12/17/i-die-you-die-top-5-of-2026/",
+          "date": "Thu, 17 Dec 2026 15:34:22 +0000"
+        },
+        {
+          "title": "I Die: You Die Top 25 of 2026: 15-6",
+          "url": "https://www.idieyoudie.com/2026/12/16/i-die-you-die-top-25-of-2026-15-6/",
+          "date": "Wed, 16 Dec 2026 16:04:05 +0000"
+        },
+        {
+          "title": "I Die: You Die Top 25 of 2026: 25-16",
+          "url": "https://www.idieyoudie.com/2026/12/15/i-die-you-die-top-25-of-2026-25-16/",
+          "date": "Tue, 15 Dec 2026 17:20:44 +0000"
+        },
+        {
+          "title": "Friends of I Die: You Die Year End Favourites 2026",
+          "url": "https://www.idieyoudie.com/2026/12/14/friends-of-i-die-you-die-year-end-favourites-2026/",
+          "date": "Mon, 14 Dec 2026 16:06:32 +0000"
+        },
+        {
+          "title": "Observer: Sweet Love Under Tyranny and Modebionics",
+          "url": "https://www.idieyoudie.com/2026/12/11/observer-sweet-love-under-tyranny-and-modebionics/",
+          "date": "Fri, 11 Dec 2026 15:04:38 +0000"
+        }
+      ],
+      "status": "feed_available",
+      "editorialVerification": "manual_review_required"
+    },
+    {
+      "id": "peoplebelarabi.com",
+      "name": "People بالعربي",
+      "type": "editorial",
+      "genres": [
+        "Pop"
+      ],
+      "checked": "2026-12-18T10:22:22.426707+00:00",
+      "websiteStatus": 200,
+      "feed": "https://www.peoplebelarabi.com/blog-feed.xml",
+      "entryCount": 20,
+      "datedEntries": 20,
+      "reviewCandidates": [],
+      "errors": [],
+      "sample": [
+        {
+          "title": "إليسا تغني «شتا الرياض» أمام جمهور كامل العدد في موسم الرياض",
+          "url": "https://www.peoplebelarabi.com/post/elissa-shita-al-riyadh-riyadh-season-2026",
+          "date": "Fri, 18 Dec 2026 06:15:35 GMT"
+        },
+        {
+          "title": "ألبوم الشامي «هوية» يحقق انتشاراً عالمياً على Apple Music",
+          "url": "https://www.peoplebelarabi.com/post/al-shami-hawiyya-apple-music-charts",
+          "date": "Thu, 17 Dec 2026 11:35:00 GMT"
+        },
+        {
+          "title": "«هوية».. الشامي يتجاوز حدود أسلوبه ويكشف عن شخصيتين موسيقيتين في ألبوم واحد",
+          "url": "https://www.peoplebelarabi.com/post/al-shami-hawiyyah-album-review-2026",
+          "date": "Tue, 15 Dec 2026 16:26:18 GMT"
+        },
+        {
+          "title": "الشامي يرفع سقف التوقعات.. كيف سيكون ألبوم «هوية» بعد جرأة أغنياته الأخيرة؟",
+          "url": "https://www.peoplebelarabi.com/post/al-shami-hawiyyah-album-2026",
+          "date": "Sat, 12 Dec 2026 17:45:41 GMT"
+        },
+        {
+          "title": "مروان خوري وكارول سماحة يجتمعان في حفل غنائي بالمسرح الملكي بالرباط",
+          "url": "https://www.peoplebelarabi.com/post/marwan-khoury-carole-samaha-rabat-concert-2027",
+          "date": "Fri, 11 Dec 2026 14:25:36 GMT"
         }
       ],
       "status": "feed_available",
