@@ -743,6 +743,32 @@
       "status": "pending_test",
       "type": "editorial",
       "lastChecked": null
+    },
+    {
+      "id": "idieyoudie.com",
+      "name": "I Die: You Die",
+      "website": "https://www.idieyoudie.com/",
+      "genres": [
+        "Elektronisk"
+      ],
+      "rssCandidates": [],
+      "reviewUrl": null,
+      "status": "pending_test",
+      "type": "editorial",
+      "lastChecked": null
+    },
+    {
+      "id": "peoplebelarabi.com",
+      "name": "People بالعربي",
+      "website": "https://www.peoplebelarabi.com/",
+      "genres": [
+        "Pop"
+      ],
+      "rssCandidates": [],
+      "reviewUrl": null,
+      "status": "pending_test",
+      "type": "editorial",
+      "lastChecked": null
     }
   ]
 }

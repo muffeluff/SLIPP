@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T10:02:53.823826+00:00",
+  "updated": "2026-12-18T10:20:51.570598+00:00",
   "date": "2026-12-18",
   "coverage": {
     "Indie": {
@@ -20,7 +20,7 @@
     },
     "Pop": {
       "total": 2,
-      "matched": 0
+      "matched": 1
     },
     "Hip-hop": {
       "total": 4,
@@ -105,7 +105,19 @@
       "title": "HAWIYYA",
       "format": "album",
       "releaseDate": "2026-12-15",
-      "articles": []
+      "articles": [
+        {
+          "source": "People بالعربي",
+          "sourceId": "peoplebelarabi.com",
+          "sourceType": "editorial",
+          "title": "«هوية».. الشامي يتجاوز حدود أسلوبه ويكشف عن شخصيتين موسيقيتين في ألبوم واحد",
+          "url": "https://www.peoplebelarabi.com/post/al-shami-hawiyyah-album-review-2026",
+          "published": "2026-12-15",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        }
+      ]
     },
     {
       "artist": "Haftbefehl",
@@ -148,6 +160,17 @@
           "title": "CD Review: Neuroticfish - Disorder",
           "url": "https://www.reflectionsofdarkness.com/artists-k-o/24835-cd-review-neuroticfish-disorder",
           "published": "2026-12-17",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        },
+        {
+          "source": "I Die: You Die",
+          "sourceId": "idieyoudie.com",
+          "sourceType": "editorial",
+          "title": "Neuroticfish, \"Disorder\"",
+          "url": "https://www.idieyoudie.com/2026/12/07/neuroticfishdisorder/",
+          "published": "2026-12-07",
           "kind": "review",
           "verified": true,
           "verification": "editorial-page-checked"

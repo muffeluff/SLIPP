@@ -16,6 +16,36 @@
           "kind": "review",
           "verified": true,
           "verification": "editorial-page-checked"
+        },
+        {
+          "source": "I Die: You Die",
+          "sourceId": "idieyoudie.com",
+          "sourceType": "editorial",
+          "title": "Neuroticfish, \"Disorder\"",
+          "url": "https://www.idieyoudie.com/2026/12/07/neuroticfishdisorder/",
+          "published": "2026-12-07",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        }
+      ]
+    },
+    {
+      "artist": "AL SHAMI",
+      "title": "HAWIYYA",
+      "format": "album",
+      "releaseDate": "2026-12-15",
+      "articles": [
+        {
+          "source": "People بالعربي",
+          "sourceId": "peoplebelarabi.com",
+          "sourceType": "editorial",
+          "title": "«هوية».. الشامي يتجاوز حدود أسلوبه ويكشف عن شخصيتين موسيقيتين في ألبوم واحد",
+          "url": "https://www.peoplebelarabi.com/post/al-shami-hawiyyah-album-review-2026",
+          "published": "2026-12-15",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
         }
       ]
     }

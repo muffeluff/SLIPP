@@ -1,5 +1,6 @@
 import json, requests, feedparser, re, calendar
 from pathlib import Path
+from reviews import album_feed
 from datetime import datetime, timezone, timedelta
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 from concurrent.futures import ThreadPoolExecutor
@@ -24,6 +25,7 @@ def classify(source,title,url,tags):
     if re.search(r'\b(concert review|live review|tour dates|announces? (a |new |final )?tour|live residency|festival lineup|film review|movie review|book review|in conversation|interview|magnesium supplements|car accident|wedding|has passed away|has died)\b',title.lower()): return 'other'
     if re.search(r'\b(at|live at)\b.*\b(jazz club|cadogan hall|festival|arena)\b|\bEFG LJF\b',title,re.I): return 'other'
     if source=='inverted-audio.com' and (re.search(r'/(review|reviews)/',path) or any(re.fullmatch(r'(music |record |album |ep |track |single )?reviews?',t.strip(),re.I) for t in tags)): return 'review'
+    if album_feed(source,title,url,tags): return 'review'
     if source=='pitchfork.com' and '/reviews/albums/' in path: return 'review'
     if re.search(r'album.review|track.review|single.review|ep.review|record.review|/reviews/albums/|/reviews/tracks/|/quietus-reviews/|/reviews/premature-evaluation/|album-of-the-day|/music/reviews/',signal): return 'review'
     if source=='angrymetalguy.com' and re.search(r'\breview\b',title,re.I): return 'review'
