@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T10:20:51.570598+00:00",
+  "updated": "2026-12-18T17:49:46.237846+00:00",
   "date": "2026-12-18",
   "coverage": {
     "Indie": {
@@ -35,8 +35,8 @@
       "matched": 1
     },
     "Metal": {
-      "total": 0,
-      "matched": 0
+      "total": 1,
+      "matched": 1
     },
     "Singler": {
       "total": 5,
@@ -45,17 +45,17 @@
   },
   "releases": [
     {
-      "artist": "スパイク",
-      "title": "Thunder Underground",
-      "format": "album",
-      "releaseDate": "2026-12-16",
-      "articles": []
-    },
-    {
       "artist": "Mountains in the Sea",
       "title": "Between the Waves (528 Hz)",
       "format": "album",
       "releaseDate": "2026-12-18",
+      "articles": []
+    },
+    {
+      "artist": "スパイク",
+      "title": "Thunder Underground",
+      "format": "album",
+      "releaseDate": "2026-12-16",
       "articles": []
     },
     {
@@ -94,13 +94,6 @@
       "articles": []
     },
     {
-      "artist": "Σάκης Ρουβάς",
-      "title": "Karma",
-      "format": "album",
-      "releaseDate": "2026-12-18",
-      "articles": []
-    },
-    {
       "artist": "AL SHAMI",
       "title": "HAWIYYA",
       "format": "album",
@@ -118,6 +111,13 @@
           "verification": "editorial-page-checked"
         }
       ]
+    },
+    {
+      "artist": "Σάκης Ρουβάς",
+      "title": "Karma",
+      "format": "album",
+      "releaseDate": "2026-12-18",
+      "articles": []
     },
     {
       "artist": "Haftbefehl",
@@ -178,22 +178,34 @@
       ]
     },
     {
-      "artist": "David Guetta, Seth Hills",
-      "title": "Gimme That Shit Hard",
+      "artist": "Knife",
+      "title": "Into Your Nightmare",
+      "format": "album",
+      "releaseDate": "2026-12-18",
+      "articles": [
+        {
+          "source": "Angry Metal Guy",
+          "sourceId": "angrymetalguy.com",
+          "sourceType": "editorial",
+          "title": "Knife – Into Your Nightmare Review",
+          "url": "https://www.angrymetalguy.com/knife-into-your-nightmare-review/",
+          "published": "2026-12-15T16:09:53+00:00",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
+        }
+      ]
+    },
+    {
+      "artist": "Hunter Root",
+      "title": "Racin' to the Grave",
       "format": "single",
       "releaseDate": "2026-12-18",
       "articles": []
     },
     {
-      "artist": "Faouzia, Anyma",
-      "title": "UNETHICAL (Anyma Remix)",
-      "format": "single",
-      "releaseDate": "2026-12-18",
-      "articles": []
-    },
-    {
-      "artist": "Jason Derulo, Suleymer, DJ Goja",
-      "title": "Hipnotique",
+      "artist": "The Halo Effect",
+      "title": "Strangers We Are",
       "format": "single",
       "releaseDate": "2026-12-18",
       "articles": []
@@ -206,8 +218,15 @@
       "articles": []
     },
     {
-      "artist": "OneRepublic",
-      "title": "Lean (PUBG MOBILE 2026 THEME SONG)",
+      "artist": "Xavier Naidoo",
+      "title": "Was hast du zu verlieren",
+      "format": "single",
+      "releaseDate": "2026-12-18",
+      "articles": []
+    },
+    {
+      "artist": "Sofi Saint",
+      "title": "Pelting Something (feat. Tumz)",
       "format": "single",
       "releaseDate": "2026-12-18",
       "articles": []

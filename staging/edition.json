@@ -7,6 +7,35 @@
       "date": "2026-12-18",
       "items": [
         [
+          "Mountains in the Sea",
+          "Between the Waves (528 Hz)",
+          "Alternative",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/96/14/ef/9614ef96-5ec4-726e-1215-495dbed00ebf/artwork.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-18",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "au",
+                "rank": 43,
+                "size": 100,
+                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=20/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/au/album/between-the-waves-528-hz/6846293643?uo=4",
+            "catalogId": "6846293643",
+            "ranking": {
+              "iTunes": 8.352
+            },
+            "score": 8.352,
+            "editorialSources": [],
+            "evidencePriority": 0
+          }
+        ],
+        [
           "スパイク",
           "Thunder Underground",
           "パンク",
@@ -20,7 +49,7 @@
               {
                 "source": "iTunes Store purchases",
                 "country": "jp",
-                "rank": 28,
+                "rank": 60,
                 "size": 100,
                 "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=20/json"
               }
@@ -28,40 +57,11 @@
             "catalogUrl": "https://music.apple.com/jp/album/thunder-underground/6843907589?uo=4",
             "catalogId": "6843907589",
             "ranking": {
-              "iTunes": 10.512
+              "iTunes": 5.904
             },
-            "score": 10.512,
+            "score": 5.904,
             "editorialSources": [],
             "evidencePriority": 1
-          }
-        ],
-        [
-          "Mountains in the Sea",
-          "Between the Waves (528 Hz)",
-          "Alternative",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/96/14/ef/9614ef96-5ec4-726e-1215-495dbed00ebf/artwork.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-18",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "us",
-                "rank": 49,
-                "size": 100,
-                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=20/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/us/album/between-the-waves-528-hz/6846293643?uo=4",
-            "catalogId": "6846293643",
-            "ranking": {
-              "iTunes": 7.488
-            },
-            "score": 7.488,
-            "editorialSources": [],
-            "evidencePriority": 0
           }
         ]
       ]
@@ -85,21 +85,21 @@
               {
                 "source": "iTunes Store purchases",
                 "country": "us",
-                "rank": 11,
+                "rank": 12,
                 "size": 100,
                 "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=15/json"
               },
               {
                 "source": "iTunes Store purchases",
                 "country": "jp",
-                "rank": 3,
+                "rank": 1,
                 "size": 100,
                 "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=15/json"
               },
               {
                 "source": "iTunes Store purchases",
                 "country": "au",
-                "rank": 23,
+                "rank": 33,
                 "size": 100,
                 "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=15/json"
               }
@@ -107,9 +107,9 @@
             "catalogUrl": "https://music.apple.com/us/album/1983/6844817476?uo=4",
             "catalogId": "6844817476",
             "ranking": {
-              "iTunes": 16.464
+              "iTunes": 16.598
             },
-            "score": 16.464,
+            "score": 16.598,
             "editorialSources": [],
             "evidencePriority": 1
           }
@@ -128,7 +128,7 @@
               {
                 "source": "iTunes Store purchases",
                 "country": "jp",
-                "rank": 16,
+                "rank": 39,
                 "size": 100,
                 "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=15/json"
               }
@@ -136,9 +136,9 @@
             "catalogUrl": "https://music.apple.com/jp/album/little-moments/6839487847?uo=4",
             "catalogId": "6839487847",
             "ranking": {
-              "iTunes": 12.24
+              "iTunes": 8.928
             },
-            "score": 12.24,
+            "score": 8.928,
             "editorialSources": [],
             "evidencePriority": 1
           }
@@ -229,7 +229,7 @@
               {
                 "source": "iTunes Store purchases",
                 "country": "ca",
-                "rank": 38,
+                "rank": 51,
                 "size": 100,
                 "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=6/json"
               }
@@ -237,9 +237,9 @@
             "catalogUrl": "https://music.apple.com/ca/album/run-the-bridge/6848648523?uo=4",
             "catalogId": "6848648523",
             "ranking": {
-              "iTunes": 9.072
+              "iTunes": 7.2
             },
-            "score": 9.072,
+            "score": 7.2,
             "editorialSources": [],
             "evidencePriority": 1
           }
@@ -251,6 +251,50 @@
       "title": "Pop · Ukens album",
       "date": "2026-12-18",
       "items": [
+        [
+          "AL SHAMI",
+          "HAWIYYA",
+          "Pop",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/e9/ab/29e9ab33-0956-10be-4adc-51b5d52dee12/665096831633_cover.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-15",
+            "label": "Populært nå",
+            "articles": [
+              {
+                "source": "People بالعربي",
+                "sourceId": "peoplebelarabi.com",
+                "sourceType": "editorial",
+                "title": "«هوية».. الشامي يتجاوز حدود أسلوبه ويكشف عن شخصيتين موسيقيتين في ألبوم واحد",
+                "url": "https://www.peoplebelarabi.com/post/al-shami-hawiyyah-album-review-2026",
+                "published": "2026-12-15",
+                "kind": "review",
+                "verified": true,
+                "verification": "editorial-page-checked"
+              }
+            ],
+            "signals": [
+              {
+                "source": "Apple Music v2",
+                "country": "se",
+                "rank": 76,
+                "size": 100,
+                "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/se/album/hawiyya/6846401709?uo=4",
+            "catalogId": "6846401709",
+            "ranking": {
+              "Apple Music": 4.5,
+              "Editorial": 7.5
+            },
+            "score": 12.0,
+            "editorialSources": [
+              "peoplebelarabi.com"
+            ],
+            "evidencePriority": 1
+          }
+        ],
         [
           "Σάκης Ρουβάς",
           "Karma",
@@ -279,35 +323,6 @@
             "editorialSources": [],
             "evidencePriority": 0
           }
-        ],
-        [
-          "AL SHAMI",
-          "HAWIYYA",
-          "Pop",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/e9/ab/29e9ab33-0956-10be-4adc-51b5d52dee12/665096831633_cover.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-15",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "Apple Music v2",
-                "country": "se",
-                "rank": 47,
-                "size": 100,
-                "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/se/album/hawiyya/6846401709?uo=4",
-            "catalogId": "6846401709",
-            "ranking": {
-              "Apple Music": 9.72
-            },
-            "score": 9.72,
-            "editorialSources": [],
-            "evidencePriority": 0
-          }
         ]
       ]
     },
@@ -330,7 +345,7 @@
               {
                 "source": "Apple Music v2",
                 "country": "de",
-                "rank": 5,
+                "rank": 1,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
               },
@@ -345,10 +360,10 @@
             "catalogUrl": "https://music.apple.com/de/album/gottlos/6842982882?uo=4",
             "catalogId": "6842982882",
             "ranking": {
-              "Apple Music": 17.28,
+              "Apple Music": 18.0,
               "iTunes": 14.4
             },
-            "score": 31.68,
+            "score": 32.4,
             "editorialSources": [],
             "evidencePriority": 0
           }
@@ -367,14 +382,14 @@
               {
                 "source": "Apple Music v2",
                 "country": "fr",
-                "rank": 13,
+                "rank": 3,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
               },
               {
                 "source": "iTunes Store purchases",
                 "country": "fr",
-                "rank": 2,
+                "rank": 9,
                 "size": 100,
                 "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=18/json"
               }
@@ -382,10 +397,10 @@
             "catalogUrl": "https://music.apple.com/fr/album/2fik/6844627709?uo=4",
             "catalogId": "6844627709",
             "ranking": {
-              "Apple Music": 15.84,
-              "iTunes": 14.256
+              "Apple Music": 17.64,
+              "iTunes": 13.248
             },
-            "score": 30.096,
+            "score": 30.888,
             "editorialSources": [],
             "evidencePriority": 0
           }
@@ -404,14 +419,14 @@
               {
                 "source": "Apple Music v2",
                 "country": "de",
-                "rank": 32,
+                "rank": 15,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
               },
               {
                 "source": "iTunes Store purchases",
                 "country": "de",
-                "rank": 2,
+                "rank": 3,
                 "size": 100,
                 "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=18/json"
               }
@@ -419,10 +434,10 @@
             "catalogUrl": "https://music.apple.com/de/album/licht/6842982964?uo=4",
             "catalogId": "6842982964",
             "ranking": {
-              "Apple Music": 12.42,
-              "iTunes": 14.256
+              "Apple Music": 15.48,
+              "iTunes": 14.112
             },
-            "score": 26.676,
+            "score": 29.592,
             "editorialSources": [],
             "evidencePriority": 0
           }
@@ -441,7 +456,7 @@
               {
                 "source": "Apple Music v2",
                 "country": "fr",
-                "rank": 5,
+                "rank": 6,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
               }
@@ -449,9 +464,9 @@
             "catalogUrl": "https://music.apple.com/fr/album/memento-mori/6841008494?uo=4",
             "catalogId": "6841008494",
             "ranking": {
-              "Apple Music": 17.28
+              "Apple Music": 17.1
             },
-            "score": 17.28,
+            "score": 17.1,
             "editorialSources": [],
             "evidencePriority": 1
           }
@@ -485,7 +500,18 @@
                 "sourceType": "editorial",
                 "title": "CD Review: Neuroticfish - Disorder",
                 "url": "https://www.reflectionsofdarkness.com/artists-k-o/24835-cd-review-neuroticfish-disorder",
-                "published": "2026-12-17",
+                "published": "2026-12-17T12:56:06+00:00",
+                "kind": "review",
+                "verified": true,
+                "verification": "editorial-feed-match"
+              },
+              {
+                "source": "I Die: You Die",
+                "sourceId": "idieyoudie.com",
+                "sourceType": "editorial",
+                "title": "Neuroticfish, \"Disorder\"",
+                "url": "https://www.idieyoudie.com/2026/12/07/neuroticfishdisorder/",
+                "published": "2026-12-07",
                 "kind": "review",
                 "verified": true,
                 "verification": "editorial-page-checked"
@@ -494,20 +520,35 @@
             "signals": [
               {
                 "source": "iTunes Store purchases",
+                "country": "us",
+                "rank": 15,
+                "size": 100,
+                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=7/json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "gb",
+                "rank": 4,
+                "size": 100,
+                "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=7/json"
+              },
+              {
+                "source": "iTunes Store purchases",
                 "country": "de",
                 "rank": 3,
                 "size": 100,
                 "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/de/album/disorder/6830235128?uo=4",
+            "catalogUrl": "https://music.apple.com/us/album/disorder/6830235128?uo=4",
             "catalogId": "6830235128",
             "ranking": {
-              "iTunes": 14.112,
-              "Editorial": 7.5
+              "iTunes": 16.674,
+              "Editorial": 15.0
             },
-            "score": 21.612,
+            "score": 31.674,
             "editorialSources": [
+              "idieyoudie.com",
               "reflectionsofdarkness.com"
             ],
             "evidencePriority": 1
@@ -519,7 +560,59 @@
       "source": "SLIPP",
       "title": "Metal · Ukens album",
       "date": "2026-12-18",
-      "items": []
+      "items": [
+        [
+          "Knife",
+          "Into Your Nightmare",
+          "Metal",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/65/b1/ed65b179-fc82-dbcd-4f11-a6f96672f442/810226381070.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-18",
+            "label": "Populært nå",
+            "articles": [
+              {
+                "source": "Angry Metal Guy",
+                "sourceId": "angrymetalguy.com",
+                "sourceType": "editorial",
+                "title": "Knife – Into Your Nightmare Review",
+                "url": "https://www.angrymetalguy.com/knife-into-your-nightmare-review/",
+                "published": "2026-12-15T16:09:53+00:00",
+                "kind": "review",
+                "verified": true,
+                "verification": "editorial-feed-match"
+              }
+            ],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "de",
+                "rank": 6,
+                "size": 100,
+                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=1153/json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "ca",
+                "rank": 5,
+                "size": 100,
+                "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=1153/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/de/album/into-your-nightmare/6809503527?uo=4",
+            "catalogId": "6809503527",
+            "ranking": {
+              "iTunes": 15.154,
+              "Editorial": 7.5
+            },
+            "score": 22.654,
+            "editorialSources": [
+              "angrymetalguy.com"
+            ],
+            "evidencePriority": 1
+          }
+        ]
+      ]
     }
   ],
   "mustListen": {
@@ -549,7 +642,7 @@
             {
               "source": "Apple Music v2",
               "country": "de",
-              "rank": 5,
+              "rank": 1,
               "size": 100,
               "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
             },
@@ -564,84 +657,10 @@
           "catalogUrl": "https://music.apple.com/de/album/gottlos/6842982882?uo=4",
           "catalogId": "6842982882",
           "ranking": {
-            "Apple Music": 17.28,
+            "Apple Music": 18.0,
             "iTunes": 14.4
           },
-          "score": 31.68,
-          "editorialSources": [],
-          "evidencePriority": 0
-        }
-      ],
-      [
-        "TIF",
-        "2FIK",
-        "Hip-hop/Rap",
-        "",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/5f/e3/615fe3cf-4fde-9048-8085-861b2a12c422/1200220616824.jpg/100x100bb.jpg",
-        {
-          "releaseDate": "2026-12-18",
-          "label": "Populært nå",
-          "articles": [],
-          "signals": [
-            {
-              "source": "Apple Music v2",
-              "country": "fr",
-              "rank": 13,
-              "size": 100,
-              "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
-            },
-            {
-              "source": "iTunes Store purchases",
-              "country": "fr",
-              "rank": 2,
-              "size": 100,
-              "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=18/json"
-            }
-          ],
-          "catalogUrl": "https://music.apple.com/fr/album/2fik/6844627709?uo=4",
-          "catalogId": "6844627709",
-          "ranking": {
-            "Apple Music": 15.84,
-            "iTunes": 14.256
-          },
-          "score": 30.096,
-          "editorialSources": [],
-          "evidencePriority": 0
-        }
-      ],
-      [
-        "Haftbefehl",
-        "Licht",
-        "Hip-Hop",
-        "",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/c0/dd/adc0dd1f-79c5-a624-5f31-abf07fd78231/26UM1IM53167.rgb.jpg/100x100bb.jpg",
-        {
-          "releaseDate": "2026-12-17",
-          "label": "Populært nå",
-          "articles": [],
-          "signals": [
-            {
-              "source": "Apple Music v2",
-              "country": "de",
-              "rank": 32,
-              "size": 100,
-              "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
-            },
-            {
-              "source": "iTunes Store purchases",
-              "country": "de",
-              "rank": 2,
-              "size": 100,
-              "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=18/json"
-            }
-          ],
-          "catalogUrl": "https://music.apple.com/de/album/licht/6842982964?uo=4",
-          "catalogId": "6842982964",
-          "ranking": {
-            "Apple Music": 12.42,
-            "iTunes": 14.256
-          },
-          "score": 26.676,
+          "score": 32.4,
           "editorialSources": [],
           "evidencePriority": 0
         }
@@ -662,7 +681,18 @@
               "sourceType": "editorial",
               "title": "CD Review: Neuroticfish - Disorder",
               "url": "https://www.reflectionsofdarkness.com/artists-k-o/24835-cd-review-neuroticfish-disorder",
-              "published": "2026-12-17",
+              "published": "2026-12-17T12:56:06+00:00",
+              "kind": "review",
+              "verified": true,
+              "verification": "editorial-feed-match"
+            },
+            {
+              "source": "I Die: You Die",
+              "sourceId": "idieyoudie.com",
+              "sourceType": "editorial",
+              "title": "Neuroticfish, \"Disorder\"",
+              "url": "https://www.idieyoudie.com/2026/12/07/neuroticfishdisorder/",
+              "published": "2026-12-07",
               "kind": "review",
               "verified": true,
               "verification": "editorial-page-checked"
@@ -671,107 +701,226 @@
           "signals": [
             {
               "source": "iTunes Store purchases",
+              "country": "us",
+              "rank": 15,
+              "size": 100,
+              "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=7/json"
+            },
+            {
+              "source": "iTunes Store purchases",
+              "country": "gb",
+              "rank": 4,
+              "size": 100,
+              "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=7/json"
+            },
+            {
+              "source": "iTunes Store purchases",
               "country": "de",
               "rank": 3,
               "size": 100,
               "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
             }
           ],
-          "catalogUrl": "https://music.apple.com/de/album/disorder/6830235128?uo=4",
+          "catalogUrl": "https://music.apple.com/us/album/disorder/6830235128?uo=4",
           "catalogId": "6830235128",
           "ranking": {
-            "iTunes": 14.112,
-            "Editorial": 7.5
+            "iTunes": 16.674,
+            "Editorial": 15.0
           },
-          "score": 21.612,
+          "score": 31.674,
           "editorialSources": [
+            "idieyoudie.com",
             "reflectionsofdarkness.com"
           ],
           "evidencePriority": 1
         }
       ],
       [
-        "Josman",
-        "MEMENTO MORI",
+        "TIF",
+        "2FIK",
         "Hip-hop/Rap",
         "",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/1d/ca/d71dcad5-8be2-d8f5-d1b1-a562bc292612/196875043904.jpg/100x100bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/5f/e3/615fe3cf-4fde-9048-8085-861b2a12c422/1200220616824.jpg/100x100bb.jpg",
         {
-          "releaseDate": "2026-12-12",
+          "releaseDate": "2026-12-18",
           "label": "Populært nå",
           "articles": [],
           "signals": [
             {
               "source": "Apple Music v2",
               "country": "fr",
-              "rank": 5,
+              "rank": 3,
               "size": 100,
               "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
+            },
+            {
+              "source": "iTunes Store purchases",
+              "country": "fr",
+              "rank": 9,
+              "size": 100,
+              "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=18/json"
             }
           ],
-          "catalogUrl": "https://music.apple.com/fr/album/memento-mori/6841008494?uo=4",
-          "catalogId": "6841008494",
+          "catalogUrl": "https://music.apple.com/fr/album/2fik/6844627709?uo=4",
+          "catalogId": "6844627709",
           "ranking": {
-            "Apple Music": 17.28
+            "Apple Music": 17.64,
+            "iTunes": 13.248
           },
-          "score": 17.28,
+          "score": 30.888,
           "editorialSources": [],
+          "evidencePriority": 0
+        }
+      ],
+      [
+        "Haftbefehl",
+        "Licht",
+        "Hip-Hop",
+        "",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/c0/dd/adc0dd1f-79c5-a624-5f31-abf07fd78231/26UM1IM53167.rgb.jpg/100x100bb.jpg",
+        {
+          "releaseDate": "2026-12-17",
+          "label": "Populært nå",
+          "articles": [],
+          "signals": [
+            {
+              "source": "Apple Music v2",
+              "country": "de",
+              "rank": 15,
+              "size": 100,
+              "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
+            },
+            {
+              "source": "iTunes Store purchases",
+              "country": "de",
+              "rank": 3,
+              "size": 100,
+              "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=18/json"
+            }
+          ],
+          "catalogUrl": "https://music.apple.com/de/album/licht/6842982964?uo=4",
+          "catalogId": "6842982964",
+          "ranking": {
+            "Apple Music": 15.48,
+            "iTunes": 14.112
+          },
+          "score": 29.592,
+          "editorialSources": [],
+          "evidencePriority": 0
+        }
+      ],
+      [
+        "Knife",
+        "Into Your Nightmare",
+        "Metal",
+        "",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/65/b1/ed65b179-fc82-dbcd-4f11-a6f96672f442/810226381070.jpg/100x100bb.jpg",
+        {
+          "releaseDate": "2026-12-18",
+          "label": "Populært nå",
+          "articles": [
+            {
+              "source": "Angry Metal Guy",
+              "sourceId": "angrymetalguy.com",
+              "sourceType": "editorial",
+              "title": "Knife – Into Your Nightmare Review",
+              "url": "https://www.angrymetalguy.com/knife-into-your-nightmare-review/",
+              "published": "2026-12-15T16:09:53+00:00",
+              "kind": "review",
+              "verified": true,
+              "verification": "editorial-feed-match"
+            }
+          ],
+          "signals": [
+            {
+              "source": "iTunes Store purchases",
+              "country": "de",
+              "rank": 6,
+              "size": 100,
+              "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=1153/json"
+            },
+            {
+              "source": "iTunes Store purchases",
+              "country": "ca",
+              "rank": 5,
+              "size": 100,
+              "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=1153/json"
+            }
+          ],
+          "catalogUrl": "https://music.apple.com/de/album/into-your-nightmare/6809503527?uo=4",
+          "catalogId": "6809503527",
+          "ranking": {
+            "iTunes": 15.154,
+            "Editorial": 7.5
+          },
+          "score": 22.654,
+          "editorialSources": [
+            "angrymetalguy.com"
+          ],
           "evidencePriority": 1
         }
       ]
     ],
     "singles": [
       [
-        "David Guetta, Seth Hills",
-        "Gimme That Shit Hard",
+        "Hunter Root",
+        "Racin' to the Grave",
+        "Americana",
         "",
-        "",
-        "https://i.scdn.co/image/ab67616d0000b273af3e23d3699fcae97ee7095f",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ba/25/99/ba2599b6-9b85-579a-8043-7c78f579edc1/6945e99a-9c22-4ad6-ad3f-958b025b9fbd.jpg/100x100bb.jpg",
         {
           "releaseDate": "2026-12-18",
           "articles": [],
-          "signals": [],
-          "verification": "Spotify",
-          "spotifyUrl": "https://open.spotify.com/track/2Ohskq0R4SmM7PgF3o2BwO",
-          "spotifyAlbumId": "5tT6Kizc91isLspJ4qH5Ql",
-          "ranking": {},
-          "score": 0,
+          "signals": [
+            {
+              "source": "iTunes purchases",
+              "rank": 15,
+              "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/json",
+              "apple": true
+            },
+            {
+              "source": "iTunes purchases",
+              "rank": 5,
+              "url": "https://itunes.apple.com/ca/rss/topsongs/limit=100/json",
+              "apple": true
+            }
+          ],
+          "ranking": {
+            "iTunes": 13.824
+          },
+          "score": 13.824,
           "editorialSources": []
         }
       ],
       [
-        "Faouzia, Anyma",
-        "UNETHICAL (Anyma Remix)",
+        "The Halo Effect",
+        "Strangers We Are",
         "",
         "",
-        "https://i.scdn.co/image/ab67616d0000b273cfc58a607ba649426eb2b1fb",
+        "https://coverartarchive.org/release/ca875cca-9c14-4808-bb94-6944ec7a6f10/front-500",
         {
           "releaseDate": "2026-12-18",
           "articles": [],
-          "signals": [],
-          "verification": "Spotify",
-          "spotifyUrl": "https://open.spotify.com/track/7ApaN6zx2NHYWE6eTwgjS1",
-          "spotifyAlbumId": "5nnqj7NjW9pW5PGe0uGY5J",
-          "ranking": {},
-          "score": 0,
-          "editorialSources": []
-        }
-      ],
-      [
-        "Jason Derulo, Suleymer, DJ Goja",
-        "Hipnotique",
-        "",
-        "",
-        "https://i.scdn.co/image/ab67616d0000b273e824407e7ded104cca86fd39",
-        {
-          "releaseDate": "2026-12-18",
-          "articles": [],
-          "signals": [],
-          "verification": "Spotify",
-          "spotifyUrl": "https://open.spotify.com/track/22aFzXCOARN3n76WYelzyh",
-          "spotifyAlbumId": "6Hjblats1CxVagUBC02mMZ",
-          "ranking": {},
-          "score": 0,
+          "signals": [
+            {
+              "source": "iTunes purchases",
+              "rank": 5,
+              "url": "https://itunes.apple.com/se/rss/topsongs/limit=100/json",
+              "apple": true
+            },
+            {
+              "source": "iTunes purchases",
+              "rank": 49,
+              "url": "https://itunes.apple.com/de/rss/topsongs/limit=100/json",
+              "apple": true
+            }
+          ],
+          "verification": "MusicBrainz",
+          "releaseGroupId": "4cd3b3bd-384a-4b4c-8f94-69173aa83623",
+          "ranking": {
+            "iTunes": 13.824
+          },
+          "score": 13.824,
           "editorialSources": []
         }
       ],
@@ -784,35 +933,99 @@
         {
           "releaseDate": "2026-12-18",
           "articles": [],
-          "signals": [],
+          "signals": [
+            {
+              "source": "iTunes purchases",
+              "rank": 22,
+              "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/json",
+              "apple": true
+            },
+            {
+              "source": "iTunes purchases",
+              "rank": 67,
+              "url": "https://itunes.apple.com/gb/rss/topsongs/limit=100/json",
+              "apple": true
+            },
+            {
+              "source": "iTunes purchases",
+              "rank": 53,
+              "url": "https://itunes.apple.com/fr/rss/topsongs/limit=100/json",
+              "apple": true
+            },
+            {
+              "source": "iTunes purchases",
+              "rank": 12,
+              "url": "https://itunes.apple.com/ca/rss/topsongs/limit=100/json",
+              "apple": true
+            },
+            {
+              "source": "iTunes purchases",
+              "rank": 81,
+              "url": "https://itunes.apple.com/ca/rss/topsongs/limit=100/json",
+              "apple": true
+            }
+          ],
           "verification": "Spotify",
           "spotifyUrl": "https://open.spotify.com/track/1C8dypNzFXxxX6sCNRn3ex",
           "spotifyAlbumId": "6fdGsUXZtKpos64c5C5Oiq",
-          "ranking": {},
-          "score": 0,
+          "ranking": {
+            "iTunes": 12.816
+          },
+          "score": 12.816,
           "editorialSources": []
         }
       ],
       [
-        "OneRepublic",
-        "Lean (PUBG MOBILE 2026 THEME SONG)",
+        "Xavier Naidoo",
+        "Was hast du zu verlieren",
+        "Pop",
         "",
-        "",
-        "https://i.scdn.co/image/ab67616d0000b27370b8567b1d1d57dacfadc75e",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/c6/67/3bc6677e-7858-8928-ca73-93269f73b380/4067211004940.png/100x100bb.jpg",
         {
           "releaseDate": "2026-12-18",
           "articles": [],
-          "signals": [],
-          "verification": "Spotify",
-          "spotifyUrl": "https://open.spotify.com/track/1u7I6Y3s3VSFQ7JdKw1Eh7",
-          "spotifyAlbumId": "28j3vMUvQzKa69fJppJtXS",
-          "ranking": {},
-          "score": 0,
+          "signals": [
+            {
+              "source": "iTunes purchases",
+              "rank": 26,
+              "url": "https://itunes.apple.com/de/rss/topsongs/limit=100/json",
+              "apple": true
+            }
+          ],
+          "ranking": {
+            "iTunes": 10.8
+          },
+          "score": 10.8,
+          "editorialSources": []
+        }
+      ],
+      [
+        "Sofi Saint",
+        "Pelting Something (feat. Tumz)",
+        "Worldwide",
+        "",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8f/65/07/8f65073d-5223-478d-655a-98274d0d3a16/199376190122_cover.jpg/100x100bb.jpg",
+        {
+          "releaseDate": "2026-12-18",
+          "articles": [],
+          "signals": [
+            {
+              "source": "iTunes purchases",
+              "rank": 27,
+              "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/json",
+              "apple": true
+            }
+          ],
+          "ranking": {
+            "iTunes": 10.656
+          },
+          "score": 10.656,
           "editorialSources": []
         }
       ]
     ],
-    "singlesDate": "2026-12-18",
-    "albumFilter": 1
-  }
+    "albumFilter": 1,
+    "singlesDate": "2026-12-18"
+  },
+  "rankedOn": "2026-12-18"
 }
