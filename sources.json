@@ -769,6 +769,84 @@
       "status": "pending_test",
       "type": "editorial",
       "lastChecked": null
+    },
+    {
+      "id": "musikexpress.de",
+      "name": "Musikexpress",
+      "website": "https://musikexpress.de/",
+      "genres": [
+        "Hip-hop"
+      ],
+      "rssCandidates": [],
+      "reviewUrl": null,
+      "status": "pending_test",
+      "type": "editorial",
+      "lastChecked": null
+    },
+    {
+      "id": "rnd.de",
+      "name": "RND",
+      "website": "https://rnd.de/",
+      "genres": [
+        "Hip-hop"
+      ],
+      "rssCandidates": [],
+      "reviewUrl": null,
+      "status": "pending_test",
+      "type": "editorial",
+      "lastChecked": null
+    },
+    {
+      "id": "metal-hammer.de",
+      "name": "Metal Hammer",
+      "website": "https://metal-hammer.de/",
+      "genres": [
+        "Metal"
+      ],
+      "rssCandidates": [],
+      "reviewUrl": null,
+      "status": "pending_test",
+      "type": "editorial",
+      "lastChecked": null
+    },
+    {
+      "id": "metal1.info",
+      "name": "Metal1",
+      "website": "https://metal1.info/",
+      "genres": [
+        "Metal"
+      ],
+      "rssCandidates": [],
+      "reviewUrl": null,
+      "status": "pending_test",
+      "type": "editorial",
+      "lastChecked": null
+    },
+    {
+      "id": "devolutionmagazine.co.uk",
+      "name": "Devolution Magazine",
+      "website": "https://devolutionmagazine.co.uk/",
+      "genres": [
+        "Metal"
+      ],
+      "rssCandidates": [],
+      "reviewUrl": null,
+      "status": "pending_test",
+      "type": "editorial",
+      "lastChecked": null
+    },
+    {
+      "id": "deadrhetoric.com",
+      "name": "Dead Rhetoric",
+      "website": "https://deadrhetoric.com/",
+      "genres": [
+        "Metal"
+      ],
+      "rssCandidates": [],
+      "reviewUrl": null,
+      "status": "pending_test",
+      "type": "editorial",
+      "lastChecked": null
     }
   ]
 }
