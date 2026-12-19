@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:15:25.443869+00:00",
+  "updated": "2026-12-19T10:43:00.394912+00:00",
   "method": "Exact iTunes match; only individual verified review links are approved",
   "releases": [
     {
@@ -151,56 +151,6 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "Nordjevel",
-      "title": "Damnous",
-      "releaseDate": "2026-12-11",
-      "genre": "Death Metal/Black Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/fb/ab/5dfbab60-d987-42e8-644c-71a43db267db/822603021554.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/damnous/6809918284?uo=4",
-      "catalogId": 6809918284,
-      "articles": [
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "Nordjevel – Damnous Review",
-          "url": "https://www.angrymetalguy.com/nordjevel-damnous-review/",
-          "published": "2026-12-11T16:51:55+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Justice",
-      "title": "Grand Theft Auto VI: Original Score",
-      "releaseDate": "2026-12-11",
-      "genre": "Electronic",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/d4/e7/26d4e790-b43a-8ad9-9e1f-4b392e7a2ae5/5056556193326_cover.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/grand-theft-auto-vi-original-score/6844984231?uo=4",
-      "catalogId": 6844984231,
-      "articles": [
-        {
-          "source": "Bandcamp Daily",
-          "sourceId": "daily.bandcamp.com",
-          "sourceType": "editorial",
-          "title": "Justice, “Grand Theft Auto VI: Original Score”",
-          "url": "https://daily.bandcamp.com/album-of-the-day/justice-grand-theft-auto-vi-original-score-review",
-          "published": "2026-12-11T13:34:17+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 1
-    },
-    {
       "artist": "Mayo Thompson",
       "title": "Quiet Days in Cliché",
       "releaseDate": "2026-12-04",
@@ -217,31 +167,6 @@
           "title": "Mayo Thompson – Quiet Days in Cliché",
           "url": "https://thequietus.com/quietus-reviews/mayo-thompson-quiet-days-in-cliche-review/",
           "published": "2026-12-17T06:00:00+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Silkworm",
-      "title": "Firewater (30th Anniversary Edition)",
-      "releaseDate": "2026-12-04",
-      "genre": "Alternative",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/a8/dd/3ea8ddae-9131-a1ea-2255-a0c2a49cebc7/191401228374.png/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/firewater-30th-anniversary-edition/6844194306?uo=4",
-      "catalogId": 6844194306,
-      "articles": [
-        {
-          "source": "Pitchfork",
-          "sourceId": "pitchfork.com",
-          "sourceType": "editorial",
-          "title": "Firewater (30th Anniversary Edition)",
-          "url": "https://pitchfork.com/reviews/albums/silkworm-firewater-30th-anniversary-edition/",
-          "published": "2026-12-12T05:00:00+00:00",
           "kind": "review",
           "verified": true,
           "verification": "editorial-feed-match"
@@ -292,31 +217,6 @@
           "title": "NikNak – Azul",
           "url": "https://thequietus.com/quietus-reviews/niknak-azul/",
           "published": "2026-12-17T09:44:00+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Contrarian",
-      "title": "Escaping Depravity",
-      "releaseDate": "2026-11-27",
-      "genre": "Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/c3/5f/63c35fab-78e5-9ff5-70bd-8256fa30b0bf/26UM1IM21517.rgb.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/escaping-depravity/6831394213?uo=4",
-      "catalogId": 6831394213,
-      "articles": [
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "Contrarian – Escaping Depravity Review",
-          "url": "https://www.angrymetalguy.com/contrarian-escaping-depravity-review/",
-          "published": "2026-12-11T20:51:26+00:00",
           "kind": "review",
           "verified": true,
           "verification": "editorial-feed-match"
