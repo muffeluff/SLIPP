@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T17:49:46.237846+00:00",
+  "updated": "2026-12-19T11:52:56.902507+00:00",
   "date": "2026-12-18",
   "coverage": {
     "Indie": {
@@ -24,7 +24,7 @@
     },
     "Hip-hop": {
       "total": 4,
-      "matched": 0
+      "matched": 2
     },
     "Jazz": {
       "total": 0,
@@ -94,6 +94,13 @@
       "articles": []
     },
     {
+      "artist": "Σάκης Ρουβάς",
+      "title": "Karma",
+      "format": "album",
+      "releaseDate": "2026-12-18",
+      "articles": []
+    },
+    {
       "artist": "AL SHAMI",
       "title": "HAWIYYA",
       "format": "album",
@@ -113,31 +120,70 @@
       ]
     },
     {
-      "artist": "Σάκης Ρουβάς",
-      "title": "Karma",
-      "format": "album",
-      "releaseDate": "2026-12-18",
-      "articles": []
-    },
-    {
       "artist": "Haftbefehl",
       "title": "Gottlos",
       "format": "album",
       "releaseDate": "2026-12-17",
-      "articles": []
-    },
-    {
-      "artist": "TIF",
-      "title": "2FIK",
-      "format": "album",
-      "releaseDate": "2026-12-18",
-      "articles": []
+      "articles": [
+        {
+          "source": "Musikexpress",
+          "sourceId": "musikexpress.de",
+          "sourceType": "editorial",
+          "title": "Haftbefehl – LICHT und GOTTLOS: Zwei Alben, die es nicht hätte geben dürfen",
+          "url": "https://www.musikexpress.de/reviews/haftbefehl-licht-und-gottlos-zwei-alben-die-es-nicht-haette-geben-duerfen/",
+          "published": "2026-12-18",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        },
+        {
+          "source": "RND",
+          "sourceId": "rnd.de",
+          "sourceType": "editorial",
+          "title": "Vor Kraft strotzend, erschöpft nuschelnd: So klingen Haftbefehls Überraschungsalben",
+          "url": "https://www.rnd.de/kultur/neue-alben-von-rapper-haftbefehl-vor-kraft-strotzend-erschoepft-nuschelnd-JBKKTO4VQFHNNCB2YVTX6VHQM4.html",
+          "published": "2026-12-18",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        }
+      ]
     },
     {
       "artist": "Haftbefehl",
       "title": "Licht",
       "format": "album",
       "releaseDate": "2026-12-17",
+      "articles": [
+        {
+          "source": "Musikexpress",
+          "sourceId": "musikexpress.de",
+          "sourceType": "editorial",
+          "title": "Haftbefehl – LICHT und GOTTLOS: Zwei Alben, die es nicht hätte geben dürfen",
+          "url": "https://www.musikexpress.de/reviews/haftbefehl-licht-und-gottlos-zwei-alben-die-es-nicht-haette-geben-duerfen/",
+          "published": "2026-12-18",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        },
+        {
+          "source": "RND",
+          "sourceId": "rnd.de",
+          "sourceType": "editorial",
+          "title": "Vor Kraft strotzend, erschöpft nuschelnd: So klingen Haftbefehls Überraschungsalben",
+          "url": "https://www.rnd.de/kultur/neue-alben-von-rapper-haftbefehl-vor-kraft-strotzend-erschoepft-nuschelnd-JBKKTO4VQFHNNCB2YVTX6VHQM4.html",
+          "published": "2026-12-18",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        }
+      ]
+    },
+    {
+      "artist": "TIF",
+      "title": "2FIK",
+      "format": "album",
+      "releaseDate": "2026-12-18",
       "articles": []
     },
     {
@@ -193,19 +239,56 @@
           "kind": "review",
           "verified": true,
           "verification": "editorial-feed-match"
+        },
+        {
+          "source": "Metal Hammer",
+          "sourceId": "metal-hammer.de",
+          "sourceType": "editorial",
+          "title": "Knife INTO YOUR NIGHTMARE",
+          "url": "https://www.metal-hammer.de/reviews/knife-into-your-nightmare/",
+          "published": "2026-12-18",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        },
+        {
+          "source": "Metal1",
+          "sourceId": "metal1.info",
+          "sourceType": "editorial",
+          "title": "Review Knife – Into Your Nightmare",
+          "url": "https://www.metal1.info/metal-reviews/knife-into-your-nightmare/",
+          "published": "2026-12-16",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        },
+        {
+          "source": "Devolution Magazine",
+          "sourceId": "devolutionmagazine.co.uk",
+          "sourceType": "editorial",
+          "title": "Review: Knife – Into Your Nightmare",
+          "url": "https://devolutionmagazine.co.uk/2026/12/09/review-knife-into-your-nightmare/",
+          "published": "2026-12-09",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        },
+        {
+          "source": "Dead Rhetoric",
+          "sourceId": "deadrhetoric.com",
+          "sourceType": "editorial",
+          "title": "Knife – Into Your Nightmare (Napalm)",
+          "url": "https://deadrhetoric.com/reviews/knife-into-your-nightmare-napalm/",
+          "published": "2026-12-11",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
         }
       ]
     },
     {
       "artist": "Hunter Root",
       "title": "Racin' to the Grave",
-      "format": "single",
-      "releaseDate": "2026-12-18",
-      "articles": []
-    },
-    {
-      "artist": "The Halo Effect",
-      "title": "Strangers We Are",
       "format": "single",
       "releaseDate": "2026-12-18",
       "articles": []
@@ -218,15 +301,22 @@
       "articles": []
     },
     {
-      "artist": "Xavier Naidoo",
-      "title": "Was hast du zu verlieren",
+      "artist": "Staying Relevant & Florrie Bark",
+      "title": "Christmassy",
       "format": "single",
       "releaseDate": "2026-12-18",
       "articles": []
     },
     {
-      "artist": "Sofi Saint",
-      "title": "Pelting Something (feat. Tumz)",
+      "artist": "Roland Kaiser",
+      "title": "Weiter",
+      "format": "single",
+      "releaseDate": "2026-12-18",
+      "articles": []
+    },
+    {
+      "artist": "Rob Van Daal",
+      "title": "Hé Trut (Goldfinger Remix)",
       "format": "single",
       "releaseDate": "2026-12-18",
       "articles": []

@@ -11,16 +11,16 @@
     "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/100/songs.json": 100,
     "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/songs.json": 100,
     "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/songs.json": 100,
-    "https://itunes.apple.com/us/rss/topsongs/limit=100/json": 92,
+    "https://itunes.apple.com/us/rss/topsongs/limit=100/json": 93,
     "https://itunes.apple.com/gb/rss/topsongs/limit=100/json": 94,
-    "https://itunes.apple.com/no/rss/topsongs/limit=100/json": 92,
+    "https://itunes.apple.com/no/rss/topsongs/limit=100/json": 91,
     "https://itunes.apple.com/se/rss/topsongs/limit=100/json": 92,
-    "https://itunes.apple.com/de/rss/topsongs/limit=100/json": 91,
-    "https://itunes.apple.com/fr/rss/topsongs/limit=100/json": 91,
-    "https://itunes.apple.com/jp/rss/topsongs/limit=100/json": 96,
-    "https://itunes.apple.com/au/rss/topsongs/limit=100/json": 86,
+    "https://itunes.apple.com/de/rss/topsongs/limit=100/json": 89,
+    "https://itunes.apple.com/fr/rss/topsongs/limit=100/json": 93,
+    "https://itunes.apple.com/jp/rss/topsongs/limit=100/json": 99,
+    "https://itunes.apple.com/au/rss/topsongs/limit=100/json": 89,
     "https://itunes.apple.com/ca/rss/topsongs/limit=100/json": 92,
-    "https://itunes.apple.com/nl/rss/topsongs/limit=100/json": 95,
+    "https://itunes.apple.com/nl/rss/topsongs/limit=100/json": 93,
     "https://charts.spotify.com/charts/view/regional-global-daily/latest": "not integrated: authenticated chart download required",
     "Spotify token": 200,
     "Spotify candidates": 26,
@@ -28,7 +28,7 @@
       "Official Charts album": 97,
       "Billboard album": 25,
       "Topplista album": 100,
-      "Official Charts single": 96,
+      "Official Charts single": 95,
       "Billboard single": 100,
       "Topplista single": 100
     }
@@ -43,34 +43,32 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ba/25/99/ba2599b6-9b85-579a-8043-7c78f579edc1/6945e99a-9c22-4ad6-ad3f-958b025b9fbd.jpg/100x100bb.jpg"
     },
     {
-      "artist": "The Halo Effect",
-      "title": "Strangers We Are",
-      "releaseDate": "2026-12-18",
-      "artwork": "https://coverartarchive.org/release/ca875cca-9c14-4808-bb94-6944ec7a6f10/front-500"
-    },
-    {
       "artist": "Madonna, KAYTRANADA",
       "title": "School (KAYTRANADA Remix)",
       "releaseDate": "2026-12-18",
       "artwork": "https://i.scdn.co/image/ab67616d0000b273daca7e58428e9b1e05450bb9"
     },
     {
-      "artist": "Xavier Naidoo",
-      "title": "Was hast du zu verlieren",
+      "artist": "Staying Relevant & Florrie Bark",
+      "title": "Christmassy",
       "releaseDate": "2026-12-18",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/c6/67/3bc6677e-7858-8928-ca73-93269f73b380/4067211004940.png/100x100bb.jpg"
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/6b/36/706b36bb-a998-893e-d4a4-e2a16590fe9e/131257.jpg/100x100bb.jpg"
     },
     {
-      "artist": "Sofi Saint",
-      "title": "Pelting Something (feat. Tumz)",
+      "artist": "Roland Kaiser",
+      "title": "Weiter",
       "releaseDate": "2026-12-18",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8f/65/07/8f65073d-5223-478d-655a-98274d0d3a16/199376190122_cover.jpg/100x100bb.jpg"
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/0d/a3/250da315-b78c-92bb-642d-ef43848458f2/196874900727.jpg/100x100bb.jpg"
+    },
+    {
+      "artist": "Rob Van Daal",
+      "title": "H\u00e9 Trut (Goldfinger Remix)",
+      "releaseDate": "2026-12-18",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/fa/71/45fa7198-5578-6f89-b77a-8888193cc073/B723084697.jpg/100x100bb.jpg"
     }
   ],
   "targetDate": "2026-12-18",
-  "rejections": {
-    "format or artwork": 2
-  },
+  "rejections": {},
   "details": [
     {
       "artist": "Madonna, KAYTRANADA",
@@ -79,8 +77,14 @@
       "reason": "verified"
     },
     {
-      "artist": "OneRepublic",
-      "title": "Lean (PUBG MOBILE 2026 THEME SONG)",
+      "artist": "Issah, Jonna Fraser",
+      "title": "NO CALLER ID",
+      "verified": true,
+      "reason": "verified"
+    },
+    {
+      "artist": "Ruben, Hver gang vi m\u00f8tes",
+      "title": "Lenge leve livet",
       "verified": true,
       "reason": "verified"
     },
@@ -97,40 +101,32 @@
       "reason": "verified"
     },
     {
-      "artist": "Simone Sommerland, Karsten Gl\u00fcck, Die Kita-Fr\u00f6sche",
-      "title": "Ich w\u00fcnsch mir Frieden auf der Welt",
-      "verified": true,
-      "reason": "verified"
-    },
-    {
       "artist": "Hunter Root",
       "title": "Racin' to the Grave",
       "verified": true,
       "rejections": {}
     },
     {
-      "artist": "The Halo Effect",
-      "title": "Strangers We Are",
-      "verified": true,
-      "rejections": {
-        "format or artwork": 2
-      }
-    },
-    {
-      "artist": "Xavier Naidoo",
-      "title": "Was hast du zu verlieren",
+      "artist": "Staying Relevant & Florrie Bark",
+      "title": "Christmassy",
       "verified": true,
       "rejections": {}
     },
     {
-      "artist": "Sofi Saint",
-      "title": "Pelting Something (feat. Tumz)",
+      "artist": "Roland Kaiser",
+      "title": "Weiter",
       "verified": true,
       "rejections": {}
     },
     {
-      "artist": "RVLIOR",
-      "title": "Before My Time Is Through",
+      "artist": "Rob Van Daal",
+      "title": "H\u00e9 Trut (Goldfinger Remix)",
+      "verified": true,
+      "rejections": {}
+    },
+    {
+      "artist": "Jason Bellard & Real America's Music",
+      "title": "Red White and Blue Collar",
       "verified": true,
       "rejections": {}
     }
