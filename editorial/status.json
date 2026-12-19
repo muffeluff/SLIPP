@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18T11:14:41.542512+00:00",
-  "total": 4203,
-  "candidates": 90,
+  "updated": "2026-12-19T10:42:27.269578+00:00",
+  "total": 4469,
+  "candidates": 88,
   "sources": [
     {
       "id": "pitchfork.com",
@@ -120,8 +120,8 @@
     },
     {
       "id": "decibelmagazine.com",
-      "count": 10,
-      "status": "ok"
+      "count": 0,
+      "status": "403 Client Error: Forbidden for url: https://www.decibelmagazine.com/feed/"
     },
     {
       "id": "metalinjection.net",
@@ -155,8 +155,8 @@
     },
     {
       "id": "daily.bandcamp.com",
-      "count": 0,
-      "status": "no_feed"
+      "count": 39,
+      "status": "ok"
     },
     {
       "id": "xlr8r.com",
@@ -175,8 +175,8 @@
     },
     {
       "id": "drumandbass.nl",
-      "count": 0,
-      "status": "Empty feed"
+      "count": 10,
+      "status": "ok"
     },
     {
       "id": "acloserlisten.com",
@@ -195,7 +195,7 @@
     },
     {
       "id": "thewire.co.uk",
-      "count": 91,
+      "count": 92,
       "status": "ok"
     },
     {
@@ -246,11 +246,41 @@
     {
       "id": "idieyoudie.com",
       "count": 0,
-      "status": "HTTPSConnectionPool(host='www.idieyoudie.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.idieyoudie.com', port=443) at 0x7f5dbeb58050>, 'Connection to www.idieyoudie.com timed out. (connect timeout=20)'))"
+      "status": "no_feed"
     },
     {
       "id": "peoplebelarabi.com",
       "count": 20,
+      "status": "ok"
+    },
+    {
+      "id": "musikexpress.de",
+      "count": 100,
+      "status": "ok"
+    },
+    {
+      "id": "rnd.de",
+      "count": 0,
+      "status": "no_feed"
+    },
+    {
+      "id": "metal-hammer.de",
+      "count": 10,
+      "status": "ok"
+    },
+    {
+      "id": "metal1.info",
+      "count": 0,
+      "status": "no_feed"
+    },
+    {
+      "id": "devolutionmagazine.co.uk",
+      "count": 10,
+      "status": "ok"
+    },
+    {
+      "id": "deadrhetoric.com",
+      "count": 10,
       "status": "ok"
     },
     {
