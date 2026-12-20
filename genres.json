@@ -22,21 +22,14 @@
                 "rank": 7,
                 "size": 100,
                 "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=20/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "au",
-                "rank": 38,
-                "size": 100,
-                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=20/json"
               }
             ],
             "catalogUrl": "https://music.apple.com/us/album/between-the-waves-528-hz/6846293643?uo=4",
             "catalogId": "6846293643",
             "ranking": {
-              "iTunes": 14.418
+              "iTunes": 13.536
             },
-            "score": 14.418,
+            "score": 13.536,
             "editorialSources": [],
             "evidencePriority": 0
           }
@@ -82,7 +75,7 @@
         [
           "Estella Yun",
           "1983",
-          "R&B/Soul",
+          "R&B／ソウル",
           "",
           "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/6f/a5/686fa54d-fd9c-e554-2d8b-5135042a6a43/artwork.jpg/100x100bb.jpg",
           {
@@ -92,39 +85,25 @@
             "signals": [
               {
                 "source": "iTunes Store purchases",
-                "country": "us",
-                "rank": 33,
-                "size": 100,
-                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=15/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "gb",
-                "rank": 45,
-                "size": 100,
-                "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=15/json"
-              },
-              {
-                "source": "iTunes Store purchases",
                 "country": "jp",
-                "rank": 13,
+                "rank": 39,
                 "size": 100,
                 "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=15/json"
               },
               {
                 "source": "iTunes Store purchases",
                 "country": "au",
-                "rank": 53,
+                "rank": 69,
                 "size": 100,
                 "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=15/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/us/album/1983/6844817476?uo=4",
+            "catalogUrl": "https://music.apple.com/jp/album/1983/6844817476?uo=4",
             "catalogId": "6844817476",
             "ranking": {
-              "iTunes": 15.08
+              "iTunes": 9.376
             },
-            "score": 15.08,
+            "score": 9.376,
             "editorialSources": [],
             "evidencePriority": 1
           }
@@ -181,7 +160,7 @@
               {
                 "source": "Apple Music v2",
                 "country": "jp",
-                "rank": 13,
+                "rank": 16,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/albums.json"
               }
@@ -189,9 +168,9 @@
             "catalogUrl": "https://music.apple.com/jp/album/savanna/6837159844?uo=4",
             "catalogId": "6837159844",
             "ranking": {
-              "Apple Music": 15.84
+              "Apple Music": 15.3
             },
-            "score": 15.84,
+            "score": 15.3,
             "editorialSources": [],
             "evidencePriority": 1
           }
@@ -391,7 +370,7 @@
               {
                 "source": "Apple Music v2",
                 "country": "de",
-                "rank": 1,
+                "rank": 2,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
               },
@@ -406,11 +385,11 @@
             "catalogUrl": "https://music.apple.com/de/album/gottlos/6842982882?uo=4",
             "catalogId": "6842982882",
             "ranking": {
-              "Apple Music": 18.0,
+              "Apple Music": 17.82,
               "iTunes": 14.256,
               "Editorial": 15.0
             },
-            "score": 47.256,
+            "score": 47.076,
             "editorialSources": [
               "musikexpress.de",
               "rnd.de"
@@ -455,7 +434,7 @@
               {
                 "source": "Apple Music v2",
                 "country": "de",
-                "rank": 8,
+                "rank": 14,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
               },
@@ -470,11 +449,11 @@
             "catalogUrl": "https://music.apple.com/de/album/licht/6842982964?uo=4",
             "catalogId": "6842982964",
             "ranking": {
-              "Apple Music": 16.74,
+              "Apple Music": 15.66,
               "iTunes": 14.112,
               "Editorial": 15.0
             },
-            "score": 45.852,
+            "score": 44.772,
             "editorialSources": [
               "musikexpress.de",
               "rnd.de"
@@ -503,14 +482,14 @@
               {
                 "source": "iTunes Store purchases",
                 "country": "fr",
-                "rank": 4,
+                "rank": 23,
                 "size": 100,
                 "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=18/json"
               },
               {
                 "source": "Apple Music v2",
                 "country": "ca",
-                "rank": 64,
+                "rank": 74,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/albums.json"
               }
@@ -518,10 +497,10 @@
             "catalogUrl": "https://music.apple.com/fr/album/2fik/6844627709?uo=4",
             "catalogId": "6844627709",
             "ranking": {
-              "Apple Music": 18.4675,
-              "iTunes": 13.968
+              "Apple Music": 18.2925,
+              "iTunes": 11.232
             },
-            "score": 32.4355,
+            "score": 29.5245,
             "editorialSources": [],
             "evidencePriority": 0
           }
@@ -540,7 +519,7 @@
               {
                 "source": "Apple Music v2",
                 "country": "fr",
-                "rank": 6,
+                "rank": 8,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
               }
@@ -548,9 +527,9 @@
             "catalogUrl": "https://music.apple.com/fr/album/memento-mori/6841008494?uo=4",
             "catalogId": "6841008494",
             "ranking": {
-              "Apple Music": 17.1
+              "Apple Music": 16.74
             },
-            "score": 17.1,
+            "score": 16.74,
             "editorialSources": [],
             "evidencePriority": 1
           }
@@ -609,46 +588,39 @@
               {
                 "source": "iTunes Store purchases",
                 "country": "us",
-                "rank": 2,
+                "rank": 19,
                 "size": 100,
                 "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=7/json"
               },
               {
                 "source": "iTunes Store purchases",
-                "country": "gb",
-                "rank": 25,
+                "country": "no",
+                "rank": 2,
                 "size": 100,
-                "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=7/json"
+                "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=7/json"
               },
               {
                 "source": "iTunes Store purchases",
                 "country": "de",
-                "rank": 3,
+                "rank": 18,
                 "size": 100,
                 "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
               },
               {
                 "source": "iTunes Store purchases",
                 "country": "fr",
-                "rank": 35,
+                "rank": 62,
                 "size": 100,
                 "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=7/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "ca",
-                "rank": 52,
-                "size": 100,
-                "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=7/json"
               }
             ],
             "catalogUrl": "https://music.apple.com/us/album/disorder/6830235128?uo=4",
             "catalogId": "6830235128",
             "ranking": {
-              "iTunes": 18.302,
+              "iTunes": 17.112,
               "Editorial": 15.0
             },
-            "score": 33.302,
+            "score": 32.112,
             "editorialSources": [
               "idieyoudie.com",
               "reflectionsofdarkness.com"
@@ -735,21 +707,14 @@
               {
                 "source": "iTunes Store purchases",
                 "country": "no",
-                "rank": 2,
+                "rank": 6,
                 "size": 100,
                 "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=1153/json"
               },
               {
                 "source": "iTunes Store purchases",
-                "country": "de",
-                "rank": 13,
-                "size": 100,
-                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=1153/json"
-              },
-              {
-                "source": "iTunes Store purchases",
                 "country": "ca",
-                "rank": 24,
+                "rank": 23,
                 "size": 100,
                 "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=1153/json"
               }
@@ -757,10 +722,10 @@
             "catalogUrl": "https://music.apple.com/no/album/into-your-nightmare/6809503527?uo=4",
             "catalogId": "6809503527",
             "ranking": {
-              "iTunes": 16.566,
+              "iTunes": 14.772,
               "Editorial": 15.0
             },
-            "score": 31.566,
+            "score": 29.772,
             "editorialSources": [
               "angrymetalguy.com",
               "deadrhetoric.com",

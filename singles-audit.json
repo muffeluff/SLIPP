@@ -12,18 +12,18 @@
     "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/songs.json": 100,
     "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/songs.json": 100,
     "https://itunes.apple.com/us/rss/topsongs/limit=100/json": 93,
-    "https://itunes.apple.com/gb/rss/topsongs/limit=100/json": 94,
-    "https://itunes.apple.com/no/rss/topsongs/limit=100/json": 91,
-    "https://itunes.apple.com/se/rss/topsongs/limit=100/json": 92,
-    "https://itunes.apple.com/de/rss/topsongs/limit=100/json": 89,
-    "https://itunes.apple.com/fr/rss/topsongs/limit=100/json": 93,
-    "https://itunes.apple.com/jp/rss/topsongs/limit=100/json": 99,
-    "https://itunes.apple.com/au/rss/topsongs/limit=100/json": 89,
+    "https://itunes.apple.com/gb/rss/topsongs/limit=100/json": 93,
+    "https://itunes.apple.com/no/rss/topsongs/limit=100/json": 89,
+    "https://itunes.apple.com/se/rss/topsongs/limit=100/json": 94,
+    "https://itunes.apple.com/de/rss/topsongs/limit=100/json": 90,
+    "https://itunes.apple.com/fr/rss/topsongs/limit=100/json": 94,
+    "https://itunes.apple.com/jp/rss/topsongs/limit=100/json": 98,
+    "https://itunes.apple.com/au/rss/topsongs/limit=100/json": 93,
     "https://itunes.apple.com/ca/rss/topsongs/limit=100/json": 92,
-    "https://itunes.apple.com/nl/rss/topsongs/limit=100/json": 93,
+    "https://itunes.apple.com/nl/rss/topsongs/limit=100/json": 94,
     "https://charts.spotify.com/charts/view/regional-global-daily/latest": "not integrated: authenticated chart download required",
     "Spotify token": 200,
-    "Spotify candidates": 26,
+    "Spotify candidates": 18,
     "Ranking coverage": {
       "Official Charts album": 97,
       "Billboard album": 25,
@@ -33,7 +33,7 @@
       "Topplista single": 100
     }
   },
-  "checked": 10,
+  "checked": 11,
   "selected": 5,
   "selectedReleases": [
     {
@@ -43,16 +43,16 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ba/25/99/ba2599b6-9b85-579a-8043-7c78f579edc1/6945e99a-9c22-4ad6-ad3f-958b025b9fbd.jpg/100x100bb.jpg"
     },
     {
-      "artist": "Madonna, KAYTRANADA",
-      "title": "School (KAYTRANADA Remix)",
-      "releaseDate": "2026-12-18",
-      "artwork": "https://i.scdn.co/image/ab67616d0000b273daca7e58428e9b1e05450bb9"
-    },
-    {
       "artist": "Staying Relevant & Florrie Bark",
       "title": "Christmassy",
       "releaseDate": "2026-12-18",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/6b/36/706b36bb-a998-893e-d4a4-e2a16590fe9e/131257.jpg/100x100bb.jpg"
+    },
+    {
+      "artist": "Madonna, KAYTRANADA",
+      "title": "School (KAYTRANADA Remix)",
+      "releaseDate": "2026-12-18",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b2731e5964629003784f464565a5"
     },
     {
       "artist": "Roland Kaiser",
@@ -61,10 +61,10 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/0d/a3/250da315-b78c-92bb-642d-ef43848458f2/196874900727.jpg/100x100bb.jpg"
     },
     {
-      "artist": "Rob Van Daal",
-      "title": "H\u00e9 Trut (Goldfinger Remix)",
+      "artist": "Issah & Jonna Fraser",
+      "title": "NO CALLER ID",
       "releaseDate": "2026-12-18",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/fa/71/45fa7198-5578-6f89-b77a-8888193cc073/B723084697.jpg/100x100bb.jpg"
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/3d/10/0e3d10d7-4ca1-9b4a-e602-37ebbabdeebc/1200220619023.jpg/100x100bb.jpg"
     }
   ],
   "targetDate": "2026-12-18",
@@ -77,26 +77,32 @@
       "reason": "verified"
     },
     {
-      "artist": "Issah, Jonna Fraser",
-      "title": "NO CALLER ID",
+      "artist": "YoungBoy Never Broke Again",
+      "title": "Exit",
+      "verified": true,
+      "reason": "verified"
+    },
+    {
+      "artist": "Vishal Mishra, Raj Shekhar",
+      "title": "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
+      "verified": true,
+      "reason": "verified"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "Thom Thadhithom",
+      "verified": false,
+      "reason": "no exact title track"
+    },
+    {
+      "artist": "Shreya Ghoshal, Avadhoot Gupte, Varun Likhate, Mandar Cholkar",
+      "title": "Runjhun (From \"Papitaicha Daba\")",
       "verified": true,
       "reason": "verified"
     },
     {
       "artist": "Ruben, Hver gang vi m\u00f8tes",
       "title": "Lenge leve livet",
-      "verified": true,
-      "reason": "verified"
-    },
-    {
-      "artist": "Wir sind Helden, Oliver Koletzki",
-      "title": "Von hier an blind (Oliver Koletzki Remix)",
-      "verified": true,
-      "reason": "verified"
-    },
-    {
-      "artist": "The Killers, Solomun",
-      "title": "Somebody Told Me (Solomun Remix)",
       "verified": true,
       "reason": "verified"
     },
@@ -119,14 +125,14 @@
       "rejections": {}
     },
     {
-      "artist": "Rob Van Daal",
-      "title": "H\u00e9 Trut (Goldfinger Remix)",
+      "artist": "Issah & Jonna Fraser",
+      "title": "NO CALLER ID",
       "verified": true,
       "rejections": {}
     },
     {
-      "artist": "Jason Bellard & Real America's Music",
-      "title": "Red White and Blue Collar",
+      "artist": "Rob Van Daal",
+      "title": "H\u00e9 Trut (Goldfinger Remix)",
       "verified": true,
       "rejections": {}
     }
