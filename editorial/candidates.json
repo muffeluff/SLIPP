@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-19T10:42:27.269578+00:00",
+  "updated": "2026-12-20T10:45:40.526367+00:00",
   "articles": [
+    {
+      "source": "Pitchfork",
+      "sourceId": "pitchfork.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Pop",
+        "Hip-hop",
+        "Rock",
+        "Electronica",
+        "Metal"
+      ],
+      "title": "Veedon Fleece",
+      "url": "https://pitchfork.com/reviews/albums/van-morrison-veedon-fleece/",
+      "tags": [
+        "Reviews / Albums",
+        "Sunday Review"
+      ],
+      "published": "2026-12-20T05:00:00+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "review",
+      "verification": "pending",
+      "excerpt": "Each Sunday, Pitchfork takes an in-depth look at a significant album from the past, and any record not in our archives is eligible. Today, we revisit a mystical and brokenhearted masterpiece by the Irish singer, working at the peak of his powers."
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Every Faith No More album ranked from worst to best",
+      "url": "https://www.loudersound.com/music/albums/faith-no-more-albums-worst-to-best",
+      "tags": [
+        "Albums",
+        "Music"
+      ],
+      "published": "2026-12-20T01:00:00+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "recommendation",
+      "verification": "pending",
+      "excerpt": "Faith No More have finally reunited – and here’s your guide to their seven albums"
+    },
     {
       "source": "Pitchfork",
       "sourceId": "pitchfork.com",
@@ -2380,99 +2424,6 @@
       "kind": "review",
       "verification": "pending",
       "excerpt": "Austrian guitarist Wolfgang Muthspiel has a long history of musical collaborations, from a two-year spell in the Gary Burton Quintet, to a classic trio with Brian Blade and Scott Colley. For his latest project, he has joined with Lionel Loueke and Linda May Han Oh. They don’t just bring their prodigious talents on guitar to […] The post Wolfgang Muthspiel (with Lionel Loueke & Linda May Han Oh) – "
-    },
-    {
-      "source": "Pitchfork",
-      "sourceId": "pitchfork.com",
-      "sourceType": "editorial",
-      "genres": [
-        "Indie",
-        "Pop",
-        "Hip-hop",
-        "Rock",
-        "Electronica",
-        "Metal"
-      ],
-      "title": "Ralf & Florian",
-      "url": "https://pitchfork.com/reviews/albums/kraftwerk-ralf-and-florian/",
-      "tags": [
-        "Reviews / Albums",
-        "Sunday Review"
-      ],
-      "published": "2026-12-13T05:00:00+00:00",
-      "firstSeen": "2026-12-13T19:52:24.254771+00:00",
-      "kind": "review",
-      "verification": "pending",
-      "excerpt": "Each Sunday, Pitchfork takes an in-depth look at a significant album from the past, and any record not in our archives is eligible. Today, we revisit the auspicious 1973 album that presented the German artists in a state of motion, touching on new age, minimalism, and exotica, with previews of the pop innovators they would soon become."
-    },
-    {
-      "source": "A Closer Listen",
-      "sourceId": "acloserlisten.com",
-      "sourceType": "editorial",
-      "genres": [
-        "Ambient",
-        "Electronica"
-      ],
-      "title": "ACL 2026 ~ Top Ten Electronic",
-      "url": "https://acloserlisten.com/2026/12/13/acl-2026-top-ten-electronic/",
-      "tags": [
-        "Electronic",
-        "Featured Articles",
-        "2",
-        "Abadir",
-        "abentis",
-        "Abu",
-        "ACL 2026",
-        "Best Electronic Music 2026",
-        "Best Electronic Music of the Year",
-        "Chinabot",
-        "Clausura",
-        "Dim Grow",
-        "Dja Dja",
-        "ENEO",
-        "Friends of Friends",
-        "Grand Reopening",
-        "Gweilo",
-        "Hannah Peel & Beibei Wang",
-        "Jeune Oji",
-        "Lapsus",
-        "Leng Seong",
-        "Marina Herlop",
-        "Nero's Day at Disneyland",
-        "Nyege Nyege Tapes",
-        "planet mu",
-        "Real World",
-        "Richard Allen",
-        "SLIKBACK X KMRU",
-        "Takkak Takkak",
-        "The Endless Dance",
-        "The Primitivist",
-        "Top Ten Electronic"
-      ],
-      "published": "2026-12-13T00:01:14+00:00",
-      "firstSeen": "2026-12-13T19:52:24.254771+00:00",
-      "kind": "review",
-      "verification": "pending",
-      "excerpt": "Are you ready to dance?  If so, look no further!  This year’s picks include electronic music from around the globe.  The sheer variety is incredible; one can put in a set of earbuds, travel from continent to continent, and breathe"
-    },
-    {
-      "source": "London Jazz News",
-      "sourceId": "londonjazznews.com",
-      "sourceType": "editorial",
-      "genres": [
-        "Jazz"
-      ],
-      "title": "Ran Blake & Dominique Eade – ‘Roots & Byways’",
-      "url": "https://ukjazznews.com/ran-blake-dominique-eade-roots-byways/",
-      "tags": [
-        "Albums",
-        "Reviews"
-      ],
-      "published": "2026-12-12T11:22:23+00:00",
-      "firstSeen": "2026-12-12T20:40:33.361367+00:00",
-      "kind": "review",
-      "verification": "pending",
-      "excerpt": "The distance between a song and a memory has been pianist Ran Blake’s artistic territory for more than sixty years. Now 91, he occupies a unique place in jazz: a musician whose approach to interpretation is so personal that virtually any material, whether a folk song, a standard, a country ballad, or a pop melody, […] The post Ran Blake & Dominique Eade – ‘Roots & Byways’ first appeared on UK Jazz"
     }
   ]
 }

@@ -1,6 +1,1397 @@
 {
-  "updated": "2026-12-19T10:42:27.269578+00:00",
+  "updated": "2026-12-20T10:45:40.526367+00:00",
   "articles": [
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Watch Charli XCX perform ‘Camera’, ‘Wall Of Sound’ and ‘House’ on ‘Saturday Night Live’",
+      "url": "https://www.nme.com/news/music/watch-charli-xcx-camera-wall-of-sound-house-saturday-night-live-3979410",
+      "tags": [
+        "Music News",
+        "News",
+        "Pop"
+      ],
+      "published": "2026-12-20T10:38:33+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The singer showcased both of her 2026 Number One albums on the Timothée Chalamet-hosted episode The post Watch Charli XCX perform ‘Camera’, ‘Wall Of Sound’ and ‘House’ on ‘Saturday Night Live’ appeared first on NME ."
+    },
+    {
+      "source": "Metal Hammer",
+      "sourceId": "metal-hammer.de",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "U.D.O. VOODOO RANGER + 12 Ausgaben METAL HAMMER frei Haus",
+      "url": "https://www.metal-hammer.de/u-d-o-voodoo-ranger-12-ausgaben-metal-hammer-frei-haus-2570479/",
+      "tags": [
+        "Meldungen",
+        "News",
+        "Promotion",
+        "Abo",
+        "Abonnement",
+        "Geschenk",
+        "Maximum Abo",
+        "Prämie",
+        "U.D.O.",
+        "VOODOO RANGER"
+      ],
+      "published": "2026-12-20T10:00:12+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Im Maximum Abo (1 Jahr METAL HAMMER frei Haus) spart ihr nicht nur, sondern bekommt außerdem noch ein Geschenk obendrauf. Im METAL HAMMER-Jahres-Abo profitiert ihr von zahlreichen Vorteilen und werdet auch noch reich beschenkt! Deine Prämie kannst du selbst auswählen. Als ganz besonderes Angebot können wir diesmal die limitierte U.D.O.-Doppel-LP von VOODOO RANGER in grün marmoriertem Vinyl anbiete"
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "The forgotten Journey singer who was sacrificed for Steve Perry",
+      "url": "https://www.loudersound.com/bands-artists/the-forgotten-journey-singer-who-was-sacrificed-for-steve-perry",
+      "tags": [
+        "Bands & Artists"
+      ],
+      "published": "2026-12-20T10:00:00+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Robert Fleischman was briefly Journey’s singer before Steve Perry. But history would have been very different without him"
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Martin Shkreli’s lawyers reportedly want out of Wu-Tang Clan ‘Once Upon A Time In Shaolin’ lawsuit due to unpaid bills",
+      "url": "https://www.nme.com/news/music/martin-shkreli-lawyers-want-out-wu-tang-shaolin-lawsuit-unpaid-bills-3979406",
+      "tags": [
+        "Music News",
+        "News",
+        "Hip-hop",
+        "Rap"
+      ],
+      "published": "2026-12-20T09:43:18+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The former pharmaceutical executive is said to be seeking new legal representation in the dispute over the one-of-a-kind album The post Martin Shkreli’s lawyers reportedly want out of Wu-Tang Clan ‘Once Upon A Time In Shaolin’ lawsuit due to unpaid bills appeared first on NME ."
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Liam Gallagher responds to reports of Noel working on over 50 tracks for new solo album",
+      "url": "https://www.nme.com/news/music/liam-gallagher-responds-reports-noel-working-over-50-tracks-new-solo-album-3979402",
+      "tags": [
+        "Music News",
+        "News",
+        "Britpop"
+      ],
+      "published": "2026-12-20T08:43:51+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "“He can afford to hire me now to sing a few of his songs” The post Liam Gallagher responds to reports of Noel working on over 50 tracks for new solo album appeared first on NME ."
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "‘SNL’: Watch Charli XCX Perform ‘Camera,’ Medley from ‘Wuthering Heights’",
+      "url": "https://www.rollingstone.com/music/music-news/snl-watch-charli-xcx-perform-camera-medley-wuthering-heights-1235680102/",
+      "tags": [
+        "Music",
+        "Music News",
+        "Charli XCX",
+        "Late-Night TV",
+        "Saturday Night Live",
+        "SNL"
+      ],
+      "published": "2026-12-20T08:17:17+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The British singer-songwriter, who released two albums in 2026, makes her fourth SNL musical guest appearance"
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "Charli xcx Performs ‘Camera,’ ‘Wall of Sound’ & ‘House’ on ‘SNL’",
+      "url": "https://www.billboard.com/music/pop/charli-xcx-snl-performance-timothee-chalamet-december-2026-1236410883/",
+      "tags": [
+        "Music",
+        "Pop",
+        "bbnews",
+        "Charli Xcx",
+        "saturday night live",
+        "snl",
+        "timothee chalamet"
+      ],
+      "published": "2026-12-20T07:44:00+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The singer pulled from Music, Fashion, Film and her Wuthering Heights soundtrack for the Dec. 19 episode hosted by Timothée Chalamet."
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "‘SNL’: Timothée Chalamet’s SoundCloud Rapper’s Acting Career Takes Off Disturbingly Quickly",
+      "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-timothee-chalamet-soundcloud-rapper-acting-pete-davidson-colman-domingo-1235680125/",
+      "tags": [
+        "TV & Movies",
+        "TV & Movies News",
+        "Late-Night TV",
+        "Pete Davidson",
+        "Saturday Night Live",
+        "SNL",
+        "Timothée Chalamet",
+        "Timothee Chalamet"
+      ],
+      "published": "2026-12-20T07:37:59+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Smoke Chedda Tha Ass Getta and Pete Davidson's Guap Lord, the other half of Xan Mob, also debut a new song"
+    },
+    {
+      "source": "All About Jazz",
+      "sourceId": "allaboutjazz.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Jazz"
+      ],
+      "title": "Matthias Schwengler: Dark",
+      "url": "https://www.allaboutjazz.com/dark-matthias-schwengler-klaeng-records",
+      "tags": [],
+      "published": "2026-12-20T07:01:27+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "German trumpeter Matthias Schwengler 's trio Soulcrane has been producing exquisite chamber jazz for more than a decade, with Philipp Brämswig on guitar and Reza Askari on bass... [ read more ]"
+    },
+    {
+      "source": "All About Jazz",
+      "sourceId": "allaboutjazz.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Jazz"
+      ],
+      "title": "William Parker: Waltz for Gregory",
+      "url": "https://www.allaboutjazz.com/waltz-for-gregory-william-parker-self-produced",
+      "tags": [],
+      "published": "2026-12-20T07:01:20+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "For all his accomplishments as one of modern jazz's most formidable bassists, William Parker has cultivated an equally fascinating career as a composer, poet and musical conceptualist. His affinity for the human voice, extensively documented on the three-disc Voices Fall From The Sky (Centering Records, 2018) and the ambitious ten-disc Migration of Silence Into and Out of The Tone World (Centering"
+    },
+    {
+      "source": "All About Jazz",
+      "sourceId": "allaboutjazz.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Jazz"
+      ],
+      "title": "Frank Zappa: Zoot Allures 50th Anniversary Edition",
+      "url": "https://www.allaboutjazz.com/zoot-allures-frank-zappa-50th-anniversary-edition",
+      "tags": [],
+      "published": "2026-12-20T07:01:18+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Since time immemorial or, at least, since Warner Brothers' fall catalog of 1976, fans have worshiped Zootlers! A month ahead of Frank Zappa's favorite holiday, while parents were stocking up on cheap Halloween candy (otherwise known as the dentist's paycheck), true music lovers queued up at record stores to get their..... [ read more ]"
+    },
+    {
+      "source": "All About Jazz",
+      "sourceId": "allaboutjazz.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Jazz"
+      ],
+      "title": "ESP Jazz Group: Curious Train of Thoughts",
+      "url": "https://www.allaboutjazz.com/curious-train-of-thoughts-esp-jazz-group-spider-recoreds",
+      "tags": [],
+      "published": "2026-12-20T07:01:13+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "E.S.P. Jazz has spent more than two decades developing a sound rooted in original compositions and improvisation. Formed in Syracuse in 1999 by guitarist John Magnante and bassist Matthew F... [ read more ]"
+    },
+    {
+      "source": "Consequence",
+      "sourceId": "consequence.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Metal",
+        "Pop"
+      ],
+      "title": "Timothee Chalamet Closes SNL with Passionate Plea for AI Safety",
+      "url": "https://consequence.net/2026/12/timothee-chalamet-snl-ai-safety/",
+      "tags": [
+        "News Bites",
+        "News",
+        "TV & Movie News",
+        "TV & Movies",
+        "AI",
+        "Saturday Night Live",
+        "Timothée Chalamet"
+      ],
+      "published": "2026-12-20T06:33:07+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "\"We don't all want to f*cking die, so please put something in.\" Timothee Chalamet Closes SNL with Passionate Plea for AI Safety Alex Young"
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "SNL’s Tucker Carlson Rages at ‘Anti-Capitalist Person of Color’: The Grinch",
+      "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-weekend-update-tucker-carlson-rages-christmas-grinch-1235680121/",
+      "tags": [
+        "TV & Movies",
+        "TV & Movies News",
+        "Colin Jost",
+        "Jeremy Culhane",
+        "Late-Night TV",
+        "Michael Che",
+        "Saturday Night Live",
+        "SNL",
+        "Tucker Carlson",
+        "Weekend Update"
+      ],
+      "published": "2026-12-20T06:24:45+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Jeremy Culhane portrays the right-wing commentator complaining about all the ways Christmas is under attack"
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "Yelawolf on ‘45,’ Creative Freedom and the Art of Not Saying Too Much",
+      "url": "https://www.billboard.com/music/rb-hip-hop/yelawolf-45-album-interview-1236410759/",
+      "tags": [
+        "Music",
+        "R&B/Hip-Hop",
+        "bbnews",
+        "Hip-Hop",
+        "interview",
+        "yelawolf"
+      ],
+      "published": "2026-12-20T05:48:42+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "With his new album '45,' the Alabama artist opens up about aging in hip-hop, his creative pursuits beyond music and why he's already finished his next record."
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "‘SNL’ Cold Open: Howard Lutnick Appears Before Senate to Find Out What His Job Is",
+      "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-cold-open-howard-lutnick-appears-senate-commerce-secretary-1235680123/",
+      "tags": [
+        "TV & Movies",
+        "TV & Movies News",
+        "Howard Lutnick",
+        "Late-Night TV",
+        "Pete Davidson",
+        "Saturday Night Live",
+        "SNL"
+      ],
+      "published": "2026-12-20T05:21:41+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Pete Davidson plays the Commerce secretary under fire for the Nvidia scandal"
+    },
+    {
+      "source": "Pitchfork",
+      "sourceId": "pitchfork.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Pop",
+        "Hip-hop",
+        "Rock",
+        "Electronica",
+        "Metal"
+      ],
+      "title": "Veedon Fleece",
+      "url": "https://pitchfork.com/reviews/albums/van-morrison-veedon-fleece/",
+      "tags": [
+        "Reviews / Albums",
+        "Sunday Review"
+      ],
+      "published": "2026-12-20T05:00:00+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "review",
+      "verification": "pending",
+      "excerpt": "Each Sunday, Pitchfork takes an in-depth look at a significant album from the past, and any record not in our archives is eligible. Today, we revisit a mystical and brokenhearted masterpiece by the Irish singer, working at the peak of his powers."
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Mastodon’s Brann Dailor reveals his highlight of 2026, and it involves Keanu Reeves",
+      "url": "https://www.loudersound.com/bands-artists/mastodons-brann-dailor-reveals-his-highlight-of-2026-and-it-involves-keanu-reeves-i-probably-thoroughly-creeped-him-out",
+      "tags": [
+        "Bands & Artists"
+      ],
+      "published": "2026-12-20T05:00:00+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Mastodon released their acclaimed album Marrow Deep this year, but hanging with John Wick took some beating for drummer Brann Dailor"
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Rush star Geddy Lee is addicted to fellow Canadians Angine de Poitrine",
+      "url": "https://www.loudersound.com/bands-artists/i-think-theyre-great-i-love-them-rush-star-geddy-lee-is-addicted-to-fellow-canadians-angine-de-poitrine",
+      "tags": [
+        "Bands & Artists"
+      ],
+      "published": "2026-12-20T04:00:00+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Rush mainman Geddy Lee sees something special in Quebec viral sensations Angine de Poitrine"
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "Timothée Chalamet & Charli xcx on ‘SNL’: How to Watch ‘Saturday Night Live’s’ Christmas Episode Online Free",
+      "url": "https://www.billboard.com/culture/product-recommendations/watch-snl-2026-timothee-chalamet-charli-xcx-live-online-free-1236410215/",
+      "tags": [
+        "Culture",
+        "Product Recommendations",
+        "how to watch",
+        "nbc",
+        "NOADS",
+        "peacock",
+        "saturday night live",
+        "snl",
+        "timothee chalamet"
+      ],
+      "published": "2026-12-20T02:30:00+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Livestream the Dune 3 actor host & English singer-songwriter perform on Dec. 19 — watch live online for free."
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Every Faith No More album ranked from worst to best",
+      "url": "https://www.loudersound.com/music/albums/faith-no-more-albums-worst-to-best",
+      "tags": [
+        "Albums",
+        "Music"
+      ],
+      "published": "2026-12-20T01:00:00+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "recommendation",
+      "verification": "pending",
+      "excerpt": "Faith No More have finally reunited – and here’s your guide to their seven albums"
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Today’s Wordle answer and hints for #2010 on December 20",
+      "url": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
+      "tags": [
+        "Gaming Guides",
+        "Guides",
+        "-",
+        "Mobile",
+        "PC"
+      ],
+      "published": "2026-12-20T00:01:34+00:00",
+      "firstSeen": "2026-11-24T10:04:56.619450+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "There's no need to lose your streak - here's the 'Wordle' answer for today The post Today’s Wordle answer and hints for #2010 on December 20 appeared first on NME ."
+    },
+    {
+      "source": "Dead Rhetoric",
+      "sourceId": "deadrhetoric.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "‘Umamusume: Pretty Derby Winning Live!’ Top 10 Singles – Best-of 2026",
+      "url": "https://deadrhetoric.com/features/umamusume-pretty-derby-winning-live-top-10-singles-best-of-2026/",
+      "tags": [
+        "Features",
+        "anime",
+        "best-of 2026",
+        "uma musume"
+      ],
+      "published": "2026-12-20T00:00:29+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The first of a series within my best-of articles this year to focus on mobile game music (with BanG Dream!, hololive, and Girls Band Cry to come), this is going to be a look back at some of the best of the released Umamusume songs to come out in 2026. I’ve gathered a top 10 […]"
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "‘Connections’ answers and hints for today, December 20",
+      "url": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
+      "tags": [
+        "Gaming Guides",
+        "Guides",
+        "-",
+        "Mobile",
+        "PC"
+      ],
+      "published": "2026-12-20T00:00:27+00:00",
+      "firstSeen": "2026-11-24T10:04:56.619450+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Here are hints, groups and answers for 'Connections' #1288 The post ‘Connections’ answers and hints for today, December 20 appeared first on NME ."
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Globle answer today – here’s the answer and hints for December 20",
+      "url": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
+      "tags": [
+        "Gaming Guides",
+        "Guides",
+        "-",
+        "PC"
+      ],
+      "published": "2026-12-20T00:00:17+00:00",
+      "firstSeen": "2026-11-24T10:04:56.619450+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Where in the world? The post Globle answer today – here’s the answer and hints for December 20 appeared first on NME ."
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Framed answer today – here’s the solution for December 20",
+      "url": "https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186",
+      "tags": [
+        "Gaming Guides",
+        "Guides",
+        "-",
+        "Mobile"
+      ],
+      "published": "2026-12-20T00:00:09+00:00",
+      "firstSeen": "2026-11-24T10:04:56.619450+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "You’ve been framed The post Framed answer today – here’s the solution for December 20 appeared first on NME ."
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "Alex Isley Talks Family Legacy & Singing Mariah Carey’s ‘Vision of Love’ at Age 3 Before Forging ‘My Own Path’",
+      "url": "https://www.billboard.com/music/rb-hip-hop/alex-isley-family-legacy-grammy-nomination-interview-1236410845/",
+      "tags": [
+        "Music",
+        "R&B/Hip-Hop",
+        "genre hiphop",
+        "genre jazz",
+        "genre rb"
+      ],
+      "published": "2026-12-19T21:46:30+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The singer-songwriter scored her first solo Grammy nod for best R&B album for When the City Sleeps ."
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "“I called Keith Richards about doing it. His manager said: ‘Keith has already got a band. They’re called the Rolling Stones’”: The epic story of Kings Of Chaos, rock’s billion dollar covers band",
+      "url": "https://www.loudersound.com/bands-artists/kings-of-chaos-rocks-billion-dollar-covers-band",
+      "tags": [
+        "Bands & Artists"
+      ],
+      "published": "2026-12-19T21:00:00+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Featuring members of Guns N’ Roses, Def Leppard, Deep Purple, Alter Bridge and more, Kings Of Chaos are rock’s most high-profile covers band"
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Lou Reed Will Be Inducted Into Songwriters Hall Of Fame",
+      "url": "https://stereogum.com/2572910/lou-reed-will-be-inducted-into-songwriters-hall-of-fame/news/",
+      "tags": [
+        "News",
+        "Laurie Anderson",
+        "Lou Reed",
+        "Songwriters Hall Of Fame",
+        "The Velvet Underground"
+      ],
+      "published": "2026-12-19T19:30:09+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Lou Reed Will Be Inducted Into Songwriters Hall Of Fame appeared first on Stereogum ."
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Kendrick Lamar & Dave Free Exit Long-Delayed Film From South Park Creators",
+      "url": "https://stereogum.com/2572859/kendrick-lamar-dave-free-exit-long-delayed-film-from-south-park-creators/news/",
+      "tags": [
+        "News",
+        "Dave Free",
+        "Kendrick Lamar",
+        "Matt Stone",
+        "South Park",
+        "Trey Parker"
+      ],
+      "published": "2026-12-19T18:57:35+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Kendrick Lamar & Dave Free Exit Long-Delayed Film From <em>South Park</em> Creators appeared first on Stereogum ."
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Mayor of London urges Wembley to think carefully over Marilyn Manson performance",
+      "url": "https://www.loudersound.com/bands-artists/mayor-of-london-urges-wembley-stadium-to-think-carefully-over-upcoming-marilyn-manson-performance-calling-the-allegations-against-shock-rocker-deeply-concerning",
+      "tags": [
+        "Bands & Artists"
+      ],
+      "published": "2026-12-19T18:33:08+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Mayor of London weighs in on outcry over Marilyn Manson's scheduled appearance at Wembley opening for Slipknot"
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Parquet Courts Play First Show In Over Four Years",
+      "url": "https://stereogum.com/2572852/parquet-courts-play-first-show-in-over-four-years/news/",
+      "tags": [
+        "News",
+        "Parquet Courts",
+        "Silk Fence"
+      ],
+      "published": "2026-12-19T18:12:33+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Parquet Courts Play First Show In Over Four Years appeared first on Stereogum ."
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "Grand Ole Opry No Longer for Sale, Ryman Hospitality Says",
+      "url": "https://www.billboard.com/pro/grand-ole-opry-not-for-sale/",
+      "tags": [
+        "Business",
+        "Business News",
+        "genre country",
+        "grand ole opry",
+        "Music News",
+        "News"
+      ],
+      "published": "2026-12-19T18:11:01+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The company announced its decision to retain controlling interest in the Opry Entertainment Group."
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "Watch Gracie Abrams Perform Surprise Songs ‘Brush Fire,’ ‘Feels Like’ in Los Angeles",
+      "url": "https://www.rollingstone.com/music/music-news/gracie-abrams-performs-surprise-brush-fire-feels-like-l-a-1235680114/",
+      "tags": [
+        "Music",
+        "Music News",
+        "Gracie Abrams"
+      ],
+      "published": "2026-12-19T18:02:02+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The singer-songwriter played the second of her four-night hometown stint at Kia Forum on Friday"
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Late Sick Of It All singer Lou Koller’s brother opens up about his grief: “I don’t cry every day now”",
+      "url": "https://www.loudersound.com/bands-artists/sick-of-it-all-pete-koller-pays-tribute-to-late-brother-lou",
+      "tags": [
+        "Bands & Artists"
+      ],
+      "published": "2026-12-19T18:00:00+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Pete Koller and his brother Lou played together in Sick Of It All until the singer’s death earlier this year"
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Beyoncé’s $1,000 Collector’s Box Wasn’t Empty After All",
+      "url": "https://stereogum.com/2572792/beyonces-1000-collectors-box-wasnt-empty-after-all/news/",
+      "tags": [
+        "News",
+        "Beyoncé"
+      ],
+      "published": "2026-12-19T17:36:07+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Beyoncé’s $1,000 Collector’s Box Wasn’t Empty After All appeared first on Stereogum ."
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Jonah Hill Is Producing A Lil Wayne Biopic For A24",
+      "url": "https://stereogum.com/2572788/jonah-hill-is-producing-a-lil-wayne-biopic-for-a24/news/",
+      "tags": [
+        "News",
+        "A24",
+        "Jonah Hill",
+        "Lil Wayne"
+      ],
+      "published": "2026-12-19T17:17:07+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Jonah Hill Is Producing A Lil Wayne Biopic For A24 appeared first on Stereogum ."
+    },
+    {
+      "source": "Consequence",
+      "sourceId": "consequence.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Metal",
+        "Pop"
+      ],
+      "title": "Lawsuit Claims Lizzo Ripped Off Big Freedia’s Music and Voice",
+      "url": "https://consequence.net/2026/12/big-freedia-sues-lizzo/",
+      "tags": [
+        "Music News",
+        "Music",
+        "News",
+        "Hip-Hop",
+        "Legal news",
+        "R&B"
+      ],
+      "published": "2026-12-19T17:15:16+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The singer took the hook, melody and lyrics for \"New Mistakes\" from a signature song by the New Orleans bounce artist, the lawsuit claims. Lawsuit Claims Lizzo Ripped Off Big Freedia’s Music and Voice Travis Bland"
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Faith No More Plays First Show in Over 10 Years, See the Setlist",
+      "url": "https://metalinjection.net/news/faith-no-more-plays-first-show-in-over-10-years-see-the-setlist",
+      "tags": [
+        "Latest News",
+        "Faith No More"
+      ],
+      "published": "2026-12-19T17:11:36+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Yondr pouches kept phones out, but not recording devices apparently. The post Faith No More Plays First Show in Over 10 Years, See the Setlist appeared first on Metal Injection ."
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "China Cancels ‘Dune: Part Three’ Premiere Over Costume Designer’s Dalai Lama Comment",
+      "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/china-cancels-dune-part-three-premiere-designer-dalai-lama-1235680111/",
+      "tags": [
+        "TV & Movies",
+        "TV & Movies News",
+        "China",
+        "Dalai Lama",
+        "Dune",
+        "dune: part three"
+      ],
+      "published": "2026-12-19T17:01:06+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Nation's film bureau says costume designer Jacqueline West crossed \"red line\" by saying Paul Atreides wears a robe inspired by the Dalai Lama"
+    },
+    {
+      "source": "Stereogum",
+      "sourceId": "stereogum.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Faith No More Reunite For First Show In More Than A Decade",
+      "url": "https://stereogum.com/2572738/faith-no-more-reunite-for-first-show-in-more-than-a-decade/news/",
+      "tags": [
+        "News",
+        "Billy Gould",
+        "Faith No More",
+        "Mike Bordin",
+        "Mike Patton",
+        "Roddy Bottum",
+        "Trey Spruance"
+      ],
+      "published": "2026-12-19T16:53:59+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The post Faith No More Reunite For First Show In More Than A Decade appeared first on Stereogum ."
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Metallica's Collab With Ja Rule and Swizz Beatz Became Rap-Rock's Biggest Misfire",
+      "url": "https://metalinjection.net/editorials/metallicas-collab-with-ja-rule-and-swizz-beatz-became-rap-rocks-biggest-misfire",
+      "tags": [
+        "Editorials",
+        "Metallica"
+      ],
+      "published": "2026-12-19T16:43:38+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "\"We Did It Again\" is something no one ever wanted to hear again. The post Metallica's Collab With Ja Rule and Swizz Beatz Became Rap-Rock's Biggest Misfire appeared first on Metal Injection ."
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Judas Priest and Primus Announce Tours + More Top Stories of the Week",
+      "url": "https://metalinjection.net/injection-reflection/judas-priest-and-primus-announce-tours-more-top-stories-of-the-week",
+      "tags": [
+        "Injection Reflection",
+        "primus",
+        "Judas Priest"
+      ],
+      "published": "2026-12-19T16:30:56+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Tours tours tours tours tours! The post Judas Priest and Primus Announce Tours + More Top Stories of the Week appeared first on Metal Injection ."
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Steve Howe settles copyright lawsuit over Yes song Dare To Know",
+      "url": "https://www.loudersound.com/bands-artists/yes-steve-howe-lawsuit-riz-story-dare-to-know",
+      "tags": [
+        "Bands & Artists"
+      ],
+      "published": "2026-12-19T16:00:00+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The private agreement doesn’t mean the guitarist reused a track written by prog musician Riz Story, a former bandmate of Jon Davison"
+    },
+    {
+      "source": "Saving Country Music",
+      "sourceId": "savingcountrymusic.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Country"
+      ],
+      "title": "Landmark Moments Mark the Latest Episode of The Hook",
+      "url": "https://savingcountrymusic.com/landmark-moments-mark-the-latest-episode-of-the-hook/",
+      "tags": [
+        "News",
+        "Ash Gray",
+        "Ayse Balkose",
+        "Big Joe Goynes",
+        "Bruce",
+        "Bud Busby",
+        "Edgar Cardez",
+        "Guy Forsyth",
+        "HalleyAnna Finlay",
+        "Jake Busby",
+        "Jaret Reddick",
+        "Jason Harrell",
+        "Jeff Knight",
+        "Joe Bloom",
+        "Josh Roach",
+        "Katrina Cain",
+        "The Hook",
+        "Tom Pritchett"
+      ],
+      "published": "2026-12-19T15:55:09+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Episode 24 of The Hook feels like one of those spectacular episodes we'll be trying to match or best for a while. It had just about everything. It had laughter. It had tears. It had a Gold Patch winner, and probably could've had multiple of them. The post Landmark Moments Mark the Latest Episode of The Hook first appeared on Saving Country Music ."
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "‘Scrubs’ Producer Eric Weinberg Convicted of 11 Felony Counts of Rape and Sexual Assault",
+      "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/scrubs-producer-eric-weinberg-convicted-rape-sexual-assault-1235680099/",
+      "tags": [
+        "TV & Movies",
+        "TV & Movies News",
+        "controversy",
+        "Crimes and Court",
+        "Eric Weinberg",
+        "sexual assault"
+      ],
+      "published": "2026-12-19T15:25:48+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "66-year-old writer and producer faces life in prison after being found guilty of forcible rape, sexual battery and sexual penetration by force"
+    },
+    {
+      "source": "Consequence",
+      "sourceId": "consequence.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Metal",
+        "Pop"
+      ],
+      "title": "A Lil Wayne Biopic by A24 Is Being Produced by Jonah Hill",
+      "url": "https://consequence.net/2026/12/lil-wayne-biopic/",
+      "tags": [
+        "Music News",
+        "Music",
+        "News",
+        "TV & Movie News",
+        "TV & Movies",
+        "A24",
+        "Hip-Hop",
+        "Jonah Hill"
+      ],
+      "published": "2026-12-19T15:22:26+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "A film about the New Orleans rapper has been in the early stages of development for nearly two years, Weezy's agent said. A Lil Wayne Biopic by A24 Is Being Produced by Jonah Hill Travis Bland"
+    },
+    {
+      "source": "Angry Metal Guy",
+      "sourceId": "angrymetalguy.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Dreadnought – Wars of Spirit//Wards of Light [Things You Might Have Missed 2026]",
+      "url": "https://www.angrymetalguy.com/dreadnought-wars-of-spirit-wards-of-light-things-you-might-have-missed-2026/",
+      "tags": [
+        "Things You Might Have Missed 2026",
+        "2026",
+        "American Metal",
+        "Black Metal",
+        "Death Metal",
+        "Doom Metal",
+        "Dreadnought",
+        "Progressive Metal",
+        "TYMHM",
+        "Vesperian"
+      ],
+      "published": "2026-12-19T15:16:57+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "\" Dreadnought has snuck into AMG a few times for a review, but their latest record, Wars of Spirit//Wards of Light , takes things to another level. Stuffed with spacey synths, 70s prog tones, and a vocal performance in the running for the year's best, Dreadnought 's latest is a powerhouse death doom record that defies genres at every turn.\" Existing dread. The post Dreadnought – Wars of Spirit//Wa"
+    },
+    {
+      "source": "Metal Injection",
+      "sourceId": "metalinjection.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Watch Primus' Insane Bass Magazine Award Performance Featuring Members of Tool, Green Day, Metallica + More",
+      "url": "https://metalinjection.net/news/watch-primus-insane-bass-magazine-award-performance-featuring-members-of-tool-green-day-metallica-more",
+      "tags": [
+        "Latest News",
+        "In the News",
+        "tool",
+        "primus",
+        "les claypool",
+        "robert trujillo",
+        "green day",
+        "Metallica"
+      ],
+      "published": "2026-12-19T15:09:55+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Les Claypool was honored with al ifetime achievement award. The post Watch Primus' Insane Bass Magazine Award Performance Featuring Members of Tool, Green Day, Metallica + More appeared first on Metal Injection ."
+    },
+    {
+      "source": "Billboard",
+      "sourceId": "billboard.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Pop",
+        "Hip-hop",
+        "Country"
+      ],
+      "title": "Goyo Nurtures the Next Generation of Colombian Musicians & More Uplifting Moments in Latin Music",
+      "url": "https://www.billboard.com/music/latin/goyo-nurtures-next-gen-colombian-musicians-uplifting-moments-1236410183/",
+      "tags": [
+        "Latin",
+        "Music",
+        "genre latin",
+        "Uplifting Moments"
+      ],
+      "published": "2026-12-19T15:00:00+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Plus, Ricardo Arjona honors his late father with a mariachi serenade and Shakira dances cumbia with Barranquilla’s young Carnival queen."
+    },
+    {
+      "source": "The Line of Best Fit",
+      "sourceId": "thelineofbestfit.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Pop"
+      ],
+      "title": "matsuri'26 London in pictures",
+      "url": "https://www.thelineofbestfit.com/features/photos/matsuri-london-live-photos-outernet-2026",
+      "tags": [
+        "Features",
+        "Photos"
+      ],
+      "published": "2026-12-19T14:00:00+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Kyary Pamyu Pamyu, Otoboke Beaver and Hitsujibungaku, with support from Squid, Dry Cleaning's Florence Shaw and Phoebe Lunny of Lambrini Girls, showcase the diversity of Japanese music at the first-ever European 'Matsuri' event at London's Outernet Live."
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "The Best Documentaries of 2026",
+      "url": "https://www.rollingstone.com/tv-movies/tv-movie-lists/best-documentaries-2026-1235663910/",
+      "tags": [
+        "TV & Movies",
+        "TV & Movies Lists",
+        "Amanda Seyfried",
+        "Baz Luhrmann",
+        "Cameron Winter",
+        "Elon Musk",
+        "Elvis Presley",
+        "Geese",
+        "Nathan Fielder",
+        "Paul Thomas Anderson"
+      ],
+      "published": "2026-12-19T14:00:00+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "From two out-of-the-world concert films to the most gonzo nonfiction movie in recent memory — welcome to the year in docs"
+    },
+    {
+      "source": "Rolling Stone",
+      "sourceId": "rollingstone.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Pop",
+        "Country",
+        "Hip-hop"
+      ],
+      "title": "Iowa vs. Tennessee Livestream: How to Watch the CFP Game Online Free",
+      "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/stream-iowa-tennessee-cfp-game-online-free-2026-1235677443/",
+      "tags": [
+        "TV & Movies",
+        "TV & Movies News",
+        "Football",
+        "noads",
+        "RS Recommends",
+        "sports",
+        "streaming"
+      ],
+      "published": "2026-12-19T14:00:00+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Here’s how to livestream Saturday’s first-round CFP game between the Hawkeyes and the Volunteers"
+    },
+    {
+      "source": "Consequence",
+      "sourceId": "consequence.net",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Indie",
+        "Metal",
+        "Pop"
+      ],
+      "title": "Olivia Rodrigo in Las Vegas: Set Times, Opener & Last-Minute Ticket Options",
+      "url": "https://consequence.net/2026/12/olivia-rodrigo-las-vegas-t-mobile-arena-last-minute-tickets-set-times-opener/",
+      "tags": [
+        "Ticket Deals",
+        "Live",
+        "Tour Dates",
+        "Pop"
+      ],
+      "published": "2026-12-19T13:14:11+00:00",
+      "firstSeen": "2026-12-18T10:22:02.933365+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The pop star brings \"The Unraveled Tour\" to Las Vegas for two sold-out shows on December 19th and 20th. Olivia Rodrigo in Las Vegas: Set Times, Opener & Last-Minute Ticket Options Alex Krinsky"
+    },
+    {
+      "source": "Metal Hammer",
+      "sourceId": "metal-hammer.de",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Die besten Progressive-Alben 2026",
+      "url": "https://www.metal-hammer.de/die-besten-progressive-alben-2026-2567199/",
+      "tags": [
+        "Meldungen",
+        "News",
+        "2026",
+        "Jahresbeste",
+        "Jahresrockblick",
+        "Spotify",
+        "Top Ten",
+        "Toplisten"
+      ],
+      "published": "2026-12-19T13:00:13+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Den kompletten ultimativen Jahresrockblick gibt es brandheiß und druckfrisch in der aktuellen METAL HAMMER-Januarausgabe! METAL HAMMER hat gewählt: Das beste Progressive-Album des Jahres 2026 kommt von Mastodon! MARROW DEEP landet vor Devin Townsend und Soen. Die besten Progressive-Alben 2026 1. Mastodon MARROW DEEP 2. Devin Townsend THE MOTH 3. Soen RELIANCE 4. Steven Wilson REQUIEM FOR A VILLAGE"
+    },
+    {
+      "source": "Louder",
+      "sourceId": "loudersound.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "Faith No More dusted down classics, deep cuts and covers at their first show in 10 years",
+      "url": "https://www.loudersound.com/bands-artists/live-performances/faith-no-more-setlist-first-show-in-10-years",
+      "tags": [
+        "Live Performances",
+        "Bands & Artists"
+      ],
+      "published": "2026-12-19T13:00:00+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The Faith No More reunion is officially go, as the alt-metal kings play their first show since 2016"
+    },
+    {
+      "source": "Metal Hammer",
+      "sourceId": "metal-hammer.de",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Die besten Folk-/Pagan-/Viking-/Mittelalter-Alben 2026",
+      "url": "https://www.metal-hammer.de/die-besten-folk-pagan-viking-mittelalter-alben-2026-2567189/",
+      "tags": [
+        "Meldungen",
+        "News",
+        "2026",
+        "Jahresbeste",
+        "Jahresrockblick",
+        "Spotify",
+        "Top Ten",
+        "Toplisten"
+      ],
+      "published": "2026-12-19T12:00:49+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Den kompletten ultimativen Jahresrockblick gibt es brandheiß und druckfrisch in der aktuellen METAL HAMMER-Januarausgabe! METAL HAMMER hat gewählt: Das beste Folk-/Pagan-/Viking-/Mittelalter-Album des Jahres 2026 kommt von The Hu! HUN landet vor In Extremo und Schandmaul. Die besten Folk-/Pagan-/Viking-/Mittelalter-Alben 2026 1. The Hu HUN 2. In Extremo TRANQUILO II 3. Schandmaul STERNENSEGLER 4. "
+    },
+    {
+      "source": "Kerrang!",
+      "sourceId": "kerrang.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Rock",
+        "Metal"
+      ],
+      "title": "“Having a song on the Scream soundtrack was a dream come true”: Inside Spencer Charnas’ 2026",
+      "url": "https://www.kerrang.com/having-a-song-on-the-scream-soundtrack-was-a-dream-come-true-inside-spencer-charnas-2026-ice-nine-kills-terrifyer",
+      "tags": [
+        "Features"
+      ],
+      "published": "2026-12-19T11:49:00+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Ice Nine Kills have had a frightfully good 2026. As they release their killer new Christmas EP, frontman Spencer Charnas looks back over the past 12 months, and gets in the festive mood..."
+    },
+    {
+      "source": "NME",
+      "sourceId": "nme.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Indie",
+        "Rock",
+        "Pop"
+      ],
+      "title": "Andy King talks plans for Fyre Festival 2.0 and going the “extra mile” for Evian water",
+      "url": "https://www.nme.com/news/music/andy-king-talks-plans-fyre-festival-2-0-going-extra-mile-evian-water-3979395",
+      "tags": [
+        "Music News",
+        "News",
+        "Live Music News"
+      ],
+      "published": "2026-12-19T11:38:56+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "The event producer has teased the return of artists from the original line-up – and the infamous cheese sandwich The post Andy King talks plans for Fyre Festival 2.0 and going the “extra mile” for Evian water appeared first on NME ."
+    },
+    {
+      "source": "Metal Hammer",
+      "sourceId": "metal-hammer.de",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Die besten Metalcore-/Hardcore-Alben 2026",
+      "url": "https://www.metal-hammer.de/die-besten-metalcore-hardcore-alben-2026-2567187/",
+      "tags": [
+        "Meldungen",
+        "News",
+        "2026",
+        "Jahresbeste",
+        "Jahresrockblick",
+        "Spotify",
+        "Top Ten",
+        "Toplisten"
+      ],
+      "published": "2026-12-19T11:00:13+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Den kompletten ultimativen Jahresrockblick gibt es brandheiß und druckfrisch in der aktuellen METAL HAMMER-Januarausgabe! METAL HAMMER hat gewählt: Das beste Metalcore-/Hardcore-Album des Jahres 2026 kommt von Beartooth! PURE ECSTASY landet vor Motionless In White und Poppy. Die besten Metalcore-/Hardcore-Alben 2026 1. Beartooth PURE ECSTASY 2. Motionless In White DECADES 3. Poppy EMPTY HANDS 4. I"
+    },
     {
       "source": "NME",
       "sourceId": "nme.com",
@@ -737,30 +2128,6 @@
       "excerpt": "An act growing in recent years, particularly this year with Affects being the second mini-album released in 2026 (following Aches back in June), aisagasu eye shadow bring an eclectic mix of heavy and catchy elements to their sound. Launched back in 2023 by Yukina, aisagasu eye shadow has operated in a space that brings in […]"
     },
     {
-      "source": "NME",
-      "sourceId": "nme.com",
-      "sourceType": "editorial",
-      "genres": [
-        "Indie",
-        "Rock",
-        "Pop"
-      ],
-      "title": "Today’s Wordle answer and hints for #2009 on December 19",
-      "url": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
-      "tags": [
-        "Gaming Guides",
-        "Guides",
-        "-",
-        "Mobile",
-        "PC"
-      ],
-      "published": "2026-12-19T00:01:34+00:00",
-      "firstSeen": "2026-11-24T10:04:56.619450+00:00",
-      "kind": "other",
-      "verification": "pending",
-      "excerpt": "There's no need to lose your streak - here's the 'Wordle' answer for today The post Today’s Wordle answer and hints for #2009 on December 19 appeared first on NME ."
-    },
-    {
       "source": "Billboard",
       "sourceId": "billboard.com",
       "sourceType": "editorial",
@@ -803,76 +2170,6 @@
       "kind": "other",
       "verification": "pending",
       "excerpt": "One of the earliest all African American metal bands, Cleveland, Ohio is home to Black Death – who’s self-titled debut album from 1984 is an underground heavy classic. Despite name claims from other members, vocalist/guitarist Siki Spacek has released two more albums under the Black Death Resurrected moniker, bringing us to this latest record in […]"
-    },
-    {
-      "source": "NME",
-      "sourceId": "nme.com",
-      "sourceType": "editorial",
-      "genres": [
-        "Indie",
-        "Rock",
-        "Pop"
-      ],
-      "title": "‘Connections’ answers and hints for today, December 19",
-      "url": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
-      "tags": [
-        "Gaming Guides",
-        "Guides",
-        "-",
-        "Mobile",
-        "PC"
-      ],
-      "published": "2026-12-19T00:00:27+00:00",
-      "firstSeen": "2026-11-24T10:04:56.619450+00:00",
-      "kind": "other",
-      "verification": "pending",
-      "excerpt": "Here are hints, groups and answers for 'Connections' #1287 The post ‘Connections’ answers and hints for today, December 19 appeared first on NME ."
-    },
-    {
-      "source": "NME",
-      "sourceId": "nme.com",
-      "sourceType": "editorial",
-      "genres": [
-        "Indie",
-        "Rock",
-        "Pop"
-      ],
-      "title": "Globle answer today – here’s the answer and hints for December 19",
-      "url": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
-      "tags": [
-        "Gaming Guides",
-        "Guides",
-        "-",
-        "PC"
-      ],
-      "published": "2026-12-19T00:00:17+00:00",
-      "firstSeen": "2026-11-24T10:04:56.619450+00:00",
-      "kind": "other",
-      "verification": "pending",
-      "excerpt": "Where in the world? The post Globle answer today – here’s the answer and hints for December 19 appeared first on NME ."
-    },
-    {
-      "source": "NME",
-      "sourceId": "nme.com",
-      "sourceType": "editorial",
-      "genres": [
-        "Indie",
-        "Rock",
-        "Pop"
-      ],
-      "title": "Framed answer today – here’s the solution for December 19",
-      "url": "https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186",
-      "tags": [
-        "Gaming Guides",
-        "Guides",
-        "-",
-        "Mobile"
-      ],
-      "published": "2026-12-19T00:00:09+00:00",
-      "firstSeen": "2026-11-24T10:04:56.619450+00:00",
-      "kind": "other",
-      "verification": "pending",
-      "excerpt": "You’ve been framed The post Framed answer today – here’s the solution for December 19 appeared first on NME ."
     },
     {
       "source": "Billboard",
@@ -1950,6 +3247,32 @@
       "kind": "other",
       "verification": "pending",
       "excerpt": "The new collection features remixes and guest appearances from Beck, Dylan Brady, Uffie, Cassius, and more. Fcukers Release Deluxe Album Ö.2: Stream Paolo Ragusa"
+    },
+    {
+      "source": "Decibel",
+      "sourceId": "decibelmagazine.com",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "Five For Friday: Black Metal 2026",
+      "url": "https://www.decibelmagazine.com/2026/12/18/five-for-friday-black-metal-2026/",
+      "tags": [
+        "Five for Friday",
+        "black metal",
+        "cermonial worship",
+        "Fire Magic",
+        "five for friday",
+        "Hulder",
+        "Krolok",
+        "New Releases",
+        "Worm"
+      ],
+      "published": "2026-12-18T17:00:30+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Our roundup of some of the best black metal of the year, including releases from Hulder , Worm , Fire Magic and more! The post Five For Friday: Black Metal 2026 appeared first on Decibel Magazine ."
     },
     {
       "source": "Louder",
@@ -3523,12 +4846,12 @@
       "title": "Scorpions-Biopic: „Wind Of Change“ platzt vor Pathos",
       "url": "https://www.musikexpress.de/scorpions-biopic-wind-of-change-platzt-vor-pathos-3273535/",
       "tags": [
-        "News",
         "Musik",
-        "Biopic",
+        "News",
         "Wind Of Change",
         "Scorpions Biopic",
-        "Scorpions"
+        "Scorpions",
+        "Biopic"
       ],
       "published": "2026-12-18T10:56:14+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -3665,6 +4988,30 @@
       "excerpt": "The cast, including Paapa Essiedu’s Snape, has also been praised on social media The post ‘Harry Potter’ series is better than the films, say first reactions: “If you’re a fan, you’re going to be very happy” appeared first on NME ."
     },
     {
+      "source": "Devolution Magazine",
+      "sourceId": "devolutionmagazine.co.uk",
+      "sourceType": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "title": "News: Takedown Festival Announce Second Wave Of 2027 Lineup",
+      "url": "https://devolutionmagazine.co.uk/2026/12/18/news-takedown-festival-announce-second-wave-of-2027-lineup/",
+      "tags": [
+        "Events & Gigs",
+        "Festivals",
+        "Music",
+        "News",
+        "Picks",
+        "Divergent Promotions",
+        "Takedown Festival"
+      ],
+      "published": "2026-12-18T10:17:55+00:00",
+      "firstSeen": "2026-12-20T10:45:40.526367+00:00",
+      "kind": "other",
+      "verification": "pending",
+      "excerpt": "Takedown Festival announce second wave of artists for 2027 editionNative James, Silly Goose, Overgrown, SNOT, Lowlives and more join 2027 lineupunpeople and Nova Twins to headline Takedown Festival 2027Takedown Festival will take place on April 2nd & 3rd at the Portsmouth Guildhall Award-nominated independent rock and metal festival Takedown Festival today announces the second wave of its 2027 lin"
+    },
+    {
       "source": "Musikexpress",
       "sourceId": "musikexpress.de",
       "sourceType": "editorial",
@@ -3778,10 +5125,10 @@
       "title": "Michael Stipe startet Solo-Karriere mit Billig-Website",
       "url": "https://www.musikexpress.de/michael-stipe-solo-album-website-3273517/",
       "tags": [
-        "Musik",
         "News",
-        "Michael Stipe",
-        "R.E.M."
+        "Musik",
+        "R.E.M.",
+        "Michael Stipe"
       ],
       "published": "2026-12-18T09:46:01+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -3840,16 +5187,16 @@
       "title": "Haftbefehl dropt einfach so zwei (!) neue Alben",
       "url": "https://www.musikexpress.de/haftbefehl-neue-alben-gottlos-licht-3273513/",
       "tags": [
-        "Musik",
         "News",
-        "Reinhard Mey",
+        "Musik",
         "haftbefehl",
         "Licht",
         "Nimo",
         "Reezy",
         "Samra",
         "Kardo",
-        "Gottlos"
+        "Gottlos",
+        "Reinhard Mey"
       ],
       "published": "2026-12-18T09:02:19+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -6364,30 +7711,6 @@
       "excerpt": "The post Disfear Return With Todd Burdette & Peter Stjärnvind, Will Play Roadburn 2027 appeared first on Stereogum ."
     },
     {
-      "source": "Consequence",
-      "sourceId": "consequence.net",
-      "sourceType": "editorial",
-      "genres": [
-        "Rock",
-        "Indie",
-        "Metal",
-        "Pop"
-      ],
-      "title": "Olivia Rodrigo in Las Vegas: Set Times, Opener & Last-Minute Ticket Options",
-      "url": "https://consequence.net/2026/12/olivia-rodrigo-las-vegas-t-mobile-arena-last-minute-tickets-set-times-opener/",
-      "tags": [
-        "Ticket Deals",
-        "Live",
-        "Tour Dates",
-        "Pop"
-      ],
-      "published": "2026-12-17T14:20:11+00:00",
-      "firstSeen": "2026-12-18T10:22:02.933365+00:00",
-      "kind": "other",
-      "verification": "pending",
-      "excerpt": "The pop star brings \"The Unraveled Tour\" to Las Vegas for two sold-out shows on December 19th and 20th. Olivia Rodrigo in Las Vegas: Set Times, Opener & Last-Minute Ticket Options Alex Krinsky"
-    },
-    {
       "source": "SPIN",
       "sourceId": "spin.com",
       "sourceType": "editorial",
@@ -6706,11 +8029,11 @@
       "title": "The Rolling Stones: Die Alben im Ranking",
       "url": "https://www.musikexpress.de/the-rolling-stones-die-alben-im-ranking-3273215/",
       "tags": [
-        "Features",
         "Musik",
-        "The Rolling Stones",
+        "Features",
         "Alben",
-        "Ranking"
+        "Ranking",
+        "The Rolling Stones"
       ],
       "published": "2026-12-17T12:08:59+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -6767,14 +8090,14 @@
       "tags": [
         "Features",
         "Musik",
-        "Alben",
-        "Linda McCartney",
         "Soloalben",
         "John Lennon",
         "paul simon",
         "Nico",
         "George Harrison",
-        "Syd Barrett"
+        "Syd Barrett",
+        "Alben",
+        "Linda McCartney"
       ],
       "published": "2026-12-17T11:34:56+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -6819,11 +8142,11 @@
       "title": "„Rowling hat Blut an den Händen“: Proteste bei Weltpremiere der „Harry Potter“-Serie",
       "url": "https://www.musikexpress.de/harry-potter-serie-premiere-london-protest-rowling-3273205/",
       "tags": [
-        "Film und Serie",
         "News",
-        "Proteste",
+        "Film und Serie",
         "Harry Potter",
-        "J.K. Rowling"
+        "J.K. Rowling",
+        "Proteste"
       ],
       "published": "2026-12-17T11:26:39+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -7057,12 +8380,12 @@
       "tags": [
         "Features",
         "Musik",
-        "Amazon Music",
-        "Konzertstream",
         "Palmen aus Plastik",
         "Live",
         "Bonez Mc",
-        "Raf Camora"
+        "Raf Camora",
+        "Amazon Music",
+        "Konzertstream"
       ],
       "published": "2026-12-17T10:24:00+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -7144,12 +8467,12 @@
       "title": "Danger Dan in Köln: Alle Infos zu Tickets, Zeiten, Anfahrt & Setlist",
       "url": "https://www.musikexpress.de/danger-dan-koeln-infos-zu-tickets-zeiten-anfahrt-setlist-3273173/",
       "tags": [
-        "News",
         "Musik",
-        "Keine Angst",
+        "News",
         "Konzert",
         "Köln",
-        "Danger Dan"
+        "Danger Dan",
+        "Keine Angst"
       ],
       "published": "2026-12-17T09:55:48+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -7188,8 +8511,8 @@
       "title": "Nach Klage von Gotye: Doechiis Label bestreitet jede Schuld",
       "url": "https://www.musikexpress.de/gotye-doechii-copyright-klage-reaktion-3273161/",
       "tags": [
-        "Musik",
         "News",
+        "Musik",
         "Gotye",
         "Top Dawg Entertainment",
         "Capitol Records",
@@ -7449,11 +8772,11 @@
       "tags": [
         "News",
         "Musik",
-        "Freddie Mercury",
-        "live aid",
         "Wembley Stadion",
         "Schallwellen",
-        "Queen"
+        "Queen",
+        "Freddie Mercury",
+        "live aid"
       ],
       "published": "2026-12-17T07:00:34+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -10556,11 +11879,11 @@
       "tags": [
         "Film und Serie",
         "News",
-        "Serie",
         "Netflix",
         "Melissa McCarthy",
         "clive owen",
-        "The Murder of JonBenét Ramsey"
+        "The Murder of JonBenét Ramsey",
+        "Serie"
       ],
       "published": "2026-12-16T14:31:50+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -10638,11 +11961,11 @@
       "tags": [
         "Musik",
         "Features",
-        "HOTEL USONA",
         "Interview",
         "Indie-Rock",
         "Protomartyr",
-        "An der Bar"
+        "An der Bar",
+        "HOTEL USONA"
       ],
       "published": "2026-12-16T14:18:00+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -11100,12 +12423,12 @@
       "title": "Johnny Depp öffnet sein Privatarchiv für Netflix-Doku",
       "url": "https://www.musikexpress.de/johnny-depp-netflix-dokumentation-3272879/",
       "tags": [
-        "Film und Serie",
         "News",
-        "amber heard",
+        "Film und Serie",
         "Lily-Rose Depp",
         "Johnny Depp",
-        "Gericht"
+        "Gericht",
+        "amber heard"
       ],
       "published": "2026-12-16T13:15:39+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -11406,10 +12729,10 @@
       "title": "Phoebe Bridgers teilt 47 bisher unbekannte Aufnahmen",
       "url": "https://www.musikexpress.de/phoebe-bridgers-47-lost-demos-3272865/",
       "tags": [
-        "News",
         "Musik",
-        "Phoebe Bridgers",
-        "Phoebe Bridgers live 2026"
+        "News",
+        "Phoebe Bridgers live 2026",
+        "Phoebe Bridgers"
       ],
       "published": "2026-12-16T12:05:38+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -11687,11 +13010,11 @@
       "title": "„Kaulitz Hills“ fällt erstmals aus: Tom krank, Bill kündigt OP an",
       "url": "https://www.musikexpress.de/kaulitz-hills-tom-kaulitz-krank-podcast-faellt-aus-3272849/",
       "tags": [
-        "Film und Serie",
         "News",
-        "Kaulitz Hills",
+        "Film und Serie",
         "Bill Kaulitz",
-        "tom kaulitz"
+        "tom kaulitz",
+        "Kaulitz Hills"
       ],
       "published": "2026-12-16T11:05:35+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -11731,16 +13054,16 @@
       "title": "Charli XCX kommt dem Oscar einen Schritt näher",
       "url": "https://www.musikexpress.de/charli-xcx-oscar-shortlist-john-cale-3272831/",
       "tags": [
-        "News",
         "Musik",
         "Film und Serie",
-        "Egot",
+        "News",
         "Oscars 2026",
         "John Cale",
         "Oscar",
         "Charli XCX",
         "Wuthering Heights",
-        "The Velvet Undergorund"
+        "The Velvet Undergorund",
+        "Egot"
       ],
       "published": "2026-12-16T11:00:01+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -11778,8 +13101,8 @@
       "title": "Bruno Mars spielt 2027 zusätzlich in Frankfurt",
       "url": "https://www.musikexpress.de/bruno-mars-frankfurt-konzert-2027-3272839/",
       "tags": [
-        "News",
         "Musik",
+        "News",
         "Konzert",
         "Bruno Mars",
         "Frankfurt",
@@ -11827,9 +13150,9 @@
       "tags": [
         "Features",
         "Musik",
+        "Alben",
         "Ranking",
-        "The B-52s",
-        "Alben"
+        "The B-52s"
       ],
       "published": "2026-12-16T10:24:20+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -11939,13 +13262,13 @@
       "tags": [
         "Features",
         "Musik",
-        "Fugees",
-        "Lauryn Hill",
         "Pras",
         "HipHop",
         "ME-Helden",
         "Wyclef Jean",
-        "The Score"
+        "The Score",
+        "Fugees",
+        "Lauryn Hill"
       ],
       "published": "2026-12-16T09:46:14+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -14158,9 +15481,6 @@
       "tags": [
         "Musik",
         "Features",
-        "KISS",
-        "Listicle",
-        "Rolling Stones",
         "Roxy Music",
         "Wings",
         "Rockacts",
@@ -14179,7 +15499,10 @@
         "Blondie",
         "Sparks",
         "Fehlfarben",
-        "ESG"
+        "ESG",
+        "KISS",
+        "Listicle",
+        "Rolling Stones"
       ],
       "published": "2026-12-15T16:55:31+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -14954,10 +16277,10 @@
       "tags": [
         "Film und Serie",
         "News",
-        "weihnachten",
-        "TV",
         "Streaming",
-        "Drei Haselnüsse für Aschenbrödel"
+        "Drei Haselnüsse für Aschenbrödel",
+        "weihnachten",
+        "TV"
       ],
       "published": "2026-12-15T14:47:00+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -15441,13 +16764,13 @@
       "title": "„Kevin – Allein zu Haus“ & „Allein in New York“ im TV 2026: Sendetermine & Streaminginfo",
       "url": "https://www.musikexpress.de/kevin-allein-zu-haus-2026-tv-sendetermine-3272679/",
       "tags": [
-        "News",
         "Film und Serie",
-        "Kevin allein in New York",
+        "News",
         "TV",
         "Streaming",
         "Macaulay Culkin",
-        "kevin allein zu haus"
+        "kevin allein zu haus",
+        "Kevin allein in New York"
       ],
       "published": "2026-12-15T11:48:14+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -15488,8 +16811,8 @@
       "title": "„Meine Frau ist traumatisiert“: The-Killers-Gitarrist Dave Keuning zeigt Einbrecher-Clips",
       "url": "https://www.musikexpress.de/dave-keuning-the-killers-einbruch-video-3272673/",
       "tags": [
-        "Musik",
         "News",
+        "Musik",
         "The Killers",
         "Dave Keuning"
       ],
@@ -15509,8 +16832,8 @@
       "title": "Kanye West kniet vor Bianca Censoris Roboter-Double",
       "url": "https://www.musikexpress.de/bianca-censori-roboter-kanye-west-3272659/",
       "tags": [
-        "News",
         "Musik",
+        "News",
         "Kanye West",
         "Yeezy",
         "Ye",
@@ -15589,8 +16912,8 @@
       "title": "Can: Die Alben im Ranking",
       "url": "https://www.musikexpress.de/can-alben-ranking-bewertung-3272655/",
       "tags": [
-        "Musik",
         "Features",
+        "Musik",
         "Can",
         "Alben",
         "Ranking"
@@ -15658,9 +16981,9 @@
       "tags": [
         "Film und Serie",
         "News",
-        "The Odyssey",
         "Christopher Nolan",
-        "John Leguizamo"
+        "John Leguizamo",
+        "The Odyssey"
       ],
       "published": "2026-12-15T10:19:39+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -15782,14 +17105,14 @@
       "title": "Neuer Aragorn, alter Look: Erster Trailer zu „The Hunt for Gollum“",
       "url": "https://www.musikexpress.de/the-hunt-for-gollum-trailer-jamie-dornan-3272625/",
       "tags": [
-        "Film und Serie",
         "News",
-        "Elijah Wood",
+        "Film und Serie",
         "Lord of the Rings",
         "Andy Serkis",
         "Viggo Mortensen",
         "ian mckellen",
-        "Der Herr der Ringe"
+        "Der Herr der Ringe",
+        "Elijah Wood"
       ],
       "published": "2026-12-15T09:45:19+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -18264,10 +19587,8 @@
       "title": "Das zeigt 3sat bei „Pop Around the Clock“ an Silvester 2026",
       "url": "https://www.musikexpress.de/pop-around-the-clock-2026-3272603/",
       "tags": [
-        "Musik",
         "News",
-        "Mary J Blige",
-        "Silvester",
+        "Musik",
         "Coldplay",
         "Spice Girls",
         "depeche mode",
@@ -18279,7 +19600,9 @@
         "Queen",
         "Yoko Ono",
         "Foo Fighters",
-        "Rolling Stones"
+        "Rolling Stones",
+        "Mary J Blige",
+        "Silvester"
       ],
       "published": "2026-12-14T16:34:22+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -18923,8 +20246,8 @@
       "title": "Iggy Pop: „Ich komme zurück“ – 6 Open-Air-Konzerte in Deutschland 2027",
       "url": "https://www.musikexpress.de/iggy-pop-2027-deutschland-konzerte-open-air-tickets-3272595/",
       "tags": [
-        "News",
         "Musik",
+        "News",
         "iggy pop",
         "Konzerte",
         "Tour"
@@ -19581,10 +20904,10 @@
       "tags": [
         "Film und Serie",
         "News",
-        "Black Sabbath",
-        "Ozzy Osbourne",
         "Biopic",
-        "Jack Osbourne"
+        "Jack Osbourne",
+        "Black Sabbath",
+        "Ozzy Osbourne"
       ],
       "published": "2026-12-14T10:50:48+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -19626,12 +20949,12 @@
       "tags": [
         "Meinung",
         "Musik",
-        "Kolumne",
-        "Initiative Musik",
         "Musikbürokratie",
         "Deutsche Popmusik",
         "Künstlerleben",
-        "jan müller"
+        "jan müller",
+        "Kolumne",
+        "Initiative Musik"
       ],
       "published": "2026-12-14T10:03:53+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -19699,9 +21022,9 @@
       "tags": [
         "Film und Serie",
         "News",
-        "James Bond",
         "Robert Pattinson",
-        "Denis Villeneuve"
+        "Denis Villeneuve",
+        "James Bond"
       ],
       "published": "2026-12-14T09:50:55+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -19721,10 +21044,10 @@
       "tags": [
         "Film und Serie",
         "News",
-        "Robert Pattinson",
-        "Denis Villeneuve",
         "Christina Ricci",
-        "James Bond"
+        "James Bond",
+        "Robert Pattinson",
+        "Denis Villeneuve"
       ],
       "published": "2026-12-14T09:19:45+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -19744,10 +21067,10 @@
       "tags": [
         "Musik",
         "News",
-        "Emilie Keuning",
         "The Killers",
         "Einbruch",
-        "Dave Keuning"
+        "Dave Keuning",
+        "Emilie Keuning"
       ],
       "published": "2026-12-14T09:09:29+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -24883,13 +26206,13 @@
       "tags": [
         "Film und Serie",
         "Reviews",
-        "Dúné",
         "Denis Villeneuve",
         "Timothée Chalamet",
         "florence pugh",
         "Zendaya",
         "Anya Taylor-Joy",
-        "Jason Momoa"
+        "Jason Momoa",
+        "Dúné"
       ],
       "published": "2026-12-11T15:42:08+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -26069,16 +27392,16 @@
       "title": "Nick Cave live in Berlin 2027: Tickets nach 1 Stunde ausverkauft!",
       "url": "https://www.musikexpress.de/nick-cave-live-berlin-2027-tickets-ausverkauft-3270869/",
       "tags": [
-        "Musik",
         "News",
         "Live",
-        "Nick Cave Tour 2027",
+        "Musik",
         "Nick Cave",
         "Berlin",
         "admiralspalast",
         "Tickets",
         "Vorverkauf",
-        "colin greenwood"
+        "colin greenwood",
+        "Nick Cave Tour 2027"
       ],
       "published": "2026-12-11T11:45:07+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -26193,8 +27516,8 @@
         "Musik",
         "News",
         "Features",
-        "Testament der Angst",
-        "blumfeld"
+        "blumfeld",
+        "Testament der Angst"
       ],
       "published": "2026-12-11T11:10:34+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -26270,9 +27593,9 @@
       "title": "Endlich! Faith No More spielen erstes Konzert seit 10 Jahren",
       "url": "https://www.musikexpress.de/faith-no-more-oakland-3270875/",
       "tags": [
-        "Musik",
         "News",
         "Live",
+        "Musik",
         "Faith No More",
         "Mike Patton",
         "Oakland"
@@ -26439,11 +27762,11 @@
       "tags": [
         "Musik",
         "News",
-        "zakk",
         "blumfeld",
         "Düsseldorf",
         "Ich-Maschine",
-        "Testament der Angst"
+        "Testament der Angst",
+        "zakk"
       ],
       "published": "2026-12-11T09:56:59+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -26482,11 +27805,11 @@
       "title": "Dieter Bohlen wütet gegen Ausgrenzung von AfD-Ministerpräsident",
       "url": "https://www.musikexpress.de/dieter-bohlen-afd-siegmund-3270857/",
       "tags": [
-        "Musik",
         "News",
-        "Dieter Bohlen",
+        "Musik",
         "Afd",
-        "Ulrich Siegmund"
+        "Ulrich Siegmund",
+        "Dieter Bohlen"
       ],
       "published": "2026-12-11T09:09:24+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -26983,10 +28306,10 @@
       "tags": [
         "Musik",
         "Reviews",
-        "aow",
-        "Back to the Beginning",
         "Ozzy Osbourne & Black Sabbath",
-        "Review"
+        "Review",
+        "aow",
+        "Back to the Beginning"
       ],
       "published": "2026-12-10T23:01:00+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -29382,9 +30705,9 @@
       "tags": [
         "Musik",
         "Features",
-        "NIGHTCLUBBING",
         "grace jones",
-        "Kaufanleitung"
+        "Kaufanleitung",
+        "NIGHTCLUBBING"
       ],
       "published": "2026-12-10T14:43:04+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -29541,13 +30864,13 @@
       "tags": [
         "Features",
         "Musik",
-        "Enya",
-        "Sims",
         "Ruins",
         "Sigur Ros",
         "Katy Perry",
         "Cocteau Twins",
-        "Magma"
+        "Magma",
+        "Enya",
+        "Sims"
       ],
       "published": "2026-12-10T14:27:27+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -30026,9 +31349,8 @@
       "title": "Alle „Harry Potter“-Filme im Ranking",
       "url": "https://www.musikexpress.de/alle-harry-potter-filme-im-ranking-2099987/",
       "tags": [
-        "Film und Serie",
         "Meinung",
-        "20. Jubiläum",
+        "Film und Serie",
         "Chris Columbus",
         "Film-News",
         "Liste",
@@ -30036,7 +31358,8 @@
         "Harry Potter",
         "Ranking",
         "Daniel Radcliffe",
-        "International"
+        "International",
+        "20. Jubiläum"
       ],
       "published": "2026-12-10T13:19:11+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -30123,15 +31446,15 @@
       "tags": [
         "Features",
         "Musik",
-        "BLOOD SUGAR SEX MAGIK",
-        "BY THE WAY",
         "STADIUM ARCADIUM",
         "Red Hot Chili Peppers",
         "John Frusciante",
         "Californication",
         "Ranking",
         "One Hot Minute",
-        "MOTHER’S MILK"
+        "MOTHER’S MILK",
+        "BLOOD SUGAR SEX MAGIK",
+        "BY THE WAY"
       ],
       "published": "2026-12-10T13:07:19+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -30151,11 +31474,11 @@
       "tags": [
         "News",
         "Musik",
-        "depeche mode",
-        "Martin Gore",
         "Dave Gahan",
         "Violator",
-        "Personal Jesus"
+        "Personal Jesus",
+        "depeche mode",
+        "Martin Gore"
       ],
       "published": "2026-12-10T13:06:43+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -30494,11 +31817,11 @@
       "title": "„Sehr verliebt“ in Bill Kaulitz: Christian Lell nach drei Dates",
       "url": "https://www.musikexpress.de/christian-lell-bill-kaulitz-dates-3270599/",
       "tags": [
-        "Musik",
         "News",
-        "wetten dass",
+        "Musik",
         "Bill Kaulitz",
-        "Christian Lell"
+        "Christian Lell",
+        "wetten dass"
       ],
       "published": "2026-12-10T11:13:00+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -30611,11 +31934,11 @@
       "title": "13 Jahre nach „Blau ist eine warme Farbe“: Seydoux & Exarchopoulos ganz offen",
       "url": "https://www.musikexpress.de/blau-ist-eine-warme-farbe-seydoux-exarchopoulos-interview-neue-details-3270587/",
       "tags": [
-        "News",
         "Film und Serie",
-        "Adèle Exarchopoulos",
+        "News",
         "blau ist eine warme farbe",
-        "Léa Seydoux"
+        "Léa Seydoux",
+        "Adèle Exarchopoulos"
       ],
       "published": "2026-12-10T10:34:38+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -30633,11 +31956,11 @@
       "title": "Graue Haare und Tränen: Kaulitz-Brüder über „Wetten, dass..?“-Stress",
       "url": "https://www.musikexpress.de/wetten-dass-zerreissprobe-kaulitz-3270573/",
       "tags": [
-        "News",
         "Musik",
-        "tom kaulitz",
+        "News",
         "wetten dass",
-        "Bill Kaulitz"
+        "Bill Kaulitz",
+        "tom kaulitz"
       ],
       "published": "2026-12-10T10:11:00+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -30962,10 +32285,10 @@
         "Konzerte",
         "Live",
         "ME Präsentiert",
-        "Konzert",
         "Tour",
         "Moderat",
-        "ME präsentiert"
+        "ME präsentiert",
+        "Konzert"
       ],
       "published": "2026-12-10T09:46:55+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -31003,8 +32326,8 @@
       "title": "Phoebe Bridgers in Berlin: Alle Infos zu Tickets, Zeiten, Anfahrt & Setlist",
       "url": "https://www.musikexpress.de/phoebe-bridgers-berlin-konzert-3270525/",
       "tags": [
-        "Musik",
         "News",
+        "Musik",
         "Berlin",
         "Konzert",
         "Phoebe Bridgers",
@@ -32959,12 +34282,12 @@
       "title": "Warum wurden diese 6 brillanten Serien nach nur einer Staffel gekillt?",
       "url": "https://www.musikexpress.de/kult-serien-zu-frueh-abgesetzt-1186029/",
       "tags": [
-        "Film und Serie",
         "Features",
-        "pushing daisies",
+        "Film und Serie",
         "freaks and geeks",
         "serien",
-        "Firefly"
+        "Firefly",
+        "pushing daisies"
       ],
       "published": "2026-12-09T16:06:27+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -33574,12 +34897,12 @@
       "tags": [
         "Musik",
         "News",
-        "Grammys 2027",
         "Lucy Dacus",
         "Phoebe Bridgers",
         "Julien Baker",
         "Boygenius",
-        "LOST WEEKEND"
+        "LOST WEEKEND",
+        "Grammys 2027"
       ],
       "published": "2026-12-09T15:06:11+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -34528,12 +35851,12 @@
       "title": "The Chemical Brothers live 2027: Konzerte in Berlin & Mönchengladbach",
       "url": "https://www.musikexpress.de/chemical-brothers-konzerte-2027-berlin-moenchengladbach-tickets-3270473/",
       "tags": [
-        "Konzerte",
         "Live",
         "ME Präsentiert",
-        "ME präsentiert",
+        "Konzerte",
         "Tour",
-        "The Chemical Brothers"
+        "The Chemical Brothers",
+        "ME präsentiert"
       ],
       "published": "2026-12-09T12:48:55+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -34685,16 +36008,16 @@
       "title": "Banksy: Diese Albumcover sind heute unbezahlbar",
       "url": "https://www.musikexpress.de/banksy-albumcover-wert-3173329/",
       "tags": [
-        "News",
         "Features",
         "Musik",
-        "Streetart",
+        "News",
         "blur",
         "London",
         "Paris Hilton",
         "Bristol",
         "Die Simpsons",
-        "Banksy"
+        "Banksy",
+        "Streetart"
       ],
       "published": "2026-12-09T11:55:57+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -34767,8 +36090,8 @@
       "title": "Billie Eilish heute: Wie sie sich in zehn Jahren veränderte",
       "url": "https://www.musikexpress.de/billie-eilish-vanity-fair-interview-zehntes-jahr-3270465/",
       "tags": [
-        "Musik",
         "News",
+        "Musik",
         "Interview",
         "Vanity Fair",
         "Billie Eilish"
@@ -34811,10 +36134,10 @@
       "tags": [
         "Musik",
         "News",
-        "LudoWic",
         "Live",
         "Konzert",
-        "Berq"
+        "Berq",
+        "LudoWic"
       ],
       "published": "2026-12-09T11:00:36+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -34832,13 +36155,13 @@
       "title": "ARD-Publikum bekommt Horror-Schocker „The Substance“ serviert",
       "url": "https://www.musikexpress.de/ard-publikum-bekommt-horror-schocker-the-substance-serviert-3270449/",
       "tags": [
-        "Film und Serie",
         "News",
-        "ARD",
+        "Film und Serie",
         "Margaret Qualley",
         "„The Substance“",
         "Das Erste",
-        "Demi Moore"
+        "Demi Moore",
+        "ARD"
       ],
       "published": "2026-12-09T10:51:10+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -34923,11 +36246,11 @@
       "tags": [
         "News",
         "Musik",
-        "Herbert Grönemeyer",
-        "Hape Kerkeling",
         "Wahl",
         "Politik",
-        "kultur"
+        "kultur",
+        "Herbert Grönemeyer",
+        "Hape Kerkeling"
       ],
       "published": "2026-12-09T09:55:28+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -34999,15 +36322,15 @@
       "tags": [
         "Features",
         "Musik",
-        "Snoop Dogg",
-        "Lily Allen",
         "Def Leppard",
         "Musikfilme",
         "Roland Kaiser",
         "K-Pop: The Debut",
         "joni mitchell",
         "Fleetwood Mac",
-        "Scorpions"
+        "Scorpions",
+        "Snoop Dogg",
+        "Lily Allen"
       ],
       "published": "2026-12-09T09:16:58+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -35027,12 +36350,12 @@
       "tags": [
         "Film und Serie",
         "News",
-        "Tokio Hotel",
-        "wetten dass",
         "Wetten",
         "Bill Kaulitz",
         "tom kaulitz",
-        "Hazel Brugger"
+        "Hazel Brugger",
+        "Tokio Hotel",
+        "wetten dass"
       ],
       "published": "2026-12-09T09:01:11+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -39020,16 +40343,16 @@
       "title": "Weihnachts-Nummer-eins 2026: Bauernnchor fordert Wham! heraus",
       "url": "https://www.musikexpress.de/weihnachts-nummer-eins-2026-uk-charts-wham-elton-john-cmat-3270261/",
       "tags": [
-        "News",
         "Musik",
-        "Olivia Rodrigo",
+        "News",
         "CMAT",
         "elton john",
         "george michael",
         "Wham",
         "Charts",
         "Last Christmas",
-        "Weihnachtssongs"
+        "Weihnachtssongs",
+        "Olivia Rodrigo"
       ],
       "published": "2026-12-08T11:14:39+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -39132,11 +40455,11 @@
       "tags": [
         "News",
         "Musik",
-        "Bill Kaulitz",
-        "tom kaulitz",
         "Bettina Böttinger",
         "Tokio Hotel",
-        "wetten dass"
+        "wetten dass",
+        "Bill Kaulitz",
+        "tom kaulitz"
       ],
       "published": "2026-12-08T10:43:09+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -39178,12 +40501,12 @@
       "tags": [
         "News",
         "Musik",
-        "A.I. - Künstliche Intelligenz",
-        "A.I.",
         "Künstliche Intelligenz",
         "Krypto-Währung",
         "Kryptowährung",
-        "Lil Pump"
+        "Lil Pump",
+        "A.I. - Künstliche Intelligenz",
+        "A.I."
       ],
       "published": "2026-12-08T10:34:25+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
@@ -39311,10 +40634,10 @@
       "tags": [
         "News",
         "Musik",
-        "die toten hosen",
-        "Campino",
         "Konzert",
-        "Dublin"
+        "Dublin",
+        "die toten hosen",
+        "Campino"
       ],
       "published": "2026-12-08T09:45:46+00:00",
       "firstSeen": "2026-12-19T10:42:27.269578+00:00",
