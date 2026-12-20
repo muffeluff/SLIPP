@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T10:43:00.394912+00:00",
+  "updated": "2026-12-20T10:46:15.126778+00:00",
   "method": "Exact iTunes match; only individual verified review links are approved",
   "releases": [
     {
@@ -242,31 +242,6 @@
           "title": "Pharaoh Overlord – 7",
           "url": "https://thequietus.com/quietus-reviews/pharaoh-overlord-7-review/",
           "published": "2026-12-15T06:00:00+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Papillon de Nuit",
-      "title": "aporia",
-      "releaseDate": "2026-11-19",
-      "genre": "Alternative",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/7e/d6/6a7ed69b-d5c6-936a-fecc-eea0b892174e/artwork.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/aporia-single/6837039571?uo=4",
-      "catalogId": 6837039571,
-      "articles": [
-        {
-          "source": "Reflections of Darkness",
-          "sourceId": "reflectionsofdarkness.com",
-          "sourceType": "editorial",
-          "title": "CD Review: Papillon De Nuit - Aporia",
-          "url": "https://www.reflectionsofdarkness.com/artists-p-t/24817-cd-review-papillon-de-nuit-aporia",
-          "published": "2026-12-14T19:13:36+00:00",
           "kind": "review",
           "verified": true,
           "verification": "editorial-feed-match"
