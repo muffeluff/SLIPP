@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:10:54.616803+00:00",
+  "updated": "2026-12-21T05:11:25.662653+00:00",
   "date": "2026-12-18",
   "coverage": {
     "Indie": {
@@ -302,6 +302,17 @@
           "title": "Knife – Into Your Nightmare (Napalm)",
           "url": "https://deadrhetoric.com/reviews/knife-into-your-nightmare-napalm/",
           "published": "2026-12-11",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        },
+        {
+          "source": "The Midlands Rocks",
+          "sourceId": "themidlandsrocks.co.uk",
+          "sourceType": "editorial",
+          "title": "Knife – Into Your Nightmare",
+          "url": "https://themidlandsrocks.co.uk/knife-into-your-nightmare/",
+          "published": "2026-12-17",
           "kind": "review",
           "verified": true,
           "verification": "editorial-page-checked"
