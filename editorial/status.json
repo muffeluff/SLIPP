@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-20T10:45:40.526367+00:00",
-  "total": 4526,
-  "candidates": 87,
+  "updated": "2026-12-21T12:54:18.939397+00:00",
+  "total": 4718,
+  "candidates": 85,
   "sources": [
     {
       "id": "pitchfork.com",
@@ -40,8 +40,8 @@
     },
     {
       "id": "kerrang.com",
-      "count": 1,
-      "status": "ok"
+      "count": 0,
+      "status": "no_feed"
     },
     {
       "id": "loudersound.com",
@@ -245,8 +245,8 @@
     },
     {
       "id": "idieyoudie.com",
-      "count": 0,
-      "status": "no_feed"
+      "count": 10,
+      "status": "ok"
     },
     {
       "id": "peoplebelarabi.com",
@@ -270,8 +270,8 @@
     },
     {
       "id": "metal1.info",
-      "count": 0,
-      "status": "no_feed"
+      "count": 63,
+      "status": "ok"
     },
     {
       "id": "devolutionmagazine.co.uk",
@@ -280,6 +280,26 @@
     },
     {
       "id": "deadrhetoric.com",
+      "count": 10,
+      "status": "ok"
+    },
+    {
+      "id": "sueddeutsche.de",
+      "count": 0,
+      "status": "no_feed"
+    },
+    {
+      "id": "cleanmusicmag.com",
+      "count": 0,
+      "status": "no_feed"
+    },
+    {
+      "id": "mix1.de",
+      "count": 0,
+      "status": "no_feed"
+    },
+    {
+      "id": "themidlandsrocks.co.uk",
       "count": 10,
       "status": "ok"
     },
