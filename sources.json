@@ -847,6 +847,48 @@
       "status": "pending_test",
       "type": "editorial",
       "lastChecked": null
+    },
+    {
+      "id": "sueddeutsche.de",
+      "name": "Süddeutsche Zeitung",
+      "website": "https://www.sueddeutsche.de/",
+      "genres": [
+        "Hip-hop"
+      ],
+      "rssCandidates": [],
+      "reviewUrl": null,
+      "status": "pending_test",
+      "type": "editorial",
+      "lastChecked": null
+    },
+    {
+      "id": "cleanmusicmag.com",
+      "name": "CLEAN Music Mag",
+      "website": "https://cleanmusicmag.com/",
+      "genres": [
+        "Pop",
+        "R&B",
+        "Elektronisk"
+      ],
+      "rssCandidates": [],
+      "reviewUrl": null,
+      "status": "pending_test",
+      "type": "editorial",
+      "lastChecked": null
+    },
+    {
+      "id": "mix1.de",
+      "name": "mix1",
+      "website": "https://www.mix1.de/",
+      "genres": [
+        "Pop",
+        "Country"
+      ],
+      "rssCandidates": [],
+      "reviewUrl": null,
+      "status": "pending_test",
+      "type": "editorial",
+      "lastChecked": null
     }
   ]
 }
