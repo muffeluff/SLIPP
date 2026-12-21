@@ -76,6 +76,17 @@
           "kind": "review",
           "verified": true,
           "verification": "editorial-page-checked"
+        },
+        {
+          "source": "Süddeutsche Zeitung",
+          "sourceId": "sueddeutsche.de",
+          "sourceType": "editorial",
+          "title": "Neue Alben von Haftbefehl: „Und bei der nächsten Line ist vorbei …“",
+          "url": "https://www.sueddeutsche.de/kultur/haftbefehl-neue-alben-licht-gottlos-kokain-li.3598214",
+          "published": "2026-12-18",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
         }
       ]
     },
@@ -102,6 +113,17 @@
           "sourceType": "editorial",
           "title": "Vor Kraft strotzend, erschöpft nuschelnd: So klingen Haftbefehls Überraschungsalben",
           "url": "https://www.rnd.de/kultur/neue-alben-von-rapper-haftbefehl-vor-kraft-strotzend-erschoepft-nuschelnd-JBKKTO4VQFHNNCB2YVTX6VHQM4.html",
+          "published": "2026-12-18",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        },
+        {
+          "source": "Süddeutsche Zeitung",
+          "sourceId": "sueddeutsche.de",
+          "sourceType": "editorial",
+          "title": "Neue Alben von Haftbefehl: „Und bei der nächsten Line ist vorbei …“",
+          "url": "https://www.sueddeutsche.de/kultur/haftbefehl-neue-alben-licht-gottlos-kokain-li.3598214",
           "published": "2026-12-18",
           "kind": "review",
           "verified": true,
@@ -155,6 +177,44 @@
           "title": "Knife – Into Your Nightmare (Napalm)",
           "url": "https://deadrhetoric.com/reviews/knife-into-your-nightmare-napalm/",
           "published": "2026-12-11",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        }
+      ]
+    },
+    {
+      "artist": "Madonna, KAYTRANADA",
+      "title": "School (KAYTRANADA Remix)",
+      "format": "single",
+      "releaseDate": "2026-12-18",
+      "articles": [
+        {
+          "source": "CLEAN",
+          "sourceId": "cleanmusicmag.com",
+          "sourceType": "editorial",
+          "title": "Madonna, Kaytranada ‘School’",
+          "url": "https://cleanmusicmag.com/article.php?slug=madonna-kaytranada-school",
+          "published": "2026-12-18",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        }
+      ]
+    },
+    {
+      "artist": "Roland Kaiser",
+      "title": "Weiter",
+      "format": "single",
+      "releaseDate": "2026-12-18",
+      "articles": [
+        {
+          "source": "mix1",
+          "sourceId": "mix1.de",
+          "sourceType": "editorial",
+          "title": "Roland Kaiser – „Weiter“: Song über Zweifel und neue Wege",
+          "url": "https://www.mix1.de/music/roland-kaiser/weiter/",
+          "published": "2026-12-18",
           "kind": "review",
           "verified": true,
           "verification": "editorial-page-checked"
