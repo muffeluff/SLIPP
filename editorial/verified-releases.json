@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-20T10:46:15.126778+00:00",
+  "updated": "2026-12-21T12:54:46.485597+00:00",
   "method": "Exact iTunes match; only individual verified review links are approved",
   "releases": [
+    {
+      "artist": "Knife",
+      "title": "Into Your Nightmare",
+      "releaseDate": "2026-12-18",
+      "genre": "Metal",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/65/b1/ed65b179-fc82-dbcd-4f11-a6f96672f442/810226381070.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/into-your-nightmare/6809503527?uo=4",
+      "catalogId": 6809503527,
+      "articles": [
+        {
+          "source": "The Midlands Rocks",
+          "sourceId": "themidlandsrocks.co.uk",
+          "sourceType": "editorial",
+          "title": "Knife – Into Your Nightmare",
+          "url": "https://themidlandsrocks.co.uk/knife-into-your-nightmare/",
+          "published": "2026-12-17T08:45:45+00:00",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
+        },
+        {
+          "source": "Angry Metal Guy",
+          "sourceId": "angrymetalguy.com",
+          "sourceType": "editorial",
+          "title": "Knife – Into Your Nightmare Review",
+          "url": "https://www.angrymetalguy.com/knife-into-your-nightmare-review/",
+          "published": "2026-12-15T16:09:53+00:00",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
+        }
+      ],
+      "editorialVerification": "verified",
+      "independentSourceCount": 2
+    },
     {
       "artist": "Neuroticfish",
       "title": "Disorder",
@@ -19,31 +55,6 @@
           "title": "CD Review: Neuroticfish - Disorder",
           "url": "https://www.reflectionsofdarkness.com/artists-k-o/24835-cd-review-neuroticfish-disorder",
           "published": "2026-12-17T12:56:06+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Knife",
-      "title": "Into Your Nightmare",
-      "releaseDate": "2026-12-18",
-      "genre": "Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/65/b1/ed65b179-fc82-dbcd-4f11-a6f96672f442/810226381070.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/into-your-nightmare/6809503527?uo=4",
-      "catalogId": 6809503527,
-      "articles": [
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "Knife – Into Your Nightmare Review",
-          "url": "https://www.angrymetalguy.com/knife-into-your-nightmare-review/",
-          "published": "2026-12-15T16:09:53+00:00",
           "kind": "review",
           "verified": true,
           "verification": "editorial-feed-match"
@@ -151,6 +162,31 @@
       "independentSourceCount": 1
     },
     {
+      "artist": "Gloria Yehilevsky",
+      "title": "G M?R",
+      "releaseDate": "2026-12-10",
+      "genre": "Jazz",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/4b/41/e64b415d-ee19-0035-9432-30a438b69e4b/885000882142.png/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/g-m-r/6831838426?uo=4",
+      "catalogId": 6831838426,
+      "articles": [
+        {
+          "source": "London Jazz News",
+          "sourceId": "londonjazznews.com",
+          "sourceType": "editorial",
+          "title": "Gloria Yehilevsky – ‘G M? R’",
+          "url": "https://ukjazznews.com/gloria-yehilevsky-g-m-r/",
+          "published": "2026-12-20T15:55:16+00:00",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
+        }
+      ],
+      "editorialVerification": "verified",
+      "independentSourceCount": 1
+    },
+    {
       "artist": "Mayo Thompson",
       "title": "Quiet Days in Cliché",
       "releaseDate": "2026-12-04",
@@ -201,6 +237,31 @@
       "independentSourceCount": 1
     },
     {
+      "artist": "Kemialliset Ystävät",
+      "title": "Joskussaaret",
+      "releaseDate": "2026-11-27",
+      "genre": "Electronic",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/4c/b0/d54cb089-55ec-0b0d-9326-b4f45bc1453a/859749714156_cover.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/joskussaaret/6827888347?uo=4",
+      "catalogId": 6827888347,
+      "articles": [
+        {
+          "source": "The Quietus",
+          "sourceId": "thequietus.com",
+          "sourceType": "editorial",
+          "title": "Kemialliset Ystävät – Joskussaaret",
+          "url": "https://thequietus.com/quietus-reviews/kemialliset-ystavat-joskussaaret-review/",
+          "published": "2026-12-21T09:00:00+00:00",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
+        }
+      ],
+      "editorialVerification": "verified",
+      "independentSourceCount": 1
+    },
+    {
       "artist": "NikNak",
       "title": "Azul",
       "releaseDate": "2026-11-27",
@@ -217,31 +278,6 @@
           "title": "NikNak – Azul",
           "url": "https://thequietus.com/quietus-reviews/niknak-azul/",
           "published": "2026-12-17T09:44:00+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Pharaoh Overlord",
-      "title": "7",
-      "releaseDate": "2026-11-20",
-      "genre": "Rock",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/41/e1/3841e1aa-815b-8ef4-8f0a-3ea8301216c0/17151.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/7/6804660032?uo=4",
-      "catalogId": 6804660032,
-      "articles": [
-        {
-          "source": "The Quietus",
-          "sourceId": "thequietus.com",
-          "sourceType": "editorial",
-          "title": "Pharaoh Overlord – 7",
-          "url": "https://thequietus.com/quietus-reviews/pharaoh-overlord-7-review/",
-          "published": "2026-12-15T06:00:00+00:00",
           "kind": "review",
           "verified": true,
           "verification": "editorial-feed-match"
