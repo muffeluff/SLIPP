@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:04:20.345684+00:00",
+  "updated": "2026-12-21T13:27:54.411240+00:00",
   "releaseDate": "2026-12-18",
   "windowStart": "2026-12-12",
   "genres": {
@@ -11,15 +11,15 @@
         "url": "https://music.apple.com/fr/album/fml-ep/6843054437?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/bb/73/f9bb73a0-2560-4bdc-c293-6141b8ed73e8/7333613312042.jpg/170x170bb.png",
-        "rank": 4,
+        "rank": 5,
         "country": "fr",
         "signals": {
-          "fr": 97
+          "fr": 96
         },
         "ranking": {
-          "iTunes": 13.968
+          "iTunes": 13.824
         },
-        "score": 13.968,
+        "score": 13.824,
         "articles": []
       },
       {
@@ -29,15 +29,15 @@
         "url": "https://music.apple.com/gb/album/the-taillight-suite-pt-2/6847378596?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/1f/83/431f83f2-04ef-2cc7-1b69-447529ed26fd/artwork.jpg/170x170bb.png",
-        "rank": 9,
+        "rank": 10,
         "country": "gb",
         "signals": {
-          "gb": 92
+          "gb": 91
         },
         "ranking": {
-          "iTunes": 13.248
+          "iTunes": 13.104
         },
-        "score": 13.248,
+        "score": 13.104,
         "articles": []
       }
     ],
@@ -68,15 +68,15 @@
         "url": "https://music.apple.com/de/album/conspiracy-1712/6843840380?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/26/47/852647fc-1357-cd52-5677-8eefb9a5bf4e/artwork.jpg/170x170bb.png",
-        "rank": 2,
+        "rank": 3,
         "country": "de",
         "signals": {
-          "de": 99
+          "de": 98
         },
         "ranking": {
-          "iTunes": 14.256
+          "iTunes": 14.112
         },
-        "score": 14.256,
+        "score": 14.112,
         "articles": []
       },
       {
@@ -86,15 +86,15 @@
         "url": "https://music.apple.com/us/album/hospice-space-pt-1-in-the-beginning/6849561675?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/33/15/af331524-7f7b-a451-135a-d449575db897/artwork.jpg/170x170bb.png",
-        "rank": 4,
+        "rank": 5,
         "country": "us",
         "signals": {
-          "us": 97
+          "us": 96
         },
         "ranking": {
-          "iTunes": 13.968
+          "iTunes": 13.824
         },
-        "score": 13.968,
+        "score": 13.824,
         "articles": []
       },
       {
@@ -104,15 +104,15 @@
         "url": "https://music.apple.com/de/album/time-to-get-livelee-ep/6824732723?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/d9/80/8ad9805d-dcc3-bf24-fe5d-5457526dbb50/8721569931414_cover.jpg/170x170bb.png",
-        "rank": 6,
+        "rank": 7,
         "country": "de",
         "signals": {
-          "de": 95
+          "de": 94
         },
         "ranking": {
-          "iTunes": 13.68
+          "iTunes": 13.536
         },
-        "score": 13.68,
+        "score": 13.536,
         "articles": []
       }
     ],
@@ -124,39 +124,38 @@
         "url": "https://music.apple.com/us/album/gods-hand/6843185003?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/2c/cc/a72cccbe-9a08-96ad-e7db-87a9d031fad1/artwork.jpg/170x170bb.png",
-        "rank": 1,
+        "rank": 2,
         "country": "us",
         "signals": {
-          "us": 100,
+          "us": 99,
           "gb": 100,
-          "de": 100,
-          "jp": 99,
-          "au": 91
+          "de": 98,
+          "jp": 95,
+          "au": 84
         },
         "ranking": {
-          "iTunes": 19.86
+          "iTunes": 19.664
         },
-        "score": 19.86,
+        "score": 19.664,
         "articles": []
       },
       {
         "artist": "Various Artists",
         "title": "Bedrock Collection 2026",
         "releaseDate": "2026-12-18",
-        "url": "https://music.apple.com/us/album/bedrock-collection-2026/6835553324?uo=2",
+        "url": "https://music.apple.com/gb/album/bedrock-collection-2026/6835553324?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/b8/a8/d6b8a800-cb0a-b76b-c0a0-3beb7e8f1672/cover.jpg/170x170bb.png",
-        "rank": 86,
-        "country": "us",
+        "rank": 37,
+        "country": "gb",
         "signals": {
-          "us": 15,
-          "gb": 93,
+          "gb": 64,
           "se": 100
         },
         "ranking": {
-          "iTunes": 15.912
+          "iTunes": 15.296
         },
-        "score": 15.912,
+        "score": 15.296,
         "articles": []
       },
       {
@@ -166,15 +165,33 @@
         "url": "https://music.apple.com/au/album/the-nine-realms/6843333900?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/b6/e6/f0b6e6c5-7c32-3802-6493-ecef614c4f43/artwork.jpg/170x170bb.png",
-        "rank": 2,
+        "rank": 7,
         "country": "au",
         "signals": {
-          "au": 99
+          "au": 94
         },
         "ranking": {
-          "iTunes": 14.256
+          "iTunes": 13.536
         },
-        "score": 14.256,
+        "score": 13.536,
+        "articles": []
+      },
+      {
+        "artist": "Brennan",
+        "title": "Limo Trax Brennan - EP",
+        "releaseDate": "2026-12-18",
+        "url": "https://music.apple.com/gb/album/limo-trax-brennan-ep/6841443594?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/12/44/ed/1244edad-ba12-591e-e328-dca53290de90/ltrax08l.jpg/170x170bb.png",
+        "rank": 8,
+        "country": "gb",
+        "signals": {
+          "gb": 93
+        },
+        "ranking": {
+          "iTunes": 13.392
+        },
+        "score": 13.392,
         "articles": []
       },
       {
@@ -184,33 +201,15 @@
         "url": "https://music.apple.com/au/album/blue/6848886773?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/8a/6d/308a6d59-87c2-fe9a-cb69-69932347404e/artwork.jpg/170x170bb.png",
-        "rank": 6,
+        "rank": 13,
         "country": "au",
         "signals": {
-          "au": 95
+          "au": 88
         },
         "ranking": {
-          "iTunes": 13.68
+          "iTunes": 12.672
         },
-        "score": 13.68,
-        "articles": []
-      },
-      {
-        "artist": "maso",
-        "title": "SINGING FISH",
-        "releaseDate": "2026-12-15",
-        "url": "https://music.apple.com/jp/album/singing-fish/6847932519?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/c6/d5/aac6d514-7e87-b2ba-151c-09ee36de1402/artwork.jpg/170x170bb.png",
-        "rank": 9,
-        "country": "jp",
-        "signals": {
-          "jp": 92
-        },
-        "ranking": {
-          "iTunes": 13.248
-        },
-        "score": 13.248,
+        "score": 12.672,
         "articles": []
       }
     ],
@@ -222,16 +221,16 @@
         "url": "https://music.apple.com/gb/album/farlands-ep/6841314123?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/2a/b9/da2ab9a9-3375-c80d-ff56-27359f32c912/823375606369_Cover.jpg/170x170bb.png",
-        "rank": 3,
+        "rank": 12,
         "country": "gb",
         "signals": {
-          "gb": 98,
-          "de": 100
+          "gb": 89,
+          "de": 99
         },
         "ranking": {
-          "iTunes": 15.772
+          "iTunes": 15.502
         },
-        "score": 15.772,
+        "score": 15.502,
         "articles": []
       },
       {
@@ -241,34 +240,16 @@
         "url": "https://music.apple.com/us/album/dom-benny-l-ep/6844041997?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/d1/c1/31d1c194-3d2a-534b-691d-7e2c2266e93d/5063817018212_cover.jpg/170x170bb.png",
-        "rank": 3,
+        "rank": 5,
         "country": "us",
         "signals": {
-          "us": 98,
-          "gb": 88
+          "us": 96,
+          "gb": 79
         },
         "ranking": {
-          "iTunes": 15.344
+          "iTunes": 14.93
         },
-        "score": 15.344,
-        "articles": []
-      },
-      {
-        "artist": "Reviver",
-        "title": "Leap of Faith",
-        "releaseDate": "2026-12-18",
-        "url": "https://music.apple.com/gb/album/leap-of-faith/6843990317?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/2a/40/5f2a40d2-8841-97c7-3872-aaa10bfedf36/5063817018199_cover.jpg/170x170bb.png",
-        "rank": 1,
-        "country": "gb",
-        "signals": {
-          "gb": 100
-        },
-        "ranking": {
-          "iTunes": 14.4
-        },
-        "score": 14.4,
+        "score": 14.93,
         "articles": []
       },
       {
@@ -290,21 +271,39 @@
         "articles": []
       },
       {
+        "artist": "Reviver",
+        "title": "Leap of Faith",
+        "releaseDate": "2026-12-18",
+        "url": "https://music.apple.com/gb/album/leap-of-faith/6843990317?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/2a/40/5f2a40d2-8841-97c7-3872-aaa10bfedf36/5063817018199_cover.jpg/170x170bb.png",
+        "rank": 10,
+        "country": "gb",
+        "signals": {
+          "gb": 91
+        },
+        "ranking": {
+          "iTunes": 13.104
+        },
+        "score": 13.104,
+        "articles": []
+      },
+      {
         "artist": "Chronicle",
         "title": "Inner Life - EP",
         "releaseDate": "2026-12-18",
         "url": "https://music.apple.com/gb/album/inner-life-ep/6843989415?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/fc/72/89fc7250-7a56-0bc8-1835-d118838c9f35/5063817018205_cover.jpg/170x170bb.png",
-        "rank": 2,
+        "rank": 11,
         "country": "gb",
         "signals": {
-          "gb": 99
+          "gb": 90
         },
         "ranking": {
-          "iTunes": 14.256
+          "iTunes": 12.96
         },
-        "score": 14.256,
+        "score": 12.96,
         "articles": []
       }
     ],
@@ -328,75 +327,75 @@
         "articles": []
       },
       {
+        "artist": "M.philips.",
+        "title": "Something in Mind",
+        "releaseDate": "2026-12-18",
+        "url": "https://music.apple.com/fr/album/something-in-mind/6842962238?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/8d/dd/508ddd0e-7e7c-2e44-f163-7adf27fe3458/cover.jpg/170x170bb.png",
+        "rank": 4,
+        "country": "fr",
+        "signals": {
+          "fr": 97
+        },
+        "ranking": {
+          "iTunes": 13.968
+        },
+        "score": 13.968,
+        "articles": []
+      },
+      {
+        "artist": "Slam",
+        "title": "Origins EP - EP",
+        "releaseDate": "2026-12-18",
+        "url": "https://music.apple.com/gb/album/origins-ep-ep/6842467018?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2c/24/3c/2c243cd4-be0b-dfc6-d6a1-cc968ca21dc2/0502485670414_cover.jpg/170x170bb.png",
+        "rank": 10,
+        "country": "gb",
+        "signals": {
+          "gb": 91
+        },
+        "ranking": {
+          "iTunes": 13.104
+        },
+        "score": 13.104,
+        "articles": []
+      },
+      {
         "artist": "Tripmastaz",
         "title": "Fly Intergalactic Gangsta Schitt",
         "releaseDate": "2026-12-14",
         "url": "https://music.apple.com/jp/album/fly-intergalactic-gangsta-schitt/6833021038?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/45/36/284536d1-a7e2-1f64-cf17-27e321bae1dc/4070209016351_3000.jpg/170x170bb.png",
-        "rank": 6,
+        "rank": 11,
         "country": "jp",
         "signals": {
-          "jp": 95
+          "jp": 90
         },
         "ranking": {
-          "iTunes": 13.68
+          "iTunes": 12.96
         },
-        "score": 13.68,
+        "score": 12.96,
         "articles": []
       },
       {
-        "artist": "HUJUS & LUAR",
-        "title": "Vulged Records Dual Series 011 - EP",
+        "artist": "Cam Lasky",
+        "title": "THE UNWORTHY pt.3 - EP",
         "releaseDate": "2026-12-18",
-        "url": "https://music.apple.com/de/album/vulged-records-dual-series-011-ep/6844203360?uo=2",
+        "url": "https://music.apple.com/us/album/the-unworthy-pt-3-ep/6842480979?uo=2",
         "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/b4/29/3bb429c6-b58c-b8de-6e4a-6199303a832c/8721741163824.png/170x170bb.png",
-        "rank": 20,
-        "country": "de",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/43/29/5e432972-78f0-53d2-f184-d9db25f4be2d/cover.jpg/170x170bb.png",
+        "rank": 19,
+        "country": "us",
         "signals": {
-          "de": 81
+          "us": 82
         },
         "ranking": {
-          "iTunes": 11.664
+          "iTunes": 11.808
         },
-        "score": 11.664,
-        "articles": []
-      },
-      {
-        "artist": "Alexander Kowalski",
-        "title": "Selections",
-        "releaseDate": "2026-12-18",
-        "url": "https://music.apple.com/de/album/selections/6839751569?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fe/42/33/fe42333c-c155-d459-6cb4-877316b3c827/cover.jpg/170x170bb.png",
-        "rank": 21,
-        "country": "de",
-        "signals": {
-          "de": 80
-        },
-        "ranking": {
-          "iTunes": 11.52
-        },
-        "score": 11.52,
-        "articles": []
-      },
-      {
-        "artist": "Verschiedene Interpret:innen",
-        "title": "Collage 11",
-        "releaseDate": "2026-12-18",
-        "url": "https://music.apple.com/de/album/collage-11/6830646119?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/fa/1d/7afa1d28-aa76-8e66-2588-d6878c2efcd0/4069472017301_3000.jpg/170x170bb.png",
-        "rank": 23,
-        "country": "de",
-        "signals": {
-          "de": 78
-        },
-        "ranking": {
-          "iTunes": 11.232
-        },
-        "score": 11.232,
+        "score": 11.808,
         "articles": []
       }
     ],
@@ -408,17 +407,53 @@
         "url": "https://music.apple.com/us/album/anjunabeats-the-yearbook-2026-dj-mix/6839135995?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/ac/f8/39acf87a-c052-b1cc-0c8e-a8c655eabc2f/5039061299097.png/170x170bb.png",
-        "rank": 6,
+        "rank": 29,
         "country": "us",
         "signals": {
-          "us": 95,
-          "gb": 29,
+          "us": 72,
+          "gb": 99,
           "au": 99
         },
         "ranking": {
-          "iTunes": 15.992
+          "iTunes": 16.65
         },
-        "score": 15.992,
+        "score": 16.65,
+        "articles": []
+      },
+      {
+        "artist": "Various Artists",
+        "title": "Suanda Music 2026 – the Highlights",
+        "releaseDate": "2026-12-18",
+        "url": "https://music.apple.com/gb/album/suanda-music-2026-the-highlights/6845150595?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/36/85/1e36850a-7868-2d5a-9c0f-420b40e1e965/cover.jpg/170x170bb.png",
+        "rank": 7,
+        "country": "gb",
+        "signals": {
+          "gb": 94
+        },
+        "ranking": {
+          "iTunes": 13.536
+        },
+        "score": 13.536,
+        "articles": []
+      },
+      {
+        "artist": "Various Artists",
+        "title": "Revealed Recordings - Friends of a State of Trance, Vol. 15 (DJ Mix)",
+        "releaseDate": "2026-12-18",
+        "url": "https://music.apple.com/gb/album/revealed-recordings-friends-of-a-state-of-trance/6833055850?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/04/dc/a204dc94-ce91-bb4d-6db2-91d29414a97f/8718522636134.png/170x170bb.png",
+        "rank": 8,
+        "country": "gb",
+        "signals": {
+          "gb": 93
+        },
+        "ranking": {
+          "iTunes": 13.392
+        },
+        "score": 13.392,
         "articles": []
       },
       {
@@ -428,16 +463,16 @@
         "url": "https://music.apple.com/us/album/eurobeat-edm-banger-vol-6-velvet-turbo/6847113714?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/3f/83/033f8396-18fd-dceb-8fc8-d3b89e3337e0/4550797660599_cover.jpg/170x170bb.png",
-        "rank": 64,
+        "rank": 88,
         "country": "us",
         "signals": {
-          "us": 37,
-          "jp": 91
+          "us": 13,
+          "jp": 83
         },
         "ranking": {
-          "iTunes": 13.622
+          "iTunes": 12.134
         },
-        "score": 13.622,
+        "score": 12.134,
         "articles": []
       },
       {
@@ -447,24 +482,6 @@
         "url": "https://music.apple.com/de/album/anjunabeats-the-yearbook-2026-dj-mix/6839135995?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/ac/f8/39acf87a-c052-b1cc-0c8e-a8c655eabc2f/5039061299097.png/170x170bb.png",
-        "rank": 17,
-        "country": "de",
-        "signals": {
-          "de": 84
-        },
-        "ranking": {
-          "iTunes": 12.096
-        },
-        "score": 12.096,
-        "articles": []
-      },
-      {
-        "artist": "T-78",
-        "title": "Tektones #19 (Selected by T78)",
-        "releaseDate": "2026-12-18",
-        "url": "https://music.apple.com/de/album/tektones-19-selected-by-t78/6841640744?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/8d/70/d58d707e-6479-2acb-931b-f1e668a8bc43/cover.jpg/170x170bb.png",
         "rank": 24,
         "country": "de",
         "signals": {
@@ -479,21 +496,39 @@
     ],
     "Ambient": [
       {
+        "artist": "Miracle Tones",
+        "title": "741 Hz Cortisol Detox",
+        "releaseDate": "2026-12-18",
+        "url": "https://music.apple.com/us/album/741-hz-cortisol-detox/6842869622?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/de/1d/a2de1d86-b0d5-80f6-63c5-fcb5602c5b60/196875066538.jpg/170x170bb.png",
+        "rank": 29,
+        "country": "us",
+        "signals": {
+          "us": 72
+        },
+        "ranking": {
+          "iTunes": 10.368
+        },
+        "score": 10.368,
+        "articles": []
+      },
+      {
         "artist": "Corona Barathri",
         "title": "Immersio in Caliginem",
         "releaseDate": "2026-12-18",
         "url": "https://music.apple.com/us/album/immersio-in-caliginem/6848243117?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/2a/05/d42a0536-58bc-5ed8-cd1e-9e24a1d91519/711641588542.jpg/170x170bb.png",
-        "rank": 35,
+        "rank": 62,
         "country": "us",
         "signals": {
-          "us": 66
+          "us": 39
         },
         "ranking": {
-          "iTunes": 9.504
+          "iTunes": 5.616
         },
-        "score": 9.504,
+        "score": 5.616,
         "articles": []
       },
       {
@@ -503,15 +538,15 @@
         "url": "https://music.apple.com/us/album/art-eries/6841572506?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/89/25/bf892592-4b07-0a1b-298a-2d0f09920a3c/5905802845345.jpg/170x170bb.png",
-        "rank": 36,
+        "rank": 63,
         "country": "us",
         "signals": {
-          "us": 65
+          "us": 38
         },
         "ranking": {
-          "iTunes": 9.36
+          "iTunes": 5.472
         },
-        "score": 9.36,
+        "score": 5.472,
         "articles": []
       },
       {
@@ -521,15 +556,15 @@
         "url": "https://music.apple.com/us/album/malincolia/6817412713?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/0a/bd/0e0abd5e-ec1f-a336-a695-c2eac6f9a3bd/3663729475633_cover.jpg/170x170bb.png",
-        "rank": 64,
+        "rank": 91,
         "country": "us",
         "signals": {
-          "us": 37
+          "us": 10
         },
         "ranking": {
-          "iTunes": 5.328
+          "iTunes": 1.44
         },
-        "score": 5.328,
+        "score": 1.44,
         "articles": []
       }
     ],
@@ -541,16 +576,16 @@
         "url": "https://music.apple.com/us/album/caf%C3%A9-del-mar-ibiza-chillout-mix-ix-dj-mix/6844773779?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0d/cc/13/0dcc13ff-e4ac-46c7-6b5b-c0a97838b4e6/8721741182979.png/170x170bb.png",
-        "rank": 40,
+        "rank": 50,
         "country": "us",
         "signals": {
-          "us": 61,
-          "de": 95
+          "us": 51,
+          "de": 92
         },
         "ranking": {
-          "iTunes": 14.534
+          "iTunes": 13.962
         },
-        "score": 14.534,
+        "score": 13.962,
         "articles": []
       },
       {
@@ -560,15 +595,15 @@
         "url": "https://music.apple.com/jp/album/anjunachill-the-yearbook-2026/6839719997?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/4f/88/1b4f881b-2f56-4b0d-a819-5ac54f25abf9/5039061299493.png/170x170bb.png",
-        "rank": 6,
+        "rank": 7,
         "country": "jp",
         "signals": {
-          "jp": 95
+          "jp": 94
         },
         "ranking": {
-          "iTunes": 13.68
+          "iTunes": 13.536
         },
-        "score": 13.68,
+        "score": 13.536,
         "articles": []
       },
       {
@@ -578,15 +613,15 @@
         "url": "https://music.apple.com/de/album/anjunachill-the-yearbook-2026/6839719997?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/4f/88/1b4f881b-2f56-4b0d-a819-5ac54f25abf9/5039061299493.png/170x170bb.png",
-        "rank": 7,
+        "rank": 10,
         "country": "de",
         "signals": {
-          "de": 94
+          "de": 91
         },
         "ranking": {
-          "iTunes": 13.536
+          "iTunes": 13.104
         },
-        "score": 13.536,
+        "score": 13.104,
         "articles": []
       },
       {
@@ -596,15 +631,15 @@
         "url": "https://music.apple.com/us/album/motionless-ep/6821954563?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/01/4d/ba014d7e-cffc-c415-d84b-21a381dae2df/00_Cover_Art.jpg/170x170bb.png",
-        "rank": 20,
+        "rank": 31,
         "country": "us",
         "signals": {
-          "us": 81
+          "us": 70
         },
         "ranking": {
-          "iTunes": 11.664
+          "iTunes": 10.08
         },
-        "score": 11.664,
+        "score": 10.08,
         "articles": []
       },
       {
@@ -614,15 +649,15 @@
         "url": "https://music.apple.com/us/album/the-horizon-of-possibility/6849184802?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/16/78/1a167811-b403-490f-64d4-903a4418ac28/artwork.jpg/170x170bb.png",
-        "rank": 39,
+        "rank": 49,
         "country": "us",
         "signals": {
-          "us": 62
+          "us": 52
         },
         "ranking": {
-          "iTunes": 8.928
+          "iTunes": 7.488
         },
-        "score": 8.928,
+        "score": 7.488,
         "articles": []
       }
     ],
@@ -634,16 +669,16 @@
         "url": "https://music.apple.com/us/album/street-legends/6845711887?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/90/f2/59/90f259b7-a030-ebf0-6825-ee978ee7cd00/artwork.jpg/170x170bb.png",
-        "rank": 13,
+        "rank": 10,
         "country": "us",
         "signals": {
-          "us": 88,
-          "de": 88
+          "us": 91,
+          "de": 81
         },
         "ranking": {
-          "iTunes": 13.904
+          "iTunes": 14.238
         },
-        "score": 13.904,
+        "score": 14.238,
         "articles": []
       },
       {
@@ -653,16 +688,16 @@
         "url": "https://music.apple.com/gb/album/borough-ghoul/6825752275?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/c0/ce/8dc0ce94-99b8-d21a-a9e0-edd3c5362a59/artwork.jpg/170x170bb.png",
-        "rank": 14,
+        "rank": 25,
         "country": "gb",
         "signals": {
-          "gb": 87,
-          "de": 87
+          "gb": 76,
+          "de": 80
         },
         "ranking": {
-          "iTunes": 13.746
+          "iTunes": 12.584
         },
-        "score": 13.746,
+        "score": 12.584,
         "articles": []
       },
       {
@@ -672,15 +707,15 @@
         "url": "https://music.apple.com/jp/album/rivages/6828009720?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/c7/77/9fc77789-99e1-c61d-d6e8-b94912cc16a3/cover.jpg/170x170bb.png",
-        "rank": 30,
+        "rank": 35,
         "country": "jp",
         "signals": {
-          "jp": 71
+          "jp": 66
         },
         "ranking": {
-          "iTunes": 10.224
+          "iTunes": 9.504
         },
-        "score": 10.224,
+        "score": 9.504,
         "articles": []
       },
       {
@@ -690,15 +725,15 @@
         "url": "https://music.apple.com/us/album/a-m/6838558695?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/ea/0e/44ea0e51-422a-dd2a-6ccd-60b05673711f/7333613059718.jpg/170x170bb.png",
-        "rank": 40,
+        "rank": 63,
         "country": "us",
         "signals": {
-          "us": 61
+          "us": 38
         },
         "ranking": {
-          "iTunes": 8.784
+          "iTunes": 5.472
         },
-        "score": 8.784,
+        "score": 5.472,
         "articles": []
       }
     ],
@@ -728,7 +763,7 @@
     },
     "House": {
       "successfulCharts": 8,
-      "eligible": 21,
+      "eligible": 23,
       "selected": 5,
       "matched": 0
     },
@@ -740,20 +775,20 @@
     },
     "Techno": {
       "successfulCharts": 8,
-      "eligible": 7,
+      "eligible": 10,
       "selected": 5,
       "matched": 0
     },
     "Trance": {
       "successfulCharts": 8,
-      "eligible": 4,
-      "selected": 4,
+      "eligible": 6,
+      "selected": 5,
       "matched": 0
     },
     "Ambient": {
       "successfulCharts": 8,
-      "eligible": 3,
-      "selected": 3,
+      "eligible": 4,
+      "selected": 4,
       "matched": 0
     },
     "Downtempo": {
