@@ -180,6 +180,17 @@
           "kind": "review",
           "verified": true,
           "verification": "editorial-page-checked"
+        },
+        {
+          "source": "The Midlands Rocks",
+          "sourceId": "themidlandsrocks.co.uk",
+          "sourceType": "editorial",
+          "title": "Knife – Into Your Nightmare",
+          "url": "https://themidlandsrocks.co.uk/knife-into-your-nightmare/",
+          "published": "2026-12-17",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
         }
       ]
     },
