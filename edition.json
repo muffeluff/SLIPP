@@ -85,24 +85,17 @@
               {
                 "source": "iTunes Store purchases",
                 "country": "jp",
-                "rank": 39,
+                "rank": 37,
                 "size": 100,
                 "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=15/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "au",
-                "rank": 69,
-                "size": 100,
-                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=15/json"
               }
             ],
             "catalogUrl": "https://music.apple.com/jp/album/1983/6844817476?uo=4",
             "catalogId": "6844817476",
             "ranking": {
-              "iTunes": 9.376
+              "iTunes": 9.216
             },
-            "score": 9.376,
+            "score": 9.216,
             "editorialSources": [],
             "evidencePriority": 1
           }
@@ -157,7 +150,7 @@
               {
                 "source": "Apple Music v2",
                 "country": "jp",
-                "rank": 16,
+                "rank": 19,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/albums.json"
               }
@@ -165,9 +158,9 @@
             "catalogUrl": "https://music.apple.com/jp/album/savanna/6837159844?uo=4",
             "catalogId": "6837159844",
             "ranking": {
-              "Apple Music": 15.3
+              "Apple Music": 14.76
             },
-            "score": 15.3,
+            "score": 14.76,
             "editorialSources": [],
             "evidencePriority": 1
           }
@@ -222,7 +215,7 @@
               {
                 "source": "iTunes Store purchases",
                 "country": "ca",
-                "rank": 51,
+                "rank": 18,
                 "size": 100,
                 "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=6/json"
               }
@@ -230,9 +223,9 @@
             "catalogUrl": "https://music.apple.com/ca/album/run-the-bridge/6848648523?uo=4",
             "catalogId": "6848648523",
             "ranking": {
-              "iTunes": 7.2
+              "iTunes": 11.952
             },
-            "score": 7.2,
+            "score": 11.952,
             "editorialSources": [],
             "evidencePriority": 1
           }
@@ -355,35 +348,48 @@
                 "kind": "review",
                 "verified": true,
                 "verification": "editorial-page-checked"
+              },
+              {
+                "source": "Süddeutsche Zeitung",
+                "sourceId": "sueddeutsche.de",
+                "sourceType": "editorial",
+                "title": "Neue Alben von Haftbefehl: „Und bei der nächsten Line ist vorbei …“",
+                "url": "https://www.sueddeutsche.de/kultur/haftbefehl-neue-alben-licht-gottlos-kokain-li.3598214",
+                "published": "2026-12-18",
+                "kind": "review",
+                "verified": true,
+                "verification": "editorial-page-checked"
               }
             ],
             "signals": [
               {
                 "source": "Apple Music v2",
                 "country": "de",
-                "rank": 2,
+                "rank": 4,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
               },
               {
                 "source": "iTunes Store purchases",
                 "country": "de",
-                "rank": 2,
+                "rank": 3,
                 "size": 100,
                 "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=18/json"
               }
             ],
             "catalogUrl": "https://music.apple.com/de/album/gottlos/6842982882?uo=4",
             "catalogId": "6842982882",
+            "spotifyUrl": "https://open.spotify.com/album/63hQRvjhWETTrfggl2B47g",
             "ranking": {
-              "Apple Music": 17.82,
-              "iTunes": 14.256,
+              "Apple Music": 17.46,
+              "iTunes": 14.112,
               "Editorial": 15.0
             },
-            "score": 47.076,
+            "score": 46.572,
             "editorialSources": [
               "musikexpress.de",
-              "rnd.de"
+              "rnd.de",
+              "sueddeutsche.de"
             ],
             "evidencePriority": 1
           }
@@ -419,20 +425,31 @@
                 "kind": "review",
                 "verified": true,
                 "verification": "editorial-page-checked"
+              },
+              {
+                "source": "Süddeutsche Zeitung",
+                "sourceId": "sueddeutsche.de",
+                "sourceType": "editorial",
+                "title": "Neue Alben von Haftbefehl: „Und bei der nächsten Line ist vorbei …“",
+                "url": "https://www.sueddeutsche.de/kultur/haftbefehl-neue-alben-licht-gottlos-kokain-li.3598214",
+                "published": "2026-12-18",
+                "kind": "review",
+                "verified": true,
+                "verification": "editorial-page-checked"
               }
             ],
             "signals": [
               {
                 "source": "Apple Music v2",
                 "country": "de",
-                "rank": 14,
+                "rank": 18,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
               },
               {
                 "source": "iTunes Store purchases",
                 "country": "de",
-                "rank": 3,
+                "rank": 2,
                 "size": 100,
                 "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=18/json"
               }
@@ -440,14 +457,15 @@
             "catalogUrl": "https://music.apple.com/de/album/licht/6842982964?uo=4",
             "catalogId": "6842982964",
             "ranking": {
-              "Apple Music": 15.66,
-              "iTunes": 14.112,
+              "Apple Music": 14.94,
+              "iTunes": 14.256,
               "Editorial": 15.0
             },
-            "score": 44.772,
+            "score": 44.196,
             "editorialSources": [
               "musikexpress.de",
-              "rnd.de"
+              "rnd.de",
+              "sueddeutsche.de"
             ],
             "evidencePriority": 1
           }
@@ -469,29 +487,14 @@
                 "rank": 2,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "fr",
-                "rank": 23,
-                "size": 100,
-                "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=18/json"
-              },
-              {
-                "source": "Apple Music v2",
-                "country": "ca",
-                "rank": 74,
-                "size": 100,
-                "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/albums.json"
               }
             ],
             "catalogUrl": "https://music.apple.com/fr/album/2fik/6844627709?uo=4",
             "catalogId": "6844627709",
             "ranking": {
-              "Apple Music": 18.2925,
-              "iTunes": 11.232
+              "Apple Music": 17.82
             },
-            "score": 29.5245,
+            "score": 17.82,
             "editorialSources": [],
             "evidencePriority": 0
           }
@@ -510,17 +513,18 @@
               {
                 "source": "Apple Music v2",
                 "country": "fr",
-                "rank": 8,
+                "rank": 10,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
               }
             ],
             "catalogUrl": "https://music.apple.com/fr/album/memento-mori/6841008494?uo=4",
             "catalogId": "6841008494",
+            "spotifyUrl": "https://open.spotify.com/album/3NlZGo3Ax47ll6qWzj9CsC",
             "ranking": {
-              "Apple Music": 16.74
+              "Apple Music": 16.38
             },
-            "score": 16.74,
+            "score": 16.38,
             "editorialSources": [],
             "evidencePriority": 1
           }
@@ -574,40 +578,33 @@
             "signals": [
               {
                 "source": "iTunes Store purchases",
-                "country": "us",
-                "rank": 19,
-                "size": 100,
-                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=7/json"
-              },
-              {
-                "source": "iTunes Store purchases",
                 "country": "no",
-                "rank": 2,
+                "rank": 4,
                 "size": 100,
                 "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=7/json"
               },
               {
                 "source": "iTunes Store purchases",
                 "country": "de",
-                "rank": 18,
+                "rank": 22,
                 "size": 100,
                 "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
               },
               {
                 "source": "iTunes Store purchases",
                 "country": "fr",
-                "rank": 62,
+                "rank": 6,
                 "size": 100,
                 "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=7/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/us/album/disorder/6830235128?uo=4",
+            "catalogUrl": "https://music.apple.com/no/album/disorder/6830235128?uo=4",
             "catalogId": "6830235128",
             "ranking": {
-              "iTunes": 17.112,
+              "iTunes": 16.404,
               "Editorial": 15.0
             },
-            "score": 32.112,
+            "score": 31.404,
             "editorialSources": [
               "idieyoudie.com",
               "reflectionsofdarkness.com"
@@ -686,37 +683,42 @@
                 "kind": "review",
                 "verified": true,
                 "verification": "editorial-page-checked"
+              },
+              {
+                "source": "The Midlands Rocks",
+                "sourceId": "themidlandsrocks.co.uk",
+                "sourceType": "editorial",
+                "title": "Knife – Into Your Nightmare",
+                "url": "https://themidlandsrocks.co.uk/knife-into-your-nightmare/",
+                "published": "2026-12-17T08:45:45+00:00",
+                "kind": "review",
+                "verified": true,
+                "verification": "editorial-feed-match"
               }
             ],
             "signals": [
               {
                 "source": "iTunes Store purchases",
                 "country": "no",
-                "rank": 6,
+                "rank": 15,
                 "size": 100,
                 "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=1153/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "ca",
-                "rank": 23,
-                "size": 100,
-                "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=1153/json"
               }
             ],
             "catalogUrl": "https://music.apple.com/no/album/into-your-nightmare/6809503527?uo=4",
             "catalogId": "6809503527",
             "ranking": {
-              "iTunes": 14.772,
+              "iTunes": 12.384,
               "Editorial": 15.0
             },
-            "score": 29.772,
+            "score": 27.384,
             "editorialSources": [
               "angrymetalguy.com",
               "deadrhetoric.com",
               "devolutionmagazine.co.uk",
               "metal-hammer.de",
-              "metal1.info"
+              "metal1.info",
+              "themidlandsrocks.co.uk"
             ],
             "evidencePriority": 1
           }
@@ -768,35 +770,48 @@
               "kind": "review",
               "verified": true,
               "verification": "editorial-page-checked"
+            },
+            {
+              "source": "Süddeutsche Zeitung",
+              "sourceId": "sueddeutsche.de",
+              "sourceType": "editorial",
+              "title": "Neue Alben von Haftbefehl: „Und bei der nächsten Line ist vorbei …“",
+              "url": "https://www.sueddeutsche.de/kultur/haftbefehl-neue-alben-licht-gottlos-kokain-li.3598214",
+              "published": "2026-12-18",
+              "kind": "review",
+              "verified": true,
+              "verification": "editorial-page-checked"
             }
           ],
           "signals": [
             {
               "source": "Apple Music v2",
               "country": "de",
-              "rank": 2,
+              "rank": 4,
               "size": 100,
               "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
             },
             {
               "source": "iTunes Store purchases",
               "country": "de",
-              "rank": 2,
+              "rank": 3,
               "size": 100,
               "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=18/json"
             }
           ],
           "catalogUrl": "https://music.apple.com/de/album/gottlos/6842982882?uo=4",
           "catalogId": "6842982882",
+          "spotifyUrl": "https://open.spotify.com/album/63hQRvjhWETTrfggl2B47g",
           "ranking": {
-            "Apple Music": 17.82,
-            "iTunes": 14.256,
+            "Apple Music": 17.46,
+            "iTunes": 14.112,
             "Editorial": 15.0
           },
-          "score": 47.076,
+          "score": 46.572,
           "editorialSources": [
             "musikexpress.de",
-            "rnd.de"
+            "rnd.de",
+            "sueddeutsche.de"
           ],
           "evidencePriority": 1
         }
@@ -832,20 +847,31 @@
               "kind": "review",
               "verified": true,
               "verification": "editorial-page-checked"
+            },
+            {
+              "source": "Süddeutsche Zeitung",
+              "sourceId": "sueddeutsche.de",
+              "sourceType": "editorial",
+              "title": "Neue Alben von Haftbefehl: „Und bei der nächsten Line ist vorbei …“",
+              "url": "https://www.sueddeutsche.de/kultur/haftbefehl-neue-alben-licht-gottlos-kokain-li.3598214",
+              "published": "2026-12-18",
+              "kind": "review",
+              "verified": true,
+              "verification": "editorial-page-checked"
             }
           ],
           "signals": [
             {
               "source": "Apple Music v2",
               "country": "de",
-              "rank": 14,
+              "rank": 18,
               "size": 100,
               "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
             },
             {
               "source": "iTunes Store purchases",
               "country": "de",
-              "rank": 3,
+              "rank": 2,
               "size": 100,
               "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=18/json"
             }
@@ -853,14 +879,15 @@
           "catalogUrl": "https://music.apple.com/de/album/licht/6842982964?uo=4",
           "catalogId": "6842982964",
           "ranking": {
-            "Apple Music": 15.66,
-            "iTunes": 14.112,
+            "Apple Music": 14.94,
+            "iTunes": 14.256,
             "Editorial": 15.0
           },
-          "score": 44.772,
+          "score": 44.196,
           "editorialSources": [
             "musikexpress.de",
-            "rnd.de"
+            "rnd.de",
+            "sueddeutsche.de"
           ],
           "evidencePriority": 1
         }
@@ -901,40 +928,33 @@
           "signals": [
             {
               "source": "iTunes Store purchases",
-              "country": "us",
-              "rank": 19,
-              "size": 100,
-              "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=7/json"
-            },
-            {
-              "source": "iTunes Store purchases",
               "country": "no",
-              "rank": 2,
+              "rank": 4,
               "size": 100,
               "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=7/json"
             },
             {
               "source": "iTunes Store purchases",
               "country": "de",
-              "rank": 18,
+              "rank": 22,
               "size": 100,
               "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
             },
             {
               "source": "iTunes Store purchases",
               "country": "fr",
-              "rank": 62,
+              "rank": 6,
               "size": 100,
               "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=7/json"
             }
           ],
-          "catalogUrl": "https://music.apple.com/us/album/disorder/6830235128?uo=4",
+          "catalogUrl": "https://music.apple.com/no/album/disorder/6830235128?uo=4",
           "catalogId": "6830235128",
           "ranking": {
-            "iTunes": 17.112,
+            "iTunes": 16.404,
             "Editorial": 15.0
           },
-          "score": 32.112,
+          "score": 31.404,
           "editorialSources": [
             "idieyoudie.com",
             "reflectionsofdarkness.com"
@@ -1006,37 +1026,42 @@
               "kind": "review",
               "verified": true,
               "verification": "editorial-page-checked"
+            },
+            {
+              "source": "The Midlands Rocks",
+              "sourceId": "themidlandsrocks.co.uk",
+              "sourceType": "editorial",
+              "title": "Knife – Into Your Nightmare",
+              "url": "https://themidlandsrocks.co.uk/knife-into-your-nightmare/",
+              "published": "2026-12-17T08:45:45+00:00",
+              "kind": "review",
+              "verified": true,
+              "verification": "editorial-feed-match"
             }
           ],
           "signals": [
             {
               "source": "iTunes Store purchases",
               "country": "no",
-              "rank": 6,
+              "rank": 15,
               "size": 100,
               "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=1153/json"
-            },
-            {
-              "source": "iTunes Store purchases",
-              "country": "ca",
-              "rank": 23,
-              "size": 100,
-              "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=1153/json"
             }
           ],
           "catalogUrl": "https://music.apple.com/no/album/into-your-nightmare/6809503527?uo=4",
           "catalogId": "6809503527",
           "ranking": {
-            "iTunes": 14.772,
+            "iTunes": 12.384,
             "Editorial": 15.0
           },
-          "score": 29.772,
+          "score": 27.384,
           "editorialSources": [
             "angrymetalguy.com",
             "deadrhetoric.com",
             "devolutionmagazine.co.uk",
             "metal-hammer.de",
-            "metal1.info"
+            "metal1.info",
+            "themidlandsrocks.co.uk"
           ],
           "evidencePriority": 1
         }
@@ -1058,29 +1083,14 @@
               "rank": 2,
               "size": 100,
               "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
-            },
-            {
-              "source": "iTunes Store purchases",
-              "country": "fr",
-              "rank": 23,
-              "size": 100,
-              "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=18/json"
-            },
-            {
-              "source": "Apple Music v2",
-              "country": "ca",
-              "rank": 74,
-              "size": 100,
-              "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/albums.json"
             }
           ],
           "catalogUrl": "https://music.apple.com/fr/album/2fik/6844627709?uo=4",
           "catalogId": "6844627709",
           "ranking": {
-            "Apple Music": 18.2925,
-            "iTunes": 11.232
+            "Apple Music": 17.82
           },
-          "score": 29.5245,
+          "score": 17.82,
           "editorialSources": [],
           "evidencePriority": 0
         }
@@ -1088,51 +1098,117 @@
     ],
     "singles": [
       [
-        "Hunter Root",
-        "Racin' to the Grave",
-        "Americana",
+        "Madonna & KAYTRANADA",
+        "School (KAYTRANADA Remix)",
+        "Pop",
         "",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ba/25/99/ba2599b6-9b85-579a-8043-7c78f579edc1/6945e99a-9c22-4ad6-ad3f-958b025b9fbd.jpg/100x100bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/49/c2/ba/49c2ba97-ddcf-22fb-df3b-f37ff5e75a07/054391203892.jpg/100x100bb.jpg",
         {
           "releaseDate": "2026-12-18",
-          "articles": [],
+          "articles": [
+            {
+              "source": "CLEAN",
+              "sourceId": "cleanmusicmag.com",
+              "sourceType": "editorial",
+              "title": "Madonna, Kaytranada ‘School’",
+              "url": "https://cleanmusicmag.com/article.php?slug=madonna-kaytranada-school",
+              "published": "2026-12-18",
+              "kind": "review",
+              "verified": true,
+              "verification": "editorial-page-checked"
+            }
+          ],
           "signals": [
             {
               "source": "iTunes purchases",
-              "rank": 3,
+              "rank": 45,
               "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/json",
               "apple": true
             },
             {
               "source": "iTunes purchases",
-              "rank": 29,
+              "rank": 41,
               "url": "https://itunes.apple.com/gb/rss/topsongs/limit=100/json",
               "apple": true
             },
             {
               "source": "iTunes purchases",
-              "rank": 70,
+              "rank": 56,
               "url": "https://itunes.apple.com/de/rss/topsongs/limit=100/json",
               "apple": true
             },
             {
               "source": "iTunes purchases",
-              "rank": 32,
+              "rank": 26,
+              "url": "https://itunes.apple.com/fr/rss/topsongs/limit=100/json",
+              "apple": true
+            },
+            {
+              "source": "iTunes purchases",
+              "rank": 59,
               "url": "https://itunes.apple.com/au/rss/topsongs/limit=100/json",
               "apple": true
             },
             {
               "source": "iTunes purchases",
-              "rank": 1,
+              "rank": 22,
               "url": "https://itunes.apple.com/ca/rss/topsongs/limit=100/json",
+              "apple": true
+            },
+            {
+              "source": "iTunes purchases",
+              "rank": 71,
+              "url": "https://itunes.apple.com/nl/rss/topsongs/limit=100/json",
               "apple": true
             }
           ],
           "ranking": {
-            "iTunes": 14.4
+            "iTunes": 11.376,
+            "Editorial": 7.5
           },
-          "score": 14.4,
-          "editorialSources": []
+          "score": 18.876,
+          "editorialSources": [
+            "cleanmusicmag.com"
+          ]
+        }
+      ],
+      [
+        "Roland Kaiser",
+        "Weiter",
+        "German Pop",
+        "",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/0d/a3/250da315-b78c-92bb-642d-ef43848458f2/196874900727.jpg/100x100bb.jpg",
+        {
+          "releaseDate": "2026-12-18",
+          "articles": [
+            {
+              "source": "mix1",
+              "sourceId": "mix1.de",
+              "sourceType": "editorial",
+              "title": "Roland Kaiser – „Weiter“: Song über Zweifel und neue Wege",
+              "url": "https://www.mix1.de/music/roland-kaiser/weiter/",
+              "published": "2026-12-18",
+              "kind": "review",
+              "verified": true,
+              "verification": "editorial-page-checked"
+            }
+          ],
+          "signals": [
+            {
+              "source": "iTunes purchases",
+              "rank": 22,
+              "url": "https://itunes.apple.com/de/rss/topsongs/limit=100/json",
+              "apple": true
+            }
+          ],
+          "ranking": {
+            "iTunes": 11.376,
+            "Editorial": 7.5
+          },
+          "score": 18.876,
+          "editorialSources": [
+            "mix1.de"
+          ]
         }
       ],
       [
@@ -1153,7 +1229,7 @@
             },
             {
               "source": "iTunes purchases",
-              "rank": 13,
+              "rank": 11,
               "url": "https://itunes.apple.com/au/rss/topsongs/limit=100/json",
               "apple": true
             }
@@ -1166,11 +1242,59 @@
         }
       ],
       [
-        "Madonna, KAYTRANADA",
-        "School (KAYTRANADA Remix)",
+        "Hunter Root",
+        "Racin' to the Grave",
+        "Americana",
         "",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ba/25/99/ba2599b6-9b85-579a-8043-7c78f579edc1/6945e99a-9c22-4ad6-ad3f-958b025b9fbd.jpg/100x100bb.jpg",
+        {
+          "releaseDate": "2026-12-18",
+          "articles": [],
+          "signals": [
+            {
+              "source": "iTunes purchases",
+              "rank": 5,
+              "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/json",
+              "apple": true
+            },
+            {
+              "source": "iTunes purchases",
+              "rank": 74,
+              "url": "https://itunes.apple.com/gb/rss/topsongs/limit=100/json",
+              "apple": true
+            },
+            {
+              "source": "iTunes purchases",
+              "rank": 15,
+              "url": "https://itunes.apple.com/no/rss/topsongs/limit=100/json",
+              "apple": true
+            },
+            {
+              "source": "iTunes purchases",
+              "rank": 64,
+              "url": "https://itunes.apple.com/au/rss/topsongs/limit=100/json",
+              "apple": true
+            },
+            {
+              "source": "iTunes purchases",
+              "rank": 6,
+              "url": "https://itunes.apple.com/ca/rss/topsongs/limit=100/json",
+              "apple": true
+            }
+          ],
+          "ranking": {
+            "iTunes": 13.824
+          },
+          "score": 13.824,
+          "editorialSources": []
+        }
+      ],
+      [
+        "Lous and The Yakuza",
+        "Lonely",
+        "Pop",
         "",
-        "https://i.scdn.co/image/ab67616d0000b2731e5964629003784f464565a5",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/3e/7a/8c3e7a40-970c-cf31-2092-7b034903227d/196875084945.jpg/100x100bb.jpg",
         {
           "releaseDate": "2026-12-18",
           "articles": [],
@@ -1178,107 +1302,14 @@
             {
               "source": "iTunes purchases",
               "rank": 23,
-              "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/json",
-              "apple": true
-            },
-            {
-              "source": "iTunes purchases",
-              "rank": 11,
-              "url": "https://itunes.apple.com/gb/rss/topsongs/limit=100/json",
-              "apple": true
-            },
-            {
-              "source": "iTunes purchases",
-              "rank": 13,
               "url": "https://itunes.apple.com/se/rss/topsongs/limit=100/json",
               "apple": true
-            },
-            {
-              "source": "iTunes purchases",
-              "rank": 19,
-              "url": "https://itunes.apple.com/de/rss/topsongs/limit=100/json",
-              "apple": true
-            },
-            {
-              "source": "iTunes purchases",
-              "rank": 10,
-              "url": "https://itunes.apple.com/fr/rss/topsongs/limit=100/json",
-              "apple": true
-            },
-            {
-              "source": "iTunes purchases",
-              "rank": 19,
-              "url": "https://itunes.apple.com/au/rss/topsongs/limit=100/json",
-              "apple": true
-            },
-            {
-              "source": "iTunes purchases",
-              "rank": 12,
-              "url": "https://itunes.apple.com/ca/rss/topsongs/limit=100/json",
-              "apple": true
-            },
-            {
-              "source": "iTunes purchases",
-              "rank": 3,
-              "url": "https://itunes.apple.com/nl/rss/topsongs/limit=100/json",
-              "apple": true
-            }
-          ],
-          "verification": "Spotify",
-          "spotifyUrl": "https://open.spotify.com/track/6diN7F3ZRdEmEiyhJ35IOk",
-          "spotifyAlbumId": "1sUgsoBJbRscu2FNMdOVK6",
-          "ranking": {
-            "iTunes": 14.112
-          },
-          "score": 14.112,
-          "editorialSources": []
-        }
-      ],
-      [
-        "Roland Kaiser",
-        "Weiter",
-        "German Pop",
-        "",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/0d/a3/250da315-b78c-92bb-642d-ef43848458f2/196874900727.jpg/100x100bb.jpg",
-        {
-          "releaseDate": "2026-12-18",
-          "articles": [],
-          "signals": [
-            {
-              "source": "iTunes purchases",
-              "rank": 8,
-              "url": "https://itunes.apple.com/de/rss/topsongs/limit=100/json",
-              "apple": true
             }
           ],
           "ranking": {
-            "iTunes": 13.392
+            "iTunes": 11.232
           },
-          "score": 13.392,
-          "editorialSources": []
-        }
-      ],
-      [
-        "Issah & Jonna Fraser",
-        "NO CALLER ID",
-        "Afro-Pop",
-        "",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/3d/10/0e3d10d7-4ca1-9b4a-e602-37ebbabdeebc/1200220619023.jpg/100x100bb.jpg",
-        {
-          "releaseDate": "2026-12-18",
-          "articles": [],
-          "signals": [
-            {
-              "source": "iTunes purchases",
-              "rank": 16,
-              "url": "https://itunes.apple.com/nl/rss/topsongs/limit=100/json",
-              "apple": true
-            }
-          ],
-          "ranking": {
-            "iTunes": 12.24
-          },
-          "score": 12.24,
+          "score": 11.232,
           "editorialSources": []
         }
       ]
@@ -1286,5 +1317,5 @@
     "albumFilter": 1,
     "singlesDate": "2026-12-18"
   },
-  "rankedOn": "2026-12-20"
+  "rankedOn": "2026-12-21"
 }

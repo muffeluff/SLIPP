@@ -86,24 +86,17 @@
               {
                 "source": "iTunes Store purchases",
                 "country": "jp",
-                "rank": 39,
+                "rank": 37,
                 "size": 100,
                 "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=15/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "au",
-                "rank": 69,
-                "size": 100,
-                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=15/json"
               }
             ],
             "catalogUrl": "https://music.apple.com/jp/album/1983/6844817476?uo=4",
             "catalogId": "6844817476",
             "ranking": {
-              "iTunes": 9.376
+              "iTunes": 9.216
             },
-            "score": 9.376,
+            "score": 9.216,
             "editorialSources": [],
             "evidencePriority": 1
           }
@@ -160,7 +153,7 @@
               {
                 "source": "Apple Music v2",
                 "country": "jp",
-                "rank": 16,
+                "rank": 19,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/albums.json"
               }
@@ -168,9 +161,9 @@
             "catalogUrl": "https://music.apple.com/jp/album/savanna/6837159844?uo=4",
             "catalogId": "6837159844",
             "ranking": {
-              "Apple Music": 15.3
+              "Apple Music": 14.76
             },
-            "score": 15.3,
+            "score": 14.76,
             "editorialSources": [],
             "evidencePriority": 1
           }
@@ -227,7 +220,7 @@
               {
                 "source": "iTunes Store purchases",
                 "country": "ca",
-                "rank": 51,
+                "rank": 18,
                 "size": 100,
                 "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=6/json"
               }
@@ -235,9 +228,9 @@
             "catalogUrl": "https://music.apple.com/ca/album/run-the-bridge/6848648523?uo=4",
             "catalogId": "6848648523",
             "ranking": {
-              "iTunes": 7.2
+              "iTunes": 11.952
             },
-            "score": 7.2,
+            "score": 11.952,
             "editorialSources": [],
             "evidencePriority": 1
           }
@@ -364,35 +357,48 @@
                 "kind": "review",
                 "verified": true,
                 "verification": "editorial-page-checked"
+              },
+              {
+                "source": "Süddeutsche Zeitung",
+                "sourceId": "sueddeutsche.de",
+                "sourceType": "editorial",
+                "title": "Neue Alben von Haftbefehl: „Und bei der nächsten Line ist vorbei …“",
+                "url": "https://www.sueddeutsche.de/kultur/haftbefehl-neue-alben-licht-gottlos-kokain-li.3598214",
+                "published": "2026-12-18",
+                "kind": "review",
+                "verified": true,
+                "verification": "editorial-page-checked"
               }
             ],
             "signals": [
               {
                 "source": "Apple Music v2",
                 "country": "de",
-                "rank": 2,
+                "rank": 4,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
               },
               {
                 "source": "iTunes Store purchases",
                 "country": "de",
-                "rank": 2,
+                "rank": 3,
                 "size": 100,
                 "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=18/json"
               }
             ],
             "catalogUrl": "https://music.apple.com/de/album/gottlos/6842982882?uo=4",
             "catalogId": "6842982882",
+            "spotifyUrl": "https://open.spotify.com/album/63hQRvjhWETTrfggl2B47g",
             "ranking": {
-              "Apple Music": 17.82,
-              "iTunes": 14.256,
+              "Apple Music": 17.46,
+              "iTunes": 14.112,
               "Editorial": 15.0
             },
-            "score": 47.076,
+            "score": 46.572,
             "editorialSources": [
               "musikexpress.de",
-              "rnd.de"
+              "rnd.de",
+              "sueddeutsche.de"
             ],
             "evidencePriority": 1
           }
@@ -428,20 +434,31 @@
                 "kind": "review",
                 "verified": true,
                 "verification": "editorial-page-checked"
+              },
+              {
+                "source": "Süddeutsche Zeitung",
+                "sourceId": "sueddeutsche.de",
+                "sourceType": "editorial",
+                "title": "Neue Alben von Haftbefehl: „Und bei der nächsten Line ist vorbei …“",
+                "url": "https://www.sueddeutsche.de/kultur/haftbefehl-neue-alben-licht-gottlos-kokain-li.3598214",
+                "published": "2026-12-18",
+                "kind": "review",
+                "verified": true,
+                "verification": "editorial-page-checked"
               }
             ],
             "signals": [
               {
                 "source": "Apple Music v2",
                 "country": "de",
-                "rank": 14,
+                "rank": 18,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
               },
               {
                 "source": "iTunes Store purchases",
                 "country": "de",
-                "rank": 3,
+                "rank": 2,
                 "size": 100,
                 "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=18/json"
               }
@@ -449,14 +466,15 @@
             "catalogUrl": "https://music.apple.com/de/album/licht/6842982964?uo=4",
             "catalogId": "6842982964",
             "ranking": {
-              "Apple Music": 15.66,
-              "iTunes": 14.112,
+              "Apple Music": 14.94,
+              "iTunes": 14.256,
               "Editorial": 15.0
             },
-            "score": 44.772,
+            "score": 44.196,
             "editorialSources": [
               "musikexpress.de",
-              "rnd.de"
+              "rnd.de",
+              "sueddeutsche.de"
             ],
             "evidencePriority": 1
           }
@@ -478,29 +496,14 @@
                 "rank": 2,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "fr",
-                "rank": 23,
-                "size": 100,
-                "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=18/json"
-              },
-              {
-                "source": "Apple Music v2",
-                "country": "ca",
-                "rank": 74,
-                "size": 100,
-                "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/albums.json"
               }
             ],
             "catalogUrl": "https://music.apple.com/fr/album/2fik/6844627709?uo=4",
             "catalogId": "6844627709",
             "ranking": {
-              "Apple Music": 18.2925,
-              "iTunes": 11.232
+              "Apple Music": 17.82
             },
-            "score": 29.5245,
+            "score": 17.82,
             "editorialSources": [],
             "evidencePriority": 0
           }
@@ -519,17 +522,18 @@
               {
                 "source": "Apple Music v2",
                 "country": "fr",
-                "rank": 8,
+                "rank": 10,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
               }
             ],
             "catalogUrl": "https://music.apple.com/fr/album/memento-mori/6841008494?uo=4",
             "catalogId": "6841008494",
+            "spotifyUrl": "https://open.spotify.com/album/3NlZGo3Ax47ll6qWzj9CsC",
             "ranking": {
-              "Apple Music": 16.74
+              "Apple Music": 16.38
             },
-            "score": 16.74,
+            "score": 16.38,
             "editorialSources": [],
             "evidencePriority": 1
           }
@@ -587,40 +591,33 @@
             "signals": [
               {
                 "source": "iTunes Store purchases",
-                "country": "us",
-                "rank": 19,
-                "size": 100,
-                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=7/json"
-              },
-              {
-                "source": "iTunes Store purchases",
                 "country": "no",
-                "rank": 2,
+                "rank": 4,
                 "size": 100,
                 "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=7/json"
               },
               {
                 "source": "iTunes Store purchases",
                 "country": "de",
-                "rank": 18,
+                "rank": 22,
                 "size": 100,
                 "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
               },
               {
                 "source": "iTunes Store purchases",
                 "country": "fr",
-                "rank": 62,
+                "rank": 6,
                 "size": 100,
                 "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=7/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/us/album/disorder/6830235128?uo=4",
+            "catalogUrl": "https://music.apple.com/no/album/disorder/6830235128?uo=4",
             "catalogId": "6830235128",
             "ranking": {
-              "iTunes": 17.112,
+              "iTunes": 16.404,
               "Editorial": 15.0
             },
-            "score": 32.112,
+            "score": 31.404,
             "editorialSources": [
               "idieyoudie.com",
               "reflectionsofdarkness.com"
@@ -701,37 +698,42 @@
                 "kind": "review",
                 "verified": true,
                 "verification": "editorial-page-checked"
+              },
+              {
+                "source": "The Midlands Rocks",
+                "sourceId": "themidlandsrocks.co.uk",
+                "sourceType": "editorial",
+                "title": "Knife – Into Your Nightmare",
+                "url": "https://themidlandsrocks.co.uk/knife-into-your-nightmare/",
+                "published": "2026-12-17T08:45:45+00:00",
+                "kind": "review",
+                "verified": true,
+                "verification": "editorial-feed-match"
               }
             ],
             "signals": [
               {
                 "source": "iTunes Store purchases",
                 "country": "no",
-                "rank": 6,
+                "rank": 15,
                 "size": 100,
                 "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=1153/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "ca",
-                "rank": 23,
-                "size": 100,
-                "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=1153/json"
               }
             ],
             "catalogUrl": "https://music.apple.com/no/album/into-your-nightmare/6809503527?uo=4",
             "catalogId": "6809503527",
             "ranking": {
-              "iTunes": 14.772,
+              "iTunes": 12.384,
               "Editorial": 15.0
             },
-            "score": 29.772,
+            "score": 27.384,
             "editorialSources": [
               "angrymetalguy.com",
               "deadrhetoric.com",
               "devolutionmagazine.co.uk",
               "metal-hammer.de",
-              "metal1.info"
+              "metal1.info",
+              "themidlandsrocks.co.uk"
             ],
             "evidencePriority": 1
           }
