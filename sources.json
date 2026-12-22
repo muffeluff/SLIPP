@@ -902,6 +902,46 @@
       "status": "pending_test",
       "type": "editorial",
       "lastChecked": null
+    },
+    {
+      "id": "metalnoise.net",
+      "name": "Metal Noise",
+      "website": "https://metalnoise.net/",
+      "genres": [
+        "Metal"
+      ],
+      "rssCandidates": [],
+      "reviewUrl": null,
+      "status": "pending_test",
+      "type": "editorial",
+      "lastChecked": null
+    },
+    {
+      "id": "joltmagazine.com",
+      "name": "JOLT",
+      "website": "https://joltmagazine.com/",
+      "genres": [
+        "Pop",
+        "Elektronisk"
+      ],
+      "rssCandidates": [],
+      "reviewUrl": null,
+      "status": "pending_test",
+      "type": "editorial",
+      "lastChecked": null
+    },
+    {
+      "id": "ratingsgamemusic.com",
+      "name": "Ratings Game Music",
+      "website": "https://ratingsgamemusic.com/",
+      "genres": [
+        "Pop"
+      ],
+      "rssCandidates": [],
+      "reviewUrl": null,
+      "status": "pending_test",
+      "type": "editorial",
+      "lastChecked": null
     }
   ]
 }
