@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T12:54:46.485597+00:00",
+  "updated": "2026-12-22T12:38:26.215654+00:00",
   "method": "Exact iTunes match; only individual verified review links are approved",
   "releases": [
     {
@@ -64,29 +64,6 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "Iron Altar",
-      "title": "Psychosis",
-      "releaseDate": "2026-12-15",
-      "genre": "Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/b2/98/63b298d4-203a-7204-0b7e-c0e9f58d7e8c/artwork.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/psychosis-single/6843670438?uo=4",
-      "catalogId": 6843670438,
-      "articles": [
-        {
-          "source": "Decibel",
-          "sourceId": "decibelmagazine.com",
-          "sourceType": "editorial",
-          "title": "Track Premiere: Iron Altar – “Psychosis”",
-          "url": "https://www.decibelmagazine.com/2026/12/14/track-premiere-iron-altar-psychosis/",
-          "published": "2026-12-14T20:00:48+00:00",
-          "kind": "premiere"
-        }
-      ],
-      "editorialVerification": "pending",
-      "independentSourceCount": 1
-    },
-    {
       "artist": "On Fillmore",
       "title": "Inferno",
       "releaseDate": "2026-12-11",
@@ -137,31 +114,6 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "Oklou & Rob",
-      "title": "In Waves (Original Soundtrack)",
-      "releaseDate": "2026-12-11",
-      "genre": "Soundtrack",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8f/a8/41/8fa8415b-7765-2f67-d4a7-c2fc21e289ea/075679551658.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/in-waves-original-soundtrack/6831750292?uo=4",
-      "catalogId": 6831750292,
-      "articles": [
-        {
-          "source": "Pitchfork",
-          "sourceId": "pitchfork.com",
-          "sourceType": "editorial",
-          "title": "In Waves (Original Soundtrack)",
-          "url": "https://pitchfork.com/reviews/albums/oklou-rob-in-waves-original-soundtrack/",
-          "published": "2026-12-15T05:02:00+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 1
-    },
-    {
       "artist": "Gloria Yehilevsky",
       "title": "G M?R",
       "releaseDate": "2026-12-10",
@@ -178,6 +130,31 @@
           "title": "Gloria Yehilevsky – ‘G M? R’",
           "url": "https://ukjazznews.com/gloria-yehilevsky-g-m-r/",
           "published": "2026-12-20T15:55:16+00:00",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
+        }
+      ],
+      "editorialVerification": "verified",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "qasu",
+      "title": "Serpent of the Invisible",
+      "releaseDate": "2026-12-04",
+      "genre": "Death Metal/Black Metal",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/f8/6f/48f86fbf-7079-66e1-bb05-6a91d9b69cfb/885288184563.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/serpent-of-the-invisible-ep/6828528780?uo=4",
+      "catalogId": 6828528780,
+      "articles": [
+        {
+          "source": "The Quietus",
+          "sourceId": "thequietus.com",
+          "sourceType": "editorial",
+          "title": "Qasu – Serpent Of The Invisible",
+          "url": "https://thequietus.com/quietus-reviews/qasu-serpent-of-the-invisible/",
+          "published": "2026-12-22T06:07:00+00:00",
           "kind": "review",
           "verified": true,
           "verification": "editorial-feed-match"
