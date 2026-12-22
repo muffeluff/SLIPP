@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T14:53:42.670567+00:00",
+  "updated": "2026-12-22T05:04:18.322514+00:00",
   "date": "2026-12-18",
   "coverage": {
     "Indie": {
@@ -316,6 +316,17 @@
           "kind": "review",
           "verified": true,
           "verification": "editorial-page-checked"
+        },
+        {
+          "source": "Metal Noise",
+          "sourceId": "metalnoise.net",
+          "sourceType": "editorial",
+          "title": "Review: “Into Your Nightmare” by Knife",
+          "url": "https://metalnoise.net/2026/12/review-into-your-nightmare-by-knife",
+          "published": "2026-12-17",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
         }
       ]
     },
@@ -331,6 +342,28 @@
           "sourceType": "editorial",
           "title": "Madonna, Kaytranada ‘School’",
           "url": "https://cleanmusicmag.com/article.php?slug=madonna-kaytranada-school",
+          "published": "2026-12-18",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        },
+        {
+          "source": "JOLT",
+          "sourceId": "joltmagazine.com",
+          "sourceType": "editorial",
+          "title": "Madonna hands “School” to Kaytranada for a second remix this month",
+          "url": "https://joltmagazine.com/reviews/madonna-school",
+          "published": "2026-12-18",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        },
+        {
+          "source": "Ratings Game Music",
+          "sourceId": "ratingsgamemusic.com",
+          "sourceType": "editorial",
+          "title": "“School” is in Session on New Madonna & KAYTRANADA Remix",
+          "url": "https://ratingsgamemusic.com/2026/12/18/school-is-in-session-on-new-madonna-kaytranada-remix/",
           "published": "2026-12-18",
           "kind": "review",
           "verified": true,
