@@ -191,6 +191,17 @@
           "kind": "review",
           "verified": true,
           "verification": "editorial-page-checked"
+        },
+        {
+          "source": "Metal Noise",
+          "sourceId": "metalnoise.net",
+          "sourceType": "editorial",
+          "title": "Review: “Into Your Nightmare” by Knife",
+          "url": "https://metalnoise.net/2026/12/review-into-your-nightmare-by-knife",
+          "published": "2026-12-17",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
         }
       ]
     },
@@ -225,6 +236,36 @@
           "sourceType": "editorial",
           "title": "Roland Kaiser – „Weiter“: Song über Zweifel und neue Wege",
           "url": "https://www.mix1.de/music/roland-kaiser/weiter/",
+          "published": "2026-12-18",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        }
+      ]
+    },
+    {
+      "artist": "Madonna & KAYTRANADA",
+      "title": "School (KAYTRANADA Remix)",
+      "format": "single",
+      "releaseDate": "2026-12-18",
+      "articles": [
+        {
+          "source": "JOLT",
+          "sourceId": "joltmagazine.com",
+          "sourceType": "editorial",
+          "title": "Madonna hands “School” to Kaytranada for a second remix this month",
+          "url": "https://joltmagazine.com/reviews/madonna-school",
+          "published": "2026-12-18",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        },
+        {
+          "source": "Ratings Game Music",
+          "sourceId": "ratingsgamemusic.com",
+          "sourceType": "editorial",
+          "title": "“School” is in Session on New Madonna & KAYTRANADA Remix",
+          "url": "https://ratingsgamemusic.com/2026/12/18/school-is-in-session-on-new-madonna-kaytranada-remix/",
           "published": "2026-12-18",
           "kind": "review",
           "verified": true,
