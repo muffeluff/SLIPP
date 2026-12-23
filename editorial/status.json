@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-22T12:37:19.354447+00:00",
-  "total": 4920,
-  "candidates": 78,
+  "updated": "2026-12-23T12:14:24.084290+00:00",
+  "total": 5115,
+  "candidates": 68,
   "sources": [
     {
       "id": "pitchfork.com",
@@ -120,8 +120,8 @@
     },
     {
       "id": "decibelmagazine.com",
-      "count": 0,
-      "status": "no_feed"
+      "count": 10,
+      "status": "ok"
     },
     {
       "id": "metalinjection.net",
@@ -305,8 +305,8 @@
     },
     {
       "id": "metalnoise.net",
-      "count": 0,
-      "status": "HTTPSConnectionPool(host='metalnoise.net', port=443): Max retries exceeded with url: /feed (Caused by NewConnectionError(\"HTTPSConnection(host='metalnoise.net', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      "count": 10,
+      "status": "ok"
     },
     {
       "id": "joltmagazine.com",
@@ -315,8 +315,13 @@
     },
     {
       "id": "ratingsgamemusic.com",
-      "count": 0,
-      "status": "no_feed"
+      "count": 10,
+      "status": "ok"
+    },
+    {
+      "id": "spillmagazine.com",
+      "count": 20,
+      "status": "ok"
     },
     {
       "id": "inverted-audio.com",
