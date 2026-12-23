@@ -1,43 +1,7 @@
 {
-  "updated": "2026-12-22T12:38:26.215654+00:00",
+  "updated": "2026-12-23T12:14:55.764893+00:00",
   "method": "Exact iTunes match; only individual verified review links are approved",
   "releases": [
-    {
-      "artist": "Knife",
-      "title": "Into Your Nightmare",
-      "releaseDate": "2026-12-18",
-      "genre": "Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/65/b1/ed65b179-fc82-dbcd-4f11-a6f96672f442/810226381070.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/into-your-nightmare/6809503527?uo=4",
-      "catalogId": 6809503527,
-      "articles": [
-        {
-          "source": "The Midlands Rocks",
-          "sourceId": "themidlandsrocks.co.uk",
-          "sourceType": "editorial",
-          "title": "Knife – Into Your Nightmare",
-          "url": "https://themidlandsrocks.co.uk/knife-into-your-nightmare/",
-          "published": "2026-12-17T08:45:45+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        },
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "Knife – Into Your Nightmare Review",
-          "url": "https://www.angrymetalguy.com/knife-into-your-nightmare-review/",
-          "published": "2026-12-15T16:09:53+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 2
-    },
     {
       "artist": "Neuroticfish",
       "title": "Disorder",
@@ -55,6 +19,31 @@
           "title": "CD Review: Neuroticfish - Disorder",
           "url": "https://www.reflectionsofdarkness.com/artists-k-o/24835-cd-review-neuroticfish-disorder",
           "published": "2026-12-17T12:56:06+00:00",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
+        }
+      ],
+      "editorialVerification": "verified",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Knife",
+      "title": "Into Your Nightmare",
+      "releaseDate": "2026-12-18",
+      "genre": "Metal",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/65/b1/ed65b179-fc82-dbcd-4f11-a6f96672f442/810226381070.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/into-your-nightmare/6809503527?uo=4",
+      "catalogId": 6809503527,
+      "articles": [
+        {
+          "source": "The Midlands Rocks",
+          "sourceId": "themidlandsrocks.co.uk",
+          "sourceType": "editorial",
+          "title": "Knife – Into Your Nightmare",
+          "url": "https://themidlandsrocks.co.uk/knife-into-your-nightmare/",
+          "published": "2026-12-17T08:45:45+00:00",
           "kind": "review",
           "verified": true,
           "verification": "editorial-feed-match"
@@ -180,31 +169,6 @@
           "title": "Mayo Thompson – Quiet Days in Cliché",
           "url": "https://thequietus.com/quietus-reviews/mayo-thompson-quiet-days-in-cliche-review/",
           "published": "2026-12-17T06:00:00+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Don Toliver",
-      "title": "NITROUS",
-      "releaseDate": "2026-12-03",
-      "genre": "Hip-Hop/Rap",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/72/ff/6a72ffb8-10dc-4bea-5c33-31364776a3e2/075679547286.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/nitrous/6844289979?uo=4",
-      "catalogId": 6844289979,
-      "articles": [
-        {
-          "source": "Pitchfork",
-          "sourceId": "pitchfork.com",
-          "sourceType": "editorial",
-          "title": "NITROUS",
-          "url": "https://pitchfork.com/reviews/albums/don-toliver-nitrous/",
-          "published": "2026-12-16T05:02:00+00:00",
           "kind": "review",
           "verified": true,
           "verification": "editorial-feed-match"
