@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T05:04:18.322514+00:00",
+  "updated": "2026-12-23T05:03:04.595724+00:00",
   "date": "2026-12-18",
   "coverage": {
     "Indie": {
@@ -239,6 +239,17 @@
           "title": "Neuroticfish, \"Disorder\"",
           "url": "https://www.idieyoudie.com/2026/12/07/neuroticfishdisorder/",
           "published": "2026-12-07",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        },
+        {
+          "source": "The Spill Magazine",
+          "sourceId": "spillmagazine.com",
+          "sourceType": "editorial",
+          "title": "SPILL ALBUM REVIEW: NEUROTICFISH – DISORDER",
+          "url": "https://spillmagazine.com/spill-album-review-neuroticfish-disorder/",
+          "published": "2026-12-18",
           "kind": "review",
           "verified": true,
           "verification": "editorial-page-checked"
