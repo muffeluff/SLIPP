@@ -942,6 +942,19 @@
       "status": "pending_test",
       "type": "editorial",
       "lastChecked": null
+    },
+    {
+      "id": "spillmagazine.com",
+      "name": "The Spill Magazine",
+      "website": "https://spillmagazine.com/",
+      "genres": [
+        "Electronic"
+      ],
+      "rssCandidates": [],
+      "reviewUrl": "https://spillmagazine.com/album-reviews/",
+      "status": "pending_test",
+      "type": "editorial",
+      "lastChecked": null
     }
   ]
 }
