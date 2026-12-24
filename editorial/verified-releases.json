@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T12:14:55.764893+00:00",
+  "updated": "2026-12-24T12:23:06.524087+00:00",
   "method": "Exact iTunes match; only individual verified review links are approved",
   "releases": [
     {
@@ -28,22 +28,22 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "Knife",
-      "title": "Into Your Nightmare",
-      "releaseDate": "2026-12-18",
+      "artist": "Mouthful of Grief",
+      "title": "Violent Haunt",
+      "releaseDate": "2026-12-11",
       "genre": "Metal",
       "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/65/b1/ed65b179-fc82-dbcd-4f11-a6f96672f442/810226381070.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/into-your-nightmare/6809503527?uo=4",
-      "catalogId": 6809503527,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/02/7e/a9027e9e-39cf-1025-2b69-b010de94f174/artwork.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/violent-haunt/6845404089?uo=4",
+      "catalogId": 6845404089,
       "articles": [
         {
-          "source": "The Midlands Rocks",
-          "sourceId": "themidlandsrocks.co.uk",
+          "source": "Metal Underground Webzine Austria",
+          "sourceId": "metalunderground.at",
           "sourceType": "editorial",
-          "title": "Knife – Into Your Nightmare",
-          "url": "https://themidlandsrocks.co.uk/knife-into-your-nightmare/",
-          "published": "2026-12-17T08:45:45+00:00",
+          "title": "MOUTHFUL OF GRIEF – Violent Haunt",
+          "url": "https://www.metalunderground.at/cd-berichte/mouthful-of-grief-violent-haunt",
+          "published": "2026-12-22T06:00:56+00:00",
           "kind": "review",
           "verified": true,
           "verification": "editorial-feed-match"
@@ -128,6 +128,81 @@
       "independentSourceCount": 1
     },
     {
+      "artist": "Mortal Strike",
+      "title": "MK II",
+      "releaseDate": "2026-12-05",
+      "genre": "Metal",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/0a/47/cb0a470a-a6fa-ec20-064a-40a9130f6e42/artwork.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/mk-ii/6831298938?uo=4",
+      "catalogId": 6831298938,
+      "articles": [
+        {
+          "source": "Metal Underground Webzine Austria",
+          "sourceId": "metalunderground.at",
+          "sourceType": "editorial",
+          "title": "MORTAL STRIKE – MK II",
+          "url": "https://www.metalunderground.at/cd-berichte/mortal-strike-mk-ii",
+          "published": "2026-12-21T13:00:06+00:00",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
+        }
+      ],
+      "editorialVerification": "verified",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "AnomiC",
+      "title": "The Spider's Code",
+      "releaseDate": "2026-12-04",
+      "genre": "Rock",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/a5/35/36a5358f-f80c-f911-ec9e-820fb8941679/4266660000316_cover.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/the-spiders-code/6841200271?uo=4",
+      "catalogId": 6841200271,
+      "articles": [
+        {
+          "source": "Metal Underground Webzine Austria",
+          "sourceId": "metalunderground.at",
+          "sourceType": "editorial",
+          "title": "ANOMIC – The Spider’s Code",
+          "url": "https://www.metalunderground.at/cd-berichte/anomic-the-spiders-code",
+          "published": "2026-12-23T10:02:26+00:00",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
+        }
+      ],
+      "editorialVerification": "verified",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Haxprocess",
+      "title": "Endlessly Flowing Cascades of Grief",
+      "releaseDate": "2026-12-04",
+      "genre": "Death Metal/Black Metal",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/52/40/2352407b-f202-0fd7-acd5-76301dbd690b/612789666959.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/endlessly-flowing-cascades-of-grief/6811971881?uo=4",
+      "catalogId": 6811971881,
+      "articles": [
+        {
+          "source": "Metal Underground Webzine Austria",
+          "sourceId": "metalunderground.at",
+          "sourceType": "editorial",
+          "title": "HAXPROCESS – Endlessly Flowing Cascades of Grief",
+          "url": "https://www.metalunderground.at/cd-berichte/haxprocess-endlessly-flowing-cascades-of-grief",
+          "published": "2026-12-22T08:00:04+00:00",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
+        }
+      ],
+      "editorialVerification": "verified",
+      "independentSourceCount": 1
+    },
+    {
       "artist": "qasu",
       "title": "Serpent of the Invisible",
       "releaseDate": "2026-12-04",
@@ -153,22 +228,22 @@
       "independentSourceCount": 1
     },
     {
-      "artist": "Mayo Thompson",
-      "title": "Quiet Days in Cliché",
-      "releaseDate": "2026-12-04",
-      "genre": "Classical",
+      "artist": "MAR",
+      "title": "The Passage",
+      "releaseDate": "2026-11-27",
+      "genre": "Metal",
       "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/b1/c0/fcb1c040-adcd-a5e4-8783-a2242fd649f9/781484078722.png/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/quiet-days-in-clich%C3%A9/6801711543?uo=4",
-      "catalogId": 6801711543,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/71/23/9b71236c-4160-78aa-dffa-20c4f47d69ef/5064158644993_cover.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/the-passage-ep/6829808136?uo=4",
+      "catalogId": 6829808136,
       "articles": [
         {
-          "source": "The Quietus",
-          "sourceId": "thequietus.com",
+          "source": "Metal Underground Webzine Austria",
+          "sourceId": "metalunderground.at",
           "sourceType": "editorial",
-          "title": "Mayo Thompson – Quiet Days in Cliché",
-          "url": "https://thequietus.com/quietus-reviews/mayo-thompson-quiet-days-in-cliche-review/",
-          "published": "2026-12-17T06:00:00+00:00",
+          "title": "MÄR – The Passage",
+          "url": "https://www.metalunderground.at/cd-berichte/maer-the-passage",
+          "published": "2026-12-23T06:00:42+00:00",
           "kind": "review",
           "verified": true,
           "verification": "editorial-feed-match"
@@ -194,31 +269,6 @@
           "title": "Kemialliset Ystävät – Joskussaaret",
           "url": "https://thequietus.com/quietus-reviews/kemialliset-ystavat-joskussaaret-review/",
           "published": "2026-12-21T09:00:00+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "NikNak",
-      "title": "Azul",
-      "releaseDate": "2026-11-27",
-      "genre": "Electronic",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/d9/d0/68d9d07a-ac5a-4e22-bc8c-3f6d77ee60e3/4062548151084.png/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/azul/6817385217?uo=4",
-      "catalogId": 6817385217,
-      "articles": [
-        {
-          "source": "The Quietus",
-          "sourceId": "thequietus.com",
-          "sourceType": "editorial",
-          "title": "NikNak – Azul",
-          "url": "https://thequietus.com/quietus-reviews/niknak-azul/",
-          "published": "2026-12-17T09:44:00+00:00",
           "kind": "review",
           "verified": true,
           "verification": "editorial-feed-match"
