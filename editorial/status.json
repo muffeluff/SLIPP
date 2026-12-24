@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23T12:14:24.084290+00:00",
-  "total": 5115,
-  "candidates": 68,
+  "updated": "2026-12-24T12:22:37.475802+00:00",
+  "total": 5274,
+  "candidates": 71,
   "sources": [
     {
       "id": "pitchfork.com",
@@ -321,6 +321,36 @@
     {
       "id": "spillmagazine.com",
       "count": 20,
+      "status": "ok"
+    },
+    {
+      "id": "earshot.at",
+      "count": 10,
+      "status": "ok"
+    },
+    {
+      "id": "metaltalk.net",
+      "count": 10,
+      "status": "ok"
+    },
+    {
+      "id": "rockhard.de",
+      "count": 0,
+      "status": "no_feed"
+    },
+    {
+      "id": "zephyrs-odem.de",
+      "count": 0,
+      "status": "no_feed"
+    },
+    {
+      "id": "twilight-magazin.de",
+      "count": 0,
+      "status": "no_feed"
+    },
+    {
+      "id": "metalunderground.at",
+      "count": 10,
       "status": "ok"
     },
     {
