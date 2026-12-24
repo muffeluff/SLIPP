@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T05:03:29.501159+00:00",
+  "updated": "2026-12-24T05:11:57.428452+00:00",
   "sources": [
     {
       "id": "pitchfork.com",
@@ -13,7 +13,7 @@
         "Electronica",
         "Metal"
       ],
-      "checked": "2026-12-23T05:03:03.544754+00:00",
+      "checked": "2026-12-24T05:10:59.626833+00:00",
       "websiteStatus": 200,
       "feed": "https://pitchfork.com/feed/feed-album-reviews/rss",
       "entryCount": 30,
@@ -23,6 +23,11 @@
       ],
       "errors": [],
       "sample": [
+        {
+          "title": "Shelf Life",
+          "url": "https://pitchfork.com/reviews/albums/matilda-tjader-shelf-life/",
+          "date": "Wed, 23 Dec 2026 05:00:00 +0000"
+        },
         {
           "title": "RRRomeo",
           "url": "https://pitchfork.com/reviews/albums/girl-ultra-rrromeo/",
@@ -42,11 +47,6 @@
           "title": "Wildflower",
           "url": "https://pitchfork.com/reviews/albums/joanne-robertson-wildflower/",
           "date": "Sat, 19 Dec 2026 05:00:00 +0000"
-        },
-        {
-          "title": "Heavy Metal Redux",
-          "url": "https://pitchfork.com/reviews/albums/cameron-winter-dave-harrington-heavy-metal-redux/",
-          "date": "Fri, 18 Dec 2026 05:02:00 +0000"
         }
       ],
       "status": "feed_available",
@@ -61,7 +61,7 @@
         "Rock",
         "Pop"
       ],
-      "checked": "2026-12-23T05:03:03.545161+00:00",
+      "checked": "2026-12-24T05:10:59.627378+00:00",
       "websiteStatus": 200,
       "feed": "https://stereogum.com/feed",
       "entryCount": 40,
@@ -80,29 +80,29 @@
       "errors": [],
       "sample": [
         {
+          "title": "“As Time Goes By,” “Minnie The Moocher,” & More Famous Songs Enter The Public Domain In 2027",
+          "url": "https://stereogum.com/2640288/as-time-goes-by-minnie-the-moocher-more-famous-songs-enter-the-public-domain-in-2027/news/",
+          "date": "Wed, 23 Dec 2026 22:08:13 +0000"
+        },
+        {
+          "title": "Sondre Lerche – “drop dead” (Olivia Rodrigo Cover)",
+          "url": "https://stereogum.com/2639964/sondre-lerche-drop-dead-olivia-rodrigo-cover/music/",
+          "date": "Wed, 23 Dec 2026 17:27:29 +0000"
+        },
+        {
+          "title": "Queensbridge Rapper Tragedy Khadafi Dead At 55",
+          "url": "https://stereogum.com/2639784/queensbridge-rapper-tragedy-khadafi-dead-at-55/news/",
+          "date": "Wed, 23 Dec 2026 16:32:07 +0000"
+        },
+        {
+          "title": "The Blue Nile Co-Founder Robert Bell Dead At 74",
+          "url": "https://stereogum.com/2639768/the-blue-nile-co-founder-robert-bell-dead-at-74/news/",
+          "date": "Wed, 23 Dec 2026 14:52:49 +0000"
+        },
+        {
           "title": "Another Clubgoer Goes Missing Near Pacha FKA Brooklyn Mirage",
           "url": "https://stereogum.com/2638781/another-clubgoer-goes-missing-near-pacha-fka-brooklyn-mirage/news/",
           "date": "Tue, 22 Dec 2026 21:16:44 +0000"
-        },
-        {
-          "title": "Sky Ferreira & Charli XCX Trade Receipts Over Wuthering Heights Credits",
-          "url": "https://stereogum.com/2638476/sky-ferreira-says-she-was-treated-like-garbage-over-wuthering-heights-soundtrack/news/",
-          "date": "Tue, 22 Dec 2026 20:52:21 +0000"
-        },
-        {
-          "title": "Stream Frost Children & Kim Petras’ New EP FC vs. KP",
-          "url": "https://stereogum.com/2638269/stream-frost-children-kim-petras-new-ep-fc-vs-kp/music/",
-          "date": "Tue, 22 Dec 2026 17:48:04 +0000"
-        },
-        {
-          "title": "Petey USA – “Lighthouse”",
-          "url": "https://stereogum.com/2636193/petey-usa-lighthouse/music/",
-          "date": "Tue, 22 Dec 2026 17:04:27 +0000"
-        },
-        {
-          "title": "Sad13 – “Bank Holiday”",
-          "url": "https://stereogum.com/2636112/sad13-bank-holiday/music/",
-          "date": "Tue, 22 Dec 2026 16:48:39 +0000"
         }
       ],
       "status": "feed_available",
@@ -117,7 +117,7 @@
         "Rock",
         "Country"
       ],
-      "checked": "2026-12-23T05:03:03.546720+00:00",
+      "checked": "2026-12-24T05:10:59.628414+00:00",
       "websiteStatus": 200,
       "feed": "https://www.pastemagazine.com/rss.xml",
       "entryCount": 39,
@@ -169,13 +169,13 @@
         "Rock",
         "Pop"
       ],
-      "checked": "2026-12-23T05:03:03.547369+00:00",
+      "checked": "2026-12-24T05:10:59.629735+00:00",
       "websiteStatus": 200,
       "feed": "https://nme.com/feed/",
       "entryCount": 10,
       "datedEntries": 10,
       "reviewCandidates": [
-        "https://www.nme.com/reviews/film-reviews/avengers-doomsday-review-3979059",
+        "https://www.nme.com/reviews/film-reviews/werwulf-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-3979789",
         "https://www.nme.com/reviews/album",
         "https://www.nme.com/reviews/album/justice-grand-theft-auto-6-original-score-review-weeknd-djo-tame-impala-3978639",
         "https://www.nme.com/reviews/album/the-deep-quest-review-3978297",
@@ -189,29 +189,29 @@
       "errors": [],
       "sample": [
         {
-          "title": "Tributes pour in for Clint Eastwood, dead at 96: “They say you should never meet your heroes. They never met Clint”",
-          "url": "https://www.nme.com/news/film/clint-eastwood-has-died-aged-96-3979701",
-          "date": "Wed, 23 Dec 2026 02:14:27 +0000"
-        },
-        {
-          "title": "Today’s Wordle answer and hints for #2013 on December 23",
+          "title": "Today’s Wordle answer and hints for #2014 on December 24",
           "url": "https://www.nme.com/guides/gaming-guides/heres-the-wordle-answer-for-today-3171240",
-          "date": "Wed, 23 Dec 2026 00:01:34 +0000"
+          "date": "Thu, 24 Dec 2026 00:01:34 +0000"
         },
         {
-          "title": "‘Connections’ answers and hints for today, December 23",
+          "title": "‘Connections’ answers and hints for today, December 24",
           "url": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
-          "date": "Wed, 23 Dec 2026 00:00:27 +0000"
+          "date": "Thu, 24 Dec 2026 00:00:27 +0000"
         },
         {
-          "title": "Globle answer today – here’s the answer and hints for December 23",
+          "title": "Globle answer today – here’s the answer and hints for December 24",
           "url": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
-          "date": "Wed, 23 Dec 2026 00:00:17 +0000"
+          "date": "Thu, 24 Dec 2026 00:00:17 +0000"
         },
         {
-          "title": "Framed answer today – here’s the solution for December 23",
+          "title": "Framed answer today – here’s the solution for December 24",
           "url": "https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186",
-          "date": "Wed, 23 Dec 2026 00:00:09 +0000"
+          "date": "Thu, 24 Dec 2026 00:00:09 +0000"
+        },
+        {
+          "title": "Travis Scott teams up with ‘GTA 6’ Lucia actor for ‘Burn This Shit Down’ music video",
+          "url": "https://www.nme.com/news/gaming-news/travis-scott-gta-6-lucia-actor-manni-perez-burn-this-shit-down-music-video-3979830",
+          "date": "Wed, 23 Dec 2026 19:41:52 +0000"
         }
       ],
       "status": "feed_available",
@@ -226,7 +226,7 @@
         "Rock",
         "Metal"
       ],
-      "checked": "2026-12-23T05:03:03.547896+00:00",
+      "checked": "2026-12-24T05:10:59.630919+00:00",
       "websiteStatus": 200,
       "feed": "https://brooklynvegan.com/feed/",
       "entryCount": 15,
@@ -271,7 +271,7 @@
         "Indie",
         "Pop"
       ],
-      "checked": "2026-12-23T05:03:03.548283+00:00",
+      "checked": "2026-12-24T05:10:59.631702+00:00",
       "websiteStatus": 200,
       "feed": "https://thelineofbestfit.com/feed/",
       "entryCount": 10,
@@ -280,29 +280,29 @@
       "errors": [],
       "sample": [
         {
-          "title": "The six winners of Iceland's Kraumur Awards have been announced",
-          "url": "https://www.thelineofbestfit.com/news/the-six-winners-of-icelands-kraumur-awards-have-been-announced",
-          "date": "Tue, 22 Dec 2026 16:00:00 +0000"
+          "title": "Dijon drops collection of unfinished tracks, Unfinished Bizness",
+          "url": "https://www.thelineofbestfit.com/news/dijon-drops-collection-of-unfinished-tracks-unfinished-bizness",
+          "date": "Wed, 23 Dec 2026 20:00:00 +0000"
         },
         {
-          "title": "Solange opens \"Seventy States\" digital archive",
-          "url": "https://www.thelineofbestfit.com/news/solange-opens-seventy-states-digital-archive",
-          "date": "Tue, 22 Dec 2026 16:00:00 +0000"
+          "title": "Wham! are in the running for the 2026 UK Christmas Number One with \"Last Christmas\"",
+          "url": "https://www.thelineofbestfit.com/news/wham-are-in-the-running-for-2026-uk-christmas-number-one-with-last-christmas",
+          "date": "Wed, 23 Dec 2026 19:00:00 +0000"
         },
         {
-          "title": "Petey USA adds surprise final song to new album",
-          "url": "https://www.thelineofbestfit.com/news/petey-usa-adds-surprise-final-song-to-new-album",
-          "date": "Tue, 22 Dec 2026 15:00:00 +0000"
+          "title": "Sondre Lerche reimagines Olivia Rodrigo's \"drop dead\" for annual Christmas cover",
+          "url": "https://www.thelineofbestfit.com/news/sondre-lerche-shares-cover-of-olivia-rodrigos-drop-dead",
+          "date": "Wed, 23 Dec 2026 18:00:00 +0000"
         },
         {
-          "title": "Chairlift’s Patrick Wimberly launches new digital album format called ALBM",
-          "url": "https://www.thelineofbestfit.com/news/chairlifts-patrick-wimberly-launches-new-digital-album-format-called-albm",
-          "date": "Tue, 22 Dec 2026 14:00:00 +0000"
+          "title": "\"You can imagine it's something I'd be into because it's folky and gothy\": Director Robert Eggers shouts out Irish experimental group Lankum",
+          "url": "https://www.thelineofbestfit.com/news/robert-eggers-shouts-out-irish-experimental-group-lankum",
+          "date": "Wed, 23 Dec 2026 13:00:00 +0000"
         },
         {
-          "title": "Station Narva announces first artists for tenth-anniversary festival, including Night Tapes",
-          "url": "https://www.thelineofbestfit.com/news/station-narva-announces-first-artists-for-tenth-anniversary-festival-including-night-tapes",
-          "date": "Tue, 22 Dec 2026 13:00:00 +0000"
+          "title": "\"I don't enjoy any of this. It's hurtful and destructive\": Charli xcx responds to Sky Ferreira in Wuthering Heights songwriting credit dispute",
+          "url": "https://www.thelineofbestfit.com/news/charli-xcx-responds-to-sky-ferreira-in-wuthering-heights-songwriting-credit-dispute",
+          "date": "Wed, 23 Dec 2026 10:00:00 +0000"
         }
       ],
       "status": "feed_available",
@@ -318,7 +318,7 @@
         "Electronica",
         "Ambient"
       ],
-      "checked": "2026-12-23T05:03:03.751390+00:00",
+      "checked": "2026-12-24T05:10:59.982705+00:00",
       "websiteStatus": 200,
       "feed": "https://thequietus.com/feed/",
       "entryCount": 32,
@@ -338,6 +338,11 @@
       "errors": [],
       "sample": [
         {
+          "title": "Sounds from the Underground: a Shamanic Journey via the Music of Kristin Hayter",
+          "url": "https://thequietus.com/culture/books/lingua-ignota-shaman/",
+          "date": "Wed, 23 Dec 2026 09:03:06 +0000"
+        },
+        {
           "title": "C2C & P5F Festivals Unveil Collaboration",
           "url": "https://thequietus.com/news/c2c-p5f-festivals-unveil-collaboration/",
           "date": "Tue, 22 Dec 2026 14:03:59 +0000"
@@ -356,11 +361,6 @@
           "title": "An-Ting & Ian Gallagher Head Beneath the Waves for Underwater",
           "url": "https://thequietus.com/news/an-ting-ian-gallagher-heave-beneath-the-waves-for-underwater/",
           "date": "Mon, 21 Dec 2026 17:00:09 +0000"
-        },
-        {
-          "title": "White Rabbit Announce Hotly Anticipated Aphex Twin Biography for 2027",
-          "url": "https://thequietus.com/news/aphex-twin-biography-selected-ambient-words/",
-          "date": "Mon, 21 Dec 2026 11:00:00 +0000"
         }
       ],
       "status": "feed_available",
@@ -374,7 +374,7 @@
         "Rock",
         "Metal"
       ],
-      "checked": "2026-12-23T05:03:03.873251+00:00",
+      "checked": "2026-12-24T05:11:00.010364+00:00",
       "websiteStatus": 200,
       "feed": "https://www.kerrang.com/feed.rss",
       "entryCount": 1,
@@ -388,15 +388,15 @@
         "https://www.kerrang.com/categories/culture-reviews",
         "https://www.kerrang.com/categories/music-reviews",
         "https://www.kerrang.com/categories/culture-reviews",
-        "https://www.kerrang.com/live-review-green-lung-london-roundhouse-necropolotan-high-on-fire-gnome-doom-metal",
+        "https://www.kerrang.com/live-review-chelsea-wolfe-london-o2-forum-kentish-town-aa-williams-the-dark-goth-bambie-thug",
         "https://www.kerrang.com/film-review-avengers-doomsday-dr-doom-marvel-robert-downey-jr-florence-pugh"
       ],
       "errors": [],
       "sample": [
         {
-          "title": "Album review: Thronehammer – Slay | Kill | Erase",
-          "url": "https://www.kerrang.com/album-review-thronehammer-slay-kill-erase",
-          "date": "Tue, 22 Dec 2026 13:18:00 +0000"
+          "title": "Lambrini Girls: “I want people to feel empowered and to know that they're not alone... There's always strength in numbers”",
+          "url": "https://www.kerrang.com/lambrini-girls-interview-no-refunds-phoebe-lunny-selin-macieira-bosgelmez-punk-christmas-cover-story",
+          "date": "Wed, 23 Dec 2026 12:50:00 +0000"
         }
       ],
       "status": "feed_available",
@@ -410,7 +410,7 @@
         "Rock",
         "Metal"
       ],
-      "checked": "2026-12-23T05:03:03.938664+00:00",
+      "checked": "2026-12-24T05:11:00.011772+00:00",
       "websiteStatus": 200,
       "feed": "https://www.loudersound.com/feeds.xml",
       "entryCount": 50,
@@ -423,29 +423,29 @@
       "errors": [],
       "sample": [
         {
-          "title": "What happened when Judas Priest and Bon Jovi targeted the dance market",
-          "url": "https://www.loudersound.com/bands-artists/when-judas-priest-and-bon-jovi-targeted-the-dance-market",
-          "date": "Wed, 23 Dec 2026 04:05:00 +0000"
+          "title": "Only Santa will ace this Christmas metal songs quiz",
+          "url": "https://www.loudersound.com/culture/quiz/metal-christmas-quiz",
+          "date": "Thu, 24 Dec 2026 05:00:00 +0000"
         },
         {
-          "title": "Deafheaven frontman George Clarke on his favourite song on the death metal album that changed his life. \"I’d heard weird and metal, but this was on another level\"",
-          "url": "https://www.loudersound.com/bands-artists/deafheaven-george-clarke-on-the-death-metal-album-that-changed-his-life",
-          "date": "Wed, 23 Dec 2026 01:00:00 +0000"
+          "title": "Bill Bailey picks his ultimate slaylist, from The Stranglers to Queen and David Bowie",
+          "url": "https://www.loudersound.com/bands-artists/bill-bailey-picks-his-ultimate-slaylist",
+          "date": "Wed, 23 Dec 2026 22:00:00 +0000"
         },
         {
-          "title": "Anika Nilles says it took her 30 shows to get where she wanted with Rush",
-          "url": "https://www.loudersound.com/bands-artists/anika-nilles-took-30-shows-to-get-where-she-wanted-rush",
-          "date": "Wed, 23 Dec 2026 00:10:00 +0000"
+          "title": "Are Rockstar sitting on a ton of rock and metal tracks yet to be added to Grand Theft Auto VI?",
+          "url": "https://www.loudersound.com/culture/gaming/korn-limp-bizkit-avenged-sevenfold-and-more-are-rockstar-sitting-on-a-ton-of-metal-tracks-yet-to-be-added-to-grand-theft-auto-vi",
+          "date": "Wed, 23 Dec 2026 20:40:06 +0000"
         },
         {
-          "title": "Just in case it was clear first time around, the folks at Birmingham Airport really aren't interested in a name change to pay tribute to Ozzy Osbourne",
-          "url": "https://www.loudersound.com/bands-artists/birmingham-airport-not-interested-in-ozzy-name-change",
-          "date": "Tue, 22 Dec 2026 22:05:00 +0000"
+          "title": "How Cancer Bats survived over 20 years",
+          "url": "https://www.loudersound.com/bands-artists/biographies/how-cancer-bats-survived-over-20-years",
+          "date": "Wed, 23 Dec 2026 17:00:00 +0000"
         },
         {
-          "title": "Floor Jansen hasn’t “given that much thought” to reuniting with Nightwish",
-          "url": "https://www.loudersound.com/news/floor-jansen-hasnt-given-much-thought-nightwish-reunion-2026",
-          "date": "Tue, 22 Dec 2026 21:00:00 +0000"
+          "title": "Spock’s Beard announce 2027 European tour",
+          "url": "https://www.loudersound.com/bands-artists/concerts-shows/spock-s-beard-2027-european-tour",
+          "date": "Wed, 23 Dec 2026 16:00:00 +0000"
         }
       ],
       "status": "feed_available",
@@ -461,13 +461,13 @@
         "Country",
         "Hip-hop"
       ],
-      "checked": "2026-12-23T05:03:03.982347+00:00",
+      "checked": "2026-12-24T05:11:00.256499+00:00",
       "websiteStatus": 200,
       "feed": "https://www.rollingstone.com/feed/rss/",
       "entryCount": 10,
       "datedEntries": 10,
       "reviewCandidates": [
-        "https://www.rollingstone.com/t/year-in-review/",
+        "https://www.indiewire.com/criticism/movies/werwulf-review-robert-eggers-1235238320/",
         "https://www.rollingstone.com/music/music-album-reviews/",
         "https://www.rollingstone.com/music/music-live-reviews/",
         "https://www.rollingstone.com/tv-movies/tv-movie-reviews/",
@@ -476,29 +476,29 @@
       "errors": [],
       "sample": [
         {
-          "title": "Clint Eastwood Remembered by Steven Spielberg, Morgan Freeman, and More: ‘An Extraordinary Legacy’",
-          "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/clint-eastwood-morgan-freeman-steven-spielberg-tributes-1235682628/",
-          "date": "Wed, 23 Dec 2026 03:52:28 +0000"
+          "title": "Travis Scott Teams Up With ‘GTA VI’ Star Manni L. Perez for ‘Burn This Shit Down’ Video",
+          "url": "https://www.rollingstone.com/music/music-news/travis-scott-manni-l-perez-burn-this-shit-down-video-gta-vi-1235683365/",
+          "date": "Thu, 24 Dec 2026 00:48:36 +0000"
         },
         {
-          "title": "Charli XCX Responds to Sky Ferreira’s ‘Chains’ Missing Credits Claim: ‘It’s Hurtful and Destructive’",
-          "url": "https://www.rollingstone.com/music/music-news/charli-xcx-responds-sky-ferreira-chains-of-love-1235682581/",
-          "date": "Wed, 23 Dec 2026 02:45:04 +0000"
+          "title": "See Black Sabbath’s Tony Iommi Recall Band’s Earliest Days in New Documentary",
+          "url": "https://www.rollingstone.com/music/music-news/black-sabbath-tony-iommi-first-album-documentary-1235683295/",
+          "date": "Wed, 23 Dec 2026 22:34:53 +0000"
         },
         {
-          "title": "Justin Timberlake Says He ‘Felt Like a Piece of Sh-t’ After DWI Arrest",
-          "url": "https://www.rollingstone.com/music/music-news/justin-timberlake-talks-dwi-arrest-new-documentary-1235676793/",
-          "date": "Wed, 23 Dec 2026 02:08:32 +0000"
+          "title": "Here’s How You Can Get 50% Off a MasterClass Plan Ahead of Christmas",
+          "url": "https://www.rollingstone.com/product-recommendations/lifestyle/best-masterclass-deal-sale-promo-1090815/",
+          "date": "Wed, 23 Dec 2026 22:11:12 +0000"
         },
         {
-          "title": "Clint Eastwood, Oscar-Winning Actor and Director, Dead at 96",
-          "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/clint-eastwood-dead-obituary-1234810421/",
-          "date": "Wed, 23 Dec 2026 01:50:19 +0000"
+          "title": "Brain Rot Bash: The Internet Is Rolling Out ’67’ Merch Just in Time for New Year’s Eve",
+          "url": "https://www.rollingstone.com/product-recommendations/lifestyle/shop-new-years-eve-67-merch-online-fast-delivery-1235682898/",
+          "date": "Wed, 23 Dec 2026 21:55:29 +0000"
         },
         {
-          "title": "Clint Eastwood: 25 Essential Movies",
-          "url": "https://www.rollingstone.com/tv-movies/tv-movie-lists/clint-eastwood-25-essential-movies-197838/",
-          "date": "Wed, 23 Dec 2026 01:45:00 +0000"
+          "title": "Need a Last-Minute Present? Here’s How to Gift Concert Tickets",
+          "url": "https://www.rollingstone.com/product-recommendations/tickets/how-to-gift-concert-tickets-last-minute-promo-codes-1235683106/",
+          "date": "Wed, 23 Dec 2026 21:46:07 +0000"
         }
       ],
       "status": "feed_available",
@@ -511,7 +511,7 @@
       "genres": [
         "Country"
       ],
-      "checked": "2026-12-23T05:03:04.322373+00:00",
+      "checked": "2026-12-24T05:11:00.333384+00:00",
       "websiteStatus": 200,
       "feed": null,
       "entryCount": 0,
@@ -542,16 +542,24 @@
       "genres": [
         "Country"
       ],
-      "checked": "2026-12-23T05:03:04.426993+00:00",
+      "checked": "2026-12-24T05:11:00.448306+00:00",
       "websiteStatus": 200,
       "feed": "https://savingcountrymusic.com/feed/",
       "entryCount": 38,
       "datedEntries": 38,
-      "reviewCandidates": [
-        "https://savingcountrymusic.com/album-review-ashley-monroes-dear-nashville/"
-      ],
+      "reviewCandidates": [],
       "errors": [],
       "sample": [
+        {
+          "title": "Gavin Adcock Now Forever Yoked As The Man Who Erased Ernest Tubb",
+          "url": "https://savingcountrymusic.com/gavin-adcock-now-forever-yoked-as-the-man-who-erased-ernest-tubb/?utm_source=rss&utm_medium=rss&utm_campaign=gavin-adcock-now-forever-yoked-as-the-man-who-erased-ernest-tubb",
+          "date": "Wed, 23 Dec 2026 20:06:27 +0000"
+        },
+        {
+          "title": "The Saving Country Music 2026 Song of the Year",
+          "url": "https://savingcountrymusic.com/the-saving-country-music-2026-song-of-the-year/?utm_source=rss&utm_medium=rss&utm_campaign=the-saving-country-music-2026-song-of-the-year",
+          "date": "Wed, 23 Dec 2026 15:18:15 +0000"
+        },
         {
           "title": "Clint Eastwood’s Immense Influence on the World of Country Music",
           "url": "https://savingcountrymusic.com/clint-eastwoods-immense-influence-on-the-world-of-country-music/?utm_source=rss&utm_medium=rss&utm_campaign=clint-eastwoods-immense-influence-on-the-world-of-country-music",
@@ -566,16 +574,6 @@
           "title": "Chasen Wayne Talks Pain and Process of Pursuing Music Independently",
           "url": "https://savingcountrymusic.com/chasen-wayne-talks-pain-and-process-of-pursuing-music-independently/?utm_source=rss&utm_medium=rss&utm_campaign=chasen-wayne-talks-pain-and-process-of-pursuing-music-independently",
           "date": "Tue, 22 Dec 2026 15:36:06 +0000"
-        },
-        {
-          "title": "The Saving Country Music 2026 Album of the Year",
-          "url": "https://savingcountrymusic.com/the-saving-country-music-2026-album-of-the-year/?utm_source=rss&utm_medium=rss&utm_campaign=the-saving-country-music-2026-album-of-the-year",
-          "date": "Mon, 21 Dec 2026 18:22:03 +0000"
-        },
-        {
-          "title": "Charley Crockett Confirms New Album, Move to Montana, Divorce",
-          "url": "https://savingcountrymusic.com/charley-crockett-confirms-new-album-move-to-montana-divorce/?utm_source=rss&utm_medium=rss&utm_campaign=charley-crockett-confirms-new-album-move-to-montana-divorce",
-          "date": "Mon, 21 Dec 2026 15:39:07 +0000"
         }
       ],
       "status": "feed_available",
@@ -588,25 +586,35 @@
       "genres": [
         "Country"
       ],
-      "checked": "2026-12-23T05:03:04.596435+00:00",
+      "checked": "2026-12-24T05:11:00.731274+00:00",
       "websiteStatus": 200,
       "feed": "https://nodepression.org/rss/",
       "entryCount": 15,
       "datedEntries": 15,
       "reviewCandidates": [
         "https://nodepression.org/tag/album-reviews/",
+        "https://nodepression.org/album-review-cory-branan-finds-humor-in-the-wreckage-on-youll-live/",
+        "https://nodepression.org/album-review-don-williams-epilogue-reads-like-the-rest-of-the-book/",
         "https://nodepression.org/album-review-matt-pond-pa-blends-indie-and-americana-sounds-on-permanent-change-part-1/",
-        "https://nodepression.org/album-review-on-win-win-fenne-lily-is-hooky-equanimous-and-vulnerable/",
-        "https://nodepression.org/album-review-mary-bragg-tells-the-truth-on-secrets-to-strangers/",
         "https://nodepression.org/tag/album-reviews/",
+        "https://nodepression.org/album-review-cory-branan-finds-humor-in-the-wreckage-on-youll-live/",
+        "https://nodepression.org/album-review-don-williams-epilogue-reads-like-the-rest-of-the-book/",
         "https://nodepression.org/album-review-matt-pond-pa-blends-indie-and-americana-sounds-on-permanent-change-part-1/",
         "https://nodepression.org/album-review-on-win-win-fenne-lily-is-hooky-equanimous-and-vulnerable/",
-        "https://nodepression.org/album-review-mary-bragg-tells-the-truth-on-secrets-to-strangers/",
-        "https://nodepression.org/album-review-cactus-lee-delivers-unexpectedly-moving-drinking-songs-on-lees-dream/",
-        "https://nodepression.org/album-review-past-present-and-future-collide-on-neil-youngs-second-song/"
+        "https://nodepression.org/album-review-mary-bragg-tells-the-truth-on-secrets-to-strangers/"
       ],
       "errors": [],
       "sample": [
+        {
+          "title": "ALBUM REVIEW: Cory Branan Finds Humor in the Wreckage on 'You'll Live'",
+          "url": "https://nodepression.org/album-review-cory-branan-finds-humor-in-the-wreckage-on-youll-live/",
+          "date": "Wed, 23 Dec 2026 16:00:00 GMT"
+        },
+        {
+          "title": "ALBUM REVIEW: Don Williams’ 'Epilogue' Reads Like the Rest of the Book",
+          "url": "https://nodepression.org/album-review-don-williams-epilogue-reads-like-the-rest-of-the-book/",
+          "date": "Wed, 23 Dec 2026 15:00:00 GMT"
+        },
         {
           "title": "ALBUM REVIEW: Matt Pond PA Blends Indie and Americana Sounds on 'Permanent Change (Part 1)'",
           "url": "https://nodepression.org/album-review-matt-pond-pa-blends-indie-and-americana-sounds-on-permanent-change-part-1/",
@@ -621,16 +629,6 @@
           "title": "Our Best Albums of the Year: Reader Poll Results",
           "url": "https://nodepression.org/our-best-albums-of-the-year-reader-poll-results/",
           "date": "Mon, 21 Dec 2026 16:00:00 GMT"
-        },
-        {
-          "title": "CROWDFUNDING RADAR: Sufian & Plush Rebel, Murial Anderson & Phil Keaggy, and Gryphon",
-          "url": "https://nodepression.org/crowdfunding-radar-sufian-plush-rebel-murial-anderson-phil-keaggy-and-gryphon/",
-          "date": "Mon, 21 Dec 2026 15:00:00 GMT"
-        },
-        {
-          "title": "BONUS TRACKS: FreshGrass Festival Returns, Sierragrass Lineup, and Year-End Roots Music News",
-          "url": "https://nodepression.org/bonus-tracks-freshgrass-festival-returns-sierragrass-lineup-and-year-end-roots-music-news/",
-          "date": "Fri, 18 Dec 2026 19:21:53 GMT"
         }
       ],
       "status": "feed_available",
@@ -645,40 +643,42 @@
         "Hip-hop",
         "Country"
       ],
-      "checked": "2026-12-23T05:03:04.650499+00:00",
+      "checked": "2026-12-24T05:11:00.891602+00:00",
       "websiteStatus": 200,
       "feed": "https://www.billboard.com/feed/rss/",
       "entryCount": 10,
       "datedEntries": 10,
       "reviewCandidates": [
+        "https://www.billboard.com/music/pop/justin-timberlake-wheels-new-song-preview-docuseries-timbaland-1236412902/",
+        "https://www.billboard.com/music/pop/justin-timberlake-wheels-new-song-preview-docuseries-timbaland-1236412902/",
         "https://www.billboard.com/c/music/"
       ],
       "errors": [],
       "sample": [
         {
-          "title": "These Last-Minute Christmas Gifts for Fitness Fanatics Don’t Require Shipping: Shop Here",
-          "url": "https://www.billboard.com/culture/product-recommendations/digital-gift-cards-fitness-exercise-shop-online-christmas-1236412251/",
-          "date": "Wed, 23 Dec 2026 03:33:45 +0000"
+          "title": "From Music Lessons to Readings From an ‘Etsy Witch,’ 16 Last-Minute Gifts That Don’t Require Any Shipping",
+          "url": "https://www.billboard.com/culture/product-recommendations/last-minute-gifts-for-the-holidays-1235188539/",
+          "date": "Thu, 24 Dec 2026 02:13:59 +0000"
         },
         {
-          "title": "Gone But Not Forgotten: Musicians We Lost in 2026",
-          "url": "https://www.billboard.com/photos/musicians-who-died-2026-1236163186/",
-          "date": "Wed, 23 Dec 2026 02:39:09 +0000"
+          "title": "Lizzo Reveals She Underwent Hair Transplant After Struggling With Traction Alopecia: ‘We’re Gonna Fill These Edges In, Honey’",
+          "url": "https://www.billboard.com/music/rb-hip-hop/lizzo-hair-transplant-traction-alopecia-1236413111/",
+          "date": "Thu, 24 Dec 2026 00:40:51 +0000"
         },
         {
-          "title": "Inside Clint Eastwood’s Low-Key, Lifelong Musical Career",
-          "url": "https://www.billboard.com/music/music-news/clint-eastwood-dead-music-history-8528875/",
-          "date": "Wed, 23 Dec 2026 02:33:54 +0000"
+          "title": "Watch Travis Scott & ‘Grand Theft Auto VI’ Star Manni L. Perez Take Over Vice City for the Heist of a Lifetime in ‘Burn This Sh– Down’ Video",
+          "url": "https://www.billboard.com/music/rb-hip-hop/travis-scott-grand-theft-auto-vi-manni-l-perez-lucia-burn-this-shit-down-video-1236412661/",
+          "date": "Thu, 24 Dec 2026 00:23:53 +0000"
         },
         {
-          "title": "Clint Eastwood, Iconic Movie Star & Oscar-Winning Director, Dies at 96",
-          "url": "https://www.billboard.com/culture/tv-film/clint-eastwood-death-1236412278/",
-          "date": "Wed, 23 Dec 2026 02:20:54 +0000"
+          "title": "How to Watch Lifetime Christmas Movies for Free Online, Including Titles Starring Dolly Parton, Brandy & Kelly Rowland",
+          "url": "https://www.billboard.com/culture/product-recommendations/how-to-watch-lifetime-christmas-movies-free-online-1236412998/",
+          "date": "Wed, 23 Dec 2026 23:41:16 +0000"
         },
         {
-          "title": "‘This Is My Last World Tour’: 6 Biggest Revelations From Final Episode of ‘Timberlake’",
-          "url": "https://www.billboard.com/lists/justin-timberlake-episode-4-recap-documentary-revelations/",
-          "date": "Wed, 23 Dec 2026 02:00:00 +0000"
+          "title": "Solange Celebrates 10 Years of ‘A Seat at the Table’ With Digital Archive & Merch: ‘This Was the Album I Was Destined to Make’",
+          "url": "https://www.billboard.com/music/rb-hip-hop/solange-a-seat-at-the-table-10th-anniversary-archive-merch-1236413028/",
+          "date": "Wed, 23 Dec 2026 23:16:13 +0000"
         }
       ],
       "status": "feed_available",
@@ -693,7 +693,7 @@
         "Indie",
         "Jazz"
       ],
-      "checked": "2026-12-23T05:03:04.657897+00:00",
+      "checked": "2026-12-24T05:11:00.893794+00:00",
       "websiteStatus": 403,
       "feed": "https://popmatters.com/feed/",
       "entryCount": 200,
@@ -701,6 +701,11 @@
       "reviewCandidates": [],
       "errors": [],
       "sample": [
+        {
+          "title": "The 15 Best R&B and Soul Albums of 2026",
+          "url": "https://www.popmatters.com/best-rnb-soul-albums-2026",
+          "date": "Wed, 23 Dec 2026 11:00:00 +0000"
+        },
         {
           "title": "The 12 Best Hip-Hop Albums of 2026",
           "url": "https://www.popmatters.com/best-hip-hop-albums-2026",
@@ -720,11 +725,6 @@
           "title": "The 20 Best Americana Albums of 2026",
           "url": "https://www.popmatters.com/best-americana-albums-2026",
           "date": "Fri, 18 Dec 2026 11:00:00 +0000"
-        },
-        {
-          "title": "The 20 Best Folk Albums of 2026",
-          "url": "https://www.popmatters.com/best-folk-albums-of-2026",
-          "date": "Thu, 17 Dec 2026 11:00:00 +0000"
         }
       ],
       "status": "feed_available",
@@ -737,7 +737,7 @@
       "genres": [
         "Pop"
       ],
-      "checked": "2026-12-23T05:03:04.723752+00:00",
+      "checked": "2026-12-24T05:11:01.008857+00:00",
       "websiteStatus": 200,
       "feed": null,
       "entryCount": 0,
@@ -760,7 +760,7 @@
       "genres": [
         "Hip-hop"
       ],
-      "checked": "2026-12-23T05:03:05.091784+00:00",
+      "checked": "2026-12-24T05:11:01.311208+00:00",
       "websiteStatus": 200,
       "feed": "https://www.xxlmag.com/feed/",
       "entryCount": 35,
@@ -769,29 +769,29 @@
       "errors": [],
       "sample": [
         {
-          "title": "Shyne Receives Pardon for 1999 Nightclub Shooting 25+ Years Later",
-          "url": "https://www.xxlmag.com/shyne-pardoned-1999-nightclub-shooting/",
-          "date": "Wed, 23 Dec 2026 00:59:49 GMT"
+          "title": "Meek Mill Rejects Karma Claims Over Exposing Drake's Ghostwriter",
+          "url": "https://www.xxlmag.com/meek-mill-denies-karma-exposing-quentin-miller-drake-ghostwriter/",
+          "date": "Wed, 23 Dec 2026 22:25:28 GMT"
         },
         {
-          "title": "Tragedy Khadafi Dead at 55, Havoc and Others Pay Tribute - Report",
-          "url": "https://www.xxlmag.com/tragedy-khadafi-dead-at-55/",
-          "date": "Tue, 22 Dec 2026 23:09:17 GMT"
+          "title": "Nick Cannon Reveals the True Cost of Supporting His 12 Kids",
+          "url": "https://www.xxlmag.com/nick-cannon-costs-support-12-kids/",
+          "date": "Wed, 23 Dec 2026 19:58:53 GMT"
         },
         {
-          "title": "50 Cent Granted Pardon for Years-Old Drug Possession Convictions",
-          "url": "https://www.xxlmag.com/50-cent-pardon-drug-possession-convictions/",
-          "date": "Tue, 22 Dec 2026 20:12:18 GMT"
+          "title": "Fredo Bang Challenges Court Order to Testify in YNW Melly Retrial",
+          "url": "https://www.xxlmag.com/fredo-bang-challenges-court-order-testify-ynw-melly-trial/",
+          "date": "Wed, 23 Dec 2026 19:41:41 GMT"
         },
         {
-          "title": "Timothée Chalamet Obsessed Over 50 Cent's Get Rich or Die Tryin'",
-          "url": "https://www.xxlmag.com/timothee-chalamet-50-cent-get-rich-or-die-tryin/",
-          "date": "Tue, 22 Dec 2026 18:43:17 GMT"
+          "title": "Pooh Shiesty’s Gucci Mane Kidnapping Case Gets New Trial Date",
+          "url": "https://www.xxlmag.com/pooh-shiesty-gucci-mane-kidnapping-case-new-trial-date/",
+          "date": "Wed, 23 Dec 2026 17:56:44 GMT"
         },
         {
-          "title": "Ye and Bianca Censori Renew Wedding Vows in All-White Ceremony",
-          "url": "https://www.xxlmag.com/ye-bianca-censori-renew-vows-all-white-ceremony/",
-          "date": "Tue, 22 Dec 2026 01:53:36 GMT"
+          "title": "Hip-Hop Artists We Lost in 2026",
+          "url": "https://www.xxlmag.com/hip-hop-artists-lost-2026/",
+          "date": "Wed, 23 Dec 2026 16:38:51 GMT"
         }
       ],
       "status": "feed_available",
@@ -804,8 +804,8 @@
       "genres": [
         "Hip-hop"
       ],
-      "checked": "2026-12-23T05:03:05.143224+00:00",
-      "websiteStatus": 200,
+      "checked": "2026-12-24T05:11:01.350502+00:00",
+      "websiteStatus": 429,
       "feed": null,
       "entryCount": 0,
       "datedEntries": 0,
@@ -815,7 +815,7 @@
         "410 Client Error: Gone for url: https://hiphopdx.com/rss",
         "404 Client Error: Not Found for url: https://hiphopdx.com/rss.xml"
       ],
-      "status": "website_only",
+      "status": "needs_review",
       "editorialVerification": "manual_review_required"
     },
     {
@@ -827,7 +827,7 @@
         "Pop",
         "Indie"
       ],
-      "checked": "2026-12-23T05:03:05.348520+00:00",
+      "checked": "2026-12-24T05:11:01.404526+00:00",
       "websiteStatus": 200,
       "feed": "https://thefader.com/feed/",
       "entryCount": 20,
@@ -835,6 +835,16 @@
       "reviewCandidates": [],
       "errors": [],
       "sample": [
+        {
+          "title": "Chloë’s “MONEY 4 CHRISTMAS” and other Christmas songs you need right now",
+          "url": "https://www.thefader.com/2026/12/23/christmas-songs-you-need-right-now-december-17-2026",
+          "date": "Wed, 23 Dec 2026 10:59:35 -0500"
+        },
+        {
+          "title": "DJ Shadow performs Endtroducing..... in full with the BBC Symphony Orchestra",
+          "url": "https://www.thefader.com/2026/12/23/dj-shadow-performs-endtroducing-in-full-with-the-bbc-symphony-orchestra",
+          "date": "Wed, 23 Dec 2026 10:15:47 -0500"
+        },
         {
           "title": "Kim Petras and Frost Children surprise drop new EP FC vs. KP",
           "url": "https://www.thefader.com/2026/12/22/kim-petras-frost-children-surprise-ep-fc-vs-kp",
@@ -849,16 +859,6 @@
           "title": "Grimes announces “apology album” easy listening, drops snippet",
           "url": "https://www.thefader.com/2026/12/18/grimes-new-album-easy-listening-announce-snippet",
           "date": "Fri, 18 Dec 2026 16:40:54 -0500"
-        },
-        {
-          "title": "50 stunning film photos from The FADER’s 2026 holiday party",
-          "url": "https://www.thefader.com/2026/12/18/the-fader-2026-holiday-party-photo-recap",
-          "date": "Fri, 18 Dec 2026 14:59:43 -0500"
-        },
-        {
-          "title": "The best FADER mixes of 2026: underscores, 1morning, and more",
-          "url": "https://www.thefader.com/2026/12/18/fader-mix-2026-recap-1morning-underscores",
-          "date": "Fri, 18 Dec 2026 13:12:39 -0500"
         }
       ],
       "status": "feed_available",
@@ -871,7 +871,7 @@
       "genres": [
         "Jazz"
       ],
-      "checked": "2026-12-23T05:03:05.634974+00:00",
+      "checked": "2026-12-24T05:11:01.407188+00:00",
       "websiteStatus": 200,
       "feed": null,
       "entryCount": 0,
@@ -896,7 +896,7 @@
       "genres": [
         "Jazz"
       ],
-      "checked": "2026-12-23T05:03:05.894898+00:00",
+      "checked": "2026-12-24T05:11:01.693752+00:00",
       "websiteStatus": 403,
       "feed": null,
       "entryCount": 0,
@@ -917,7 +917,7 @@
       "genres": [
         "Jazz"
       ],
-      "checked": "2026-12-23T05:03:06.880475+00:00",
+      "checked": "2026-12-24T05:11:01.825286+00:00",
       "websiteStatus": 200,
       "feed": "https://www.allaboutjazz.com/rss_reviews.xml",
       "entryCount": 20,
@@ -925,10 +925,26 @@
       "reviewCandidates": [
         "https://www.allaboutjazz.com/reviews/",
         "https://www.allaboutjazz.com/reviews/",
+        "https://www.allaboutjazz.com/hidden-gems-giving-great-stories-another-time-to-shine-by-michael-ricci",
         "https://www.allaboutjazz.com/a-guide-to-getting-your-music-reviewed-at-all-about-jazz"
       ],
       "errors": [],
       "sample": [
+        {
+          "title": "Roberto Di Gioia and Tim Lefebvre: Natural Environment",
+          "url": "https://www.allaboutjazz.com/roberto-di-gioia-and-tim-lefebvre-natural-environment-roberto-di-gioia-and-tim-lefebvre-into-trembling-silence",
+          "date": "Wed, 23 Dec 2026 07:01:33 +0000"
+        },
+        {
+          "title": "Lucian Ban and Elevation: Rush",
+          "url": "https://www.allaboutjazz.com/rush-lucian-ban-sunnyside-records",
+          "date": "Wed, 23 Dec 2026 07:01:28 +0000"
+        },
+        {
+          "title": "Joey Keysade: Orisun",
+          "url": "https://www.allaboutjazz.com/orisun-joey-keysade-self-produced",
+          "date": "Wed, 23 Dec 2026 07:01:22 +0000"
+        },
         {
           "title": "Eric Alexander: Fifth Quadrant",
           "url": "https://www.allaboutjazz.com/fifth-quadrant-eric-alexander-smoke-sessions-records",
@@ -938,21 +954,6 @@
           "title": "Woody Shaw: Love Dance",
           "url": "https://www.allaboutjazz.com/love-dance-woody-shaw-time-travelers__30302",
           "date": "Tue, 22 Dec 2026 07:01:30 +0000"
-        },
-        {
-          "title": "Future Sounds of Jazz: Future Sounds of Jazz Vol. 16",
-          "url": "https://www.allaboutjazz.com/future-sounds-of-jazz-vol-16-compost-records",
-          "date": "Tue, 22 Dec 2026 07:01:22 +0000"
-        },
-        {
-          "title": "Joe Hertenstein Future Drone: Live at Porgy and Bess",
-          "url": "https://www.allaboutjazz.com/live-at-porgy-and-bess-joe-hertenstein-hat-hut-records",
-          "date": "Mon, 21 Dec 2026 07:01:33 +0000"
-        },
-        {
-          "title": "Michael Zilber: Another Sunrise",
-          "url": "https://www.allaboutjazz.com/another-sunrise-michael-zilber-circle-9-records",
-          "date": "Mon, 21 Dec 2026 07:01:28 +0000"
         }
       ],
       "status": "feed_available",
@@ -965,7 +966,7 @@
       "genres": [
         "Jazz"
       ],
-      "checked": "2026-12-23T05:03:06.884465+00:00",
+      "checked": "2026-12-24T05:11:02.600861+00:00",
       "websiteStatus": 200,
       "feed": "https://ukjazznews.com/feed/",
       "entryCount": 10,
@@ -985,6 +986,11 @@
       "errors": [],
       "sample": [
         {
+          "title": "Clint Eastwood (1930-2026) – A Tribute",
+          "url": "https://ukjazznews.com/clint-eastwood-1930-2026-a-tribute/",
+          "date": "Wed, 23 Dec 2026 23:58:54 +0000"
+        },
+        {
           "title": "Clark Tracey Quartet – ‘A Child’s Christmas in Wales’ and ‘Under Milk Wood’ at The Jazz Centre UK, Southend",
           "url": "https://ukjazznews.com/clark-tracey-quartet-a-childs-christmas-in-wales-and-under-milk-wood-at-the-jazz-centre-uk-southend/",
           "date": "Tue, 22 Dec 2026 17:09:58 +0000"
@@ -1003,11 +1009,6 @@
           "title": "Mondays with Morgan: Tyreek McDole – new album ‘CHROMA’",
           "url": "https://ukjazznews.com/tyreek-mcdole-new-album-chroma/",
           "date": "Mon, 21 Dec 2026 18:34:01 +0000"
-        },
-        {
-          "title": "Parents In Jazz: Akua Dixon",
-          "url": "https://ukjazznews.com/parents-in-jazz-akua-dixon/",
-          "date": "Mon, 21 Dec 2026 08:00:00 +0000"
         }
       ],
       "status": "feed_available",
@@ -1020,7 +1021,7 @@
       "genres": [
         "Metal"
       ],
-      "checked": "2026-12-23T05:03:07.038614+00:00",
+      "checked": "2026-12-24T05:11:02.803335+00:00",
       "websiteStatus": 200,
       "feed": "https://www.decibelmagazine.com/feed/",
       "entryCount": 10,
@@ -1031,6 +1032,11 @@
       ],
       "errors": [],
       "sample": [
+        {
+          "title": "INCULTER to Release Exclusive New Song, “Chaos Erupts,” via the Decibel Flexi Series!",
+          "url": "https://www.decibelmagazine.com/2026/12/23/inculter-to-release-exclusive-new-song-chaos-erupts-via-the-decibel-flexi-series/",
+          "date": "Wed, 23 Dec 2026 14:48:34 +0000"
+        },
         {
           "title": "Blast Worship: Yacøpsæ",
           "url": "https://www.decibelmagazine.com/2026/12/22/blast-worship-yacopsae/",
@@ -1050,11 +1056,6 @@
           "title": "Listen: Honey – “A World Insane”",
           "url": "https://www.decibelmagazine.com/2026/12/21/listen-honey-a-world-insane/",
           "date": "Mon, 21 Dec 2026 17:00:26 +0000"
-        },
-        {
-          "title": "Five For Friday: Black Metal 2026",
-          "url": "https://www.decibelmagazine.com/2026/12/18/five-for-friday-black-metal-2026/",
-          "date": "Fri, 18 Dec 2026 17:00:30 +0000"
         }
       ],
       "status": "feed_available",
@@ -1067,7 +1068,7 @@
       "genres": [
         "Metal"
       ],
-      "checked": "2026-12-23T05:03:07.340021+00:00",
+      "checked": "2026-12-24T05:11:03.067483+00:00",
       "websiteStatus": 403,
       "feed": "https://metalinjection.net/feed/",
       "entryCount": 25,
@@ -1076,29 +1077,29 @@
       "errors": [],
       "sample": [
         {
-          "title": "Watch Chat Pile Play An Insane Set in a Forest at Palp Festival",
-          "url": "https://metalinjection.net/news/watch-chat-pile-play-an-insane-set-in-a-forest-at-palp-festival",
-          "date": "Tue, 22 Dec 2026 19:03:56 +0000"
+          "title": "We Came As Romans Release Their Version of Loathe’s “Two-Way Mirror”",
+          "url": "https://metalinjection.net/new-music/we-came-as-romans-release-their-version-of-loathes-two-way-mirror",
+          "date": "Wed, 23 Dec 2026 18:06:48 +0000"
         },
         {
-          "title": "Atmospheric Black Metal Band Skagos Releases Album For Winter Solstice 'Stricken'",
-          "url": "https://metalinjection.net/new-music/atmospheric-black-metal-band-skagos-releases-album-for-winter-solstice-stricken",
-          "date": "Tue, 22 Dec 2026 18:26:51 +0000"
+          "title": "Starset Unleashes Brand New Music Video for “p a p e r m a c h e”",
+          "url": "https://metalinjection.net/new-music/starset-unleash-brand-new-music-video-for-p-a-p-e-r-m-a-c-h-e",
+          "date": "Wed, 23 Dec 2026 17:33:04 +0000"
         },
         {
-          "title": "Watch: Ladrones Drop New Video For \"Perdido\" Featuring Prayers",
-          "url": "https://metalinjection.net/new-music/ladrones-new-song-perdido-featuring-prayers",
-          "date": "Tue, 22 Dec 2026 16:52:17 +0000"
+          "title": "Slipknot Releases New Merch Collection for 25th Anniversary of 'Iowa'",
+          "url": "https://metalinjection.net/news/slipknot-releases-new-merch-collection-for-25th-anniversary-of-iowa",
+          "date": "Wed, 23 Dec 2026 17:20:25 +0000"
         },
         {
-          "title": "Faith No More's Mike Patton Pays Tribute to Late NHL Goaltender Antti Niemi",
-          "url": "https://metalinjection.net/news/faith-no-mores-mike-patton-pays-tribute-to-late-nhl-goaltender-antti-niemi",
-          "date": "Tue, 22 Dec 2026 16:01:19 +0000"
+          "title": "Metal Injection's Best Albums of 2026: Staff Picks",
+          "url": "https://metalinjection.net/lists/metal-injections-best-albums-of-2026-staff-picks",
+          "date": "Wed, 23 Dec 2026 16:49:59 +0000"
         },
         {
-          "title": "Smashing Pumpkins Set to Play ‘Dick Clark's New Year's Rockin' Eve 2027’ With My Chemical Romance’s Frank Iero",
-          "url": "https://metalinjection.net/news/smashing-pumpkins-new-years-rockin-eve-2027-frank-iero",
-          "date": "Mon, 21 Dec 2026 17:57:33 +0000"
+          "title": "Five Finger Death Punch's Zoltan Bathory Named Judo Ambassador",
+          "url": "https://metalinjection.net/news/five-finger-death-punchs-zoltan-bathory-named-judo-ambassador",
+          "date": "Wed, 23 Dec 2026 16:30:04 +0000"
         }
       ],
       "status": "feed_available",
@@ -1111,23 +1112,31 @@
       "genres": [
         "Metal"
       ],
-      "checked": "2026-12-23T05:03:07.505054+00:00",
+      "checked": "2026-12-24T05:11:03.321920+00:00",
       "websiteStatus": 200,
       "feed": "https://www.angrymetalguy.com/feed/",
       "entryCount": 10,
       "datedEntries": 10,
       "reviewCandidates": [
-        "https://www.angrymetalguy.com/another-band-less-plausible-album-review/8282455b8d6eb5e1",
+        "https://www.angrymetalguy.com/another-band-less-plausible-album-review/bfc54e5418e5652c",
         "https://www.angrymetalguy.com/category/reviews/",
-        "https://www.angrymetalguy.com/category/reviews/",
-        "https://www.angrymetalguy.com/parius-alchestronomy-review/",
         "https://www.angrymetalguy.com/category/reviews/",
         "https://www.angrymetalguy.com/tag/review/",
         "https://www.angrymetalguy.com/tag/reviews/",
-        "https://www.angrymetalguy.com/plausible-sounding-real-album-review/7d12c72293b30cca"
+        "https://www.angrymetalguy.com/plausible-sounding-real-album-review/1407cd0d4e4a3929"
       ],
       "errors": [],
       "sample": [
+        {
+          "title": "homewrecker. – Never knowing when, but knowing this will end [Things You Might Have Missed 2026]",
+          "url": "https://www.angrymetalguy.com/homewrecker-never-knowing-when-but-knowing-this-will-end-things-you-might-have-missed-2026/",
+          "date": "Wed, 23 Dec 2026 19:46:53 +0000"
+        },
+        {
+          "title": "Kaatayra – Caminhos de Água [Things You Might Have Missed 2026]",
+          "url": "https://www.angrymetalguy.com/kaatayra-caminhos-de-agua-things-you-might-have-missed-2026/",
+          "date": "Wed, 23 Dec 2026 14:09:07 +0000"
+        },
         {
           "title": "Midnight Prey – Jenseitsritt [Things You Might Have Missed 2026]",
           "url": "https://www.angrymetalguy.com/midnight-prey-jenseitsritt-things-you-might-have-missed-2026/",
@@ -1142,16 +1151,6 @@
           "title": "Converge – Love Is Not Enough / Hum of Hurt [Things You Might Have Missed 2026]",
           "url": "https://www.angrymetalguy.com/converge-love-is-not-enough-hum-of-hurt-things-you-might-have-missed-2026/",
           "date": "Mon, 21 Dec 2026 18:10:49 +0000"
-        },
-        {
-          "title": "Ursprung –  Ulven Inom [Things You Might Have Missed 2026]",
-          "url": "https://www.angrymetalguy.com/ursprung-ulven-inom-things-you-might-have-missed-2026/",
-          "date": "Mon, 21 Dec 2026 13:28:44 +0000"
-        },
-        {
-          "title": "Venomous Echoes – Ŋvęŧş: Violator of Mater [Things You Might Have Missed 2026]",
-          "url": "https://www.angrymetalguy.com/venomous-echoes-nvets-violator-of-mater-things-you-might-have-missed-2026/",
-          "date": "Sun, 20 Dec 2026 15:16:05 +0000"
         }
       ],
       "status": "feed_available",
@@ -1169,7 +1168,7 @@
         "UK Garage",
         "Ambient"
       ],
-      "checked": "2026-12-23T05:03:07.602312+00:00",
+      "checked": "2026-12-24T05:11:03.547643+00:00",
       "websiteStatus": 403,
       "feed": null,
       "entryCount": 0,
@@ -1194,7 +1193,7 @@
         "Trance",
         "Disco"
       ],
-      "checked": "2026-12-23T05:03:08.048840+00:00",
+      "checked": "2026-12-24T05:11:03.600655+00:00",
       "websiteStatus": 200,
       "feed": "https://mixmag.net/rss.xml",
       "entryCount": 80,
@@ -1203,29 +1202,29 @@
       "errors": [],
       "sample": [
         {
-          "title": "Sadiq Khan introduces new London-wide nightlife licensing policy",
-          "url": "https://mixmag.net/read/sadiq-khan-introduces-new-london-wide-nightlife-licensing-policy-news",
-          "date": "Tue, 22 Dec 2026 14:23:00 +0000"
+          "title": "Man dies after going missing leaving Pacha New York, formerly Brooklyn Mirage",
+          "url": "https://mixmag.net/read/man-reported-missing-after-leaving-pacha-new-york-formerly-brooklyn-mirage-news",
+          "date": "Wed, 23 Dec 2026 13:00:00 +0000"
         },
         {
-          "title": "Beloved Montreal nightclub Apt. 200 to close at the end of 2026",
-          "url": "https://mixmag.net/read/beloved-montreal-nightclub-apt-200-close-end-2026-news",
-          "date": "Tue, 22 Dec 2026 12:30:00 +0000"
+          "title": "The Best DJ Mixes Of The Year 2026",
+          "url": "https://mixmag.net/feature/best-dj-mixes-dance-electronic-club-radio-stream-2026",
+          "date": "Wed, 23 Dec 2026 12:30:00 +0000"
         },
         {
-          "title": "Investigation launched after The Chainsmokers hit by drone during festival set",
-          "url": "https://mixmag.net/read/investigation-launched-after-chainsmokers-hit-by-drone-during-festival-set-india-news",
-          "date": "Tue, 22 Dec 2026 11:00:00 +0000"
+          "title": "The Best Albums, EPs And Mixtapes Of The Year 2026",
+          "url": "https://mixmag.net/feature/best-dance-electronic-rap-albums-eps-mixtapes-2026",
+          "date": "Wed, 23 Dec 2026 12:20:00 +0000"
         },
         {
-          "title": "New music on our radar this week: Fred again.., Clara!, DJ Slugo",
-          "url": "https://mixmag.net/read/new-music-on-our-radar-this-week-fred-again-clara-dj-slugo-news",
-          "date": "Sun, 20 Dec 2026 12:30:00 +0000"
+          "title": "The Best Tracks Of The Year 2026",
+          "url": "https://mixmag.net/feature/best-dance-electronic-club-tracks-2026",
+          "date": "Wed, 23 Dec 2026 12:00:00 +0000"
         },
         {
-          "title": "Festival line-ups you might have missed: Horst, Kappa FuturFestival, PHILLGOOD",
-          "url": "https://mixmag.net/read/festival-line-ups-you-might-have-missed-horst-kappa-futurfestival-phillgood-news",
-          "date": "Sat, 19 Dec 2026 10:00:00 +0000"
+          "title": "Tashkent's Sublimation Festival will make you fall in love with music all over again",
+          "url": "https://mixmag.net/feature/sublimation-festival-tashkent-uzbekistan-central-asia-electronic-music",
+          "date": "Wed, 23 Dec 2026 09:00:00 +0000"
         }
       ],
       "status": "feed_available",
@@ -1243,7 +1242,7 @@
         "Trance",
         "Drum & Bass"
       ],
-      "checked": "2026-12-23T05:03:08.196805+00:00",
+      "checked": "2026-12-24T05:11:03.769355+00:00",
       "websiteStatus": 200,
       "feed": "https://djmag.com/feed/",
       "entryCount": 30,
@@ -1257,29 +1256,29 @@
       "errors": [],
       "sample": [
         {
-          "title": "Watch Juan Atkins’ Celebration of Life ceremony in Detroit, with words from Kevin Saunderson, DJ Minx, more",
-          "url": "https://djmag.com/news/watch-juan-atkins-celebration-of-life-ceremony-detroit-words-kevin-saunderson-dj-minx-more",
-          "date": "Tue, 22 Dec 2026 16:45:45 GMT"
+          "title": "DJ Mag to host special New Years Eve watch party featuring Amelie Lens, Four Tet and Seth Troxler",
+          "url": "https://djmag.com/news/dj-mag-host-special-new-years-eve-watch-party-featuring-amelie-lens-four-tet-and-seth-troxler",
+          "date": "Wed, 23 Dec 2026 16:23:14 GMT"
         },
         {
-          "title": "Watch Tomorrowland Thailand sets from Miss Monique, Alok, Lilly Palmer, more",
-          "url": "https://djmag.com/news/watch-tomorrowland-thailand-sets-miss-monique-alok-lilly-palmer-more",
-          "date": "Tue, 22 Dec 2026 16:03:48 GMT"
+          "title": "Adam Beyer to end Drumcode Radio after 16 years",
+          "url": "https://djmag.com/news/adam-beyer-end-drumcode-radio-after-16-years",
+          "date": "Wed, 23 Dec 2026 13:44:40 GMT"
         },
         {
-          "title": "New pro-nightlife licensing policy launched by London Mayor Sadiq Khan&nbsp;",
-          "url": "https://djmag.com/news/new-pro-nightlife-licensing-policy-launched-london-mayor-sadiq-khan",
-          "date": "Tue, 22 Dec 2026 15:06:09 GMT"
+          "title": "Tiny portable polyphonic synth inspired by Polly Pocket built by designer Love Hultén",
+          "url": "https://djmag.com/news/tiny-portable-polyphonic-synth-inspired-polly-pocket-built-designer-love-hulten",
+          "date": "Wed, 23 Dec 2026 13:20:22 GMT"
         },
         {
-          "title": "You Got The Love: the untold story of an all-time house anthem",
-          "url": "https://djmag.com/features/you-got-love-untold-story-of-all-time-house-anthem",
-          "date": "Mon, 21 Dec 2026 22:21:17 GMT"
+          "title": "V/A - 15 Years Of Flexout",
+          "url": "https://djmag.com/reviews/va-15-years-of-flexout",
+          "date": "Wed, 23 Dec 2026 13:16:15 GMT"
         },
         {
-          "title": "Kappa FuturFestival 2027 line-up announced",
-          "url": "https://djmag.com/news/kappa-futurfestival-2027-line-announced",
-          "date": "Mon, 21 Dec 2026 16:57:47 GMT"
+          "title": "“It’s incredibly depressing”: Dom Dolla speaks out on the rise of AI music on Beatport",
+          "url": "https://djmag.com/news/its-incredibly-depressing-dom-dolla-speaks-out-rise-of-ai-music-beatport",
+          "date": "Wed, 23 Dec 2026 12:51:55 GMT"
         }
       ],
       "status": "feed_available",
@@ -1294,7 +1293,7 @@
         "Ambient",
         "Elektronisk"
       ],
-      "checked": "2026-12-23T05:03:08.267837+00:00",
+      "checked": "2026-12-24T05:11:03.864139+00:00",
       "websiteStatus": 200,
       "feed": "https://www.electronicsound.co.uk/feed/",
       "entryCount": 10,
@@ -1351,7 +1350,7 @@
         "Drum & Bass",
         "UK Garage"
       ],
-      "checked": "2026-12-23T05:03:08.448576+00:00",
+      "checked": "2026-12-24T05:11:03.868563+00:00",
       "websiteStatus": 200,
       "feed": "https://daily.bandcamp.com/feed/",
       "entryCount": 39,
@@ -1397,7 +1396,7 @@
         "House",
         "Techno"
       ],
-      "checked": "2026-12-23T05:03:08.483713+00:00",
+      "checked": "2026-12-24T05:11:03.926785+00:00",
       "websiteStatus": 200,
       "feed": "https://xlr8r.com/feed/",
       "entryCount": 10,
@@ -1453,7 +1452,7 @@
         "UK Garage",
         "Drum & Bass"
       ],
-      "checked": "2026-12-23T05:03:08.718478+00:00",
+      "checked": "2026-12-24T05:11:04.189338+00:00",
       "websiteStatus": 200,
       "feed": "https://ukf.com/feed/",
       "entryCount": 10,
@@ -1499,7 +1498,7 @@
         "House",
         "Electronica"
       ],
-      "checked": "2026-12-23T05:03:08.796910+00:00",
+      "checked": "2026-12-24T05:11:04.476760+00:00",
       "websiteStatus": 200,
       "feed": "https://groove.de/feed/",
       "entryCount": 10,
@@ -1508,39 +1507,40 @@
         "https://groove.de/reviews/",
         "https://groove.de/reviews/",
         "https://groove.de/reviews",
-        "https://groove.de/2026/12/22/groove-reviews-die-alben-im-dezember-2026-teil-3-3/",
+        "https://groove.de/category/reviews/",
+        "https://groove.de/category/reviews/",
         "https://groove.de/2026/12/22/groove-reviews-die-alben-im-dezember-2026-teil-3-3/",
         "https://groove.de/2026/12/18/groove-reviews-die-alben-im-dezember-2026-teil-2-3/",
         "https://groove.de/2026/12/16/groove-reviews-die-alben-im-dezember-2026-teil-1-3/",
-        "https://groove.de/2026/12/18/groove-reviews-die-alben-im-dezember-2026-teil-2-3/",
-        "https://groove.de/2026/12/16/groove-reviews-die-alben-im-dezember-2026-teil-1-3/"
+        "https://groove.de/2026/12/22/groove-reviews-die-alben-im-dezember-2026-teil-3-3/",
+        "https://groove.de/2026/12/18/groove-reviews-die-alben-im-dezember-2026-teil-2-3/"
       ],
       "errors": [],
       "sample": [
         {
-          "title": "[REWIND 2026]: Supermarkt-Raves: Wie Hornbach, REWE und Lidl die Feierkultur erobern",
-          "url": "https://groove.de/2026/12/22/rewind-2026-supermarkt-raves-wie-hornbach-rewe-und-lidl-die-feierkultur-erobern/",
-          "date": "Tue, 22 Dec 2026 16:07:20 +0000"
+          "title": "Die Platten der Woche mit AgainstMe, Katnada, Laima Adelaide, Man Power und .Vril",
+          "url": "https://groove.de/2026/12/23/die-platten-der-woche-mit-againstme-katnada-laima-adelaide-man-power-und-vril/",
+          "date": "Wed, 23 Dec 2026 20:45:08 +0000"
         },
         {
-          "title": "WON: Nürnberger Diskothek stellt Clubnacht ein und startet als Event-Location",
-          "url": "https://groove.de/2026/12/22/won-nuernberger-diskothek-stellt-clubnacht-ein/",
-          "date": "Tue, 22 Dec 2026 14:06:12 +0000"
+          "title": "Datenleck bei Native Instruments: Warnung vor Phishing-Mails",
+          "url": "https://groove.de/2026/12/23/datenleck-bei-native-instruments-warnung-vor-phishing-mails/",
+          "date": "Wed, 23 Dec 2026 15:49:03 +0000"
         },
         {
-          "title": "GROOVE Reviews: Die Alben im Dezember 2026 (Teil 3/3)",
-          "url": "https://groove.de/2026/12/22/groove-reviews-die-alben-im-dezember-2026-teil-3-3/",
-          "date": "Tue, 22 Dec 2026 13:30:55 +0000"
+          "title": "Nach Umzug in die Leyendeckerstraße: Crowdfunding soll Kölner Kolbhalle sichern",
+          "url": "https://groove.de/2026/12/23/nach-umzug-in-die-leyendeckerstrasse-crowdfunding-soll-koelner-kolbhalle-sichern/",
+          "date": "Wed, 23 Dec 2026 12:57:39 +0000"
         },
         {
-          "title": "Auf und ab in der Kulturpolitik: Hannover setzt Tanzsteuer aus, Düsseldorf diskutiert Ticket-Euro, München spart",
-          "url": "https://groove.de/2026/12/22/auf-und-ab-in-der-kulturpolitik-hannover-setzt-tanzsteuer-aus-duesseldorf-diskutiert-ticket-euro-muenchen-spart/",
-          "date": "Tue, 22 Dec 2026 12:26:47 +0000"
+          "title": "Gedenkfeier in Detroit: Metroplex veröffentlicht Mitschnitt für Juan Atkins",
+          "url": "https://groove.de/2026/12/23/gedenkfeier-in-detroit-metroplex-veroeffentlicht-mitschnitt-fuer-juan-atkins/",
+          "date": "Wed, 23 Dec 2026 12:32:35 +0000"
         },
         {
-          "title": "Die Grube in Winterberg: Goa-Club öffnet nach vier Jahren wieder",
-          "url": "https://groove.de/2026/12/22/die-grube-in-winterberg-goa-club-oeffnet-nach-vier-jahren-wieder/",
-          "date": "Tue, 22 Dec 2026 11:39:08 +0000"
+          "title": "[REWIND 2026]: Thaddeus Herrmann über das Das-Filter-Ende und den postpandemischen Musikjournalismus: „Die waren auf keiner Reise, verdammt nochmal”",
+          "url": "https://groove.de/2026/12/23/rewind-2026-thaddeus-herrmann-ueber-das-das-filter-ende-und-den-postpandemischen-musikjournalismus-die-waren-auf-keiner-reise-verdammt-nochmal/",
+          "date": "Wed, 23 Dec 2026 11:30:55 +0000"
         }
       ],
       "status": "feed_available",
@@ -1553,7 +1553,7 @@
       "genres": [
         "Drum & Bass"
       ],
-      "checked": "2026-12-23T05:03:08.956576+00:00",
+      "checked": "2026-12-24T05:11:04.661154+00:00",
       "websiteStatus": 200,
       "feed": "https://www.drumandbass.nl/feed/",
       "entryCount": 10,
@@ -1561,6 +1561,11 @@
       "reviewCandidates": [],
       "errors": [],
       "sample": [
+        {
+          "title": "Submit your drum and bass event",
+          "url": "https://www.drumandbass.nl/submit-your-drum-and-bass-event/",
+          "date": "Wed, 23 Dec 2026 08:32:20 +0000"
+        },
         {
           "title": "Book the DJ studio online",
           "url": "https://www.drumandbass.nl/book-dj-studio-online/",
@@ -1580,11 +1585,6 @@
           "title": "Stepping Through radio 4 December 2026 – Oneiroi & Creek",
           "url": "https://www.drumandbass.nl/stepping-through-radio-4-december-2026-oneiroi-creek/",
           "date": "Sat, 05 Dec 2026 11:00:00 +0000"
-        },
-        {
-          "title": "Stepping Through radio 6 November 2026 – Auris & ChanningBlaze’um",
-          "url": "https://www.drumandbass.nl/stepping-through-radio-6-november-2026-auris-channingblazeum/",
-          "date": "Sat, 07 Nov 2026 11:00:00 +0000"
         }
       ],
       "status": "feed_available",
@@ -1598,7 +1598,7 @@
         "Ambient",
         "Electronica"
       ],
-      "checked": "2026-12-23T05:03:09.131910+00:00",
+      "checked": "2026-12-24T05:11:04.928339+00:00",
       "websiteStatus": 200,
       "feed": "https://acloserlisten.com/feed/",
       "entryCount": 8,
@@ -1647,7 +1647,7 @@
         "UK Garage",
         "Drum & Bass"
       ],
-      "checked": "2026-12-23T05:03:09.438870+00:00",
+      "checked": "2026-12-24T05:11:05.128725+00:00",
       "websiteStatus": 403,
       "feed": null,
       "entryCount": 0,
@@ -1669,7 +1669,7 @@
         "Disco",
         "House"
       ],
-      "checked": "2026-12-23T05:03:09.553765+00:00",
+      "checked": "2026-12-24T05:11:05.300743+00:00",
       "websiteStatus": 200,
       "feed": null,
       "entryCount": 0,
@@ -1688,7 +1688,7 @@
         "Electronica",
         "Jazz"
       ],
-      "checked": "2026-12-23T05:03:09.793999+00:00",
+      "checked": "2026-12-24T05:11:05.334339+00:00",
       "websiteStatus": 200,
       "feed": "https://thewire.co.uk/rss",
       "entryCount": 92,
@@ -1745,7 +1745,7 @@
         "Country",
         "Ambient"
       ],
-      "checked": "2026-12-23T05:03:09.857040+00:00",
+      "checked": "2026-12-24T05:11:05.680385+00:00",
       "websiteStatus": 200,
       "feed": "https://aquariumdrunkard.com/feed/",
       "entryCount": 15,
@@ -1756,6 +1756,11 @@
       ],
       "errors": [],
       "sample": [
+        {
+          "title": "The Aquarium Drunkard Radio Holiday Nog Spectacular",
+          "url": "https://aquariumdrunkard.com/2026/12/23/the-aquarium-drunkard-radio-holiday-nog-spectacular-6/",
+          "date": "Thu, 24 Dec 2026 02:00:00 +0000"
+        },
         {
           "title": "Waning Crescent: Downtempo Days, 1992-2006 (A Mixtape)",
           "url": "https://aquariumdrunkard.com/2026/12/22/waning-crescent-downtempo-days-1992-2006-a-mixtape/",
@@ -1775,11 +1780,6 @@
           "title": "Kolumbo :: Frankie’s Christmas",
           "url": "https://aquariumdrunkard.com/2026/12/18/kolumbo-frankies-christmas/",
           "date": "Sat, 19 Dec 2026 01:19:25 +0000"
-        },
-        {
-          "title": "Videodrome :: The Silent Partner (1978)",
-          "url": "https://aquariumdrunkard.com/2026/12/17/videodrome-the-silent-partner-1978/",
-          "date": "Thu, 17 Dec 2026 21:44:56 +0000"
         }
       ],
       "status": "feed_available",
@@ -1795,7 +1795,7 @@
         "Hip-hop",
         "Elektronisk"
       ],
-      "checked": "2026-12-23T05:03:10.307173+00:00",
+      "checked": "2026-12-24T05:11:05.872199+00:00",
       "websiteStatus": 200,
       "feed": "https://clashmusic.com/feed/",
       "entryCount": 10,
@@ -1806,29 +1806,29 @@
       "errors": [],
       "sample": [
         {
-          "title": "Love, Labour, Legacy: Ms. Lauryn Hill Celebrates Mrs. Rita Marley",
-          "url": "https://www.clashmusic.com/features/love-labour-legacy-ms-lauryn-hill-celebrates-mrs-rita-marley/",
-          "date": "Sat, 19 Dec 2026 17:04:50 +0000"
+          "title": "‘The Hayley Williams Show’ To Headline Outbreak Fest",
+          "url": "https://www.clashmusic.com/live/the-hayley-williams-show-to-headline-outbreak-fest/",
+          "date": "Mon, 16 Nov 2026 19:16:11 +0000"
         },
         {
-          "title": "Grimes Says She Is Working On An Album Called ‘Easy Listening’",
-          "url": "https://www.clashmusic.com/news/grimes-says-she-is-working-on-an-album-called-easy-listening/",
-          "date": "Fri, 18 Dec 2026 17:00:25 +0000"
+          "title": "nimino Confirms New EP ‘Keep Me Awake’",
+          "url": "https://www.clashmusic.com/news/nimino-confirms-new-ep-keep-me-awake/",
+          "date": "Mon, 16 Nov 2026 18:35:37 +0000"
         },
         {
-          "title": "MIKE Confirms New Album ‘Hang In There, It Gets Worse’",
-          "url": "https://www.clashmusic.com/news/mike-confirms-new-album-hang-in-there-it-gets-worse/",
-          "date": "Fri, 18 Dec 2026 15:40:54 +0000"
+          "title": "Desire Shares New Single ‘Deep End’",
+          "url": "https://www.clashmusic.com/news/desire-shares-new-single-deep-end/",
+          "date": "Mon, 16 Nov 2026 18:15:47 +0000"
         },
         {
-          "title": "Happy Gizzmas! King Gizzard & The Lizard Wizard Speak To CLASH",
-          "url": "https://www.clashmusic.com/features/happy-gizzmas-king-gizzard-the-lizard-wizard-speak-to-clash/",
-          "date": "Fri, 18 Dec 2026 15:10:56 +0000"
+          "title": "RÓIS Shares New Song ‘PORT NA H-EALA’",
+          "url": "https://www.clashmusic.com/news/rois-shares-new-song-port-na-h-eala/",
+          "date": "Mon, 16 Nov 2026 17:47:26 +0000"
         },
         {
-          "title": "Up Close As Fred again.. Plays NICE Grounds, Bengaluru",
-          "url": "https://www.clashmusic.com/live/up-close-as-fred-again-plays-nice-grounds-bengaluru/",
-          "date": "Fri, 18 Dec 2026 14:53:13 +0000"
+          "title": "bdrmm Channel Industrial Paranoia On New Single ‘Amuse Yourself’",
+          "url": "https://www.clashmusic.com/news/bdrmm-channel-industrial-paranoia-on-new-single-amuse-yourself/",
+          "date": "Mon, 16 Nov 2026 17:21:01 +0000"
         }
       ],
       "status": "feed_available",
@@ -1844,7 +1844,7 @@
         "Metal",
         "Pop"
       ],
-      "checked": "2026-12-23T05:03:10.431844+00:00",
+      "checked": "2026-12-24T05:11:06.033954+00:00",
       "websiteStatus": 200,
       "feed": "https://consequence.net/feed/",
       "entryCount": 15,
@@ -1864,29 +1864,29 @@
       "errors": [],
       "sample": [
         {
-          "title": "Hollywood Pays Tribute to Clint Eastwood: “He Made Some of the Best Movies of the Past 55 Years”",
-          "url": "https://consequence.net/2026/12/clint-eastwood-tributes/",
-          "date": "Wed, 23 Dec 2026 03:31:19 +0000"
+          "title": "You Can’t Be Hyperbolic Enough About Clint Eastwood",
+          "url": "https://consequence.net/2026/12/clint-eastwood-legacy/",
+          "date": "Thu, 24 Dec 2026 03:00:33 +0000"
         },
         {
-          "title": "Clint Eastwood, Hollywood’s Defining Antihero and Director, Dead at 96",
-          "url": "https://consequence.net/2026/12/clint-eastwood-dead/",
-          "date": "Wed, 23 Dec 2026 01:50:34 +0000"
+          "title": "Of Monsters and Men and Angus & Julia Stone on Neil Diamond, Covering Spice Girls, and the Festival Circuit: Podcast",
+          "url": "https://consequence.net/2026/12/of-monsters-and-men-angus-julia-stone-interview/",
+          "date": "Thu, 24 Dec 2026 00:04:28 +0000"
         },
         {
-          "title": "Sky Ferreira Calls Out Charli XCX for Allegedly Using Her Demos for Wuthering Heights (Again)[Updated]",
-          "url": "https://consequence.net/2026/12/sky-ferreira-blasts-charli-xcx-wuthering-hieghts/",
-          "date": "Tue, 22 Dec 2026 21:37:18 +0000"
+          "title": "The Killers’ Dave Keuning to Undergo Heart Surgery Next Week",
+          "url": "https://consequence.net/2026/12/the-killers-dave-keuning-heart-surgery/",
+          "date": "Wed, 23 Dec 2026 20:45:36 +0000"
         },
         {
-          "title": "Lionsgate Reportedly Used AI Dubbing on Michael in Secret",
-          "url": "https://consequence.net/2026/12/lionsgate-reportedly-used-ai-dubbing-on-michael-in-secret/",
-          "date": "Tue, 22 Dec 2026 20:32:47 +0000"
+          "title": "Tom Cruise’s Digger Available for Pre-Order Now on 4K Ultra HD",
+          "url": "https://consequence.net/2026/12/digger-4k-ultra-hd-pre-order-tom-cruise/",
+          "date": "Wed, 23 Dec 2026 20:02:00 +0000"
         },
         {
-          "title": "“Tangana Did It First”: The Enduring Legacy of El Madrileño in the Eyes of Four Latin American Artists",
-          "url": "https://consequence.net/2026/12/c-tangana-el-madrileno-legacy-latin-america-interview/",
-          "date": "Tue, 22 Dec 2026 18:26:30 +0000"
+          "title": "Avengers: Doomsday Director on the MCU: “These Are Kids’ Movies”",
+          "url": "https://consequence.net/2026/12/avengers-doomsday-joe-russo-kids-movies/",
+          "date": "Wed, 23 Dec 2026 19:16:27 +0000"
         }
       ],
       "status": "feed_available",
@@ -1901,7 +1901,7 @@
         "Indie",
         "Pop"
       ],
-      "checked": "2026-12-23T05:03:10.651149+00:00",
+      "checked": "2026-12-24T05:11:06.104946+00:00",
       "websiteStatus": 200,
       "feed": "https://spin.com/feed/",
       "entryCount": 10,
@@ -1913,29 +1913,29 @@
       "errors": [],
       "sample": [
         {
+          "title": "Clint Eastwood’s Other Life As Composer, Pianist, Crooner",
+          "url": "https://www.spinmagazine.com/2026/12/clint-eastwood-composer-pianist/",
+          "date": "Wed, 23 Dec 2026 16:55:33 +0000"
+        },
+        {
           "title": "Sky Ferreira Says Charli xcx’s ‘Chains’ Draws On Her Old Demos",
           "url": "https://www.spinmagazine.com/2026/12/sky-ferreira-charli-xcx-wuthering-heights/",
-          "date": "Tue, 22 Dec 2026 23:38:56 +0000"
+          "date": "Wed, 23 Dec 2026 16:52:00 +0000"
         },
         {
-          "title": "Springsteen Talks Mick Jagger Team-Up In SiriusXM Interview",
-          "url": "https://www.spinmagazine.com/2026/12/bruce-springsteen-mick-jagger-sirius/",
-          "date": "Tue, 22 Dec 2026 16:32:06 +0000"
+          "title": "On ‘Kansas,’ Hot Chip Dances Through The End Times",
+          "url": "https://www.spinmagazine.com/2026/12/hot-chip-a-long-way-from-kansas/",
+          "date": "Wed, 23 Dec 2026 16:51:00 +0000"
         },
         {
-          "title": "Britney Defends Justin, Says She Wrote Memoir For ‘Business’ Purposes",
-          "url": "https://www.spinmagazine.com/2026/12/britney-spears-justin-timberlake-doc/",
-          "date": "Tue, 22 Dec 2026 15:51:16 +0000"
+          "title": "You Are an Industry Plant",
+          "url": "https://www.spinmagazine.com/2026/12/you-are-an-industry-plant/",
+          "date": "Wed, 23 Dec 2026 16:50:15 +0000"
         },
         {
-          "title": "Shyne Receives Pardon From New York Governor Kathy Hochul",
-          "url": "https://www.spinmagazine.com/2026/12/shyne-receives-pardon/",
-          "date": "Tue, 22 Dec 2026 15:50:00 +0000"
-        },
-        {
-          "title": "JAŸ-Z Super Bowl Trailer Stars Daughter Rumi",
-          "url": "https://www.spinmagazine.com/2026/12/jay-z-super-bowl-trailer/",
-          "date": "Tue, 22 Dec 2026 15:49:00 +0000"
+          "title": "Inside lucky break’s Debut Album ‘made it!’ :San Francisco Roots, Fire Records, and Gen Z Introspection",
+          "url": "https://www.spinmagazine.com/2026/12/inside-lucky-breaks-debut-album-made-itsan-francisco-roots-fire-records-and-gen-z-introspection/",
+          "date": "Wed, 23 Dec 2026 16:36:19 +0000"
         }
       ],
       "status": "feed_available",
@@ -1950,7 +1950,7 @@
         "Rock",
         "Pop"
       ],
-      "checked": "2026-12-23T05:03:10.883807+00:00",
+      "checked": "2026-12-24T05:11:06.234193+00:00",
       "websiteStatus": 200,
       "feed": "https://diymag.com/feeds/all",
       "entryCount": 50,
@@ -1998,7 +1998,7 @@
         "House",
         "Disco"
       ],
-      "checked": "2026-12-23T05:03:11.525704+00:00",
+      "checked": "2026-12-24T05:11:06.286197+00:00",
       "websiteStatus": 200,
       "feed": null,
       "entryCount": 0,
@@ -2019,7 +2019,7 @@
       "genres": [
         "Rock"
       ],
-      "checked": "2026-12-23T05:03:11.805255+00:00",
+      "checked": "2026-12-24T05:11:07.019357+00:00",
       "websiteStatus": 403,
       "feed": null,
       "entryCount": 0,
@@ -2041,7 +2041,7 @@
       "genres": [
         "Hip-hop"
       ],
-      "checked": "2026-12-23T05:03:11.995777+00:00",
+      "checked": "2026-12-24T05:11:07.063918+00:00",
       "websiteStatus": 200,
       "feed": "https://www.rapreviews.com/feed/",
       "entryCount": 6,
@@ -2100,7 +2100,7 @@
         "Techno",
         "Ambient"
       ],
-      "checked": "2026-12-23T05:03:12.104829+00:00",
+      "checked": "2026-12-24T05:11:07.253136+00:00",
       "websiteStatus": 200,
       "feed": "https://inverted-audio.com/feed/",
       "entryCount": 10,
@@ -2149,7 +2149,7 @@
         "Rock",
         "Metal"
       ],
-      "checked": "2026-12-23T05:03:13.756051+00:00",
+      "checked": "2026-12-24T05:11:07.525237+00:00",
       "websiteStatus": 200,
       "feed": "https://www.reflectionsofdarkness.com/?format=feed&type=rss",
       "entryCount": 6,
@@ -2204,7 +2204,7 @@
       "genres": [
         "Elektronisk"
       ],
-      "checked": "2026-12-23T05:03:13.766972+00:00",
+      "checked": "2026-12-24T05:11:07.562443+00:00",
       "websiteStatus": 200,
       "feed": "https://www.idieyoudie.com/feed/",
       "entryCount": 10,
@@ -2257,7 +2257,7 @@
       "genres": [
         "Pop"
       ],
-      "checked": "2026-12-23T05:03:14.020000+00:00",
+      "checked": "2026-12-24T05:11:08.579344+00:00",
       "websiteStatus": 200,
       "feed": "https://www.peoplebelarabi.com/blog-feed.xml",
       "entryCount": 20,
@@ -2301,7 +2301,7 @@
       "genres": [
         "Hip-hop"
       ],
-      "checked": "2026-12-23T05:03:14.198931+00:00",
+      "checked": "2026-12-24T05:11:08.725129+00:00",
       "websiteStatus": 200,
       "feed": "https://www.musikexpress.de/feed/",
       "entryCount": 100,
@@ -2314,29 +2314,29 @@
       "errors": [],
       "sample": [
         {
-          "title": "Top 5: K-Pop Christmas Classics mit BTS, Twice u. v. a.",
-          "url": "https://www.musikexpress.de/top-5-k-pop-christmas-classics-mit-bts-twice-u-v-a-2089723/",
-          "date": "Tue, 22 Dec 2026 15:56:12 +0000"
+          "title": "Deep Purple: Ihre wichtigsten Alben im Ranking",
+          "url": "https://www.musikexpress.de/deep-purple-alben-ranking-3222213/",
+          "date": "Wed, 23 Dec 2026 15:07:33 +0000"
         },
         {
-          "title": "Weihnachtsserien im Streaming 2026: Die besten Tipps",
-          "url": "https://www.musikexpress.de/weihnachtsserien-streaming-2026-3275243/",
-          "date": "Tue, 22 Dec 2026 14:52:58 +0000"
+          "title": "Bill Kaulitz: Fünf Stunden Schönheits-OP und ein Implantat",
+          "url": "https://www.musikexpress.de/bill-kaulitz-schoenheits-op-3275465/",
+          "date": "Wed, 23 Dec 2026 13:49:40 +0000"
         },
         {
-          "title": "Cyndi Lauper: Die Karriere einer Pop-Ikone der 80er",
-          "url": "https://www.musikexpress.de/cyndi-lauper-karriere-3217727/",
-          "date": "Tue, 22 Dec 2026 14:26:56 +0000"
+          "title": "Charli XCX und Sky Ferreira streiten: Wer schrieb „Chains of Love“?",
+          "url": "https://www.musikexpress.de/charli-xcx-sky-ferreira-chains-of-love-3275461/",
+          "date": "Wed, 23 Dec 2026 13:28:37 +0000"
         },
         {
-          "title": "Daniel Radcliffe hat „kein Verlangen“ als Harry Potter zurückzukommen",
-          "url": "https://www.musikexpress.de/daniel-radcliffe-harry-potter-nicht-zurueck-3275235/",
-          "date": "Tue, 22 Dec 2026 13:35:52 +0000"
+          "title": "Halbe Milliarde für Songs: Die spektakulärsten Musikkatalog-Deals",
+          "url": "https://www.musikexpress.de/musikkatalog-deals-jackpot-3159309/",
+          "date": "Wed, 23 Dec 2026 12:05:45 +0000"
         },
         {
-          "title": "Tristan Brusch sagt Elbphilharmonie-Konzert ab: „Kurz und schmerzvoll“",
-          "url": "https://www.musikexpress.de/tristan-brusch-elbphilharmonie-konzert-abgesagt-3275225/",
-          "date": "Tue, 22 Dec 2026 12:46:47 +0000"
+          "title": "Rest in Pop 2026: Diese Musiker:innen und Stars haben uns verlassen",
+          "url": "https://www.musikexpress.de/rest-in-pop-tote-2026-3275455/",
+          "date": "Wed, 23 Dec 2026 11:02:42 +0000"
         }
       ],
       "status": "feed_available",
@@ -2349,7 +2349,7 @@
       "genres": [
         "Hip-hop"
       ],
-      "checked": "2026-12-23T05:03:14.371540+00:00",
+      "checked": "2026-12-24T05:11:08.762555+00:00",
       "websiteStatus": 403,
       "feed": null,
       "entryCount": 0,
@@ -2370,7 +2370,7 @@
       "genres": [
         "Metal"
       ],
-      "checked": "2026-12-23T05:03:14.639364+00:00",
+      "checked": "2026-12-24T05:11:08.878330+00:00",
       "websiteStatus": 200,
       "feed": "https://www.metal-hammer.de/feed/",
       "entryCount": 10,
@@ -2382,29 +2382,29 @@
       "errors": [],
       "sample": [
         {
-          "title": "Dave Murray (Iron Maiden) feiert 70. Geburtstag!",
-          "url": "https://www.metal-hammer.de/dave-murray-iron-maiden-feiert-70-geburtstag-2571805/",
-          "date": "Wed, 23 Dec 2026 05:00:56 +0000"
+          "title": "Redaktions-Charts 2026: Lothar Gerber",
+          "url": "https://www.metal-hammer.de/redaktions-charts-2026-lothar-gerber-2567557/",
+          "date": "Wed, 23 Dec 2026 17:00:17 +0000"
         },
         {
-          "title": "Redaktions-Charts 2026: Thomas Sonder",
-          "url": "https://www.metal-hammer.de/redaktions-charts-2026-thomas-sonder-2567513/",
-          "date": "Tue, 22 Dec 2026 17:00:00 +0000"
+          "title": "Redaktions-Charts 2026: Annika Eichstädt",
+          "url": "https://www.metal-hammer.de/redaktions-charts-2026-annika-eichstaedt-2567567/",
+          "date": "Wed, 23 Dec 2026 16:00:17 +0000"
         },
         {
-          "title": "Redaktions-Charts 2026: Andreas Hartung",
-          "url": "https://www.metal-hammer.de/redaktions-charts-2026-andreas-hartung-2567553/",
-          "date": "Tue, 22 Dec 2026 16:00:57 +0000"
+          "title": "Redaktions-Charts 2026: Amanda Dizdarevic",
+          "url": "https://www.metal-hammer.de/redaktions-charts-2026-amanda-dizdarevic-2567559/",
+          "date": "Wed, 23 Dec 2026 15:00:01 +0000"
         },
         {
-          "title": "Floor Jansen sinniert über Nightwish-Reunion-Show",
-          "url": "https://www.metal-hammer.de/floor-jansen-sinniert-ueber-nightwish-reunion-show-2571801/",
-          "date": "Tue, 22 Dec 2026 15:51:03 +0000"
+          "title": "Butcher Babies: Heidi Shepherd spricht über Abstinenz",
+          "url": "https://www.metal-hammer.de/butcher-babies-heidi-shepherd-spricht-ueber-abstinenz-2572171/",
+          "date": "Wed, 23 Dec 2026 14:33:29 +0000"
         },
         {
-          "title": "Redaktions-Charts 2026: Felizitas Lang",
-          "url": "https://www.metal-hammer.de/redaktions-charts-2026-felizitas-lang-2567545/",
-          "date": "Tue, 22 Dec 2026 15:00:54 +0000"
+          "title": "Zelda: Powerglove machen ‘Ocarina Of Time’-Tribute-Album",
+          "url": "https://www.metal-hammer.de/zelda-powerglove-machen-ocarina-of-time-tribute-album-2572159/",
+          "date": "Wed, 23 Dec 2026 14:05:12 +0000"
         }
       ],
       "status": "feed_available",
@@ -2417,7 +2417,7 @@
       "genres": [
         "Metal"
       ],
-      "checked": "2026-12-23T05:03:15.291052+00:00",
+      "checked": "2026-12-24T05:11:09.148380+00:00",
       "websiteStatus": 200,
       "feed": "https://www.metal1.info/feed/mp3/",
       "entryCount": 63,
@@ -2467,7 +2467,7 @@
       "genres": [
         "Metal"
       ],
-      "checked": "2026-12-23T05:03:15.590095+00:00",
+      "checked": "2026-12-24T05:11:09.185750+00:00",
       "websiteStatus": 200,
       "feed": "https://devolutionmagazine.co.uk/feed/",
       "entryCount": 10,
@@ -2487,6 +2487,11 @@
       "errors": [],
       "sample": [
         {
+          "title": "News: Gallows announce reunion, a show next year and release two new singles.",
+          "url": "https://devolutionmagazine.co.uk/2026/12/23/news-gallows-announce-reunion-a-show-next-year-and-release-two-new-singles/?utm_source=rss&utm_medium=rss&utm_campaign=news-gallows-announce-reunion-a-show-next-year-and-release-two-new-singles",
+          "date": "Wed, 23 Dec 2026 12:57:53 +0000"
+        },
+        {
           "title": "How Gothic Went Mainstream",
           "url": "https://devolutionmagazine.co.uk/2026/12/22/how-gothic-went-mainstream/?utm_source=rss&utm_medium=rss&utm_campaign=how-gothic-went-mainstream",
           "date": "Tue, 22 Dec 2026 19:07:40 +0000"
@@ -2505,11 +2510,6 @@
           "title": "News: Takedown Festival Announce Second Wave Of 2027 Lineup",
           "url": "https://devolutionmagazine.co.uk/2026/12/18/news-takedown-festival-announce-second-wave-of-2027-lineup/?utm_source=rss&utm_medium=rss&utm_campaign=news-takedown-festival-announce-second-wave-of-2027-lineup",
           "date": "Fri, 18 Dec 2026 10:17:55 +0000"
-        },
-        {
-          "title": "From the Rehearsal Room to the Front Row: Keeping Alternative Music Authentically DIY",
-          "url": "https://devolutionmagazine.co.uk/2026/12/18/from-the-rehearsal-room-to-the-front-row-keeping-alternative-music-authentically-diy/?utm_source=rss&utm_medium=rss&utm_campaign=from-the-rehearsal-room-to-the-front-row-keeping-alternative-music-authentically-diy",
-          "date": "Fri, 18 Dec 2026 09:15:32 +0000"
         }
       ],
       "status": "feed_available",
@@ -2522,7 +2522,7 @@
       "genres": [
         "Metal"
       ],
-      "checked": "2026-12-23T05:03:17.061627+00:00",
+      "checked": "2026-12-24T05:11:09.361126+00:00",
       "websiteStatus": 200,
       "feed": "https://deadrhetoric.com/feed/",
       "entryCount": 10,
@@ -2542,6 +2542,16 @@
       "errors": [],
       "sample": [
         {
+          "title": "Skanners – Midnight Call (Punishment 18 Records)",
+          "url": "https://deadrhetoric.com/reviews/skanners-midnight-call-punishment-18-records/",
+          "date": "Thu, 24 Dec 2026 00:01:32 +0000"
+        },
+        {
+          "title": "Sutter Cane – Fitting Punishment (Self-Released)",
+          "url": "https://deadrhetoric.com/reviews/sutter-cane-fitting-punishment-self-released/",
+          "date": "Thu, 24 Dec 2026 00:00:39 +0000"
+        },
+        {
           "title": "‘BanG Dream!’ Top 10 Singles – Best-of 2026",
           "url": "https://deadrhetoric.com/features/bang-dream-top-10-singles-best-of-2026/",
           "date": "Wed, 23 Dec 2026 00:00:17 +0000"
@@ -2555,16 +2565,6 @@
           "title": "Fungal Mass – Weight Of The Universe (Self-Released)",
           "url": "https://deadrhetoric.com/reviews/fungal-mass-weight-of-the-universe-self-released/",
           "date": "Tue, 22 Dec 2026 00:00:33 +0000"
-        },
-        {
-          "title": "Archon Angel – Moving Through The Songs",
-          "url": "https://deadrhetoric.com/features/archon-angel-moving-through-the-songs/",
-          "date": "Mon, 21 Dec 2026 00:00:34 +0000"
-        },
-        {
-          "title": "‘Umamusume: Pretty Derby Winning Live!’ Top 10 Singles – Best-of 2026",
-          "url": "https://deadrhetoric.com/features/umamusume-pretty-derby-winning-live-top-10-singles-best-of-2026/",
-          "date": "Sun, 20 Dec 2026 00:00:29 +0000"
         }
       ],
       "status": "feed_available",
@@ -2577,7 +2577,7 @@
       "genres": [
         "Hip-hop"
       ],
-      "checked": "2026-12-23T05:03:17.451065+00:00",
+      "checked": "2026-12-24T05:11:11.372953+00:00",
       "websiteStatus": 200,
       "feed": null,
       "entryCount": 0,
@@ -2596,7 +2596,7 @@
         "R&B",
         "Elektronisk"
       ],
-      "checked": "2026-12-23T05:03:19.172238+00:00",
+      "checked": "2026-12-24T05:11:11.378792+00:00",
       "websiteStatus": 200,
       "feed": null,
       "entryCount": 0,
@@ -2629,7 +2629,7 @@
         "Pop",
         "Country"
       ],
-      "checked": "2026-12-23T05:03:19.271539+00:00",
+      "checked": "2026-12-24T05:11:12.098067+00:00",
       "websiteStatus": 200,
       "feed": null,
       "entryCount": 0,
@@ -2650,7 +2650,7 @@
       "genres": [
         "Metal"
       ],
-      "checked": "2026-12-23T05:03:19.892572+00:00",
+      "checked": "2026-12-24T05:11:12.104408+00:00",
       "websiteStatus": 200,
       "feed": "https://themidlandsrocks.co.uk/feed/",
       "entryCount": 10,
@@ -2705,7 +2705,7 @@
       "genres": [
         "Metal"
       ],
-      "checked": "2026-12-23T05:03:19.985814+00:00",
+      "checked": "2026-12-24T05:11:13.134722+00:00",
       "websiteStatus": 200,
       "feed": "https://metalnoise.net/feed",
       "entryCount": 10,
@@ -2713,41 +2713,41 @@
       "reviewCandidates": [
         "https://metalnoise.net/category/review",
         "https://metalnoise.net/category/live-review",
-        "https://metalnoise.net/2026/12/review-annihilate-by-violent-testimony",
-        "https://metalnoise.net/2026/12/review-demo-by-blasphemists-temple",
-        "https://metalnoise.net/2026/12/review-annihilate-by-violent-testimony",
+        "https://metalnoise.net/2026/12/review-despaire-by-torii",
+        "https://metalnoise.net/2026/12/review-despaire-by-torii",
         "https://metalnoise.net/2026/12/live-review-xentrix-w-struck-a-nerve-and-tortured-demon-at-the-tuffnel-park-dome#comment-45574",
         "https://metalnoise.net/2026/11/review-graceless-by-suicide-silence#comment-45480",
         "https://metalnoise.net/2026/10/review-domain-of-foul-rebirths-by-grave-hex#comment-45108",
         "https://metalnoise.net/category/live-review",
-        "https://metalnoise.net/category/review"
+        "https://metalnoise.net/category/review",
+        "https://metalnoise.net/category/track-reviews"
       ],
       "errors": [],
       "sample": [
         {
-          "title": "Review: “The Last Dawn” by Necroshade",
-          "url": "https://metalnoise.net/2026/12/review-the-last-dawn-by-necroshade",
-          "date": "Sun, 20 Dec 2026 06:30:38 +0000"
+          "title": "NEWS: Kalt Vindur share “Ataraxia” music video!",
+          "url": "https://metalnoise.net/2026/12/news-kalt-vindur-share-ataraxia-music-video",
+          "date": "Wed, 16 Dec 2026 22:18:32 +0000"
         },
         {
-          "title": "NEWS: Rockshots Records sign Korean Thrash crew Killkaiser!",
-          "url": "https://metalnoise.net/2026/12/news-rockshots-records-sign-korean-thrash-crew-killkaiser",
-          "date": "Sun, 20 Dec 2026 05:46:47 +0000"
+          "title": "NEWS: Madvice find ecstasy in agony?",
+          "url": "https://metalnoise.net/2026/12/news-madvice-find-ecstasy-in-agony",
+          "date": "Wed, 16 Dec 2026 22:10:02 +0000"
         },
         {
-          "title": "NEWS: The Jötunn walk on dangerous ground…",
-          "url": "https://metalnoise.net/2026/12/news-the-jotunn-walk-on-dangerous-ground",
-          "date": "Sun, 20 Dec 2026 05:33:33 +0000"
+          "title": "NEWS: OLTAS heed history’s warnings!",
+          "url": "https://metalnoise.net/2026/12/news-oltas-heed-historys-warnings",
+          "date": "Wed, 16 Dec 2026 22:02:50 +0000"
         },
         {
-          "title": "NEWS: Begrafven return to hell!",
-          "url": "https://metalnoise.net/2026/12/news-begrafven-return-to-hell",
-          "date": "Sun, 20 Dec 2026 05:25:23 +0000"
+          "title": "NEWS: Northlane! Vana! Cenobia! Reliqa! April 2027!",
+          "url": "https://metalnoise.net/2026/12/news-northlane-vana-cenobia-reliqa-april-2027",
+          "date": "Wed, 16 Dec 2026 17:34:45 +0000"
         },
         {
-          "title": "NEWS: Cruelty Exalted announce “A Futile Contrition” with title track!",
-          "url": "https://metalnoise.net/2026/12/news-cruelty-exalted-announce-a-futile-contrition-with-title-track",
-          "date": "Sun, 20 Dec 2026 05:13:37 +0000"
+          "title": "NEWS: Snot Vs Silly Goose in Spring 2027!",
+          "url": "https://metalnoise.net/2026/12/news-snot-vs-silly-goose-in-spring-2027",
+          "date": "Wed, 16 Dec 2026 17:26:58 +0000"
         }
       ],
       "status": "feed_available",
@@ -2761,7 +2761,7 @@
         "Pop",
         "Elektronisk"
       ],
-      "checked": "2026-12-23T05:03:20.319723+00:00",
+      "checked": "2026-12-24T05:11:13.687402+00:00",
       "websiteStatus": 200,
       "feed": "https://joltmagazine.com/rss.xml",
       "entryCount": 40,
@@ -2779,29 +2779,29 @@
       "errors": [],
       "sample": [
         {
-          "title": "Waitresses writer says Gwen Stefani's Christmas single copied \"Christmas Wrapping\"",
-          "url": "https://joltmagazine.com/news/waitresses-writer-says-gwen-stefani-s-christmas-single-copied-christma",
-          "date": "Tue, 22 Dec 2026 10:15:54 GMT"
+          "title": "Dijon drops 14-track odds-and-ends collection Unfinished Bizness",
+          "url": "https://joltmagazine.com/news/dijon-drops-14-track-odds-and-ends-collection-unfinished-bizness",
+          "date": "Thu, 24 Dec 2026 02:01:23 GMT"
         },
         {
-          "title": "How Much Art announce debut EP Public Relations, share \"How Much Art (II)\"",
-          "url": "https://joltmagazine.com/news/how-much-art-announce-debut-ep-public-relations-share-how-much-art-ii",
-          "date": "Tue, 22 Dec 2026 10:00:38 GMT"
+          "title": "Sondre Lerche covers Olivia Rodrigo's \"drop dead\" for Christmas",
+          "url": "https://joltmagazine.com/news/sondre-lerche-covers-olivia-rodrigo-s-drop-dead-for-christmas",
+          "date": "Thu, 24 Dec 2026 00:30:21 GMT"
         },
         {
-          "title": "Frank Carter rejoins Gallows and drops two songs",
-          "url": "https://joltmagazine.com/news/frank-carter-rejoins-gallows-and-drops-two-songs",
-          "date": "Tue, 22 Dec 2026 09:00:39 GMT"
+          "title": "Britney Spears defends Justin Timberlake and distances herself from her memoir",
+          "url": "https://joltmagazine.com/news/britney-spears-defends-justin-timberlake-and-distances-herself-from-he",
+          "date": "Wed, 23 Dec 2026 10:31:05 GMT"
         },
         {
-          "title": "An-Ting and Ian Gallagher turn coral reef recordings into an album",
-          "url": "https://joltmagazine.com/news/an-ting-and-ian-gallagher-turn-coral-reef-recordings-into-an-album",
-          "date": "Tue, 22 Dec 2026 07:44:53 GMT"
+          "title": "Strange Pilgrim and Sunbathe share first single from Duo EP",
+          "url": "https://joltmagazine.com/news/strange-pilgrim-and-sunbathe-share-first-single-from-duo-ep",
+          "date": "Wed, 23 Dec 2026 09:32:34 GMT"
         },
         {
-          "title": "Aphex Twin biography set for autumn 2027",
-          "url": "https://joltmagazine.com/news/aphex-twin-biography-set-for-autumn-2027",
-          "date": "Tue, 22 Dec 2026 07:32:48 GMT"
+          "title": "Frost Children and Kim Petras drop joint EP FC vs. KP",
+          "url": "https://joltmagazine.com/news/frost-children-and-kim-petras-drop-joint-ep-fc-vs-kp",
+          "date": "Wed, 23 Dec 2026 07:32:26 GMT"
         }
       ],
       "status": "feed_available",
@@ -2814,7 +2814,7 @@
       "genres": [
         "Pop"
       ],
-      "checked": "2026-12-23T05:03:20.781496+00:00",
+      "checked": "2026-12-24T05:11:14.133651+00:00",
       "websiteStatus": 200,
       "feed": "https://ratingsgamemusic.com/feed/",
       "entryCount": 10,
@@ -2834,29 +2834,29 @@
       "errors": [],
       "sample": [
         {
-          "title": "RGM Daily: Mariah Carey Goes Double Diamond, Kim Petras and SAULT Surprise Drop",
-          "url": "https://ratingsgamemusic.com/2026/12/22/rgm-daily-mariah-carey-double-diamond-kim-petras-sault/?utm_source=rss&utm_medium=rss&utm_campaign=rgm-daily-mariah-carey-double-diamond-kim-petras-sault",
-          "date": "Wed, 23 Dec 2026 04:07:02 +0000"
+          "title": "RGM Daily: Travis Scott’s GTA VI Video, Meek Mill’s Christmas Diss & “7 rings” at 3 Billion",
+          "url": "https://ratingsgamemusic.com/2026/12/23/rgm-daily-travis-scott-gta-vi-meek-mill-christmas-diss-7-rings/?utm_source=rss&utm_medium=rss&utm_campaign=rgm-daily-travis-scott-gta-vi-meek-mill-christmas-diss-7-rings",
+          "date": "Thu, 24 Dec 2026 01:23:19 +0000"
         },
         {
-          "title": "KARRAHBOOO Flexes Her Effortless Confidence on “OUT YO LEAGUE”",
-          "url": "https://ratingsgamemusic.com/2026/12/22/karrahbooo-out-yo-league-review/?utm_source=rss&utm_medium=rss&utm_campaign=karrahbooo-out-yo-league-review",
-          "date": "Wed, 23 Dec 2026 03:33:09 +0000"
+          "title": "MF DOOM and Madlib’s “All Caps” Has Its Biggest U.S. Sales Week After Marvel Teaser",
+          "url": "https://ratingsgamemusic.com/2026/12/23/mf-doom-madlib-all-caps-sales-avengers-doomsday/?utm_source=rss&utm_medium=rss&utm_campaign=mf-doom-madlib-all-caps-sales-avengers-doomsday",
+          "date": "Wed, 23 Dec 2026 22:00:52 +0000"
         },
         {
-          "title": "Scottie the 3rd Sets the Tone for REQUIEM With “ME & U”",
-          "url": "https://ratingsgamemusic.com/2026/12/22/scottie-the-3rd-me-and-u-review/?utm_source=rss&utm_medium=rss&utm_campaign=scottie-the-3rd-me-and-u-review",
-          "date": "Tue, 22 Dec 2026 21:13:13 +0000"
+          "title": "Yung Miami’s “Spend Dat” Tops Billboard’s Best Rap Songs of 2026 List",
+          "url": "https://ratingsgamemusic.com/2026/12/23/yung-miami-spend-dat-billboard-best-rap-songs-2026/?utm_source=rss&utm_medium=rss&utm_campaign=yung-miami-spend-dat-billboard-best-rap-songs-2026",
+          "date": "Wed, 23 Dec 2026 19:00:37 +0000"
         },
         {
-          "title": "Davido Announces Joint Album With Lil Baby for 2027",
-          "url": "https://ratingsgamemusic.com/2026/12/22/davido-lil-baby-joint-album-2027/?utm_source=rss&utm_medium=rss&utm_campaign=davido-lil-baby-joint-album-2027",
-          "date": "Tue, 22 Dec 2026 20:20:20 +0000"
+          "title": "MIKE – hang in there, it gets worse (Quick Review)",
+          "url": "https://ratingsgamemusic.com/2026/12/23/mike-hang-in-there-it-gets-worse-quick-review/?utm_source=rss&utm_medium=rss&utm_campaign=mike-hang-in-there-it-gets-worse-quick-review",
+          "date": "Wed, 23 Dec 2026 16:43:50 +0000"
         },
         {
-          "title": "Lexyz Brings BADR and J.Derobie Together for “Tight Dress”",
-          "url": "https://ratingsgamemusic.com/2026/12/22/lexyz-badr-j-derobie-tight-dress-review/?utm_source=rss&utm_medium=rss&utm_campaign=lexyz-badr-j-derobie-tight-dress-review",
-          "date": "Tue, 22 Dec 2026 17:47:47 +0000"
+          "title": "Bad Bunny’s “Un Verano Sin Ti” Becomes the First Studio Album to Hit 25 Billion Spotify Streams",
+          "url": "https://ratingsgamemusic.com/2026/12/23/bad-bunny-un-verano-sin-ti-25-billion-spotify-streams/?utm_source=rss&utm_medium=rss&utm_campaign=bad-bunny-un-verano-sin-ti-25-billion-spotify-streams",
+          "date": "Wed, 23 Dec 2026 16:00:00 +0000"
         }
       ],
       "status": "feed_available",
@@ -2869,7 +2869,7 @@
       "genres": [
         "Electronic"
       ],
-      "checked": "2026-12-23T05:03:20.827829+00:00",
+      "checked": "2026-12-24T05:11:14.305936+00:00",
       "websiteStatus": 200,
       "feed": "https://spillmagazine.com/feed/",
       "entryCount": 20,
@@ -2878,16 +2878,21 @@
         "https://spillmagazine.com/#",
         "https://spillmagazine.com/album-reviews/",
         "https://spillmagazine.com/live-reviews/",
+        "https://spillmagazine.com/spill-live-review-junkhouse-w-the-commune-horseshoe-79th-b-day-series-day-2/",
         "https://spillmagazine.com/spill-album-review-neuroticfish-disorder/",
-        "https://spillmagazine.com/spill-album-review-bodyimage-30-self-inflicted-gunshot-wounds-to-the-head/",
+        "https://spillmagazine.com/spill-book-review-simone-stolzuoli-i-succeeded-nothing-happened-what-were-worth-in-a-world-that-may-never-notice/",
         "https://spillmagazine.com/#",
         "https://spillmagazine.com/album-reviews/",
         "https://spillmagazine.com/live-reviews/",
-        "https://spillmagazine.com/#",
-        "https://spillmagazine.com/album-reviews/"
+        "https://spillmagazine.com/#"
       ],
       "errors": [],
       "sample": [
+        {
+          "title": "SPILL LIVE REVIEW: JUNKHOUSE w/ THE COMMUNE – HORSESHOE 79th B-DAY SERIES (DAY 2)",
+          "url": "https://spillmagazine.com/spill-live-review-junkhouse-w-the-commune-horseshoe-79th-b-day-series-day-2/",
+          "date": "Sun, 20 Dec 2026 03:00:10 +0000"
+        },
         {
           "title": "SPILL NEWS: THE UNISON JAM: PLAY IT FORWARD BRINGS AN ALL-STAR LINEUP TO THE PHOENIX ON FEBRUARY 10",
           "url": "https://spillmagazine.com/spill-news-the-unison-jam-play-it-forward-brings-an-all-star-lineup-to-the-phoenix-on-february-10-gowan-finger-eleven-shawn-hook-tim-hicks-chris-murphy-and-more-come-together-for-a-special-nig/",
@@ -2907,11 +2912,226 @@
           "title": "SPILL NEW MUSIC: THE SMASHING PUMPKINS RELEASE 30th ANNIVERSARY REISSUE OF ‘THE AEROPLANE FLIES HIGH’ | ACCLAIMED ‘MELLON COLLIE’-ERA COLLECTION AVAILABLE ON VINYL FOR THE FIRST TIME SINCE 2013",
           "url": "https://spillmagazine.com/spill-new-music-the-smashing-pumpkins-release-30th-anniversary-reissue-of-the-aeroplane-flies-high-acclaimed-mellon-collie-era-collection-available-on-vinyl-for-the-first-time-since-2013/",
           "date": "Fri, 18 Dec 2026 18:36:16 +0000"
+        }
+      ],
+      "status": "feed_available",
+      "editorialVerification": "manual_review_required"
+    },
+    {
+      "id": "earshot.at",
+      "name": "Earshot",
+      "type": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "checked": "2026-12-24T05:11:14.432211+00:00",
+      "websiteStatus": 200,
+      "feed": "https://earshot.at/feed/",
+      "entryCount": 10,
+      "datedEntries": 10,
+      "reviewCandidates": [
+        "https://earshot.at/reviews/",
+        "https://earshot.at/reviews/"
+      ],
+      "errors": [],
+      "sample": [
+        {
+          "title": "NORDJEVEL – Damnous",
+          "url": "https://earshot.at/2026/12/22/nordjevel-damnous-review/",
+          "date": "Tue, 22 Dec 2026 10:57:31 +0000"
         },
         {
-          "title": "SPILL NEW MUSIC: ARK IDENTITY – “DREAM FACILITY”",
-          "url": "https://spillmagazine.com/spill-new-music-ark-identity-dream-facility/",
-          "date": "Thu, 17 Dec 2026 20:38:40 +0000"
+          "title": "KNIFE – Into Your Nightmare",
+          "url": "https://earshot.at/2026/12/22/knife-into-your-nightmare-review/",
+          "date": "Tue, 22 Dec 2026 10:56:08 +0000"
+        },
+        {
+          "title": "MORTAL STRIKE – MK II",
+          "url": "https://earshot.at/2026/12/20/mortal-strike-mk-ii-review/",
+          "date": "Sun, 20 Dec 2026 11:48:32 +0000"
+        },
+        {
+          "title": "CRYSTAL BALL – Reset",
+          "url": "https://earshot.at/2026/12/20/crystal-ball-reset-review/",
+          "date": "Sun, 20 Dec 2026 11:44:56 +0000"
+        },
+        {
+          "title": "JORN  – Return Of The Jorniverse",
+          "url": "https://earshot.at/2026/12/19/jorn-return-of-the-jorniverse-review/",
+          "date": "Sat, 19 Dec 2026 19:32:08 +0000"
+        }
+      ],
+      "status": "feed_available",
+      "editorialVerification": "manual_review_required"
+    },
+    {
+      "id": "metaltalk.net",
+      "name": "MetalTalk",
+      "type": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "checked": "2026-12-24T05:11:14.706242+00:00",
+      "websiteStatus": 200,
+      "feed": "https://www.metaltalk.net/feed",
+      "entryCount": 10,
+      "datedEntries": 10,
+      "reviewCandidates": [
+        "https://www.metaltalk.net/category/reviews",
+        "https://www.metaltalk.net/category/live",
+        "https://www.metaltalk.net/category/reviews",
+        "https://www.metaltalk.net/category/live",
+        "https://www.metaltalk.net/category/reviews",
+        "https://www.metaltalk.net/category/live",
+        "https://www.metaltalk.net/category/live",
+        "https://www.metaltalk.net/category/reviews",
+        "https://www.metaltalk.net/category/reviews",
+        "https://www.metaltalk.net/category/reviews"
+      ],
+      "errors": [],
+      "sample": [
+        {
+          "title": "Death Angel / Christmas Comes Thrashing Back To Los Angeles At 1720",
+          "url": "https://www.metaltalk.net/death-angel-christmas-comes-thrashing-back-to-los-angeles-at-1720.php",
+          "date": "Wed, 23 Dec 2026 10:55:27 +0000"
+        },
+        {
+          "title": "Ward XVI Announce Four-Date UK Tour To Close ID3NTITY Era",
+          "url": "https://www.metaltalk.net/ward-xvi-announce-four-date-uk-tour-to-close-id3ntity-era.php",
+          "date": "Wed, 23 Dec 2026 10:18:53 +0000"
+        },
+        {
+          "title": "Jools Green Looks Back On A Brutal Year For Extreme And Underground Metal",
+          "url": "https://www.metaltalk.net/jools-green-looks-back-on-a-brutal-year-for-extreme-and-underground-metal.php",
+          "date": "Tue, 22 Dec 2026 09:38:32 +0000"
+        },
+        {
+          "title": "Knife Deliver A Savage Dose Of Blackened Speed Metal With Into Your Nightmare",
+          "url": "https://www.metaltalk.net/knife-deliver-a-savage-dose-of-blackened-speed-metal-with-into-your-nightmare.php",
+          "date": "Tue, 22 Dec 2026 09:01:47 +0000"
+        },
+        {
+          "title": "1914 / Dmytro Ternushchak: ‘I Really Hope I’ll Still Be Alive To Become A Good Father’",
+          "url": "https://www.metaltalk.net/1914-dmytro-ternushchak-i-really-hope-ill-still-be-alive-to-become-a-good-father.php",
+          "date": "Tue, 22 Dec 2026 08:45:41 +0000"
+        }
+      ],
+      "status": "feed_available",
+      "editorialVerification": "manual_review_required"
+    },
+    {
+      "id": "rockhard.de",
+      "name": "Rock Hard",
+      "type": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "checked": "2026-12-24T05:11:14.811068+00:00",
+      "websiteStatus": null,
+      "feed": null,
+      "entryCount": 0,
+      "datedEntries": 0,
+      "reviewCandidates": [],
+      "errors": [
+        "HTTPSConnectionPool(host='rockhard.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rockhard.de', port=443) at 0x7f71f4791bd0>, 'Connection to rockhard.de timed out. (connect timeout=12)'))",
+        "HTTPSConnectionPool(host='rockhard.de', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='rockhard.de', port=443) at 0x7f71fe1cee90>, 'Connection to rockhard.de timed out. (connect timeout=10)'))",
+        "HTTPSConnectionPool(host='rockhard.de', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='rockhard.de', port=443) at 0x7f71fe1ce710>, 'Connection to rockhard.de timed out. (connect timeout=10)'))",
+        "HTTPSConnectionPool(host='rockhard.de', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='rockhard.de', port=443) at 0x7f71f4792850>, 'Connection to rockhard.de timed out. (connect timeout=10)'))"
+      ],
+      "status": "needs_review",
+      "editorialVerification": "manual_review_required"
+    },
+    {
+      "id": "zephyrs-odem.de",
+      "name": "Zephyr's Odem",
+      "type": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "checked": "2026-12-24T05:11:15.294786+00:00",
+      "websiteStatus": 200,
+      "feed": null,
+      "entryCount": 0,
+      "datedEntries": 0,
+      "reviewCandidates": [
+        "https://www.zephyrs-odem.de/reviews",
+        "https://www.zephyrs-odem.de/live-on-stage-review-world-recognition-tour-15830"
+      ],
+      "errors": [],
+      "status": "website_only",
+      "editorialVerification": "manual_review_required"
+    },
+    {
+      "id": "twilight-magazin.de",
+      "name": "Twilight Magazin",
+      "type": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "checked": "2026-12-24T05:11:15.574963+00:00",
+      "websiteStatus": 200,
+      "feed": null,
+      "entryCount": 0,
+      "datedEntries": 0,
+      "reviewCandidates": [
+        "https://www.twilight-magazin.de/reviews",
+        "https://www.twilight-magazin.de/reviews",
+        "https://www.twilight-magazin.de/reviews/musik-review/callejon-das-herz-ist-schwer",
+        "https://www.twilight-magazin.de/reviews/musik-review/alcest-live-at-hellfest-2022",
+        "https://www.twilight-magazin.de/reviews/musik-review/callejon-das-herz-ist-schwer",
+        "https://www.twilight-magazin.de/reviews/musik-review/alcest-live-at-hellfest-2022",
+        "https://www.twilight-magazin.de/reviews",
+        "https://www.twilight-magazin.de/reviews/musik-review/callejon-das-herz-ist-schwer",
+        "https://www.twilight-magazin.de/reviews/musik-review/alcest-live-at-hellfest-2022",
+        "https://www.twilight-magazin.de/reviews/musik-review/dethonator-the-last-realm-of-magic"
+      ],
+      "errors": [
+        "404 Client Error: Not Found for url: https://www.twilight-magazin.de/feed/",
+        "404 Client Error: Not Found for url: https://www.twilight-magazin.de/rss",
+        "404 Client Error: Not Found for url: https://www.twilight-magazin.de/rss.xml"
+      ],
+      "status": "website_only",
+      "editorialVerification": "manual_review_required"
+    },
+    {
+      "id": "metalunderground.at",
+      "name": "Metal Underground Webzine Austria",
+      "type": "editorial",
+      "genres": [
+        "Metal"
+      ],
+      "checked": "2026-12-24T05:11:16.972319+00:00",
+      "websiteStatus": 200,
+      "feed": "https://www.metalunderground.at/feed",
+      "entryCount": 10,
+      "datedEntries": 10,
+      "reviewCandidates": [],
+      "errors": [],
+      "sample": [
+        {
+          "title": "NECROSHADE – The Last Dawn",
+          "url": "https://www.metalunderground.at/cd-berichte/necroshade-the-last-dawn",
+          "date": "Wed, 23 Dec 2026 10:31:05 +0000"
+        },
+        {
+          "title": "ANOMIC – The Spider’s Code",
+          "url": "https://www.metalunderground.at/cd-berichte/anomic-the-spiders-code",
+          "date": "Wed, 23 Dec 2026 10:02:26 +0000"
+        },
+        {
+          "title": "OUTBURST – Devouring the Masses",
+          "url": "https://www.metalunderground.at/cd-berichte/outburst-devouring-the-masses",
+          "date": "Wed, 23 Dec 2026 07:00:40 +0000"
+        },
+        {
+          "title": "MÄR – The Passage",
+          "url": "https://www.metalunderground.at/cd-berichte/maer-the-passage",
+          "date": "Wed, 23 Dec 2026 06:00:42 +0000"
+        },
+        {
+          "title": "THRASH MOB – Hate, Rage and a Whole Lotta Killin",
+          "url": "https://www.metalunderground.at/cd-berichte/thrash-mob-hate-rage-and-a-whole-lotta-killin",
+          "date": "Tue, 22 Dec 2026 08:30:10 +0000"
         }
       ],
       "status": "feed_available",
