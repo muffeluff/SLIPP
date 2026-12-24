@@ -213,6 +213,72 @@
           "kind": "review",
           "verified": true,
           "verification": "editorial-page-checked"
+        },
+        {
+          "source": "Earshot",
+          "sourceId": "earshot.at",
+          "sourceType": "editorial",
+          "title": "KNIFE - Into Your Nightmare",
+          "url": "https://earshot.at/2026/12/22/knife-into-your-nightmare-review/",
+          "published": "2026-12-22",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        },
+        {
+          "source": "MetalTalk",
+          "sourceId": "metaltalk.net",
+          "sourceType": "editorial",
+          "title": "Knife Deliver A Savage Dose Of Blackened Speed Metal With Into Your Nightmare",
+          "url": "https://www.metaltalk.net/knife-deliver-a-savage-dose-of-blackened-speed-metal-with-into-your-nightmare.php",
+          "published": "2026-12-22",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        },
+        {
+          "source": "Rock Hard",
+          "sourceId": "rockhard.de",
+          "sourceType": "editorial",
+          "title": "KNIFE - Into Your Nightmare",
+          "url": "https://api.www.rockhard.de/reviews/knife-into-your-nightmare",
+          "published": "2026-12-16",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        },
+        {
+          "source": "Zephyr's Odem",
+          "sourceId": "zephyrs-odem.de",
+          "sourceType": "editorial",
+          "title": "KNIFE – Into your Nightmare (2026)",
+          "url": "https://www.zephyrs-odem.de/reviews/detail/knife-into-your-nightmare-2026-15820",
+          "published": "2026-12-12",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        },
+        {
+          "source": "Twilight Magazin",
+          "sourceId": "twilight-magazin.de",
+          "sourceType": "editorial",
+          "title": "Knife– Into Your Nightmare",
+          "url": "https://www.twilight-magazin.de/reviews/musik-review/knife-into-your-nightmare",
+          "published": "2026-12-17",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
+        },
+        {
+          "source": "Metal Underground Webzine Austria",
+          "sourceId": "metalunderground.at",
+          "sourceType": "editorial",
+          "title": "KNIFE – Into Your Nightmare",
+          "url": "https://www.metalunderground.at/cd-berichte/knife-into-your-nightmare",
+          "published": "2026-12-14",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-page-checked"
         }
       ]
     },
