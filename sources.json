@@ -955,6 +955,84 @@
       "status": "pending_test",
       "type": "editorial",
       "lastChecked": null
+    },
+    {
+      "id": "earshot.at",
+      "name": "Earshot",
+      "website": "https://earshot.at/",
+      "genres": [
+        "Metal"
+      ],
+      "rssCandidates": [],
+      "reviewUrl": null,
+      "status": "pending_test",
+      "type": "editorial",
+      "lastChecked": null
+    },
+    {
+      "id": "metaltalk.net",
+      "name": "MetalTalk",
+      "website": "https://metaltalk.net/",
+      "genres": [
+        "Metal"
+      ],
+      "rssCandidates": [],
+      "reviewUrl": null,
+      "status": "pending_test",
+      "type": "editorial",
+      "lastChecked": null
+    },
+    {
+      "id": "rockhard.de",
+      "name": "Rock Hard",
+      "website": "https://rockhard.de/",
+      "genres": [
+        "Metal"
+      ],
+      "rssCandidates": [],
+      "reviewUrl": null,
+      "status": "pending_test",
+      "type": "editorial",
+      "lastChecked": null
+    },
+    {
+      "id": "zephyrs-odem.de",
+      "name": "Zephyr's Odem",
+      "website": "https://zephyrs-odem.de/",
+      "genres": [
+        "Metal"
+      ],
+      "rssCandidates": [],
+      "reviewUrl": null,
+      "status": "pending_test",
+      "type": "editorial",
+      "lastChecked": null
+    },
+    {
+      "id": "twilight-magazin.de",
+      "name": "Twilight Magazin",
+      "website": "https://twilight-magazin.de/",
+      "genres": [
+        "Metal"
+      ],
+      "rssCandidates": [],
+      "reviewUrl": null,
+      "status": "pending_test",
+      "type": "editorial",
+      "lastChecked": null
+    },
+    {
+      "id": "metalunderground.at",
+      "name": "Metal Underground Webzine Austria",
+      "website": "https://metalunderground.at/",
+      "genres": [
+        "Metal"
+      ],
+      "rssCandidates": [],
+      "reviewUrl": null,
+      "status": "pending_test",
+      "type": "editorial",
+      "lastChecked": null
     }
   ]
 }
