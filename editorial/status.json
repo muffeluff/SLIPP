@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-24T12:22:37.475802+00:00",
-  "total": 5274,
-  "candidates": 71,
+  "updated": "2026-12-25T12:07:55.503337+00:00",
+  "total": 5388,
+  "candidates": 59,
   "sources": [
     {
       "id": "pitchfork.com",
@@ -120,8 +120,8 @@
     },
     {
       "id": "decibelmagazine.com",
-      "count": 10,
-      "status": "ok"
+      "count": 0,
+      "status": "403 Client Error: Forbidden for url: https://www.decibelmagazine.com/feed/"
     },
     {
       "id": "metalinjection.net",
@@ -325,8 +325,8 @@
     },
     {
       "id": "earshot.at",
-      "count": 10,
-      "status": "ok"
+      "count": 0,
+      "status": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     {
       "id": "metaltalk.net",
