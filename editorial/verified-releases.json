@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-24T12:23:06.524087+00:00",
+  "updated": "2026-12-25T12:08:23.526257+00:00",
   "method": "Exact iTunes match; only individual verified review links are approved",
   "releases": [
     {
-      "artist": "Neuroticfish",
-      "title": "Disorder",
-      "releaseDate": "2026-12-18",
-      "genre": "Electronic",
+      "artist": "Manntra",
+      "title": "Wild Hunt",
+      "releaseDate": "2026-12-25",
+      "genre": "Metal",
       "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/b4/87/15b4871b-c620-315b-288d-b5f00962e6b5/cover_4068992864426.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/disorder/6830235128?uo=4",
-      "catalogId": 6830235128,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/b4/a7/e4b4a707-87ec-02ca-5567-40c4368846c8/810185195510.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/wild-hunt/6802261205?uo=4",
+      "catalogId": 6802261205,
       "articles": [
         {
-          "source": "Reflections of Darkness",
-          "sourceId": "reflectionsofdarkness.com",
+          "source": "The Midlands Rocks",
+          "sourceId": "themidlandsrocks.co.uk",
           "sourceType": "editorial",
-          "title": "CD Review: Neuroticfish - Disorder",
-          "url": "https://www.reflectionsofdarkness.com/artists-k-o/24835-cd-review-neuroticfish-disorder",
-          "published": "2026-12-17T12:56:06+00:00",
+          "title": "Manntra – Wild Hunt",
+          "url": "https://themidlandsrocks.co.uk/manntra-wild-hunt/",
+          "published": "2026-12-21T10:00:14+00:00",
           "kind": "review",
           "verified": true,
           "verification": "editorial-feed-match"
@@ -44,56 +44,6 @@
           "title": "MOUTHFUL OF GRIEF – Violent Haunt",
           "url": "https://www.metalunderground.at/cd-berichte/mouthful-of-grief-violent-haunt",
           "published": "2026-12-22T06:00:56+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "On Fillmore",
-      "title": "Inferno",
-      "releaseDate": "2026-12-11",
-      "genre": "IDM/Experimental",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/cf/1b/22cf1b72-af57-4159-a690-eab21e66ec43/1278.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/inferno/6819718287?uo=4",
-      "catalogId": 6819718287,
-      "articles": [
-        {
-          "source": "The Quietus",
-          "sourceId": "thequietus.com",
-          "sourceType": "editorial",
-          "title": "On Fillmore – Inferno",
-          "url": "https://thequietus.com/quietus-reviews/on-fillmore-inferno-review/",
-          "published": "2026-12-18T06:00:00+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Seid",
-      "title": "Dystopolis",
-      "releaseDate": "2026-12-11",
-      "genre": "Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/10/03/38100396-c614-c404-be7b-9573937c3fb7/199890255628_cover.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/dystopolis/6821085505?uo=4",
-      "catalogId": 6821085505,
-      "articles": [
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "Seid – Dystopolis Review",
-          "url": "https://www.angrymetalguy.com/seid-dystopolis-review/",
-          "published": "2026-12-17T13:17:07+00:00",
           "kind": "review",
           "verified": true,
           "verification": "editorial-feed-match"
@@ -144,6 +94,56 @@
           "title": "MORTAL STRIKE – MK II",
           "url": "https://www.metalunderground.at/cd-berichte/mortal-strike-mk-ii",
           "published": "2026-12-21T13:00:06+00:00",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
+        }
+      ],
+      "editorialVerification": "verified",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Pensées Nocturnes",
+      "title": "Alignement Désastre",
+      "releaseDate": "2026-12-04",
+      "genre": "Death Metal/Black Metal",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/b5/77/2db577ff-783f-909c-3dd0-cf0028e64719/3770041373179.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/alignement-d%C3%A9sastre/6824529165?uo=4",
+      "catalogId": 6824529165,
+      "articles": [
+        {
+          "source": "Angry Metal Guy",
+          "sourceId": "angrymetalguy.com",
+          "sourceType": "editorial",
+          "title": "Pensées Nocturnes – Alignement Désastre Review",
+          "url": "https://www.angrymetalguy.com/pensees-nocturnes-alignement-desastre-review/",
+          "published": "2026-12-24T19:59:09+00:00",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
+        }
+      ],
+      "editorialVerification": "verified",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Cory Kosel",
+      "title": "Dispatch from the Edge of Town",
+      "releaseDate": "2026-12-04",
+      "genre": "Country",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/79/ae/2679ae62-973d-0344-19a1-4647703c63d8/artwork.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/dispatch-from-the-edge-of-town/6833772985?uo=4",
+      "catalogId": 6833772985,
+      "articles": [
+        {
+          "source": "Saving Country Music",
+          "sourceId": "savingcountrymusic.com",
+          "sourceType": "editorial",
+          "title": "Album Review – Cory Kosel’s “Dispatch From The Edge of Town”",
+          "url": "https://savingcountrymusic.com/album-review-cory-kosels-dispatch-from-the-edge-of-town/",
+          "published": "2026-12-24T15:59:08+00:00",
           "kind": "review",
           "verified": true,
           "verification": "editorial-feed-match"
@@ -219,6 +219,31 @@
           "title": "Qasu – Serpent Of The Invisible",
           "url": "https://thequietus.com/quietus-reviews/qasu-serpent-of-the-invisible/",
           "published": "2026-12-22T06:07:00+00:00",
+          "kind": "review",
+          "verified": true,
+          "verification": "editorial-feed-match"
+        }
+      ],
+      "editorialVerification": "verified",
+      "independentSourceCount": 1
+    },
+    {
+      "artist": "Trio Ramberget",
+      "title": "God Jul",
+      "releaseDate": "2026-11-27",
+      "genre": "Classical",
+      "format": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/74/7d/03747d5b-a802-b567-493d-2856d35777cc/3701565859764_cover.jpg/100x100bb.jpg",
+      "catalogUrl": "https://music.apple.com/us/album/god-jul/6816083554?uo=4",
+      "catalogId": 6816083554,
+      "articles": [
+        {
+          "source": "A Closer Listen",
+          "sourceId": "acloserlisten.com",
+          "sourceType": "editorial",
+          "title": "Trio Ramberget ~ God Jul",
+          "url": "https://acloserlisten.com/2026/12/25/trio-ramberget-god-jul/",
+          "published": "2026-12-25T00:01:11+00:00",
           "kind": "review",
           "verified": true,
           "verification": "editorial-feed-match"
