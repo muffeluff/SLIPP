@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-25T12:07:55.503337+00:00",
-  "total": 5388,
-  "candidates": 59,
+  "updated": "2026-12-26T11:38:03.865789+00:00",
+  "total": 5456,
+  "candidates": 52,
   "sources": [
     {
       "id": "pitchfork.com",
@@ -120,8 +120,8 @@
     },
     {
       "id": "decibelmagazine.com",
-      "count": 0,
-      "status": "403 Client Error: Forbidden for url: https://www.decibelmagazine.com/feed/"
+      "count": 10,
+      "status": "ok"
     },
     {
       "id": "metalinjection.net",
@@ -150,8 +150,8 @@
     },
     {
       "id": "electronicsound.co.uk",
-      "count": 10,
-      "status": "ok"
+      "count": 0,
+      "status": "HTTPSConnectionPool(host='www.electronicsound.co.uk', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.electronicsound.co.uk', port=443) at 0x7ff049de0cd0>, 'Connection to www.electronicsound.co.uk timed out. (connect timeout=20)'))"
     },
     {
       "id": "daily.bandcamp.com",
@@ -200,8 +200,8 @@
     },
     {
       "id": "aquariumdrunkard.com",
-      "count": 15,
-      "status": "ok"
+      "count": 0,
+      "status": "HTTPSConnectionPool(host='aquariumdrunkard.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='aquariumdrunkard.com', port=443) at 0x7ff048c3ee90>, 'Connection to aquariumdrunkard.com timed out. (connect timeout=20)'))"
     },
     {
       "id": "clashmusic.com",
@@ -325,8 +325,8 @@
     },
     {
       "id": "earshot.at",
-      "count": 0,
-      "status": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      "count": 10,
+      "status": "ok"
     },
     {
       "id": "metaltalk.net",
