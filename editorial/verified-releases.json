@@ -1,32 +1,7 @@
 {
-  "updated": "2026-12-27T11:44:45.686272+00:00",
+  "updated": "2026-12-28T14:09:27.889489+00:00",
   "method": "Exact iTunes match; only individual verified review links are approved",
   "releases": [
-    {
-      "artist": "Manntra",
-      "title": "Wild Hunt",
-      "releaseDate": "2026-12-25",
-      "genre": "Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/b4/a7/e4b4a707-87ec-02ca-5567-40c4368846c8/810185195510.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/wild-hunt/6802261205?uo=4",
-      "catalogId": 6802261205,
-      "articles": [
-        {
-          "source": "The Midlands Rocks",
-          "sourceId": "themidlandsrocks.co.uk",
-          "sourceType": "editorial",
-          "title": "Manntra – Wild Hunt",
-          "url": "https://themidlandsrocks.co.uk/manntra-wild-hunt/",
-          "published": "2026-12-21T10:00:14+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 1
-    },
     {
       "artist": "Mouthful of Grief",
       "title": "Violent Haunt",
@@ -44,56 +19,6 @@
           "title": "MOUTHFUL OF GRIEF – Violent Haunt",
           "url": "https://www.metalunderground.at/cd-berichte/mouthful-of-grief-violent-haunt",
           "published": "2026-12-22T06:00:56+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Gloria Yehilevsky",
-      "title": "G M?R",
-      "releaseDate": "2026-12-10",
-      "genre": "Jazz",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/4b/41/e64b415d-ee19-0035-9432-30a438b69e4b/885000882142.png/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/g-m-r/6831838426?uo=4",
-      "catalogId": 6831838426,
-      "articles": [
-        {
-          "source": "London Jazz News",
-          "sourceId": "londonjazznews.com",
-          "sourceType": "editorial",
-          "title": "Gloria Yehilevsky – ‘G M? R’",
-          "url": "https://ukjazznews.com/gloria-yehilevsky-g-m-r/",
-          "published": "2026-12-20T15:55:16+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Mortal Strike",
-      "title": "MK II",
-      "releaseDate": "2026-12-05",
-      "genre": "Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/0a/47/cb0a470a-a6fa-ec20-064a-40a9130f6e42/artwork.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/mk-ii/6831298938?uo=4",
-      "catalogId": 6831298938,
-      "articles": [
-        {
-          "source": "Metal Underground Webzine Austria",
-          "sourceId": "metalunderground.at",
-          "sourceType": "editorial",
-          "title": "MORTAL STRIKE – MK II",
-          "url": "https://www.metalunderground.at/cd-berichte/mortal-strike-mk-ii",
-          "published": "2026-12-21T13:00:06+00:00",
           "kind": "review",
           "verified": true,
           "verification": "editorial-feed-match"
@@ -219,81 +144,6 @@
           "title": "Qasu – Serpent Of The Invisible",
           "url": "https://thequietus.com/quietus-reviews/qasu-serpent-of-the-invisible/",
           "published": "2026-12-22T06:07:00+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Trio Ramberget",
-      "title": "God Jul",
-      "releaseDate": "2026-11-27",
-      "genre": "Classical",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/74/7d/03747d5b-a802-b567-493d-2856d35777cc/3701565859764_cover.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/god-jul/6816083554?uo=4",
-      "catalogId": 6816083554,
-      "articles": [
-        {
-          "source": "A Closer Listen",
-          "sourceId": "acloserlisten.com",
-          "sourceType": "editorial",
-          "title": "Trio Ramberget ~ God Jul",
-          "url": "https://acloserlisten.com/2026/12/25/trio-ramberget-god-jul/",
-          "published": "2026-12-25T00:01:11+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "MAR",
-      "title": "The Passage",
-      "releaseDate": "2026-11-27",
-      "genre": "Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/71/23/9b71236c-4160-78aa-dffa-20c4f47d69ef/5064158644993_cover.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/the-passage-ep/6829808136?uo=4",
-      "catalogId": 6829808136,
-      "articles": [
-        {
-          "source": "Metal Underground Webzine Austria",
-          "sourceId": "metalunderground.at",
-          "sourceType": "editorial",
-          "title": "MÄR – The Passage",
-          "url": "https://www.metalunderground.at/cd-berichte/maer-the-passage",
-          "published": "2026-12-23T06:00:42+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Kemialliset Ystävät",
-      "title": "Joskussaaret",
-      "releaseDate": "2026-11-27",
-      "genre": "Electronic",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/4c/b0/d54cb089-55ec-0b0d-9326-b4f45bc1453a/859749714156_cover.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/joskussaaret/6827888347?uo=4",
-      "catalogId": 6827888347,
-      "articles": [
-        {
-          "source": "The Quietus",
-          "sourceId": "thequietus.com",
-          "sourceType": "editorial",
-          "title": "Kemialliset Ystävät – Joskussaaret",
-          "url": "https://thequietus.com/quietus-reviews/kemialliset-ystavat-joskussaaret-review/",
-          "published": "2026-12-21T09:00:00+00:00",
           "kind": "review",
           "verified": true,
           "verification": "editorial-feed-match"
