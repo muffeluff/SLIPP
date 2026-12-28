@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-27T11:44:21.288127+00:00",
-  "total": 5567,
-  "candidates": 52,
+  "updated": "2026-12-28T14:08:49.502593+00:00",
+  "total": 5693,
+  "candidates": 48,
   "sources": [
     {
       "id": "pitchfork.com",
@@ -165,8 +165,8 @@
     },
     {
       "id": "ukf.com",
-      "count": 10,
-      "status": "ok"
+      "count": 0,
+      "status": "no_feed"
     },
     {
       "id": "groove.de",
