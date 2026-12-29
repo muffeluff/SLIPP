@@ -8,7 +8,6 @@ def write(p,d):
 today=datetime.datetime.now(ZoneInfo('Europe/Oslo')).date()
 target=os.environ.get('SLIPP_RELEASE_DATE',str(today))
 date=target
-from album_quality import Quality
 from reviews import extract
 from ranking import Board,start as window_start,order,WEIGHTS,excluded_album
 board=Board(target,'album')
@@ -323,17 +322,14 @@ if old['date']==target:
                 seen_titles.add((norm(row[0]),norm(row[1])))
                 genres[genre][0]['items'].append(row)
 ranked=[]
-for genre,sections in genres.items():
-    items=sections[0]['items']
-    sections[0]['items']=items
-    ranked.extend(items)
+for sections in genres.values():
+    part=sections[0]
+    part['items']=sorted(part['items'],key=order)[:5]
+    ranked.extend(part['items'])
 if not lookup and not sp and old['date']==target:raise RuntimeError('No current album sources; preserving edition')
 if not ranked:raise RuntimeError('No verified catalog results; existing edition preserved')
 new=dict(date=date,sections=[dict(s[0],title=g+' · Ukens album') for g,s in genres.items()],
          mustListen=dict(date=date,windowStart=start,weights=WEIGHTS,method='SLIPP · listeplasseringer og redaksjonelle anmeldelser',
                          albums=sorted(ranked,key=order)[:5],singles=[]))
-history=(read('history.json') if Path('history.json').exists() else [])+pop.get('month',[])+[dict(artist=r[0],title=r[1],date=r[5]['releaseDate']) for r in ranked]
-quality=Quality.load(target,history)
-quality.apply(new,genres)
 write('genres.json',genres);write('edition.json',new)
 print({g:len(s[0]['items']) for g,s in genres.items()})

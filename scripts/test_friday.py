@@ -19,7 +19,7 @@ class FridayTests(unittest.TestCase):
         self.g={g:[dict(date=self.date,items=[self.row] if g=='Pop' else [])] for g in
                 ['Indie','R&B','Rock','Country','Pop','Hip-hop','Jazz','Elektronisk','Metal']}
         self.e=dict(date=self.date,sections=[dict(v[0],title=g+' · Ukens album') for g,v in self.g.items()],
-                    mustListen=dict(albumFilter=1,date=self.date,albums=[self.row],singles=[self.row]))
+                    mustListen=dict(date=self.date,albums=[self.row],singles=[self.row]))
         self.a=dict(date=self.date,targetDate=self.date,selected=1,selectedReleases=[
             dict(artist='Artist',title='Title',artwork=self.row[4],releaseDate=self.date)])
         self.data=self.e,self.g,self.a
@@ -63,24 +63,14 @@ class FridayTests(unittest.TestCase):
         for day,hour,expected in [(18,17,False),(18,18,True),(19,7,False),(19,8,True),(20,8,True),(21,8,True),(22,8,False)]:
             self.assertEqual(bool(f.slot(dt.datetime(2026,12,day,hour))),expected)
 
-    def test_album_quality(self):
-        from album_quality import Quality
-        def passes(signals,kind=None,count=0,review=False):
-            r=self.row
-            r[5].update(signals=[dict(source=s,rank=1) for s in signals],
-                        ranking={'Editorial':7.5} if review else {},editorialSources=['press'] if review else [])
-            x=dict(artist='Artist',title='Title',date=self.date,type=kind,url='https://example.org/show')
-            history=[dict(x,title='Album '+str(i)) for i in range(count)]
-            return Quality(self.date,[x] if kind else [],history).accept(r)
-        self.assertFalse(passes(['Apple Music','iTunes','iTunes']))
-        self.assertTrue(passes(['Apple Music','Topplista']))
-        self.assertTrue(passes(['iTunes'],'concert'))
-        self.assertTrue(passes(['iTunes'],review=True))
-        self.assertFalse(passes([],'concert'))
-        self.assertFalse(passes(['iTunes','Billboard'],'generated'))
-        self.assertFalse(passes(['iTunes','Billboard'],'ep'))
-        self.assertFalse(passes(['iTunes','Billboard'],count=2))
-        self.assertTrue(passes(['iTunes'],'investigated',count=3))
+    def test_validate_without_album_evidence(self):
+        import production_validate
+        for p,d in zip(f.FILES,self.data):
+            Path(p).write_text(json.dumps(d))
+        with patch.dict(os.environ,SLIPP_RELEASE_DATE=self.date):
+            production_validate.main()
+        albums=f.read('edition.json')['mustListen']['albums']
+        self.assertEqual([r[:2] for r in albums],[self.row[:2]])
 
     def test_reissues(self):
         from ranking import excluded_album
