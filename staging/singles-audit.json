@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-25",
   "sources": {
     "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/songs.json": 100,
     "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/songs.json": 100,
@@ -11,21 +11,21 @@
     "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/100/songs.json": 100,
     "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/songs.json": 100,
     "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/songs.json": 100,
-    "https://itunes.apple.com/us/rss/topsongs/limit=100/json": 94,
-    "https://itunes.apple.com/gb/rss/topsongs/limit=100/json": 94,
-    "https://itunes.apple.com/no/rss/topsongs/limit=100/json": 86,
-    "https://itunes.apple.com/se/rss/topsongs/limit=100/json": 95,
-    "https://itunes.apple.com/de/rss/topsongs/limit=100/json": 94,
-    "https://itunes.apple.com/fr/rss/topsongs/limit=100/json": 96,
-    "https://itunes.apple.com/jp/rss/topsongs/limit=100/json": 98,
-    "https://itunes.apple.com/au/rss/topsongs/limit=100/json": 92,
-    "https://itunes.apple.com/ca/rss/topsongs/limit=100/json": 95,
-    "https://itunes.apple.com/nl/rss/topsongs/limit=100/json": 97,
+    "https://itunes.apple.com/us/rss/topsongs/limit=100/json": 91,
+    "https://itunes.apple.com/gb/rss/topsongs/limit=100/json": 93,
+    "https://itunes.apple.com/no/rss/topsongs/limit=100/json": 84,
+    "https://itunes.apple.com/se/rss/topsongs/limit=100/json": 94,
+    "https://itunes.apple.com/de/rss/topsongs/limit=100/json": 92,
+    "https://itunes.apple.com/fr/rss/topsongs/limit=100/json": 89,
+    "https://itunes.apple.com/jp/rss/topsongs/limit=100/json": 100,
+    "https://itunes.apple.com/au/rss/topsongs/limit=100/json": 85,
+    "https://itunes.apple.com/ca/rss/topsongs/limit=100/json": 89,
+    "https://itunes.apple.com/nl/rss/topsongs/limit=100/json": 90,
     "https://charts.spotify.com/charts/view/regional-global-daily/latest": "not integrated: authenticated chart download required",
     "Spotify token": 200,
     "Spotify candidates": 0,
     "Ranking coverage": {
-      "Official Charts album": 97,
+      "Official Charts album": 96,
       "Billboard album": 25,
       "Topplista album": 100,
       "Official Charts single": 94,
@@ -33,123 +33,141 @@
       "Topplista single": 100
     }
   },
-  "checked": 11,
+  "checked": 12,
   "selected": 5,
   "selectedReleases": [
     {
-      "artist": "Madonna & KAYTRANADA",
-      "title": "School (KAYTRANADA Remix)",
-      "releaseDate": "2026-12-18",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/49/c2/ba/49c2ba97-ddcf-22fb-df3b-f37ff5e75a07/054391203892.jpg/100x100bb.jpg"
+      "artist": "RADWIMPS",
+      "title": "4Eva song",
+      "releaseDate": "2026-12-25",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/52/6a/e2526a22-8594-f3e1-8aae-e092d8fe7ab1/0881061940685_Cover.jpg/100x100bb.jpg"
     },
     {
-      "artist": "Roland Kaiser",
-      "title": "Weiter",
-      "releaseDate": "2026-12-18",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/0d/a3/250da315-b78c-92bb-642d-ef43848458f2/196874900727.jpg/100x100bb.jpg"
+      "artist": "Aris Jolee",
+      "title": "To New Beginnings",
+      "releaseDate": "2026-12-25",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/83/30/9483306d-9460-e4da-6532-f9aaba1d1a9e/artwork.jpg/100x100bb.jpg"
     },
     {
-      "artist": "Staying Relevant & Florrie Bark",
-      "title": "Christmassy",
-      "releaseDate": "2026-12-18",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/6b/36/706b36bb-a998-893e-d4a4-e2a16590fe9e/131257.jpg/100x100bb.jpg"
+      "artist": "Mango Silver",
+      "title": "Feliz a\u00f1o nuevo",
+      "releaseDate": "2026-12-25",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/18/5d/8c185d0b-359b-bb50-2536-95038feaa3e6/artwork.jpg/100x100bb.jpg"
     },
     {
-      "artist": "Hunter Root",
-      "title": "Racin' to the Grave",
-      "releaseDate": "2026-12-18",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ba/25/99/ba2599b6-9b85-579a-8043-7c78f579edc1/6945e99a-9c22-4ad6-ad3f-958b025b9fbd.jpg/100x100bb.jpg"
+      "artist": "Hans Zimmer, Kara Talve & An\u017ee Rozman",
+      "title": "The Boy Who Lived (from \"Harry Potter and the Philosopher's Stone\")",
+      "releaseDate": "2026-12-25",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/6d/ec/406dec86-720d-d2d3-61e5-db5ac05adc64/794043229725.jpg/100x100bb.jpg"
     },
     {
-      "artist": "Lous and The Yakuza",
-      "title": "Lonely",
-      "releaseDate": "2026-12-18",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/3e/7a/8c3e7a40-970c-cf31-2092-7b034903227d/196875084945.jpg/100x100bb.jpg"
+      "artist": "Girls Archives.",
+      "title": "ZendaiMimon",
+      "releaseDate": "2026-12-25",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/0d/33/ca0d3322-fa8c-bea4-b101-d37bc10489b7/26UM1IM49911.rgb.jpg/100x100bb.jpg"
     }
   ],
-  "targetDate": "2026-12-18",
+  "targetDate": "2026-12-25",
   "rejections": {
-    "format or artwork": 4,
-    "MusicBrainz HTTP 503": 4,
-    "no exact match": 4
+    "no exact match": 3,
+    "MusicBrainz no verified single with artwork": 5,
+    "wrong track date": 12,
+    "MusicBrainz HTTP 503": 2
   },
   "details": [
     {
-      "artist": "Madonna & KAYTRANADA",
-      "title": "School (KAYTRANADA Remix)",
+      "artist": "RADWIMPS",
+      "title": "4Eva song",
       "verified": true,
       "rejections": {}
     },
     {
-      "artist": "Roland Kaiser",
-      "title": "Weiter",
+      "artist": "Aris Jolee",
+      "title": "To New Beginnings",
       "verified": true,
       "rejections": {}
     },
     {
-      "artist": "Staying Relevant & Florrie Bark",
-      "title": "Christmassy",
-      "verified": true,
-      "rejections": {}
-    },
-    {
-      "artist": "Hunter Root",
-      "title": "Racin' to the Grave",
-      "verified": true,
-      "rejections": {}
-    },
-    {
-      "artist": "Lous and The Yakuza",
-      "title": "Lonely",
-      "verified": true,
-      "rejections": {}
-    },
-    {
-      "artist": "Prof. Stranger",
-      "title": "Simple Man",
+      "artist": "\u8d85\u7279\u6025 & DISH//",
+      "title": "MECHA KUCHA",
       "verified": false,
       "rejections": {
-        "format or artwork": 2,
+        "no exact match": 2,
+        "MusicBrainz no verified single with artwork": 1
+      }
+    },
+    {
+      "artist": "Mango Silver",
+      "title": "Feliz a\u00f1o nuevo",
+      "verified": true,
+      "rejections": {}
+    },
+    {
+      "artist": "Hans Zimmer, Kara Talve & An\u017ee Rozman",
+      "title": "The Boy Who Lived (from \"Harry Potter and the Philosopher's Stone\")",
+      "verified": true,
+      "rejections": {}
+    },
+    {
+      "artist": "Girls Archives.",
+      "title": "ZendaiMimon",
+      "verified": true,
+      "rejections": {
+        "no exact match": 1
+      }
+    },
+    {
+      "artist": "Mariah Carey",
+      "title": "All I Want for Christmas Is You",
+      "verified": false,
+      "rejections": {
+        "MusicBrainz no verified single with artwork": 1,
+        "wrong track date": 2
+      }
+    },
+    {
+      "artist": "Wham!",
+      "title": "Last Christmas",
+      "verified": false,
+      "rejections": {
+        "MusicBrainz no verified single with artwork": 1,
+        "wrong track date": 2
+      }
+    },
+    {
+      "artist": "Bobby Helms",
+      "title": "Jingle Bell Rock",
+      "verified": false,
+      "rejections": {
+        "MusicBrainz no verified single with artwork": 1,
+        "wrong track date": 2
+      }
+    },
+    {
+      "artist": "Kelly Clarkson",
+      "title": "Underneath the Tree",
+      "verified": false,
+      "rejections": {
+        "wrong track date": 2,
         "MusicBrainz HTTP 503": 1
       }
     },
     {
-      "artist": "Obongjayar, Ayra Starr & Children of Blood and Bone (Original Motion Picture Soundtrack)",
-      "title": "Something Good (From Children of Blood and Bone)",
+      "artist": "Ariana Grande",
+      "title": "Santa Tell Me",
       "verified": false,
       "rejections": {
-        "format or artwork": 2,
+        "MusicBrainz no verified single with artwork": 1,
+        "wrong track date": 2
+      }
+    },
+    {
+      "artist": "Sia",
+      "title": "Snowman",
+      "verified": false,
+      "rejections": {
+        "wrong track date": 2,
         "MusicBrainz HTTP 503": 1
-      }
-    },
-    {
-      "artist": "Isak Benjamin & Johanna S\u00f6derberg",
-      "title": "Take a Piece of Me (From Tunna Bl\u00e5 Linjen)",
-      "verified": false,
-      "rejections": {
-        "MusicBrainz HTTP 503": 1,
-        "no exact match": 2
-      }
-    },
-    {
-      "artist": "Smash Into Pieces",
-      "title": "A World So Cold",
-      "verified": true,
-      "rejections": {}
-    },
-    {
-      "artist": "RVLIOR",
-      "title": "Before My Time Is Through",
-      "verified": true,
-      "rejections": {}
-    },
-    {
-      "artist": "\u5c0f\u7389\u3072\u304b\u308a",
-      "title": "Snow Veil",
-      "verified": false,
-      "rejections": {
-        "MusicBrainz HTTP 503": 1,
-        "no exact match": 2
       }
     }
   ]

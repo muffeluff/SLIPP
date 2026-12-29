@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T05:10:57.673261+00:00",
-  "date": "2026-12-18",
+  "updated": "2026-12-29T07:38:38.041970+00:00",
+  "date": "2026-12-25",
   "coverage": {
     "Indie": {
       "total": 2,
@@ -19,462 +19,216 @@
       "matched": 0
     },
     "Pop": {
-      "total": 2,
-      "matched": 1
+      "total": 3,
+      "matched": 0
     },
     "Hip-hop": {
-      "total": 4,
-      "matched": 2
+      "total": 5,
+      "matched": 0
     },
     "Jazz": {
-      "total": 0,
+      "total": 1,
       "matched": 0
     },
     "Elektronisk": {
       "total": 1,
-      "matched": 1
+      "matched": 0
     },
     "Metal": {
-      "total": 1,
+      "total": 3,
       "matched": 1
     },
     "Singler": {
       "total": 5,
-      "matched": 2
+      "matched": 0
     }
   },
   "releases": [
     {
-      "artist": "Mountains in the Sea",
-      "title": "Between the Waves (528 Hz)",
+      "artist": "Gyoson",
+      "title": "MOTHERTOWN",
       "format": "album",
-      "releaseDate": "2026-12-18",
+      "releaseDate": "2026-12-19",
       "articles": []
     },
     {
-      "artist": "スパイク",
-      "title": "Thunder Underground",
+      "artist": "Modele",
+      "title": "Divine Surrender",
       "format": "album",
-      "releaseDate": "2026-12-16",
+      "releaseDate": "2026-12-23",
       "articles": []
     },
     {
-      "artist": "Estella Yun",
-      "title": "1983",
+      "artist": "Sault",
+      "title": "UNTITLED (Courage)",
       "format": "album",
-      "releaseDate": "2026-12-17",
+      "releaseDate": "2026-12-22",
       "articles": []
     },
     {
-      "artist": "ジェレミー・パッション",
-      "title": "Little Moments",
+      "artist": "東京不良倶楽部",
+      "title": "艶女と俺たちのメロディー",
       "format": "album",
-      "releaseDate": "2026-12-16",
+      "releaseDate": "2026-12-24",
       "articles": []
     },
     {
-      "artist": "Bialystocks",
-      "title": "Savanna",
+      "artist": "MAN WITH A MISSION",
+      "title": "THE CIRCUS",
       "format": "album",
-      "releaseDate": "2026-12-16",
+      "releaseDate": "2026-12-23",
       "articles": []
     },
     {
-      "artist": "Folk'd Up",
-      "title": "Rebels, Rogues & Folk 'N' Roll",
+      "artist": "Rosa Betonggris",
+      "title": "Angel in Black",
       "format": "album",
-      "releaseDate": "2026-12-18",
+      "releaseDate": "2026-12-22",
       "articles": []
     },
     {
-      "artist": "Northshore & Rivers",
-      "title": "Run the Bridge",
+      "artist": "Late Night Blues",
+      "title": "Dust, Blues & Memories",
       "format": "album",
-      "releaseDate": "2026-12-16",
+      "releaseDate": "2026-12-22",
       "articles": []
     },
     {
-      "artist": "Σάκης Ρουβάς",
-      "title": "Karma",
+      "artist": "BABYMONSTER",
+      "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
       "format": "album",
-      "releaseDate": "2026-12-18",
+      "releaseDate": "2026-12-23",
       "articles": []
     },
     {
-      "artist": "AL SHAMI",
-      "title": "HAWIYYA",
+      "artist": "Julia",
+      "title": "Passe... comme tu sais (Instrumental)",
       "format": "album",
-      "releaseDate": "2026-12-15",
+      "releaseDate": "2026-12-25",
+      "articles": []
+    },
+    {
+      "artist": "JonIsJustTooLoud",
+      "title": "Jon Is Just Too Emo",
+      "format": "album",
+      "releaseDate": "2026-12-22",
+      "articles": []
+    },
+    {
+      "artist": "Gazo & Freeze Corleone",
+      "title": "CODE NOIR",
+      "format": "album",
+      "releaseDate": "2026-12-25",
+      "articles": []
+    },
+    {
+      "artist": "RHYMESTER, SOIL &“PIMP”SESSIONS",
+      "title": "Jazzy Conversations Vol. 1",
+      "format": "album",
+      "releaseDate": "2026-12-23",
+      "articles": []
+    },
+    {
+      "artist": "Glowing Oceans",
+      "title": "Deep Dark Ocean",
+      "format": "album",
+      "releaseDate": "2026-12-24",
+      "articles": []
+    },
+    {
+      "artist": "narpy",
+      "title": "handwarmers",
+      "format": "album",
+      "releaseDate": "2026-12-25",
+      "articles": []
+    },
+    {
+      "artist": "霊臨(TAMARIN) & soakubeats",
+      "title": "私たちが見た未来",
+      "format": "album",
+      "releaseDate": "2026-12-23",
+      "articles": []
+    },
+    {
+      "artist": "Dark Jazz Noir Ambient",
+      "title": "Dark Jazz Noir",
+      "format": "album",
+      "releaseDate": "2026-12-23",
+      "articles": []
+    },
+    {
+      "artist": "Zen Zoo & Sleep Science Studio",
+      "title": "Slowing Brainwaves (87,5 - 60 BPM)",
+      "format": "album",
+      "releaseDate": "2026-12-19",
+      "articles": []
+    },
+    {
+      "artist": "Manntra",
+      "title": "Wild Hunt",
+      "format": "album",
+      "releaseDate": "2026-12-25",
       "articles": [
         {
-          "source": "People بالعربي",
-          "sourceId": "peoplebelarabi.com",
-          "sourceType": "editorial",
-          "title": "«هوية».. الشامي يتجاوز حدود أسلوبه ويكشف عن شخصيتين موسيقيتين في ألبوم واحد",
-          "url": "https://www.peoplebelarabi.com/post/al-shami-hawiyyah-album-review-2026",
-          "published": "2026-12-15",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
-        }
-      ]
-    },
-    {
-      "artist": "Haftbefehl",
-      "title": "Gottlos",
-      "format": "album",
-      "releaseDate": "2026-12-17",
-      "articles": [
-        {
-          "source": "Musikexpress",
-          "sourceId": "musikexpress.de",
-          "sourceType": "editorial",
-          "title": "Haftbefehl – LICHT und GOTTLOS: Zwei Alben, die es nicht hätte geben dürfen",
-          "url": "https://www.musikexpress.de/reviews/haftbefehl-licht-und-gottlos-zwei-alben-die-es-nicht-haette-geben-duerfen/",
-          "published": "2026-12-18",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
-        },
-        {
-          "source": "RND",
-          "sourceId": "rnd.de",
-          "sourceType": "editorial",
-          "title": "Vor Kraft strotzend, erschöpft nuschelnd: So klingen Haftbefehls Überraschungsalben",
-          "url": "https://www.rnd.de/kultur/neue-alben-von-rapper-haftbefehl-vor-kraft-strotzend-erschoepft-nuschelnd-JBKKTO4VQFHNNCB2YVTX6VHQM4.html",
-          "published": "2026-12-18",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
-        },
-        {
-          "source": "Süddeutsche Zeitung",
-          "sourceId": "sueddeutsche.de",
-          "sourceType": "editorial",
-          "title": "Neue Alben von Haftbefehl: „Und bei der nächsten Line ist vorbei …“",
-          "url": "https://www.sueddeutsche.de/kultur/haftbefehl-neue-alben-licht-gottlos-kokain-li.3598214",
-          "published": "2026-12-18",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
-        }
-      ]
-    },
-    {
-      "artist": "Haftbefehl",
-      "title": "Licht",
-      "format": "album",
-      "releaseDate": "2026-12-17",
-      "articles": [
-        {
-          "source": "Musikexpress",
-          "sourceId": "musikexpress.de",
-          "sourceType": "editorial",
-          "title": "Haftbefehl – LICHT und GOTTLOS: Zwei Alben, die es nicht hätte geben dürfen",
-          "url": "https://www.musikexpress.de/reviews/haftbefehl-licht-und-gottlos-zwei-alben-die-es-nicht-haette-geben-duerfen/",
-          "published": "2026-12-18",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
-        },
-        {
-          "source": "RND",
-          "sourceId": "rnd.de",
-          "sourceType": "editorial",
-          "title": "Vor Kraft strotzend, erschöpft nuschelnd: So klingen Haftbefehls Überraschungsalben",
-          "url": "https://www.rnd.de/kultur/neue-alben-von-rapper-haftbefehl-vor-kraft-strotzend-erschoepft-nuschelnd-JBKKTO4VQFHNNCB2YVTX6VHQM4.html",
-          "published": "2026-12-18",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
-        },
-        {
-          "source": "Süddeutsche Zeitung",
-          "sourceId": "sueddeutsche.de",
-          "sourceType": "editorial",
-          "title": "Neue Alben von Haftbefehl: „Und bei der nächsten Line ist vorbei …“",
-          "url": "https://www.sueddeutsche.de/kultur/haftbefehl-neue-alben-licht-gottlos-kokain-li.3598214",
-          "published": "2026-12-18",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
-        }
-      ]
-    },
-    {
-      "artist": "TIF",
-      "title": "2FIK",
-      "format": "album",
-      "releaseDate": "2026-12-18",
-      "articles": []
-    },
-    {
-      "artist": "Josman",
-      "title": "MEMENTO MORI",
-      "format": "album",
-      "releaseDate": "2026-12-12",
-      "articles": []
-    },
-    {
-      "artist": "Neuroticfish",
-      "title": "Disorder",
-      "format": "album",
-      "releaseDate": "2026-12-18",
-      "articles": [
-        {
-          "source": "Reflections of Darkness",
-          "sourceId": "reflectionsofdarkness.com",
-          "sourceType": "editorial",
-          "title": "CD Review: Neuroticfish - Disorder",
-          "url": "https://www.reflectionsofdarkness.com/artists-k-o/24835-cd-review-neuroticfish-disorder",
-          "published": "2026-12-17",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
-        },
-        {
-          "source": "I Die: You Die",
-          "sourceId": "idieyoudie.com",
-          "sourceType": "editorial",
-          "title": "Neuroticfish, \"Disorder\"",
-          "url": "https://www.idieyoudie.com/2026/12/07/neuroticfishdisorder/",
-          "published": "2026-12-07",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
-        },
-        {
-          "source": "The Spill Magazine",
-          "sourceId": "spillmagazine.com",
-          "sourceType": "editorial",
-          "title": "SPILL ALBUM REVIEW: NEUROTICFISH – DISORDER",
-          "url": "https://spillmagazine.com/spill-album-review-neuroticfish-disorder/",
-          "published": "2026-12-18",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
-        }
-      ]
-    },
-    {
-      "artist": "Knife",
-      "title": "Into Your Nightmare",
-      "format": "album",
-      "releaseDate": "2026-12-18",
-      "articles": [
-        {
-          "source": "Angry Metal Guy",
-          "sourceId": "angrymetalguy.com",
-          "sourceType": "editorial",
-          "title": "Knife – Into Your Nightmare Review",
-          "url": "https://www.angrymetalguy.com/knife-into-your-nightmare-review/",
-          "published": "2026-12-15T16:09:53+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        },
-        {
-          "source": "Metal Hammer",
-          "sourceId": "metal-hammer.de",
-          "sourceType": "editorial",
-          "title": "Knife INTO YOUR NIGHTMARE",
-          "url": "https://www.metal-hammer.de/reviews/knife-into-your-nightmare/",
-          "published": "2026-12-18",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
-        },
-        {
-          "source": "Metal1",
-          "sourceId": "metal1.info",
-          "sourceType": "editorial",
-          "title": "Review Knife – Into Your Nightmare",
-          "url": "https://www.metal1.info/metal-reviews/knife-into-your-nightmare/",
-          "published": "2026-12-16",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
-        },
-        {
-          "source": "Devolution Magazine",
-          "sourceId": "devolutionmagazine.co.uk",
-          "sourceType": "editorial",
-          "title": "Review: Knife – Into Your Nightmare",
-          "url": "https://devolutionmagazine.co.uk/2026/12/09/review-knife-into-your-nightmare/",
-          "published": "2026-12-09",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
-        },
-        {
-          "source": "Dead Rhetoric",
-          "sourceId": "deadrhetoric.com",
-          "sourceType": "editorial",
-          "title": "Knife – Into Your Nightmare (Napalm)",
-          "url": "https://deadrhetoric.com/reviews/knife-into-your-nightmare-napalm/",
-          "published": "2026-12-11",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
-        },
-        {
+          "title": "Manntra – Wild Hunt",
           "source": "The Midlands Rocks",
           "sourceId": "themidlandsrocks.co.uk",
           "sourceType": "editorial",
-          "title": "Knife – Into Your Nightmare",
-          "url": "https://themidlandsrocks.co.uk/knife-into-your-nightmare/",
-          "published": "2026-12-17",
+          "url": "https://themidlandsrocks.co.uk/manntra-wild-hunt/",
+          "published": "2026-12-21T10:00:14+00:00",
           "kind": "review",
           "verified": true,
-          "verification": "editorial-page-checked"
-        },
-        {
-          "source": "Metal Noise",
-          "sourceId": "metalnoise.net",
-          "sourceType": "editorial",
-          "title": "Review: “Into Your Nightmare” by Knife",
-          "url": "https://metalnoise.net/2026/12/review-into-your-nightmare-by-knife",
-          "published": "2026-12-17",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
-        },
-        {
-          "source": "Earshot",
-          "sourceId": "earshot.at",
-          "sourceType": "editorial",
-          "title": "KNIFE - Into Your Nightmare",
-          "url": "https://earshot.at/2026/12/22/knife-into-your-nightmare-review/",
-          "published": "2026-12-22",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
-        },
-        {
-          "source": "MetalTalk",
-          "sourceId": "metaltalk.net",
-          "sourceType": "editorial",
-          "title": "Knife Deliver A Savage Dose Of Blackened Speed Metal With Into Your Nightmare",
-          "url": "https://www.metaltalk.net/knife-deliver-a-savage-dose-of-blackened-speed-metal-with-into-your-nightmare.php",
-          "published": "2026-12-22",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
-        },
-        {
-          "source": "Zephyr's Odem",
-          "sourceId": "zephyrs-odem.de",
-          "sourceType": "editorial",
-          "title": "KNIFE – Into your Nightmare (2026)",
-          "url": "https://www.zephyrs-odem.de/reviews/detail/knife-into-your-nightmare-2026-15820",
-          "published": "2026-12-12",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
-        },
-        {
-          "source": "Twilight Magazin",
-          "sourceId": "twilight-magazin.de",
-          "sourceType": "editorial",
-          "title": "Knife– Into Your Nightmare",
-          "url": "https://www.twilight-magazin.de/reviews/musik-review/knife-into-your-nightmare",
-          "published": "2026-12-17",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
-        },
-        {
-          "source": "Metal Underground Webzine Austria",
-          "sourceId": "metalunderground.at",
-          "sourceType": "editorial",
-          "title": "KNIFE – Into Your Nightmare",
-          "url": "https://www.metalunderground.at/cd-berichte/knife-into-your-nightmare",
-          "published": "2026-12-14",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
+          "verification": "editorial-feed-match"
         }
       ]
     },
     {
-      "artist": "Madonna & KAYTRANADA",
-      "title": "School (KAYTRANADA Remix)",
-      "format": "single",
-      "releaseDate": "2026-12-18",
-      "articles": [
-        {
-          "source": "CLEAN",
-          "sourceId": "cleanmusicmag.com",
-          "sourceType": "editorial",
-          "title": "Madonna, Kaytranada ‘School’",
-          "url": "https://cleanmusicmag.com/article.php?slug=madonna-kaytranada-school",
-          "published": "2026-12-18",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
-        },
-        {
-          "source": "JOLT",
-          "sourceId": "joltmagazine.com",
-          "sourceType": "editorial",
-          "title": "Madonna hands “School” to Kaytranada for a second remix this month",
-          "url": "https://joltmagazine.com/reviews/madonna-school",
-          "published": "2026-12-18",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
-        },
-        {
-          "source": "Ratings Game Music",
-          "sourceId": "ratingsgamemusic.com",
-          "sourceType": "editorial",
-          "title": "“School” is in Session on New Madonna & KAYTRANADA Remix",
-          "url": "https://ratingsgamemusic.com/2026/12/18/school-is-in-session-on-new-madonna-kaytranada-remix/",
-          "published": "2026-12-18",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
-        }
-      ]
-    },
-    {
-      "artist": "Roland Kaiser",
-      "title": "Weiter",
-      "format": "single",
-      "releaseDate": "2026-12-18",
-      "articles": [
-        {
-          "source": "mix1",
-          "sourceId": "mix1.de",
-          "sourceType": "editorial",
-          "title": "Roland Kaiser – „Weiter“: Song über Zweifel und neue Wege",
-          "url": "https://www.mix1.de/music/roland-kaiser/weiter/",
-          "published": "2026-12-18",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-page-checked"
-        }
-      ]
-    },
-    {
-      "artist": "Staying Relevant & Florrie Bark",
-      "title": "Christmassy",
-      "format": "single",
-      "releaseDate": "2026-12-18",
+      "artist": "Dead Reckoning",
+      "title": "False Colors",
+      "format": "album",
+      "releaseDate": "2026-12-22",
       "articles": []
     },
     {
-      "artist": "Hunter Root",
-      "title": "Racin' to the Grave",
-      "format": "single",
-      "releaseDate": "2026-12-18",
+      "artist": "Axel Frosten",
+      "title": "When Ragnarök Calls",
+      "format": "album",
+      "releaseDate": "2026-12-22",
       "articles": []
     },
     {
-      "artist": "Lous and The Yakuza",
-      "title": "Lonely",
+      "artist": "RADWIMPS",
+      "title": "4Eva song",
       "format": "single",
-      "releaseDate": "2026-12-18",
+      "releaseDate": "2026-12-25",
+      "articles": []
+    },
+    {
+      "artist": "Aris Jolee",
+      "title": "To New Beginnings",
+      "format": "single",
+      "releaseDate": "2026-12-25",
+      "articles": []
+    },
+    {
+      "artist": "Mango Silver",
+      "title": "Feliz año nuevo",
+      "format": "single",
+      "releaseDate": "2026-12-25",
+      "articles": []
+    },
+    {
+      "artist": "Hans Zimmer, Kara Talve & Anže Rozman",
+      "title": "The Boy Who Lived (from \"Harry Potter and the Philosopher's Stone\")",
+      "format": "single",
+      "releaseDate": "2026-12-25",
+      "articles": []
+    },
+    {
+      "artist": "Girls Archives.",
+      "title": "ZendaiMimon",
+      "format": "single",
+      "releaseDate": "2026-12-25",
       "articles": []
     }
   ]

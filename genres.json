@@ -3,64 +3,62 @@
     {
       "source": "SLIPP",
       "title": "Ukens album",
-      "date": "2026-12-18",
+      "date": "2026-12-25",
       "items": [
         [
-          "Mountains in the Sea",
-          "Between the Waves (528 Hz)",
-          "Alternative",
+          "Gyoson",
+          "MOTHERTOWN",
+          "オルタナティブ",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/96/14/ef/9614ef96-5ec4-726e-1215-495dbed00ebf/artwork.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/11/c6/fe11c636-d287-abea-2525-66f738d5bd7d/4550797230181_cover.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-18",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "us",
-                "rank": 7,
-                "size": 100,
-                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=20/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/us/album/between-the-waves-528-hz/6846293643?uo=4",
-            "catalogId": "6846293643",
-            "ranking": {
-              "iTunes": 13.536
-            },
-            "score": 13.536,
-            "editorialSources": [],
-            "evidencePriority": 0
-          }
-        ],
-        [
-          "スパイク",
-          "Thunder Underground",
-          "パンク",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/87/a4/d9/87a4d911-4d8d-c365-bd5f-54f77b6f235d/4988044138988.png/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-16",
+            "releaseDate": "2026-12-19",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
                 "country": "jp",
-                "rank": 60,
+                "rank": 8,
                 "size": 100,
                 "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=20/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/jp/album/thunder-underground/6843907589?uo=4",
-            "catalogId": "6843907589",
+            "catalogUrl": "https://music.apple.com/jp/album/mothertown/6842346808?uo=4",
+            "catalogId": "6842346808",
             "ranking": {
-              "iTunes": 5.904
+              "iTunes": 13.392
             },
-            "score": 5.904,
-            "editorialSources": [],
-            "evidencePriority": 1
+            "score": 13.392,
+            "editorialSources": []
+          }
+        ],
+        [
+          "Modele",
+          "Divine Surrender",
+          "Alternative",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/ea/0f/d5ea0faa-1ce7-8c12-aaad-c903395846fc/artwork.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-23",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "no",
+                "rank": 22,
+                "size": 100,
+                "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=20/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/no/album/divine-surrender/6849593695?uo=4",
+            "catalogId": "6849593695",
+            "ranking": {
+              "iTunes": 11.376
+            },
+            "score": 11.376,
+            "editorialSources": []
           }
         ]
       ]
@@ -70,64 +68,119 @@
     {
       "source": "SLIPP",
       "title": "Ukens album",
-      "date": "2026-12-18",
+      "date": "2026-12-25",
       "items": [
         [
-          "Estella Yun",
-          "1983",
-          "R&B／ソウル",
+          "Sault",
+          "UNTITLED (Courage)",
+          "R&B/Soul",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/6f/a5/686fa54d-fd9c-e554-2d8b-5135042a6a43/artwork.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/d5/b8/8cd5b811-b2c8-f4e0-37b6-06f703e712ef/859760149937_cover.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-17",
+            "releaseDate": "2026-12-22",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
-                "country": "jp",
-                "rank": 37,
+                "country": "us",
+                "rank": 1,
                 "size": 100,
-                "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=15/json"
+                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=15/json"
+              },
+              {
+                "source": "Apple Music v2",
+                "country": "gb",
+                "rank": 90,
+                "size": 100,
+                "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/albums.json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "gb",
+                "rank": 13,
+                "size": 100,
+                "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=15/json"
+              },
+              {
+                "source": "Apple Music v2",
+                "country": "no",
+                "rank": 77,
+                "size": 100,
+                "url": "https://rss.marketingtools.apple.com/api/v2/no/music/most-played/100/albums.json"
+              },
+              {
+                "source": "Apple Music v2",
+                "country": "se",
+                "rank": 27,
+                "size": 100,
+                "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "de",
+                "rank": 73,
+                "size": 100,
+                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=15/json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "au",
+                "rank": 39,
+                "size": 100,
+                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=15/json"
+              },
+              {
+                "source": "Apple Music v2",
+                "country": "nl",
+                "rank": 24,
+                "size": 100,
+                "url": "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/albums.json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "nl",
+                "rank": 9,
+                "size": 100,
+                "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=15/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/jp/album/1983/6844817476?uo=4",
-            "catalogId": "6844817476",
+            "catalogUrl": "https://music.apple.com/us/album/untitled-courage/6849282205?uo=4",
+            "catalogId": "6849282205",
             "ranking": {
-              "iTunes": 9.216
+              "iTunes": 18.18,
+              "Apple Music": 15.7675
             },
-            "score": 9.216,
-            "editorialSources": [],
-            "evidencePriority": 1
+            "score": 33.9475,
+            "editorialSources": []
           }
         ],
         [
-          "ジェレミー・パッション",
-          "Little Moments",
+          "東京不良倶楽部",
+          "艶女と俺たちのメロディー",
           "R&B／ソウル",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/21/05/b521053c-44af-f838-52ca-cfb8c40f0a00/artwork.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/8e/d6/118ed6fb-b7d6-84ad-4903-dc17b4e5a48a/artwork.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-16",
+            "releaseDate": "2026-12-24",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
                 "country": "jp",
-                "rank": 39,
+                "rank": 64,
                 "size": 100,
                 "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=15/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/jp/album/little-moments/6839487847?uo=4",
-            "catalogId": "6839487847",
+            "catalogUrl": "https://music.apple.com/jp/album/%E8%89%B6%E5%A5%B3%E3%81%A8%E4%BF%BA%E3%81%9F%E3%81%A1%E3%81%AE%E3%83%A1%E3%83%AD%E3%83%87%E3%82%A3%E3%83%BC/6843807802?uo=4",
+            "catalogId": "6843807802",
             "ranking": {
-              "iTunes": 8.928
+              "iTunes": 5.328
             },
-            "score": 8.928,
-            "editorialSources": [],
-            "evidencePriority": 1
+            "score": 5.328,
+            "editorialSources": []
           }
         ]
       ]
@@ -137,64 +190,70 @@
     {
       "source": "SLIPP",
       "title": "Ukens album",
-      "date": "2026-12-18",
+      "date": "2026-12-25",
       "items": [
         [
-          "Bialystocks",
-          "Savanna",
-          "J-Pop",
+          "MAN WITH A MISSION",
+          "THE CIRCUS",
+          "ロック",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/27/06/ed2706e2-3847-2ac0-bdc9-8729b5f13792/29976.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/b1/d5/41b1d5a1-4f74-01ce-2c8a-a27582f5c627/4547366872552.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-16",
+            "releaseDate": "2026-12-23",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "Apple Music v2",
                 "country": "jp",
-                "rank": 19,
+                "rank": 8,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/albums.json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "jp",
+                "rank": 1,
+                "size": 100,
+                "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=21/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/jp/album/savanna/6837159844?uo=4",
-            "catalogId": "6837159844",
+            "catalogUrl": "https://music.apple.com/jp/album/the-circus/6841952164?uo=4",
+            "catalogId": "6841952164",
             "ranking": {
-              "Apple Music": 14.76
+              "Apple Music": 16.74,
+              "iTunes": 14.4
             },
-            "score": 14.76,
-            "editorialSources": [],
-            "evidencePriority": 1
+            "score": 31.14,
+            "editorialSources": []
           }
         ],
         [
-          "Folk'd Up",
-          "Rebels, Rogues & Folk 'N' Roll",
+          "Rosa Betonggris",
+          "Angel in Black",
           "Rock",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/02/26/810226d9-9c55-3222-3da6-5e3921a92ef7/859751960596_cover.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/b2/f9/53b2f92b-377e-cdf6-f397-aa5379b1e1f3/059442651097.png/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-18",
+            "releaseDate": "2026-12-22",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
-                "source": "iTunes Store purchases",
-                "country": "gb",
-                "rank": 9,
+                "source": "Apple Music v2",
+                "country": "se",
+                "rank": 54,
                 "size": 100,
-                "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=21/json"
+                "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/gb/album/rebels-rogues-folk-n-roll/6839098273?uo=4",
-            "catalogId": "6839098273",
+            "catalogUrl": "https://music.apple.com/se/album/angel-in-black/6850808188?uo=4",
+            "catalogId": "6850808188",
             "ranking": {
-              "iTunes": 13.248
+              "Apple Music": 8.46
             },
-            "score": 13.248,
-            "editorialSources": [],
-            "evidencePriority": 0
+            "score": 8.46,
+            "editorialSources": []
           }
         ]
       ]
@@ -204,35 +263,34 @@
     {
       "source": "SLIPP",
       "title": "Ukens album",
-      "date": "2026-12-18",
+      "date": "2026-12-25",
       "items": [
         [
-          "Northshore & Rivers",
-          "Run the Bridge",
+          "Late Night Blues",
+          "Dust, Blues & Memories",
           "Country",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/5f/f0/445ff034-8e0c-407a-7c4f-cb501881c515/artwork.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/cc/b4/00ccb471-ba26-bd1c-81a6-a78e3ddfc389/artwork.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-16",
+            "releaseDate": "2026-12-22",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
-                "country": "ca",
-                "rank": 18,
+                "country": "fr",
+                "rank": 22,
                 "size": 100,
-                "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=6/json"
+                "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=6/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/ca/album/run-the-bridge/6848648523?uo=4",
-            "catalogId": "6848648523",
+            "catalogUrl": "https://music.apple.com/fr/album/dust-blues-memories/6851120770?uo=4",
+            "catalogId": "6851120770",
             "ranking": {
-              "iTunes": 11.952
+              "iTunes": 11.376
             },
-            "score": 11.952,
-            "editorialSources": [],
-            "evidencePriority": 1
+            "score": 11.376,
+            "editorialSources": []
           }
         ]
       ]
@@ -242,79 +300,105 @@
     {
       "source": "SLIPP",
       "title": "Ukens album",
-      "date": "2026-12-18",
+      "date": "2026-12-25",
       "items": [
         [
-          "Σάκης Ρουβάς",
-          "Karma",
-          "Pop",
+          "BABYMONSTER",
+          "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
+          "K-pop",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/33/58/7a3358e4-6037-5ea3-2c0f-fb92e7af54c3/cover.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/43/69/174369ea-d7c4-8b2f-4ee3-7e66249c110c/4547366872576.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-18",
+            "releaseDate": "2026-12-23",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
-                "country": "de",
-                "rank": 32,
+                "country": "fr",
+                "rank": 75,
                 "size": 100,
-                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=14/json"
+                "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=14/json"
+              },
+              {
+                "source": "Apple Music v2",
+                "country": "jp",
+                "rank": 13,
+                "size": 100,
+                "url": "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/albums.json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "jp",
+                "rank": 4,
+                "size": 100,
+                "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=14/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/de/album/karma/6846339111?uo=4",
-            "catalogId": "6846339111",
+            "catalogUrl": "https://music.apple.com/fr/album/2026-27-babymonster-world-tour-%EC%B6%A4-choom-in-japan/6844440117?uo=4",
+            "catalogId": "6844440117",
             "ranking": {
-              "iTunes": 9.936
+              "iTunes": 14.332,
+              "Apple Music": 15.84
             },
-            "score": 9.936,
-            "editorialSources": [],
-            "evidencePriority": 0
+            "score": 30.172,
+            "editorialSources": []
           }
         ],
         [
-          "AL SHAMI",
-          "HAWIYYA",
+          "Julia",
+          "Passe... comme tu sais (Instrumental)",
           "Pop",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/e9/ab/29e9ab33-0956-10be-4adc-51b5d52dee12/665096831633_cover.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2c/68/a7/2c68a7a1-979e-249a-ba66-3c615520fa86/cover.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-15",
+            "releaseDate": "2026-12-25",
             "label": "Populært nå",
-            "articles": [
-              {
-                "source": "People بالعربي",
-                "sourceId": "peoplebelarabi.com",
-                "sourceType": "editorial",
-                "title": "«هوية».. الشامي يتجاوز حدود أسلوبه ويكشف عن شخصيتين موسيقيتين في ألبوم واحد",
-                "url": "https://www.peoplebelarabi.com/post/al-shami-hawiyyah-album-review-2026",
-                "published": "2026-12-15",
-                "kind": "review",
-                "verified": true,
-                "verification": "editorial-page-checked"
-              }
-            ],
+            "articles": [],
             "signals": [
               {
-                "source": "Apple Music v2",
-                "country": "se",
-                "rank": 90,
+                "source": "iTunes Store purchases",
+                "country": "fr",
+                "rank": 13,
                 "size": 100,
-                "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
+                "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=14/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/se/album/hawiyya/6846401709?uo=4",
-            "catalogId": "6846401709",
+            "catalogUrl": "https://music.apple.com/fr/album/passe-comme-tu-sais-instrumental/6845471240?uo=4",
+            "catalogId": "6845471240",
             "ranking": {
-              "Apple Music": 1.98,
-              "Editorial": 7.5
+              "iTunes": 12.672
             },
-            "score": 9.48,
-            "editorialSources": [
-              "peoplebelarabi.com"
+            "score": 12.672,
+            "editorialSources": []
+          }
+        ],
+        [
+          "JonIsJustTooLoud",
+          "Jon Is Just Too Emo",
+          "Pop",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/58/77/d4587755-4fb0-3415-a2a7-b692c280283a/artwork.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-22",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "no",
+                "rank": 62,
+                "size": 100,
+                "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=14/json"
+              }
             ],
-            "evidencePriority": 1
+            "catalogUrl": "https://music.apple.com/no/album/jon-is-just-too-emo/6850482426?uo=4",
+            "catalogId": "6850482426",
+            "ranking": {
+              "iTunes": 5.616
+            },
+            "score": 5.616,
+            "editorialSources": []
           }
         ]
       ]
@@ -324,169 +408,16 @@
     {
       "source": "SLIPP",
       "title": "Ukens album",
-      "date": "2026-12-18",
+      "date": "2026-12-25",
       "items": [
         [
-          "Haftbefehl",
-          "Gottlos",
-          "Hip-Hop",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/6c/10/456c1069-e5ba-e3d6-448d-6f939703011a/26UM1IM53166.rgb.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-17",
-            "label": "Populært nå",
-            "articles": [
-              {
-                "source": "Musikexpress",
-                "sourceId": "musikexpress.de",
-                "sourceType": "editorial",
-                "title": "Haftbefehl – LICHT und GOTTLOS: Zwei Alben, die es nicht hätte geben dürfen",
-                "url": "https://www.musikexpress.de/reviews/haftbefehl-licht-und-gottlos-zwei-alben-die-es-nicht-haette-geben-duerfen/",
-                "published": "2026-12-18",
-                "kind": "review",
-                "verified": true,
-                "verification": "editorial-page-checked"
-              },
-              {
-                "source": "RND",
-                "sourceId": "rnd.de",
-                "sourceType": "editorial",
-                "title": "Vor Kraft strotzend, erschöpft nuschelnd: So klingen Haftbefehls Überraschungsalben",
-                "url": "https://www.rnd.de/kultur/neue-alben-von-rapper-haftbefehl-vor-kraft-strotzend-erschoepft-nuschelnd-JBKKTO4VQFHNNCB2YVTX6VHQM4.html",
-                "published": "2026-12-18",
-                "kind": "review",
-                "verified": true,
-                "verification": "editorial-page-checked"
-              },
-              {
-                "source": "Süddeutsche Zeitung",
-                "sourceId": "sueddeutsche.de",
-                "sourceType": "editorial",
-                "title": "Neue Alben von Haftbefehl: „Und bei der nächsten Line ist vorbei …“",
-                "url": "https://www.sueddeutsche.de/kultur/haftbefehl-neue-alben-licht-gottlos-kokain-li.3598214",
-                "published": "2026-12-18",
-                "kind": "review",
-                "verified": true,
-                "verification": "editorial-page-checked"
-              }
-            ],
-            "signals": [
-              {
-                "source": "Apple Music v2",
-                "country": "de",
-                "rank": 4,
-                "size": 100,
-                "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "de",
-                "rank": 3,
-                "size": 100,
-                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=18/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/de/album/gottlos/6842982882?uo=4",
-            "catalogId": "6842982882",
-            "spotifyUrl": "https://open.spotify.com/album/63hQRvjhWETTrfggl2B47g",
-            "ranking": {
-              "Apple Music": 17.46,
-              "iTunes": 14.112,
-              "Editorial": 15.0
-            },
-            "score": 46.572,
-            "editorialSources": [
-              "musikexpress.de",
-              "rnd.de",
-              "sueddeutsche.de"
-            ],
-            "evidencePriority": 1
-          }
-        ],
-        [
-          "Haftbefehl",
-          "Licht",
-          "Hip-Hop",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/c0/dd/adc0dd1f-79c5-a624-5f31-abf07fd78231/26UM1IM53167.rgb.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-17",
-            "label": "Populært nå",
-            "articles": [
-              {
-                "source": "Musikexpress",
-                "sourceId": "musikexpress.de",
-                "sourceType": "editorial",
-                "title": "Haftbefehl – LICHT und GOTTLOS: Zwei Alben, die es nicht hätte geben dürfen",
-                "url": "https://www.musikexpress.de/reviews/haftbefehl-licht-und-gottlos-zwei-alben-die-es-nicht-haette-geben-duerfen/",
-                "published": "2026-12-18",
-                "kind": "review",
-                "verified": true,
-                "verification": "editorial-page-checked"
-              },
-              {
-                "source": "RND",
-                "sourceId": "rnd.de",
-                "sourceType": "editorial",
-                "title": "Vor Kraft strotzend, erschöpft nuschelnd: So klingen Haftbefehls Überraschungsalben",
-                "url": "https://www.rnd.de/kultur/neue-alben-von-rapper-haftbefehl-vor-kraft-strotzend-erschoepft-nuschelnd-JBKKTO4VQFHNNCB2YVTX6VHQM4.html",
-                "published": "2026-12-18",
-                "kind": "review",
-                "verified": true,
-                "verification": "editorial-page-checked"
-              },
-              {
-                "source": "Süddeutsche Zeitung",
-                "sourceId": "sueddeutsche.de",
-                "sourceType": "editorial",
-                "title": "Neue Alben von Haftbefehl: „Und bei der nächsten Line ist vorbei …“",
-                "url": "https://www.sueddeutsche.de/kultur/haftbefehl-neue-alben-licht-gottlos-kokain-li.3598214",
-                "published": "2026-12-18",
-                "kind": "review",
-                "verified": true,
-                "verification": "editorial-page-checked"
-              }
-            ],
-            "signals": [
-              {
-                "source": "Apple Music v2",
-                "country": "de",
-                "rank": 18,
-                "size": 100,
-                "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "de",
-                "rank": 2,
-                "size": 100,
-                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=18/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/de/album/licht/6842982964?uo=4",
-            "catalogId": "6842982964",
-            "ranking": {
-              "Apple Music": 14.94,
-              "iTunes": 14.256,
-              "Editorial": 15.0
-            },
-            "score": 44.196,
-            "editorialSources": [
-              "musikexpress.de",
-              "rnd.de",
-              "sueddeutsche.de"
-            ],
-            "evidencePriority": 1
-          }
-        ],
-        [
-          "TIF",
-          "2FIK",
+          "Gazo & Freeze Corleone",
+          "CODE NOIR",
           "Hip-hop/Rap",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/5f/e3/615fe3cf-4fde-9048-8085-861b2a12c422/1200220616824.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/35/33/3c3533a7-7700-001c-a5cb-c82d145ab7d5/711641154471.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-18",
+            "releaseDate": "2026-12-25",
             "label": "Populært nå",
             "articles": [],
             "signals": [
@@ -496,46 +427,134 @@
                 "rank": 2,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
+              },
+              {
+                "source": "Apple Music v2",
+                "country": "ca",
+                "rank": 35,
+                "size": 100,
+                "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/albums.json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/fr/album/2fik/6844627709?uo=4",
-            "catalogId": "6844627709",
+            "catalogUrl": "https://music.apple.com/fr/album/code-noir/6832519088?uo=4",
+            "catalogId": "6832519088",
             "ranking": {
-              "Apple Music": 17.82
+              "Apple Music": 18.975
             },
-            "score": 17.82,
-            "editorialSources": [],
-            "evidencePriority": 0
+            "score": 18.975,
+            "editorialSources": []
           }
         ],
         [
-          "Josman",
-          "MEMENTO MORI",
-          "Hip-hop/Rap",
+          "RHYMESTER, SOIL &“PIMP”SESSIONS",
+          "Jazzy Conversations Vol. 1",
+          "ヒップホップ／ラップ",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/1d/ca/d71dcad5-8be2-d8f5-d1b1-a562bc292612/196875043904.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/16/21/b116219f-da3f-8919-3412-82bd82476afa/VICL-66193.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-12",
+            "releaseDate": "2026-12-23",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
-                "source": "Apple Music v2",
-                "country": "fr",
-                "rank": 10,
+                "source": "iTunes Store purchases",
+                "country": "jp",
+                "rank": 1,
                 "size": 100,
-                "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
+                "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=18/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/fr/album/memento-mori/6841008494?uo=4",
-            "catalogId": "6841008494",
-            "spotifyUrl": "https://open.spotify.com/album/3NlZGo3Ax47ll6qWzj9CsC",
+            "catalogUrl": "https://music.apple.com/jp/album/jazzy-conversations-vol-1/6839885251?uo=4",
+            "catalogId": "6839885251",
             "ranking": {
-              "Apple Music": 16.38
+              "iTunes": 14.4
             },
-            "score": 16.38,
-            "editorialSources": [],
-            "evidencePriority": 1
+            "score": 14.4,
+            "editorialSources": []
+          }
+        ],
+        [
+          "Glowing Oceans",
+          "Deep Dark Ocean",
+          "Hip-Hop/Rap",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/3a/16/403a161f-800a-c8d1-68d6-a6fcd873ca94/artwork.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-24",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "au",
+                "rank": 13,
+                "size": 100,
+                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=18/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/au/album/deep-dark-ocean/6851981810?uo=4",
+            "catalogId": "6851981810",
+            "ranking": {
+              "iTunes": 12.672
+            },
+            "score": 12.672,
+            "editorialSources": []
+          }
+        ],
+        [
+          "narpy",
+          "handwarmers",
+          "Hip-Hop/Rap",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/6a/e7/226ae71c-9915-010c-c5be-4279b8d30877/artwork.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-25",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "au",
+                "rank": 19,
+                "size": 100,
+                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=18/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/au/album/handwarmers/6849562883?uo=4",
+            "catalogId": "6849562883",
+            "ranking": {
+              "iTunes": 11.808
+            },
+            "score": 11.808,
+            "editorialSources": []
+          }
+        ],
+        [
+          "霊臨(TAMARIN) & soakubeats",
+          "私たちが見た未来",
+          "ヒップホップ／ラップ",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/ba/ad/a5baad87-4c34-3838-ca68-60dac2bbb8b5/4526180774259.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-23",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "jp",
+                "rank": 24,
+                "size": 100,
+                "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=18/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/jp/album/%E7%A7%81%E3%81%9F%E3%81%A1%E3%81%8C%E8%A6%8B%E3%81%9F%E6%9C%AA%E6%9D%A5/6848459682?uo=4",
+            "catalogId": "6848459682",
+            "ranking": {
+              "iTunes": 11.088
+            },
+            "score": 11.088,
+            "editorialSources": []
           }
         ]
       ]
@@ -545,84 +564,71 @@
     {
       "source": "SLIPP",
       "title": "Ukens album",
-      "date": "2026-12-18",
-      "items": []
+      "date": "2026-12-25",
+      "items": [
+        [
+          "Dark Jazz Noir Ambient",
+          "Dark Jazz Noir",
+          "Jazz",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/03/32/d8033236-e8bb-d812-a70c-90fa6f080a83/5064176048162_cover.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-23",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "gb",
+                "rank": 87,
+                "size": 100,
+                "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=11/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/gb/album/dark-jazz-noir/6849982492?uo=4",
+            "catalogId": "6849982492",
+            "ranking": {
+              "iTunes": 2.016
+            },
+            "score": 2.016,
+            "editorialSources": []
+          }
+        ]
+      ]
     }
   ],
   "Elektronisk": [
     {
       "source": "SLIPP",
       "title": "Ukens album",
-      "date": "2026-12-18",
+      "date": "2026-12-25",
       "items": [
         [
-          "Neuroticfish",
-          "Disorder",
-          "Electronic",
+          "Zen Zoo & Sleep Science Studio",
+          "Slowing Brainwaves (87,5 - 60 BPM)",
+          "Ambient",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/b4/87/15b4871b-c620-315b-288d-b5f00962e6b5/cover_4068992864426.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/e2/91/44e291ae-3f85-01d5-7147-73f9efeda7d2/196875117858.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-18",
+            "releaseDate": "2026-12-19",
             "label": "Populært nå",
-            "articles": [
-              {
-                "source": "Reflections of Darkness",
-                "sourceId": "reflectionsofdarkness.com",
-                "sourceType": "editorial",
-                "title": "CD Review: Neuroticfish - Disorder",
-                "url": "https://www.reflectionsofdarkness.com/artists-k-o/24835-cd-review-neuroticfish-disorder",
-                "published": "2026-12-17T12:56:06+00:00",
-                "kind": "review",
-                "verified": true,
-                "verification": "editorial-feed-match"
-              },
-              {
-                "source": "I Die: You Die",
-                "sourceId": "idieyoudie.com",
-                "sourceType": "editorial",
-                "title": "Neuroticfish, \"Disorder\"",
-                "url": "https://www.idieyoudie.com/2026/12/07/neuroticfishdisorder/",
-                "published": "2026-12-07",
-                "kind": "review",
-                "verified": true,
-                "verification": "editorial-page-checked"
-              }
-            ],
+            "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
-                "country": "no",
-                "rank": 4,
+                "country": "se",
+                "rank": 23,
                 "size": 100,
-                "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=7/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "de",
-                "rank": 22,
-                "size": 100,
-                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "fr",
-                "rank": 6,
-                "size": 100,
-                "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=7/json"
+                "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=7/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/no/album/disorder/6830235128?uo=4",
-            "catalogId": "6830235128",
+            "catalogUrl": "https://music.apple.com/se/album/slowing-brainwaves-87-5-60-bpm/6849200359?uo=4",
+            "catalogId": "6849200359",
             "ranking": {
-              "iTunes": 16.404,
-              "Editorial": 15.0
+              "iTunes": 11.232
             },
-            "score": 31.404,
-            "editorialSources": [
-              "idieyoudie.com",
-              "reflectionsofdarkness.com"
-            ],
-            "evidencePriority": 1
+            "score": 11.232,
+            "editorialSources": []
           }
         ]
       ]
@@ -632,110 +638,93 @@
     {
       "source": "SLIPP",
       "title": "Ukens album",
-      "date": "2026-12-18",
+      "date": "2026-12-25",
       "items": [
         [
-          "Knife",
-          "Into Your Nightmare",
+          "Manntra",
+          "Wild Hunt",
           "Metal",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/65/b1/ed65b179-fc82-dbcd-4f11-a6f96672f442/810226381070.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/b4/a7/e4b4a707-87ec-02ca-5567-40c4368846c8/810185195510.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-18",
+            "releaseDate": "2026-12-25",
             "label": "Populært nå",
-            "articles": [
-              {
-                "source": "Angry Metal Guy",
-                "sourceId": "angrymetalguy.com",
-                "sourceType": "editorial",
-                "title": "Knife – Into Your Nightmare Review",
-                "url": "https://www.angrymetalguy.com/knife-into-your-nightmare-review/",
-                "published": "2026-12-15T16:09:53+00:00",
-                "kind": "review",
-                "verified": true,
-                "verification": "editorial-feed-match"
-              },
-              {
-                "source": "Metal Hammer",
-                "sourceId": "metal-hammer.de",
-                "sourceType": "editorial",
-                "title": "Knife INTO YOUR NIGHTMARE",
-                "url": "https://www.metal-hammer.de/reviews/knife-into-your-nightmare/",
-                "published": "2026-12-18",
-                "kind": "review",
-                "verified": true,
-                "verification": "editorial-page-checked"
-              },
-              {
-                "source": "Metal1",
-                "sourceId": "metal1.info",
-                "sourceType": "editorial",
-                "title": "Review Knife – Into Your Nightmare",
-                "url": "https://www.metal1.info/metal-reviews/knife-into-your-nightmare/",
-                "published": "2026-12-16",
-                "kind": "review",
-                "verified": true,
-                "verification": "editorial-page-checked"
-              },
-              {
-                "source": "Devolution Magazine",
-                "sourceId": "devolutionmagazine.co.uk",
-                "sourceType": "editorial",
-                "title": "Review: Knife – Into Your Nightmare",
-                "url": "https://devolutionmagazine.co.uk/2026/12/09/review-knife-into-your-nightmare/",
-                "published": "2026-12-09",
-                "kind": "review",
-                "verified": true,
-                "verification": "editorial-page-checked"
-              },
-              {
-                "source": "Dead Rhetoric",
-                "sourceId": "deadrhetoric.com",
-                "sourceType": "editorial",
-                "title": "Knife – Into Your Nightmare (Napalm)",
-                "url": "https://deadrhetoric.com/reviews/knife-into-your-nightmare-napalm/",
-                "published": "2026-12-11",
-                "kind": "review",
-                "verified": true,
-                "verification": "editorial-page-checked"
-              },
-              {
-                "source": "The Midlands Rocks",
-                "sourceId": "themidlandsrocks.co.uk",
-                "sourceType": "editorial",
-                "title": "Knife – Into Your Nightmare",
-                "url": "https://themidlandsrocks.co.uk/knife-into-your-nightmare/",
-                "published": "2026-12-17T08:45:45+00:00",
-                "kind": "review",
-                "verified": true,
-                "verification": "editorial-feed-match"
-              }
-            ],
+            "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
-                "country": "no",
-                "rank": 15,
+                "country": "de",
+                "rank": 8,
                 "size": 100,
-                "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=1153/json"
+                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=1153/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/no/album/into-your-nightmare/6809503527?uo=4",
-            "catalogId": "6809503527",
+            "catalogUrl": "https://music.apple.com/de/album/wild-hunt/6802261205?uo=4",
+            "catalogId": "6802261205",
             "ranking": {
-              "iTunes": 12.384,
-              "Editorial": 15.0
+              "iTunes": 13.392,
+              "Editorial": 7.5
             },
-            "score": 27.384,
+            "score": 20.892,
             "editorialSources": [
-              "angrymetalguy.com",
-              "deadrhetoric.com",
-              "devolutionmagazine.co.uk",
-              "metal-hammer.de",
-              "metal1.info",
               "themidlandsrocks.co.uk"
+            ]
+          }
+        ],
+        [
+          "Dead Reckoning",
+          "False Colors",
+          "Metal",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/8e/a7/948ea76b-8db9-f013-6ad2-6afa7eff6908/1666562.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-22",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "gb",
+                "rank": 21,
+                "size": 100,
+                "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=1153/json"
+              }
             ],
-            "evidencePriority": 1
+            "catalogUrl": "https://music.apple.com/gb/album/false-colors/6834395803?uo=4",
+            "catalogId": "6834395803",
+            "ranking": {
+              "iTunes": 11.52
+            },
+            "score": 11.52,
+            "editorialSources": []
+          }
+        ],
+        [
+          "Axel Frosten",
+          "When Ragnarök Calls",
+          "Metal",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/cc/ac/11ccacff-7e3d-b2a8-33ed-9318c805ac24/artwork.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-22",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "fr",
+                "rank": 33,
+                "size": 100,
+                "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=1153/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/fr/album/when-ragnar%C3%B6k-calls/6850567836?uo=4",
+            "catalogId": "6850567836",
+            "ranking": {
+              "iTunes": 9.792
+            },
+            "score": 9.792,
+            "editorialSources": []
           }
         ]
       ]
