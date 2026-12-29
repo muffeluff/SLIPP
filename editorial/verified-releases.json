@@ -1,32 +1,7 @@
 {
-  "updated": "2026-12-28T14:09:27.889489+00:00",
+  "updated": "2026-12-29T13:28:56.302006+00:00",
   "method": "Exact iTunes match; only individual verified review links are approved",
   "releases": [
-    {
-      "artist": "Mouthful of Grief",
-      "title": "Violent Haunt",
-      "releaseDate": "2026-12-11",
-      "genre": "Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/02/7e/a9027e9e-39cf-1025-2b69-b010de94f174/artwork.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/violent-haunt/6845404089?uo=4",
-      "catalogId": 6845404089,
-      "articles": [
-        {
-          "source": "Metal Underground Webzine Austria",
-          "sourceId": "metalunderground.at",
-          "sourceType": "editorial",
-          "title": "MOUTHFUL OF GRIEF – Violent Haunt",
-          "url": "https://www.metalunderground.at/cd-berichte/mouthful-of-grief-violent-haunt",
-          "published": "2026-12-22T06:00:56+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 1
-    },
     {
       "artist": "Pensées Nocturnes",
       "title": "Alignement Désastre",
@@ -94,56 +69,6 @@
           "title": "ANOMIC – The Spider’s Code",
           "url": "https://www.metalunderground.at/cd-berichte/anomic-the-spiders-code",
           "published": "2026-12-23T10:02:26+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "Haxprocess",
-      "title": "Endlessly Flowing Cascades of Grief",
-      "releaseDate": "2026-12-04",
-      "genre": "Death Metal/Black Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/52/40/2352407b-f202-0fd7-acd5-76301dbd690b/612789666959.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/endlessly-flowing-cascades-of-grief/6811971881?uo=4",
-      "catalogId": 6811971881,
-      "articles": [
-        {
-          "source": "Metal Underground Webzine Austria",
-          "sourceId": "metalunderground.at",
-          "sourceType": "editorial",
-          "title": "HAXPROCESS – Endlessly Flowing Cascades of Grief",
-          "url": "https://www.metalunderground.at/cd-berichte/haxprocess-endlessly-flowing-cascades-of-grief",
-          "published": "2026-12-22T08:00:04+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "qasu",
-      "title": "Serpent of the Invisible",
-      "releaseDate": "2026-12-04",
-      "genre": "Death Metal/Black Metal",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/f8/6f/48f86fbf-7079-66e1-bb05-6a91d9b69cfb/885288184563.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/serpent-of-the-invisible-ep/6828528780?uo=4",
-      "catalogId": 6828528780,
-      "articles": [
-        {
-          "source": "The Quietus",
-          "sourceId": "thequietus.com",
-          "sourceType": "editorial",
-          "title": "Qasu – Serpent Of The Invisible",
-          "url": "https://thequietus.com/quietus-reviews/qasu-serpent-of-the-invisible/",
-          "published": "2026-12-22T06:07:00+00:00",
           "kind": "review",
           "verified": true,
           "verification": "editorial-feed-match"
