@@ -42,23 +42,4 @@ jobs:
           git config user.name "SLIPP staging"
           git config user.email "actions@users.noreply.github.com"
           python -m pip install requests beautifulsoup4 feedparser billboard.py
-          if [[ "$GITHUB_EVENT_NAME" == push && "$(date +%F)" == 2026-12-29 ]]; then
-            sed -i 's/range(4) if refresh else \[0\]/range(4) if refresh else [4]/' scripts/friday.py
-            PYTHONPATH=scripts python -u - <<'PY'
-          import friday as f
-          target = '2026-12-25'
-          f.require(str(f.now().date()) == '2026-12-29', 'Recovery window closed')
-          f.require(f.read('edition.json')['date'] == '2026-12-18', 'Edition changed')
-          with f.tempfile.TemporaryDirectory() as folder:
-              tmp = f.Path(folder)
-              data = f.build(tmp, target)
-              print('Recovery counts', f.score(data))
-              f.stage(tmp)
-          paths = [str(f.STAGE / p) for p in (*f.FILES, f.REVIEWS.name)]
-          paths.extend(f.promote(target))
-          f.commit(paths, target, True)
-          f.verify_site(target)
-          PY
-          else
-            python scripts/friday.py
-          fi
+          python scripts/friday.py
