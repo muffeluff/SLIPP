@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T04:47:22.677090+00:00",
+  "updated": "2026-12-30T03:36:42.623945+00:00",
   "method": "Sum of 101 minus rank per source and country; purchase and streaming scores separate; not a global official chart",
   "genres": {
     "Indie": [
@@ -11,38 +11,44 @@
         "signals": [
           {
             "source": "Apple Music v2",
-            "country": "us",
-            "rank": 38,
-            "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/albums.json"
-          },
-          {
-            "source": "Apple Music v2",
             "country": "gb",
-            "rank": 32,
+            "rank": 30,
             "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
+            "country": "no",
+            "rank": 60,
+            "url": "https://rss.marketingtools.apple.com/api/v2/no/music/most-played/100/albums.json"
+          },
+          {
+            "source": "Apple Music v2",
+            "country": "se",
+            "rank": 94,
+            "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
+          },
+          {
+            "source": "Apple Music v2",
             "country": "au",
-            "rank": 39,
+            "rank": 36,
             "url": "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "ca",
-            "rank": 15,
+            "rank": 16,
             "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "nl",
-            "rank": 79,
+            "rank": 78,
             "url": "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/albums.json"
           }
         ],
         "purchaseScore": 0,
-        "streamScore": 302,
-        "score": 302
+        "streamScore": 292,
+        "score": 292
       },
       {
         "artist": "Morphine",
@@ -53,19 +59,25 @@
           {
             "source": "iTunes Store purchases",
             "country": "us",
-            "rank": 9,
+            "rank": 10,
             "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=20/json"
           },
           {
             "source": "iTunes Store purchases",
             "country": "no",
-            "rank": 5,
+            "rank": 11,
             "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=20/json"
+          },
+          {
+            "source": "iTunes Store purchases",
+            "country": "ca",
+            "rank": 56,
+            "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=20/json"
           }
         ],
-        "purchaseScore": 188,
+        "purchaseScore": 226,
         "streamScore": 0,
-        "score": 188
+        "score": 226
       },
       {
         "artist": "Yasmine Hamdan",
@@ -76,82 +88,19 @@
           {
             "source": "iTunes Store purchases",
             "country": "no",
-            "rank": 23,
+            "rank": 36,
             "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=20/json"
           },
           {
             "source": "iTunes Store purchases",
             "country": "fr",
-            "rank": 8,
+            "rank": 28,
             "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=20/json"
           }
         ],
-        "purchaseScore": 171,
+        "purchaseScore": 138,
         "streamScore": 0,
-        "score": 171
-      },
-      {
-        "artist": "twenty one pilots",
-        "title": "Supercycle (Live)",
-        "releaseDate": "2026-12-11",
-        "catalogId": "6838856415",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "us",
-            "rank": 27,
-            "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=20/json"
-          },
-          {
-            "source": "iTunes Store purchases",
-            "country": "ca",
-            "rank": 48,
-            "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=20/json"
-          }
-        ],
-        "purchaseScore": 127,
-        "streamScore": 0,
-        "score": 127
-      },
-      {
-        "artist": "King Gizzard & The Lizard Wizard",
-        "title": "Crimson Mirage",
-        "releaseDate": "2026-12-16",
-        "catalogId": "6852846017",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "fr",
-            "rank": 31,
-            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=20/json"
-          },
-          {
-            "source": "iTunes Store purchases",
-            "country": "au",
-            "rank": 55,
-            "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=20/json"
-          }
-        ],
-        "purchaseScore": 116,
-        "streamScore": 0,
-        "score": 116
-      },
-      {
-        "artist": "Phoebe Bridgers",
-        "title": "lost demos",
-        "releaseDate": "2026-12-16",
-        "catalogId": "6847209001",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "us",
-            "rank": 18,
-            "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=20/json"
-          }
-        ],
-        "purchaseScore": 83,
-        "streamScore": 0,
-        "score": 83
+        "score": 138
       },
       {
         "artist": "Gyoson",
@@ -162,64 +111,30 @@
           {
             "source": "iTunes Store purchases",
             "country": "jp",
-            "rank": 18,
+            "rank": 9,
             "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=20/json"
           }
         ],
-        "purchaseScore": 83,
+        "purchaseScore": 92,
         "streamScore": 0,
-        "score": 83
+        "score": 92
       },
       {
-        "artist": "Modele",
-        "title": "Divine Surrender",
-        "releaseDate": "2026-12-23",
-        "catalogId": "6849593695",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "no",
-            "rank": 22,
-            "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=20/json"
-          }
-        ],
-        "purchaseScore": 79,
-        "streamScore": 0,
-        "score": 79
-      },
-      {
-        "artist": "Ghost Funk Orchestra",
-        "title": "Yours In The Ranks Of Death",
-        "releaseDate": "2026-12-04",
-        "catalogId": "6801629132",
+        "artist": "Supertaste",
+        "title": "Jubilance",
+        "releaseDate": "2026-12-11",
+        "catalogId": "6817110375",
         "signals": [
           {
             "source": "iTunes Store purchases",
             "country": "fr",
-            "rank": 27,
+            "rank": 19,
             "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=20/json"
           }
         ],
-        "purchaseScore": 74,
+        "purchaseScore": 82,
         "streamScore": 0,
-        "score": 74
-      },
-      {
-        "artist": "Mono Inc.",
-        "title": "20 Years of Darkness",
-        "releaseDate": "2026-12-04",
-        "catalogId": "6800713051",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "de",
-            "rank": 29,
-            "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=20/json"
-          }
-        ],
-        "purchaseScore": 72,
-        "streamScore": 0,
-        "score": 72
+        "score": 82
       },
       {
         "artist": "Yogee New Waves",
@@ -230,64 +145,132 @@
           {
             "source": "iTunes Store purchases",
             "country": "jp",
-            "rank": 30,
+            "rank": 19,
             "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=20/json"
           }
         ],
-        "purchaseScore": 71,
+        "purchaseScore": 82,
         "streamScore": 0,
-        "score": 71
+        "score": 82
       },
       {
-        "artist": "Herrenmagazin",
-        "title": "Unter Vorbehalt",
+        "artist": "Mountains in the Sea",
+        "title": "Between the Waves (528 Hz)",
+        "releaseDate": "2026-12-18",
+        "catalogId": "6846293643",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "us",
+            "rank": 32,
+            "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=20/json"
+          }
+        ],
+        "purchaseScore": 69,
+        "streamScore": 0,
+        "score": 69
+      },
+      {
+        "artist": "藤原さくら",
+        "title": "pajama songs",
+        "releaseDate": "2026-12-02",
+        "catalogId": "6833451354",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "jp",
+            "rank": 33,
+            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=20/json"
+          }
+        ],
+        "purchaseScore": 68,
+        "streamScore": 0,
+        "score": 68
+      },
+      {
+        "artist": "Modele",
+        "title": "Divine Surrender",
+        "releaseDate": "2026-12-23",
+        "catalogId": "6849593695",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "no",
+            "rank": 35,
+            "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=20/json"
+          }
+        ],
+        "purchaseScore": 66,
+        "streamScore": 0,
+        "score": 66
+      },
+      {
+        "artist": "twenty one pilots",
+        "title": "Supercycle (Live)",
+        "releaseDate": "2026-12-11",
+        "catalogId": "6838856415",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "gb",
+            "rank": 42,
+            "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=20/json"
+          }
+        ],
+        "purchaseScore": 59,
+        "streamScore": 0,
+        "score": 59
+      },
+      {
+        "artist": "Ghost Funk Orchestra",
+        "title": "Yours In The Ranks Of Death",
         "releaseDate": "2026-12-04",
-        "catalogId": "6830580282",
+        "catalogId": "6801629132",
         "signals": [
           {
             "source": "iTunes Store purchases",
-            "country": "de",
-            "rank": 47,
-            "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=20/json"
+            "country": "fr",
+            "rank": 50,
+            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=20/json"
           }
         ],
-        "purchaseScore": 54,
+        "purchaseScore": 51,
         "streamScore": 0,
-        "score": 54
+        "score": 51
       },
       {
-        "artist": "SPIKE",
-        "title": "Thunder Underground",
+        "artist": "King Gizzard & The Lizard Wizard",
+        "title": "Crimson Mirage",
         "releaseDate": "2026-12-16",
-        "catalogId": "6843907589",
+        "catalogId": "6852846017",
         "signals": [
           {
             "source": "iTunes Store purchases",
-            "country": "jp",
-            "rank": 49,
-            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=20/json"
+            "country": "fr",
+            "rank": 51,
+            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=20/json"
           }
         ],
-        "purchaseScore": 52,
+        "purchaseScore": 50,
         "streamScore": 0,
-        "score": 52
+        "score": 50
       },
       {
-        "artist": "フィービー・ブリジャーズ",
-        "title": "lost demos",
-        "releaseDate": "2026-12-16",
-        "catalogId": "6847209001",
+        "artist": "Weezer",
+        "title": "Live at Apple Music Radio",
+        "releaseDate": "2026-12-23",
+        "catalogId": "6849349174",
         "signals": [
           {
-            "source": "iTunes Store purchases",
-            "country": "jp",
-            "rank": 66,
-            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=20/json"
+            "source": "Apple Music v2",
+            "country": "no",
+            "rank": 83,
+            "url": "https://rss.marketingtools.apple.com/api/v2/no/music/most-played/100/albums.json"
           }
         ],
-        "purchaseScore": 35,
-        "streamScore": 0,
-        "score": 35
+        "purchaseScore": 0,
+        "streamScore": 18,
+        "score": 18
       }
     ],
     "Rock": [
@@ -300,7 +283,7 @@
           {
             "source": "Apple Music v2",
             "country": "jp",
-            "rank": 9,
+            "rank": 10,
             "url": "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/albums.json"
           },
           {
@@ -311,31 +294,25 @@
           }
         ],
         "purchaseScore": 100,
-        "streamScore": 92,
-        "score": 192
+        "streamScore": 91,
+        "score": 191
       },
       {
-        "artist": "Embers",
-        "title": "Kingdom",
-        "releaseDate": "2026-12-29",
-        "catalogId": "6851013898",
+        "artist": "Johnny Hallyday",
+        "title": "L'âme de Johnny",
+        "releaseDate": "2026-12-11",
+        "catalogId": "6822355857",
         "signals": [
           {
             "source": "iTunes Store purchases",
-            "country": "gb",
-            "rank": 40,
-            "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=21/json"
-          },
-          {
-            "source": "iTunes Store purchases",
-            "country": "jp",
-            "rank": 20,
-            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=21/json"
+            "country": "fr",
+            "rank": 3,
+            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=21/json"
           }
         ],
-        "purchaseScore": 142,
+        "purchaseScore": 98,
         "streamScore": 0,
-        "score": 142
+        "score": 98
       },
       {
         "artist": "Various Artists",
@@ -346,13 +323,47 @@
           {
             "source": "iTunes Store purchases",
             "country": "jp",
-            "rank": 3,
+            "rank": 4,
             "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=21/json"
           }
         ],
-        "purchaseScore": 98,
+        "purchaseScore": 97,
         "streamScore": 0,
-        "score": 98
+        "score": 97
+      },
+      {
+        "artist": "STARSET",
+        "title": "r e v e l a t 1 0 n s",
+        "releaseDate": "2026-12-04",
+        "catalogId": "6836062087",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "us",
+            "rank": 5,
+            "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=21/json"
+          }
+        ],
+        "purchaseScore": 96,
+        "streamScore": 0,
+        "score": 96
+      },
+      {
+        "artist": "NOX",
+        "title": "Stases",
+        "releaseDate": "2026-12-11",
+        "catalogId": "6827205018",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "no",
+            "rank": 9,
+            "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=21/json"
+          }
+        ],
+        "purchaseScore": 92,
+        "streamScore": 0,
+        "score": 92
       },
       {
         "artist": "Nightwish",
@@ -363,13 +374,13 @@
           {
             "source": "iTunes Store purchases",
             "country": "de",
-            "rank": 7,
+            "rank": 9,
             "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=21/json"
           }
         ],
-        "purchaseScore": 94,
+        "purchaseScore": 92,
         "streamScore": 0,
-        "score": 94
+        "score": 92
       },
       {
         "artist": "サニーデイ・サービス",
@@ -380,19 +391,19 @@
           {
             "source": "iTunes Store purchases",
             "country": "jp",
-            "rank": 7,
+            "rank": 9,
             "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=21/json"
           }
         ],
-        "purchaseScore": 94,
+        "purchaseScore": 92,
         "streamScore": 0,
-        "score": 94
+        "score": 92
       },
       {
-        "artist": "吉井和哉",
-        "title": "イキモノエネジー",
-        "releaseDate": "2026-12-09",
-        "catalogId": "6820982093",
+        "artist": "Embers",
+        "title": "KINGDOM",
+        "releaseDate": "2026-12-29",
+        "catalogId": "6851013898",
         "signals": [
           {
             "source": "iTunes Store purchases",
@@ -406,21 +417,38 @@
         "score": 90
       },
       {
-        "artist": "STARSET",
-        "title": "r e v e l a t 1 0 n s",
-        "releaseDate": "2026-12-04",
-        "catalogId": "6836062087",
+        "artist": "Hotaru",
+        "title": "WOLF",
+        "releaseDate": "2026-12-29",
+        "catalogId": "6842972755",
         "signals": [
           {
             "source": "iTunes Store purchases",
-            "country": "us",
-            "rank": 15,
-            "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=21/json"
+            "country": "jp",
+            "rank": 12,
+            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=21/json"
           }
         ],
-        "purchaseScore": 86,
+        "purchaseScore": 89,
         "streamScore": 0,
-        "score": 86
+        "score": 89
+      },
+      {
+        "artist": "吉井和哉",
+        "title": "イキモノエネジー",
+        "releaseDate": "2026-12-09",
+        "catalogId": "6820982093",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "jp",
+            "rank": 16,
+            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=21/json"
+          }
+        ],
+        "purchaseScore": 85,
+        "streamScore": 0,
+        "score": 85
       },
       {
         "artist": "Elevated Intestines",
@@ -431,30 +459,13 @@
           {
             "source": "iTunes Store purchases",
             "country": "no",
-            "rank": 17,
+            "rank": 27,
             "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=21/json"
           }
         ],
-        "purchaseScore": 84,
+        "purchaseScore": 74,
         "streamScore": 0,
-        "score": 84
-      },
-      {
-        "artist": "Henrik Palm",
-        "title": "Idiot Plot",
-        "releaseDate": "2026-12-04",
-        "catalogId": "6821017011",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "no",
-            "rank": 18,
-            "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=21/json"
-          }
-        ],
-        "purchaseScore": 83,
-        "streamScore": 0,
-        "score": 83
+        "score": 74
       },
       {
         "artist": "Manntra",
@@ -465,30 +476,64 @@
           {
             "source": "iTunes Store purchases",
             "country": "de",
-            "rank": 38,
+            "rank": 27,
             "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=21/json"
           }
         ],
-        "purchaseScore": 63,
+        "purchaseScore": 74,
         "streamScore": 0,
-        "score": 63
+        "score": 74
       },
       {
-        "artist": "Venom Hearts",
-        "title": "Dangerous When Loved",
-        "releaseDate": "2026-12-07",
-        "catalogId": "6844098413",
+        "artist": "Henrik Palm",
+        "title": "Idiot Plot",
+        "releaseDate": "2026-12-04",
+        "catalogId": "6821017011",
         "signals": [
           {
             "source": "iTunes Store purchases",
-            "country": "gb",
-            "rank": 41,
-            "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=21/json"
+            "country": "no",
+            "rank": 28,
+            "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=21/json"
           }
         ],
-        "purchaseScore": 60,
+        "purchaseScore": 73,
         "streamScore": 0,
-        "score": 60
+        "score": 73
+      },
+      {
+        "artist": "INYTH",
+        "title": "Gardens Of Eternity",
+        "releaseDate": "2026-12-29",
+        "catalogId": "6853572446",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "ca",
+            "rank": 30,
+            "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=21/json"
+          }
+        ],
+        "purchaseScore": 71,
+        "streamScore": 0,
+        "score": 71
+      },
+      {
+        "artist": "Doro",
+        "title": "Wild at Heart",
+        "releaseDate": "2026-12-11",
+        "catalogId": "6815217293",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "de",
+            "rank": 36,
+            "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=21/json"
+          }
+        ],
+        "purchaseScore": 65,
+        "streamScore": 0,
+        "score": 65
       },
       {
         "artist": "Bialystocks",
@@ -499,166 +544,30 @@
           {
             "source": "Apple Music v2",
             "country": "jp",
-            "rank": 51,
+            "rank": 52,
             "url": "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/albums.json"
           }
         ],
         "purchaseScore": 0,
-        "streamScore": 50,
-        "score": 50
+        "streamScore": 49,
+        "score": 49
       },
       {
-        "artist": "SPYAIR",
-        "title": "SPYAIR TOUR 2026 - RE-BIRTH - (Live at LINE CUBE SHIBUYA 2026.5.14)",
-        "releaseDate": "2026-12-23",
-        "catalogId": "6848537174",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "jp",
-            "rank": 53,
-            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=21/json"
-          }
-        ],
-        "purchaseScore": 48,
-        "streamScore": 0,
-        "score": 48
-      },
-      {
-        "artist": "Abigor",
-        "title": "Schlachtgott - 310 P raedominium K yrii 824",
-        "releaseDate": "2026-12-01",
-        "catalogId": "6835968274",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "se",
-            "rank": 59,
-            "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=21/json"
-          }
-        ],
-        "purchaseScore": 42,
-        "streamScore": 0,
-        "score": 42
-      },
-      {
-        "artist": "Inga Rumpf",
-        "title": "Inga 80 (Live)",
-        "releaseDate": "2026-12-04",
-        "catalogId": "6828919818",
+        "artist": "Eichenherz",
+        "title": "Vier Jungs aus Frankfurt",
+        "releaseDate": "2026-12-11",
+        "catalogId": "6852463097",
         "signals": [
           {
             "source": "iTunes Store purchases",
             "country": "de",
-            "rank": 63,
+            "rank": 54,
             "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=21/json"
           }
         ],
-        "purchaseScore": 38,
+        "purchaseScore": 47,
         "streamScore": 0,
-        "score": 38
-      },
-      {
-        "artist": "amazarashi",
-        "title": "STAR ISSUE 01",
-        "releaseDate": "2026-12-11",
-        "catalogId": "6843811492",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "jp",
-            "rank": 67,
-            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=21/json"
-          }
-        ],
-        "purchaseScore": 34,
-        "streamScore": 0,
-        "score": 34
-      },
-      {
-        "artist": "Hotaru",
-        "title": "WOLF",
-        "releaseDate": "2026-12-29",
-        "catalogId": "6842972755",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "jp",
-            "rank": 70,
-            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=21/json"
-          }
-        ],
-        "purchaseScore": 31,
-        "streamScore": 0,
-        "score": 31
-      },
-      {
-        "artist": "MACAN",
-        "title": "I AM 2",
-        "releaseDate": "2026-12-18",
-        "catalogId": "6847547122",
-        "signals": [
-          {
-            "source": "Apple Music v2",
-            "country": "de",
-            "rank": 73,
-            "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
-          }
-        ],
-        "purchaseScore": 0,
-        "streamScore": 28,
-        "score": 28
-      },
-      {
-        "artist": "Egdon Heath",
-        "title": "Spring The Past Alive",
-        "releaseDate": "2026-12-16",
-        "catalogId": "6848334993",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "nl",
-            "rank": 73,
-            "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=21/json"
-          }
-        ],
-        "purchaseScore": 28,
-        "streamScore": 0,
-        "score": 28
-      },
-      {
-        "artist": "King Buffalo",
-        "title": "Doomsayer",
-        "releaseDate": "2026-12-04",
-        "catalogId": "6812951276",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "no",
-            "rank": 81,
-            "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=21/json"
-          }
-        ],
-        "purchaseScore": 20,
-        "streamScore": 0,
-        "score": 20
-      },
-      {
-        "artist": "佐野元春",
-        "title": "FRUITS TOUR LIVE AT SHIBUYA 1996.10.16",
-        "releaseDate": "2026-12-23",
-        "catalogId": "6842749553",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "jp",
-            "rank": 85,
-            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=21/json"
-          }
-        ],
-        "purchaseScore": 16,
-        "streamScore": 0,
-        "score": 16
+        "score": 47
       },
       {
         "artist": "Rosa Betonggris",
@@ -669,13 +578,30 @@
           {
             "source": "Apple Music v2",
             "country": "se",
-            "rank": 87,
+            "rank": 59,
             "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
           }
         ],
         "purchaseScore": 0,
-        "streamScore": 14,
-        "score": 14
+        "streamScore": 42,
+        "score": 42
+      },
+      {
+        "artist": "MACAN",
+        "title": "I AM 2",
+        "releaseDate": "2026-12-18",
+        "catalogId": "6847547122",
+        "signals": [
+          {
+            "source": "Apple Music v2",
+            "country": "de",
+            "rank": 74,
+            "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
+          }
+        ],
+        "purchaseScore": 0,
+        "streamScore": 27,
+        "score": 27
       }
     ],
     "Pop": [
@@ -694,7 +620,7 @@
           {
             "source": "Apple Music v2",
             "country": "gb",
-            "rank": 29,
+            "rank": 33,
             "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/albums.json"
           },
           {
@@ -706,61 +632,49 @@
           {
             "source": "Apple Music v2",
             "country": "no",
-            "rank": 38,
+            "rank": 29,
             "url": "https://rss.marketingtools.apple.com/api/v2/no/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "se",
-            "rank": 77,
+            "rank": 30,
             "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "de",
-            "rank": 63,
+            "rank": 64,
             "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
           },
           {
             "source": "iTunes Store purchases",
             "country": "de",
-            "rank": 9,
+            "rank": 8,
             "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=14/json"
           },
           {
             "source": "iTunes Store purchases",
             "country": "fr",
-            "rank": 11,
+            "rank": 12,
             "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=14/json"
-          },
-          {
-            "source": "iTunes Store purchases",
-            "country": "jp",
-            "rank": 34,
-            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=14/json"
-          },
-          {
-            "source": "iTunes Store purchases",
-            "country": "ca",
-            "rank": 39,
-            "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=14/json"
           },
           {
             "source": "Apple Music v2",
             "country": "nl",
-            "rank": 14,
+            "rank": 16,
             "url": "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/albums.json"
           },
           {
             "source": "iTunes Store purchases",
             "country": "nl",
-            "rank": 1,
+            "rank": 7,
             "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=14/json"
           }
         ],
-        "purchaseScore": 601,
-        "streamScore": 284,
-        "score": 885
+        "purchaseScore": 466,
+        "streamScore": 333,
+        "score": 799
       },
       {
         "artist": "Doja Cat",
@@ -770,20 +684,14 @@
         "signals": [
           {
             "source": "Apple Music v2",
-            "country": "us",
-            "rank": 1,
-            "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/albums.json"
-          },
-          {
-            "source": "Apple Music v2",
             "country": "gb",
-            "rank": 3,
+            "rank": 2,
             "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "no",
-            "rank": 3,
+            "rank": 2,
             "url": "https://rss.marketingtools.apple.com/api/v2/no/music/most-played/100/albums.json"
           },
           {
@@ -795,37 +703,90 @@
           {
             "source": "Apple Music v2",
             "country": "de",
-            "rank": 13,
+            "rank": 15,
             "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "fr",
-            "rank": 14,
+            "rank": 18,
             "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "au",
-            "rank": 1,
+            "rank": 3,
             "url": "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "ca",
-            "rank": 3,
+            "rank": 4,
             "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "nl",
-            "rank": 1,
+            "rank": 2,
             "url": "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/albums.json"
           }
         ],
         "purchaseScore": 0,
-        "streamScore": 865,
-        "score": 865
+        "streamScore": 757,
+        "score": 757
+      },
+      {
+        "artist": "Stray Kids",
+        "title": "SKZ-REPLAY 2026 Pt.2",
+        "releaseDate": "2026-12-17",
+        "catalogId": "6844828720",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "us",
+            "rank": 16,
+            "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=14/json"
+          },
+          {
+            "source": "iTunes Store purchases",
+            "country": "gb",
+            "rank": 30,
+            "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=14/json"
+          },
+          {
+            "source": "iTunes Store purchases",
+            "country": "se",
+            "rank": 34,
+            "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=14/json"
+          },
+          {
+            "source": "iTunes Store purchases",
+            "country": "de",
+            "rank": 17,
+            "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=14/json"
+          },
+          {
+            "source": "Apple Music v2",
+            "country": "jp",
+            "rank": 66,
+            "url": "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/albums.json"
+          },
+          {
+            "source": "iTunes Store purchases",
+            "country": "jp",
+            "rank": 7,
+            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=14/json"
+          },
+          {
+            "source": "iTunes Store purchases",
+            "country": "au",
+            "rank": 40,
+            "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=14/json"
+          }
+        ],
+        "purchaseScore": 462,
+        "streamScore": 35,
+        "score": 497
       },
       {
         "artist": "Ariana Grande",
@@ -835,32 +796,26 @@
         "signals": [
           {
             "source": "Apple Music v2",
-            "country": "us",
-            "rank": 64,
-            "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/albums.json"
-          },
-          {
-            "source": "Apple Music v2",
             "country": "gb",
-            "rank": 27,
+            "rank": 28,
             "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "no",
-            "rank": 75,
+            "rank": 55,
             "url": "https://rss.marketingtools.apple.com/api/v2/no/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "se",
-            "rank": 27,
+            "rank": 23,
             "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "de",
-            "rank": 57,
+            "rank": 52,
             "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
           },
           {
@@ -872,13 +827,13 @@
           {
             "source": "Apple Music v2",
             "country": "au",
-            "rank": 62,
+            "rank": 70,
             "url": "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "ca",
-            "rank": 56,
+            "rank": 57,
             "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/albums.json"
           },
           {
@@ -889,49 +844,8 @@
           }
         ],
         "purchaseScore": 0,
-        "streamScore": 447,
-        "score": 447
-      },
-      {
-        "artist": "Stray Kids",
-        "title": "SKZ-REPLAY 2026 Pt.2",
-        "releaseDate": "2026-12-17",
-        "catalogId": "6844828720",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "us",
-            "rank": 15,
-            "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=14/json"
-          },
-          {
-            "source": "iTunes Store purchases",
-            "country": "se",
-            "rank": 14,
-            "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=14/json"
-          },
-          {
-            "source": "iTunes Store purchases",
-            "country": "de",
-            "rank": 21,
-            "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=14/json"
-          },
-          {
-            "source": "Apple Music v2",
-            "country": "jp",
-            "rank": 59,
-            "url": "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/albums.json"
-          },
-          {
-            "source": "iTunes Store purchases",
-            "country": "jp",
-            "rank": 3,
-            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=14/json"
-          }
-        ],
-        "purchaseScore": 351,
-        "streamScore": 42,
-        "score": 393
+        "streamScore": 429,
+        "score": 429
       },
       {
         "artist": "Slayyyter",
@@ -942,37 +856,43 @@
           {
             "source": "Apple Music v2",
             "country": "gb",
-            "rank": 45,
+            "rank": 46,
             "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
+            "country": "no",
+            "rank": 68,
+            "url": "https://rss.marketingtools.apple.com/api/v2/no/music/most-played/100/albums.json"
+          },
+          {
+            "source": "Apple Music v2",
             "country": "se",
-            "rank": 66,
+            "rank": 38,
             "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "au",
-            "rank": 35,
+            "rank": 27,
             "url": "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "ca",
-            "rank": 49,
+            "rank": 43,
             "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "nl",
-            "rank": 20,
+            "rank": 21,
             "url": "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/albums.json"
           }
         ],
         "purchaseScore": 0,
-        "streamScore": 290,
-        "score": 290
+        "streamScore": 363,
+        "score": 363
       },
       {
         "artist": "Hans Zimmer",
@@ -983,124 +903,43 @@
           {
             "source": "Apple Music v2",
             "country": "gb",
-            "rank": 89,
+            "rank": 76,
             "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "no",
-            "rank": 96,
+            "rank": 49,
             "url": "https://rss.marketingtools.apple.com/api/v2/no/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "se",
-            "rank": 44,
+            "rank": 43,
             "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "de",
-            "rank": 31,
+            "rank": 30,
             "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "fr",
-            "rank": 86,
+            "rank": 88,
             "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "nl",
-            "rank": 23,
+            "rank": 31,
             "url": "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/albums.json"
           }
         ],
         "purchaseScore": 0,
-        "streamScore": 237,
-        "score": 237
-      },
-      {
-        "artist": "Omer Adam",
-        "title": "כל קשר בין המתואר באלבום זה לבין המציאות מקרי בהחלט",
-        "releaseDate": "2026-12-27",
-        "catalogId": "6847645217",
-        "signals": [
-          {
-            "source": "Apple Music v2",
-            "country": "fr",
-            "rank": 35,
-            "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
-          },
-          {
-            "source": "iTunes Store purchases",
-            "country": "fr",
-            "rank": 9,
-            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=14/json"
-          },
-          {
-            "source": "iTunes Store purchases",
-            "country": "ca",
-            "rank": 35,
-            "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=14/json"
-          }
-        ],
-        "purchaseScore": 158,
-        "streamScore": 66,
-        "score": 224
-      },
-      {
-        "artist": "BABYMONSTER",
-        "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-        "releaseDate": "2026-12-23",
-        "catalogId": "6844440117",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "fr",
-            "rank": 75,
-            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=14/json"
-          },
-          {
-            "source": "Apple Music v2",
-            "country": "jp",
-            "rank": 12,
-            "url": "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/albums.json"
-          },
-          {
-            "source": "iTunes Store purchases",
-            "country": "jp",
-            "rank": 8,
-            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=14/json"
-          }
-        ],
-        "purchaseScore": 119,
-        "streamScore": 89,
-        "score": 208
-      },
-      {
-        "artist": "Étienne Daho",
-        "title": "Eden Daho Live Symphonique",
-        "releaseDate": "2026-12-04",
-        "catalogId": "6819200284",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "gb",
-            "rank": 45,
-            "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=14/json"
-          },
-          {
-            "source": "iTunes Store purchases",
-            "country": "fr",
-            "rank": 12,
-            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=14/json"
-          }
-        ],
-        "purchaseScore": 145,
-        "streamScore": 0,
-        "score": 145
+        "streamScore": 289,
+        "score": 289
       },
       {
         "artist": "DJ MøMø",
@@ -1113,11 +952,57 @@
             "country": "no",
             "rank": 1,
             "url": "https://rss.marketingtools.apple.com/api/v2/no/music/most-played/100/albums.json"
+          },
+          {
+            "source": "iTunes Store purchases",
+            "country": "no",
+            "rank": 1,
+            "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=14/json"
           }
         ],
-        "purchaseScore": 0,
+        "purchaseScore": 100,
         "streamScore": 100,
-        "score": 100
+        "score": 200
+      },
+      {
+        "artist": "BABYMONSTER",
+        "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
+        "releaseDate": "2026-12-23",
+        "catalogId": "6844440117",
+        "signals": [
+          {
+            "source": "Apple Music v2",
+            "country": "jp",
+            "rank": 15,
+            "url": "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/albums.json"
+          },
+          {
+            "source": "iTunes Store purchases",
+            "country": "jp",
+            "rank": 5,
+            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=14/json"
+          }
+        ],
+        "purchaseScore": 96,
+        "streamScore": 86,
+        "score": 182
+      },
+      {
+        "artist": "Julia",
+        "title": "Passe... comme tu sais (Instrumental)",
+        "releaseDate": "2026-12-25",
+        "catalogId": "6845471240",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "fr",
+            "rank": 2,
+            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=14/json"
+          }
+        ],
+        "purchaseScore": 99,
+        "streamScore": 0,
+        "score": 99
       },
       {
         "artist": "Vanessa Paradis",
@@ -1128,19 +1013,36 @@
           {
             "source": "iTunes Store purchases",
             "country": "fr",
-            "rank": 3,
+            "rank": 5,
             "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=14/json"
           }
         ],
-        "purchaseScore": 98,
+        "purchaseScore": 96,
         "streamScore": 0,
-        "score": 98
+        "score": 96
       },
       {
-        "artist": "Julia",
-        "title": "Passe... comme tu sais (Instrumental)",
-        "releaseDate": "2026-12-25",
-        "catalogId": "6845471240",
+        "artist": "Seoul Records",
+        "title": "Bangkok City Pop Wave Vol.05",
+        "releaseDate": "2026-12-29",
+        "catalogId": "6849959347",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "se",
+            "rank": 13,
+            "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=14/json"
+          }
+        ],
+        "purchaseScore": 88,
+        "streamScore": 0,
+        "score": 88
+      },
+      {
+        "artist": "Étienne Daho",
+        "title": "Eden Daho Live Symphonique",
+        "releaseDate": "2026-12-04",
+        "catalogId": "6819200284",
         "signals": [
           {
             "source": "iTunes Store purchases",
@@ -1154,72 +1056,95 @@
         "score": 88
       },
       {
-        "artist": "张靓颖",
-        "title": "集简 Jane’s new album",
+        "artist": "Sammi Cheng",
+        "title": "Power of Love",
         "releaseDate": "2026-12-28",
-        "catalogId": "6852114877",
+        "catalogId": "6839147878",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "ca",
+            "rank": 18,
+            "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=14/json"
+          }
+        ],
+        "purchaseScore": 83,
+        "streamScore": 0,
+        "score": 83
+      },
+      {
+        "artist": "Omer Adam",
+        "title": "כל קשר בין המתואר באלבום זה לבין המציאות מקרי בהחלט",
+        "releaseDate": "2026-12-27",
+        "catalogId": "6847645217",
+        "signals": [
+          {
+            "source": "Apple Music v2",
+            "country": "fr",
+            "rank": 45,
+            "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
+          },
+          {
+            "source": "iTunes Store purchases",
+            "country": "fr",
+            "rank": 80,
+            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=14/json"
+          }
+        ],
+        "purchaseScore": 21,
+        "streamScore": 56,
+        "score": 77
+      },
+      {
+        "artist": "JonIsJustTooLoud",
+        "title": "JON IS JUST TOO LOUD",
+        "releaseDate": "2026-12-20",
+        "catalogId": "6849951027",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "fr",
+            "rank": 27,
+            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=14/json"
+          }
+        ],
+        "purchaseScore": 74,
+        "streamScore": 0,
+        "score": 74
+      },
+      {
+        "artist": "Verschillende artiesten",
+        "title": "Limburg laeftj met de Vastelaovendj! Vol 16-2027",
+        "releaseDate": "2026-12-14",
+        "catalogId": "6845617159",
         "signals": [
           {
             "source": "iTunes Store purchases",
             "country": "nl",
-            "rank": 36,
+            "rank": 33,
             "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=14/json"
           }
         ],
-        "purchaseScore": 65,
+        "purchaseScore": 68,
         "streamScore": 0,
-        "score": 65
+        "score": 68
       },
       {
-        "artist": "Σάκης Ρουβάς",
-        "title": "Karma",
-        "releaseDate": "2026-12-18",
-        "catalogId": "6846339111",
+        "artist": "张新成",
+        "title": "不适应症",
+        "releaseDate": "2026-12-30",
+        "catalogId": "6852163157",
         "signals": [
           {
             "source": "iTunes Store purchases",
-            "country": "se",
-            "rank": 39,
-            "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=14/json"
+            "country": "jp",
+            "rank": 45,
+            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=14/json"
           }
         ],
-        "purchaseScore": 62,
+        "purchaseScore": 56,
         "streamScore": 0,
-        "score": 62
-      },
-      {
-        "artist": "Tobias Rahim",
-        "title": "ORANGE26",
-        "releaseDate": "2026-12-04",
-        "catalogId": "6836256548",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "se",
-            "rank": 48,
-            "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=14/json"
-          }
-        ],
-        "purchaseScore": 53,
-        "streamScore": 0,
-        "score": 53
-      },
-      {
-        "artist": "BABYMONSTER",
-        "title": "2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN JAPAN",
-        "releaseDate": "2026-12-23",
-        "catalogId": "6844440117",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "no",
-            "rank": 54,
-            "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=14/json"
-          }
-        ],
-        "purchaseScore": 47,
-        "streamScore": 0,
-        "score": 47
+        "score": 56
       },
       {
         "artist": "Yves Berendse",
@@ -1230,13 +1155,98 @@
           {
             "source": "Apple Music v2",
             "country": "nl",
-            "rank": 56,
+            "rank": 52,
             "url": "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/albums.json"
           }
         ],
         "purchaseScore": 0,
-        "streamScore": 45,
-        "score": 45
+        "streamScore": 49,
+        "score": 49
+      },
+      {
+        "artist": "Tobias Rahim",
+        "title": "ORANGE26",
+        "releaseDate": "2026-12-04",
+        "catalogId": "6836256548",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "se",
+            "rank": 61,
+            "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=14/json"
+          }
+        ],
+        "purchaseScore": 40,
+        "streamScore": 0,
+        "score": 40
+      },
+      {
+        "artist": "5 Seconds of Summer",
+        "title": "B-Sides & Rarities",
+        "releaseDate": "2026-12-04",
+        "catalogId": "6836766427",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "fr",
+            "rank": 61,
+            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=14/json"
+          }
+        ],
+        "purchaseScore": 40,
+        "streamScore": 0,
+        "score": 40
+      },
+      {
+        "artist": "Guillaume des Pf",
+        "title": "Laisse-moi pleurer",
+        "releaseDate": "2026-12-26",
+        "catalogId": "6806865637",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "fr",
+            "rank": 69,
+            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=14/json"
+          }
+        ],
+        "purchaseScore": 32,
+        "streamScore": 0,
+        "score": 32
+      },
+      {
+        "artist": "BABYMONSTER",
+        "title": "2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN JAPAN",
+        "releaseDate": "2026-12-23",
+        "catalogId": "6844440117",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "no",
+            "rank": 71,
+            "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=14/json"
+          }
+        ],
+        "purchaseScore": 30,
+        "streamScore": 0,
+        "score": 30
+      },
+      {
+        "artist": "张靓颖",
+        "title": "集简 Jane’s new album",
+        "releaseDate": "2026-12-28",
+        "catalogId": "6852114877",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "nl",
+            "rank": 74,
+            "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=14/json"
+          }
+        ],
+        "purchaseScore": 27,
+        "streamScore": 0,
+        "score": 27
       },
       {
         "artist": "JonIsJustTooLoud",
@@ -1247,81 +1257,13 @@
           {
             "source": "iTunes Store purchases",
             "country": "no",
-            "rank": 62,
+            "rank": 78,
             "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=14/json"
           }
         ],
-        "purchaseScore": 39,
+        "purchaseScore": 23,
         "streamScore": 0,
-        "score": 39
-      },
-      {
-        "artist": "TAEYEON",
-        "title": "Unspecial - The 4th Album",
-        "releaseDate": "2026-11-30",
-        "catalogId": "6835781570",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "ca",
-            "rank": 64,
-            "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=14/json"
-          }
-        ],
-        "purchaseScore": 37,
-        "streamScore": 0,
-        "score": 37
-      },
-      {
-        "artist": "Spandau Ballet",
-        "title": "Gold - The Best Of Spandau Ballet (Steven Wilson Remix) [Standard Edition]",
-        "releaseDate": "2026-12-04",
-        "catalogId": "6842393267",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "fr",
-            "rank": 76,
-            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=14/json"
-          }
-        ],
-        "purchaseScore": 25,
-        "streamScore": 0,
-        "score": 25
-      },
-      {
-        "artist": "Verschillende artiesten",
-        "title": "El Disc de La Marató 2026: Malalties neurodegeneratives i neuromusculars",
-        "releaseDate": "2026-11-29",
-        "catalogId": "6830350156",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "nl",
-            "rank": 84,
-            "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=14/json"
-          }
-        ],
-        "purchaseScore": 17,
-        "streamScore": 0,
-        "score": 17
-      },
-      {
-        "artist": "Multi-interprètes",
-        "title": "2026 Megamix: Powered by AutoMix (DJ Mix)",
-        "releaseDate": "2026-12-18",
-        "catalogId": "6847835970",
-        "signals": [
-          {
-            "source": "Apple Music v2",
-            "country": "se",
-            "rank": 92,
-            "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
-          }
-        ],
-        "purchaseScore": 0,
-        "streamScore": 9,
-        "score": 9
+        "score": 23
       }
     ],
     "Hip-hop": [
@@ -1333,32 +1275,26 @@
         "signals": [
           {
             "source": "Apple Music v2",
-            "country": "us",
-            "rank": 2,
-            "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/albums.json"
-          },
-          {
-            "source": "Apple Music v2",
             "country": "gb",
-            "rank": 10,
+            "rank": 9,
             "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "no",
-            "rank": 16,
+            "rank": 19,
             "url": "https://rss.marketingtools.apple.com/api/v2/no/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "se",
-            "rank": 17,
+            "rank": 14,
             "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "de",
-            "rank": 5,
+            "rank": 4,
             "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
           },
           {
@@ -1382,13 +1318,13 @@
           {
             "source": "Apple Music v2",
             "country": "nl",
-            "rank": 5,
+            "rank": 6,
             "url": "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/albums.json"
           }
         ],
         "purchaseScore": 0,
-        "streamScore": 814,
-        "score": 814
+        "streamScore": 716,
+        "score": 716
       },
       {
         "artist": "Haftbefehl",
@@ -1405,13 +1341,13 @@
           {
             "source": "iTunes Store purchases",
             "country": "de",
-            "rank": 2,
+            "rank": 4,
             "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=18/json"
           }
         ],
-        "purchaseScore": 99,
+        "purchaseScore": 97,
         "streamScore": 95,
-        "score": 194
+        "score": 192
       },
       {
         "artist": "TIF",
@@ -1427,14 +1363,14 @@
           },
           {
             "source": "iTunes Store purchases",
-            "country": "ca",
-            "rank": 16,
-            "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=18/json"
+            "country": "fr",
+            "rank": 5,
+            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=18/json"
           }
         ],
-        "purchaseScore": 85,
+        "purchaseScore": 96,
         "streamScore": 94,
-        "score": 179
+        "score": 190
       },
       {
         "artist": "Gazo & Freeze Corleone",
@@ -1451,13 +1387,13 @@
           {
             "source": "Apple Music v2",
             "country": "ca",
-            "rank": 34,
+            "rank": 45,
             "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/albums.json"
           }
         ],
         "purchaseScore": 0,
-        "streamScore": 166,
-        "score": 166
+        "streamScore": 155,
+        "score": 155
       },
       {
         "artist": "Haftbefehl",
@@ -1468,19 +1404,42 @@
           {
             "source": "Apple Music v2",
             "country": "de",
-            "rank": 39,
+            "rank": 45,
             "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
           },
           {
             "source": "iTunes Store purchases",
             "country": "de",
-            "rank": 1,
+            "rank": 3,
             "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=18/json"
           }
         ],
-        "purchaseScore": 100,
-        "streamScore": 62,
-        "score": 162
+        "purchaseScore": 98,
+        "streamScore": 56,
+        "score": 154
+      },
+      {
+        "artist": "Kontra K",
+        "title": "Porzellan - THE CLASSIC",
+        "releaseDate": "2026-12-17",
+        "catalogId": "6847149542",
+        "signals": [
+          {
+            "source": "Apple Music v2",
+            "country": "de",
+            "rank": 56,
+            "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
+          },
+          {
+            "source": "iTunes Store purchases",
+            "country": "de",
+            "rank": 2,
+            "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=18/json"
+          }
+        ],
+        "purchaseScore": 99,
+        "streamScore": 45,
+        "score": 144
       },
       {
         "artist": "Felix Blume",
@@ -1497,13 +1456,13 @@
           {
             "source": "iTunes Store purchases",
             "country": "de",
-            "rank": 3,
+            "rank": 20,
             "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=18/json"
           }
         ],
-        "purchaseScore": 98,
+        "purchaseScore": 81,
         "streamScore": 39,
-        "score": 137
+        "score": 120
       },
       {
         "artist": "Blandade Artister",
@@ -1574,23 +1533,6 @@
         "score": 99
       },
       {
-        "artist": "Various Artists",
-        "title": "RAPSTAR 2026 RAPSTAR CAMP",
-        "releaseDate": "2026-12-20",
-        "catalogId": "6842360819",
-        "signals": [
-          {
-            "source": "Apple Music v2",
-            "country": "jp",
-            "rank": 2,
-            "url": "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/albums.json"
-          }
-        ],
-        "purchaseScore": 0,
-        "streamScore": 99,
-        "score": 99
-      },
-      {
         "artist": "Jul",
         "title": "Rien à prouver",
         "releaseDate": "2026-12-04",
@@ -1601,6 +1543,23 @@
             "country": "fr",
             "rank": 3,
             "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
+          }
+        ],
+        "purchaseScore": 0,
+        "streamScore": 98,
+        "score": 98
+      },
+      {
+        "artist": "Various Artists",
+        "title": "RAPSTAR 2026 RAPSTAR CAMP",
+        "releaseDate": "2026-12-20",
+        "catalogId": "6842360819",
+        "signals": [
+          {
+            "source": "Apple Music v2",
+            "country": "jp",
+            "rank": 3,
+            "url": "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/albums.json"
           }
         ],
         "purchaseScore": 0,
@@ -1625,20 +1584,20 @@
         "score": 96
       },
       {
-        "artist": "Jeezy",
-        "title": "Abominable",
-        "releaseDate": "2026-12-18",
-        "catalogId": "6848496869",
+        "artist": "Valhalla Bloodbulls",
+        "title": "Walhalla Calling: The Worlds of Midgard, Vol. 9",
+        "releaseDate": "2026-12-14",
+        "catalogId": "6851985582",
         "signals": [
           {
-            "source": "Apple Music v2",
-            "country": "us",
+            "source": "iTunes Store purchases",
+            "country": "fr",
             "rank": 7,
-            "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/albums.json"
+            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=18/json"
           }
         ],
-        "purchaseScore": 0,
-        "streamScore": 94,
+        "purchaseScore": 94,
+        "streamScore": 0,
         "score": 94
       },
       {
@@ -1684,40 +1643,6 @@
           {
             "source": "iTunes Store purchases",
             "country": "au",
-            "rank": 12,
-            "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=18/json"
-          }
-        ],
-        "purchaseScore": 89,
-        "streamScore": 0,
-        "score": 89
-      },
-      {
-        "artist": "Mordor Muzik, Ginger & Majkizioom",
-        "title": "Mordor DVD",
-        "releaseDate": "2026-12-27",
-        "catalogId": "6839983068",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "gb",
-            "rank": 14,
-            "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=18/json"
-          }
-        ],
-        "purchaseScore": 87,
-        "streamScore": 0,
-        "score": 87
-      },
-      {
-        "artist": "RAVNLORE",
-        "title": "When The Gods Fall Silent",
-        "releaseDate": "2026-12-26",
-        "catalogId": "6851078516",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "au",
             "rank": 17,
             "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=18/json"
           }
@@ -1735,13 +1660,13 @@
           {
             "source": "Apple Music v2",
             "country": "de",
-            "rank": 18,
+            "rank": 19,
             "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
           }
         ],
         "purchaseScore": 0,
-        "streamScore": 83,
-        "score": 83
+        "streamScore": 82,
+        "score": 82
       },
       {
         "artist": "Josman",
@@ -1752,70 +1677,36 @@
           {
             "source": "Apple Music v2",
             "country": "fr",
-            "rank": 18,
+            "rank": 20,
             "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
           }
         ],
         "purchaseScore": 0,
-        "streamScore": 83,
-        "score": 83
+        "streamScore": 81,
+        "score": 81
       },
       {
-        "artist": "narpy",
-        "title": "handwarmers",
+        "artist": "耀 -YOH-",
+        "title": "ON YOH MARK -Vol.2-",
         "releaseDate": "2026-12-25",
-        "catalogId": "6849562883",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "au",
-            "rank": 18,
-            "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=18/json"
-          }
-        ],
-        "purchaseScore": 83,
-        "streamScore": 0,
-        "score": 83
-      },
-      {
-        "artist": "霊臨(TAMARIN) & soakubeats",
-        "title": "私たちが見た未来",
-        "releaseDate": "2026-12-23",
-        "catalogId": "6848459682",
+        "catalogId": "6844406940",
         "signals": [
           {
             "source": "iTunes Store purchases",
             "country": "jp",
-            "rank": 23,
+            "rank": 21,
             "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=18/json"
           }
         ],
-        "purchaseScore": 78,
+        "purchaseScore": 80,
         "streamScore": 0,
-        "score": 78
+        "score": 80
       },
       {
         "artist": "Alpha Wann",
         "title": "DU PAIN ET DES JEUX",
         "releaseDate": "2026-12-10",
         "catalogId": "6844202113",
-        "signals": [
-          {
-            "source": "Apple Music v2",
-            "country": "fr",
-            "rank": 24,
-            "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
-          }
-        ],
-        "purchaseScore": 0,
-        "streamScore": 77,
-        "score": 77
-      },
-      {
-        "artist": "Timar",
-        "title": "NO SYSTEM",
-        "releaseDate": "2026-12-04",
-        "catalogId": "6836424784",
         "signals": [
           {
             "source": "Apple Music v2",
@@ -1829,6 +1720,23 @@
         "score": 76
       },
       {
+        "artist": "Timar",
+        "title": "NO SYSTEM",
+        "releaseDate": "2026-12-04",
+        "catalogId": "6836424784",
+        "signals": [
+          {
+            "source": "Apple Music v2",
+            "country": "fr",
+            "rank": 27,
+            "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
+          }
+        ],
+        "purchaseScore": 0,
+        "streamScore": 74,
+        "score": 74
+      },
+      {
         "artist": "Платина",
         "title": "Король",
         "releaseDate": "2026-12-24",
@@ -1837,13 +1745,13 @@
           {
             "source": "Apple Music v2",
             "country": "no",
-            "rank": 49,
+            "rank": 72,
             "url": "https://rss.marketingtools.apple.com/api/v2/no/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "nl",
-            "rank": 81,
+            "rank": 58,
             "url": "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/albums.json"
           }
         ],
@@ -1860,30 +1768,13 @@
           {
             "source": "Apple Music v2",
             "country": "fr",
-            "rank": 40,
+            "rank": 38,
             "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
           }
         ],
         "purchaseScore": 0,
-        "streamScore": 61,
-        "score": 61
-      },
-      {
-        "artist": "Larry June & Jake One",
-        "title": "A Morning Walk",
-        "releaseDate": "2026-12-11",
-        "catalogId": "6841749236",
-        "signals": [
-          {
-            "source": "Apple Music v2",
-            "country": "us",
-            "rank": 44,
-            "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/albums.json"
-          }
-        ],
-        "purchaseScore": 0,
-        "streamScore": 57,
-        "score": 57
+        "streamScore": 63,
+        "score": 63
       },
       {
         "artist": "Ikkimel",
@@ -1894,47 +1785,13 @@
           {
             "source": "Apple Music v2",
             "country": "de",
-            "rank": 45,
+            "rank": 49,
             "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
           }
         ],
         "purchaseScore": 0,
-        "streamScore": 56,
-        "score": 56
-      },
-      {
-        "artist": "YFN Lucci",
-        "title": "everything i said i am. / everything she said she is. (ladies FIRST.)",
-        "releaseDate": "2026-12-18",
-        "catalogId": "6848826140",
-        "signals": [
-          {
-            "source": "Apple Music v2",
-            "country": "us",
-            "rank": 54,
-            "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/albums.json"
-          }
-        ],
-        "purchaseScore": 0,
-        "streamScore": 47,
-        "score": 47
-      },
-      {
-        "artist": "Kontra K",
-        "title": "Porzellan - THE CLASSIC",
-        "releaseDate": "2026-12-17",
-        "catalogId": "6847149542",
-        "signals": [
-          {
-            "source": "Apple Music v2",
-            "country": "de",
-            "rank": 58,
-            "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
-          }
-        ],
-        "purchaseScore": 0,
-        "streamScore": 43,
-        "score": 43
+        "streamScore": 52,
+        "score": 52
       },
       {
         "artist": "Le Crime",
@@ -1945,13 +1802,30 @@
           {
             "source": "Apple Music v2",
             "country": "fr",
-            "rank": 59,
+            "rank": 62,
             "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
           }
         ],
         "purchaseScore": 0,
-        "streamScore": 42,
-        "score": 42
+        "streamScore": 39,
+        "score": 39
+      },
+      {
+        "artist": "MADEINBEN10",
+        "title": "MADE 1N",
+        "releaseDate": "2026-12-30",
+        "catalogId": "6852109159",
+        "signals": [
+          {
+            "source": "Apple Music v2",
+            "country": "jp",
+            "rank": 64,
+            "url": "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/albums.json"
+          }
+        ],
+        "purchaseScore": 0,
+        "streamScore": 37,
+        "score": 37
       },
       {
         "artist": "MACAN",
@@ -1962,25 +1836,8 @@
           {
             "source": "Apple Music v2",
             "country": "de",
-            "rank": 73,
-            "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
-          }
-        ],
-        "purchaseScore": 0,
-        "streamScore": 28,
-        "score": 28
-      },
-      {
-        "artist": "Various Artists",
-        "title": "Tee Shyne presents 裏RAPSTAR 2026",
-        "releaseDate": "2026-12-23",
-        "catalogId": "6849839898",
-        "signals": [
-          {
-            "source": "Apple Music v2",
-            "country": "jp",
             "rank": 74,
-            "url": "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/albums.json"
+            "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
           }
         ],
         "purchaseScore": 0,
@@ -1988,44 +1845,10 @@
         "score": 27
       },
       {
-        "artist": "Lloyd Banks",
-        "title": "Money In The Bank, Pt. 6",
-        "releaseDate": "2026-12-18",
-        "catalogId": "6849331106",
-        "signals": [
-          {
-            "source": "Apple Music v2",
-            "country": "us",
-            "rank": 80,
-            "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/albums.json"
-          }
-        ],
-        "purchaseScore": 0,
-        "streamScore": 21,
-        "score": 21
-      },
-      {
         "artist": "l'Allemand",
         "title": "Le Deutch, Vol. 2",
         "releaseDate": "2026-12-25",
         "catalogId": "6847700254",
-        "signals": [
-          {
-            "source": "Apple Music v2",
-            "country": "fr",
-            "rank": 85,
-            "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
-          }
-        ],
-        "purchaseScore": 0,
-        "streamScore": 16,
-        "score": 16
-      },
-      {
-        "artist": "Zamdane",
-        "title": "RAHMA wa SABR",
-        "releaseDate": "2026-12-11",
-        "catalogId": "6839668673",
         "signals": [
           {
             "source": "Apple Music v2",
@@ -2056,16 +1879,16 @@
         "score": 8
       },
       {
-        "artist": "BIG30",
-        "title": "For Entertainment Purposes Only",
-        "releaseDate": "2026-12-18",
-        "catalogId": "6836551460",
+        "artist": "Zamdane",
+        "title": "RAHMA wa SABR",
+        "releaseDate": "2026-12-11",
+        "catalogId": "6839668673",
         "signals": [
           {
             "source": "Apple Music v2",
-            "country": "us",
+            "country": "fr",
             "rank": 98,
-            "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/albums.json"
+            "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
           }
         ],
         "purchaseScore": 0,
@@ -2088,44 +1911,32 @@
           },
           {
             "source": "iTunes Store purchases",
-            "country": "no",
-            "rank": 72,
-            "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=6/json"
-          },
-          {
-            "source": "iTunes Store purchases",
-            "country": "se",
-            "rank": 92,
-            "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=6/json"
-          },
-          {
-            "source": "iTunes Store purchases",
             "country": "de",
-            "rank": 67,
+            "rank": 2,
             "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=6/json"
           },
           {
             "source": "iTunes Store purchases",
             "country": "fr",
-            "rank": 18,
+            "rank": 22,
             "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=6/json"
           },
           {
             "source": "iTunes Store purchases",
             "country": "au",
-            "rank": 12,
+            "rank": 43,
             "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=6/json"
           },
           {
             "source": "iTunes Store purchases",
             "country": "ca",
-            "rank": 17,
+            "rank": 15,
             "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=6/json"
           }
         ],
-        "purchaseScore": 427,
+        "purchaseScore": 421,
         "streamScore": 0,
-        "score": 427
+        "score": 421
       },
       {
         "artist": "André Vallée",
@@ -2136,19 +1947,76 @@
           {
             "source": "iTunes Store purchases",
             "country": "no",
-            "rank": 7,
+            "rank": 15,
             "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=6/json"
           },
           {
             "source": "iTunes Store purchases",
             "country": "fr",
-            "rank": 46,
+            "rank": 51,
             "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=6/json"
           }
         ],
-        "purchaseScore": 149,
+        "purchaseScore": 136,
         "streamScore": 0,
-        "score": 149
+        "score": 136
+      },
+      {
+        "artist": "KC Bruner",
+        "title": "Bar Lover’s Daughter",
+        "releaseDate": "2026-12-04",
+        "catalogId": "6804247242",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "gb",
+            "rank": 47,
+            "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=6/json"
+          },
+          {
+            "source": "iTunes Store purchases",
+            "country": "ca",
+            "rank": 50,
+            "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=6/json"
+          }
+        ],
+        "purchaseScore": 105,
+        "streamScore": 0,
+        "score": 105
+      },
+      {
+        "artist": "Dave Stamey",
+        "title": "To Hear a Cowboy Song",
+        "releaseDate": "2026-12-01",
+        "catalogId": "6853371945",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "no",
+            "rank": 7,
+            "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=6/json"
+          }
+        ],
+        "purchaseScore": 94,
+        "streamScore": 0,
+        "score": 94
+      },
+      {
+        "artist": "Ellie Wilde",
+        "title": "Come Back With Your Actions",
+        "releaseDate": "2026-12-01",
+        "catalogId": "6839535693",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "fr",
+            "rank": 8,
+            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=6/json"
+          }
+        ],
+        "purchaseScore": 93,
+        "streamScore": 0,
+        "score": 93
       },
       {
         "artist": "Cory Kosel",
@@ -2159,13 +2027,13 @@
           {
             "source": "iTunes Store purchases",
             "country": "fr",
-            "rank": 10,
+            "rank": 14,
             "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=6/json"
           }
         ],
-        "purchaseScore": 91,
+        "purchaseScore": 87,
         "streamScore": 0,
-        "score": 91
+        "score": 87
       },
       {
         "artist": "ドン・レノ, Bill Harrell & The Tennessee Cut-Ups",
@@ -2176,13 +2044,13 @@
           {
             "source": "iTunes Store purchases",
             "country": "jp",
-            "rank": 13,
+            "rank": 16,
             "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=6/json"
           }
         ],
-        "purchaseScore": 88,
+        "purchaseScore": 85,
         "streamScore": 0,
-        "score": 88
+        "score": 85
       },
       {
         "artist": "Late Night Blues",
@@ -2193,13 +2061,30 @@
           {
             "source": "iTunes Store purchases",
             "country": "fr",
-            "rank": 21,
+            "rank": 25,
             "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=6/json"
           }
         ],
-        "purchaseScore": 80,
+        "purchaseScore": 76,
         "streamScore": 0,
-        "score": 80
+        "score": 76
+      },
+      {
+        "artist": "Theo Fleury",
+        "title": "Better Sunglasses",
+        "releaseDate": "2026-12-04",
+        "catalogId": "6835526787",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "ca",
+            "rank": 37,
+            "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=6/json"
+          }
+        ],
+        "purchaseScore": 64,
+        "streamScore": 0,
+        "score": 64
       },
       {
         "artist": "Lila Wren",
@@ -2210,64 +2095,30 @@
           {
             "source": "iTunes Store purchases",
             "country": "de",
-            "rank": 48,
+            "rank": 67,
             "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=6/json"
           }
         ],
-        "purchaseScore": 53,
+        "purchaseScore": 34,
         "streamScore": 0,
-        "score": 53
+        "score": 34
       },
       {
-        "artist": "Crazy Wally",
-        "title": "All Roads Lead to Him",
-        "releaseDate": "2026-12-26",
-        "catalogId": "6851541503",
+        "artist": "Vince Gill",
+        "title": "50 Years From Home: 50 Years From Home",
+        "releaseDate": "2026-12-11",
+        "catalogId": "6842633100",
         "signals": [
           {
             "source": "iTunes Store purchases",
-            "country": "de",
-            "rank": 62,
-            "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=6/json"
+            "country": "us",
+            "rank": 73,
+            "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=6/json"
           }
         ],
-        "purchaseScore": 39,
+        "purchaseScore": 28,
         "streamScore": 0,
-        "score": 39
-      },
-      {
-        "artist": "Levi Blackwell III",
-        "title": "Levi Blackwell III, Volume 1",
-        "releaseDate": "2026-12-05",
-        "catalogId": "6843229548",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "au",
-            "rank": 68,
-            "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=6/json"
-          }
-        ],
-        "purchaseScore": 33,
-        "streamScore": 0,
-        "score": 33
-      },
-      {
-        "artist": "Rip Buckley",
-        "title": "Christmas Without You",
-        "releaseDate": "2026-12-17",
-        "catalogId": "6848664337",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "au",
-            "rank": 76,
-            "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=6/json"
-          }
-        ],
-        "purchaseScore": 25,
-        "streamScore": 0,
-        "score": 25
+        "score": 28
       }
     ],
     "Jazz": [
@@ -2280,19 +2131,121 @@
           {
             "source": "iTunes Store purchases",
             "country": "us",
-            "rank": 9,
+            "rank": 6,
             "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=11/json"
           },
           {
             "source": "iTunes Store purchases",
             "country": "gb",
-            "rank": 19,
+            "rank": 8,
             "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=11/json"
           }
         ],
-        "purchaseScore": 174,
+        "purchaseScore": 188,
         "streamScore": 0,
-        "score": 174
+        "score": 188
+      },
+      {
+        "artist": "A MELODY AGO",
+        "title": "A MELODY AGO",
+        "releaseDate": "2026-12-14",
+        "catalogId": "6845686204",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "se",
+            "rank": 2,
+            "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=11/json"
+          }
+        ],
+        "purchaseScore": 99,
+        "streamScore": 0,
+        "score": 99
+      },
+      {
+        "artist": "伊東たけし",
+        "title": "Sapé",
+        "releaseDate": "2026-12-23",
+        "catalogId": "6843912368",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "jp",
+            "rank": 2,
+            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=11/json"
+          }
+        ],
+        "purchaseScore": 99,
+        "streamScore": 0,
+        "score": 99
+      },
+      {
+        "artist": "Five Axis",
+        "title": "Five Axis",
+        "releaseDate": "2026-12-30",
+        "catalogId": "6850586655",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "jp",
+            "rank": 5,
+            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=11/json"
+          }
+        ],
+        "purchaseScore": 96,
+        "streamScore": 0,
+        "score": 96
+      },
+      {
+        "artist": "カシオペア",
+        "title": "SUNSHINE & MOONLIGHT",
+        "releaseDate": "2026-12-02",
+        "catalogId": "6836198616",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "jp",
+            "rank": 13,
+            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=11/json"
+          }
+        ],
+        "purchaseScore": 88,
+        "streamScore": 0,
+        "score": 88
+      },
+      {
+        "artist": "Art Blakey & The Jazz Messengers",
+        "title": "Blue Moon Over Paris - ORTF Recordings 1963-1968",
+        "releaseDate": "2026-12-04",
+        "catalogId": "6841154413",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "fr",
+            "rank": 22,
+            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=11/json"
+          }
+        ],
+        "purchaseScore": 79,
+        "streamScore": 0,
+        "score": 79
+      },
+      {
+        "artist": "Francois Popineau",
+        "title": "Better Late Than Never",
+        "releaseDate": "2026-12-29",
+        "catalogId": "6853698561",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "fr",
+            "rank": 24,
+            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=11/json"
+          }
+        ],
+        "purchaseScore": 77,
+        "streamScore": 0,
+        "score": 77
       },
       {
         "artist": "EMMA JAZZ",
@@ -2302,71 +2255,14 @@
         "signals": [
           {
             "source": "iTunes Store purchases",
-            "country": "ca",
-            "rank": 73,
-            "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=11/json"
-          },
-          {
-            "source": "iTunes Store purchases",
             "country": "nl",
-            "rank": 41,
+            "rank": 49,
             "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=11/json"
           }
         ],
-        "purchaseScore": 88,
+        "purchaseScore": 52,
         "streamScore": 0,
-        "score": 88
-      },
-      {
-        "artist": "Cafe Music BGM Channel",
-        "title": "New Year Jazz 2027",
-        "releaseDate": "2026-12-26",
-        "catalogId": "6844194275",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "gb",
-            "rank": 15,
-            "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=11/json"
-          }
-        ],
-        "purchaseScore": 86,
-        "streamScore": 0,
-        "score": 86
-      },
-      {
-        "artist": "Rayleigh",
-        "title": "Gimme the Power to Love",
-        "releaseDate": "2026-12-16",
-        "catalogId": "6829909056",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "jp",
-            "rank": 32,
-            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=11/json"
-          }
-        ],
-        "purchaseScore": 69,
-        "streamScore": 0,
-        "score": 69
-      },
-      {
-        "artist": "SHIBUUYA!",
-        "title": "BEAT'EM ALL",
-        "releaseDate": "2026-12-04",
-        "catalogId": "6836865729",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "fr",
-            "rank": 38,
-            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=11/json"
-          }
-        ],
-        "purchaseScore": 63,
-        "streamScore": 0,
-        "score": 63
+        "score": 52
       },
       {
         "artist": "Wolfgang Muthspiel",
@@ -2377,64 +2273,64 @@
           {
             "source": "iTunes Store purchases",
             "country": "nl",
-            "rank": 42,
+            "rank": 50,
             "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=11/json"
           }
         ],
-        "purchaseScore": 59,
+        "purchaseScore": 51,
         "streamScore": 0,
-        "score": 59
+        "score": 51
       },
       {
-        "artist": "Stan Getz",
-        "title": "The Sound in San Francisco (Live at Keystone Korner)",
-        "releaseDate": "2026-12-04",
-        "catalogId": "6819358650",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "au",
-            "rank": 79,
-            "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=11/json"
-          }
-        ],
-        "purchaseScore": 22,
-        "streamScore": 0,
-        "score": 22
-      },
-      {
-        "artist": "Dark Jazz Noir Ambient",
-        "title": "Dark Jazz Noir",
-        "releaseDate": "2026-12-23",
-        "catalogId": "6849982492",
+        "artist": "Timeless Hour",
+        "title": "a cozy espresso",
+        "releaseDate": "2026-12-17",
+        "catalogId": "6831584742",
         "signals": [
           {
             "source": "iTunes Store purchases",
             "country": "gb",
-            "rank": 86,
+            "rank": 52,
             "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=11/json"
           }
         ],
-        "purchaseScore": 15,
+        "purchaseScore": 49,
         "streamScore": 0,
-        "score": 15
+        "score": 49
       },
       {
-        "artist": "The Preacher Men & Efraïm Trujillo",
-        "title": "12",
+        "artist": "SHIBUUYA!",
+        "title": "BEAT'EM ALL",
         "releaseDate": "2026-12-04",
-        "catalogId": "6825016063",
+        "catalogId": "6836865729",
         "signals": [
           {
             "source": "iTunes Store purchases",
-            "country": "nl",
-            "rank": 98,
-            "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=11/json"
+            "country": "fr",
+            "rank": 64,
+            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=11/json"
           }
         ],
-        "purchaseScore": 3,
+        "purchaseScore": 37,
         "streamScore": 0,
-        "score": 3
+        "score": 37
+      },
+      {
+        "artist": "Cafe Music BGM Channel",
+        "title": "New Year Jazz 2027",
+        "releaseDate": "2026-12-26",
+        "catalogId": "6844194275",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "gb",
+            "rank": 66,
+            "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=11/json"
+          }
+        ],
+        "purchaseScore": 35,
+        "streamScore": 0,
+        "score": 35
       }
     ],
     "Metal": [
@@ -2446,43 +2342,43 @@
         "signals": [
           {
             "source": "iTunes Store purchases",
-            "country": "us",
-            "rank": 43,
-            "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=1153/json"
-          },
-          {
-            "source": "iTunes Store purchases",
             "country": "jp",
-            "rank": 8,
-            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=1153/json"
-          }
-        ],
-        "purchaseScore": 151,
-        "streamScore": 0,
-        "score": 151
-      },
-      {
-        "artist": "ASTERISM",
-        "title": "Kick Down the WWWall (Live in Tokyo 2026)",
-        "releaseDate": "2026-12-25",
-        "catalogId": "6842391802",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "jp",
-            "rank": 52,
+            "rank": 3,
             "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=1153/json"
           },
           {
             "source": "iTunes Store purchases",
             "country": "ca",
-            "rank": 48,
+            "rank": 47,
             "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=1153/json"
           }
         ],
-        "purchaseScore": 102,
+        "purchaseScore": 152,
         "streamScore": 0,
-        "score": 102
+        "score": 152
+      },
+      {
+        "artist": "Eleine",
+        "title": "The Water Taste Of Blood",
+        "releaseDate": "2026-12-04",
+        "catalogId": "6774806239",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "se",
+            "rank": 45,
+            "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=1153/json"
+          },
+          {
+            "source": "iTunes Store purchases",
+            "country": "de",
+            "rank": 10,
+            "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=1153/json"
+          }
+        ],
+        "purchaseScore": 147,
+        "streamScore": 0,
+        "score": 147
       },
       {
         "artist": "Nightwish",
@@ -2510,13 +2406,13 @@
           {
             "source": "iTunes Store purchases",
             "country": "no",
-            "rank": 3,
+            "rank": 5,
             "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=1153/json"
           }
         ],
-        "purchaseScore": 98,
+        "purchaseScore": 96,
         "streamScore": 0,
-        "score": 98
+        "score": 96
       },
       {
         "artist": "Manntra",
@@ -2527,8 +2423,25 @@
           {
             "source": "iTunes Store purchases",
             "country": "de",
-            "rank": 7,
+            "rank": 5,
             "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=1153/json"
+          }
+        ],
+        "purchaseScore": 96,
+        "streamScore": 0,
+        "score": 96
+      },
+      {
+        "artist": "Crossbreed",
+        "title": "Radiation Therapy",
+        "releaseDate": "2026-12-25",
+        "catalogId": "6852401881",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "fr",
+            "rank": 7,
+            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=1153/json"
           }
         ],
         "purchaseScore": 94,
@@ -2544,64 +2457,13 @@
           {
             "source": "iTunes Store purchases",
             "country": "au",
-            "rank": 11,
+            "rank": 20,
             "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=1153/json"
           }
         ],
-        "purchaseScore": 90,
+        "purchaseScore": 81,
         "streamScore": 0,
-        "score": 90
-      },
-      {
-        "artist": "Horn & Ash",
-        "title": "Brothers Forever",
-        "releaseDate": "2026-12-16",
-        "catalogId": "6848018668",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "de",
-            "rank": 15,
-            "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=1153/json"
-          }
-        ],
-        "purchaseScore": 86,
-        "streamScore": 0,
-        "score": 86
-      },
-      {
-        "artist": "BELTEZ",
-        "title": "Beltez",
-        "releaseDate": "2026-12-04",
-        "catalogId": "6788077490",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "de",
-            "rank": 17,
-            "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=1153/json"
-          }
-        ],
-        "purchaseScore": 84,
-        "streamScore": 0,
-        "score": 84
-      },
-      {
-        "artist": "Destroy Babylon",
-        "title": "Liberation Crusades",
-        "releaseDate": "2026-12-28",
-        "catalogId": "6853075614",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "au",
-            "rank": 17,
-            "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=1153/json"
-          }
-        ],
-        "purchaseScore": 84,
-        "streamScore": 0,
-        "score": 84
+        "score": 81
       },
       {
         "artist": "Abigor",
@@ -2612,13 +2474,13 @@
           {
             "source": "iTunes Store purchases",
             "country": "se",
-            "rank": 18,
+            "rank": 24,
             "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=1153/json"
           }
         ],
-        "purchaseScore": 83,
+        "purchaseScore": 77,
         "streamScore": 0,
-        "score": 83
+        "score": 77
       },
       {
         "artist": "FRACTIONS",
@@ -2629,30 +2491,13 @@
           {
             "source": "iTunes Store purchases",
             "country": "au",
-            "rank": 18,
+            "rank": 26,
             "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=1153/json"
           }
         ],
-        "purchaseScore": 83,
+        "purchaseScore": 75,
         "streamScore": 0,
-        "score": 83
-      },
-      {
-        "artist": "Dead Reckoning",
-        "title": "False Colors",
-        "releaseDate": "2026-12-22",
-        "catalogId": "6834395803",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "gb",
-            "rank": 20,
-            "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=1153/json"
-          }
-        ],
-        "purchaseScore": 81,
-        "streamScore": 0,
-        "score": 81
+        "score": 75
       },
       {
         "artist": "SikTh",
@@ -2663,13 +2508,30 @@
           {
             "source": "iTunes Store purchases",
             "country": "nl",
-            "rank": 23,
+            "rank": 26,
             "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=1153/json"
           }
         ],
-        "purchaseScore": 78,
+        "purchaseScore": 75,
         "streamScore": 0,
-        "score": 78
+        "score": 75
+      },
+      {
+        "artist": "Alcest",
+        "title": "Live at Hellfest 2022",
+        "releaseDate": "2026-12-04",
+        "catalogId": "6808147024",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "us",
+            "rank": 38,
+            "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=1153/json"
+          }
+        ],
+        "purchaseScore": 63,
+        "streamScore": 0,
+        "score": 63
       },
       {
         "artist": "Axel Frosten",
@@ -2680,30 +2542,47 @@
           {
             "source": "iTunes Store purchases",
             "country": "fr",
-            "rank": 32,
+            "rank": 39,
             "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=1153/json"
           }
         ],
-        "purchaseScore": 69,
+        "purchaseScore": 62,
         "streamScore": 0,
-        "score": 69
+        "score": 62
       },
       {
-        "artist": "Eleine",
-        "title": "The Water Taste Of Blood",
-        "releaseDate": "2026-12-04",
-        "catalogId": "6774806239",
+        "artist": "Mouthful of Grief",
+        "title": "Violent Haunt",
+        "releaseDate": "2026-12-11",
+        "catalogId": "6845404089",
         "signals": [
           {
             "source": "iTunes Store purchases",
-            "country": "se",
-            "rank": 35,
-            "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=1153/json"
+            "country": "ca",
+            "rank": 52,
+            "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=1153/json"
           }
         ],
-        "purchaseScore": 66,
+        "purchaseScore": 49,
         "streamScore": 0,
-        "score": 66
+        "score": 49
+      },
+      {
+        "artist": "Dynasty Fallen",
+        "title": "Carols",
+        "releaseDate": "2026-12-10",
+        "catalogId": "6842631283",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "de",
+            "rank": 60,
+            "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=1153/json"
+          }
+        ],
+        "purchaseScore": 41,
+        "streamScore": 0,
+        "score": 41
       }
     ],
     "Elektronisk": [
@@ -2728,13 +2607,13 @@
           {
             "source": "iTunes Store purchases",
             "country": "gb",
-            "rank": 10,
+            "rank": 3,
             "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=7/json"
           },
           {
             "source": "Apple Music v2",
             "country": "no",
-            "rank": 22,
+            "rank": 21,
             "url": "https://rss.marketingtools.apple.com/api/v2/no/music/most-played/100/albums.json"
           },
           {
@@ -2746,13 +2625,13 @@
           {
             "source": "iTunes Store purchases",
             "country": "se",
-            "rank": 13,
+            "rank": 16,
             "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=7/json"
           },
           {
             "source": "Apple Music v2",
             "country": "de",
-            "rank": 24,
+            "rank": 23,
             "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
           },
           {
@@ -2764,7 +2643,7 @@
           {
             "source": "Apple Music v2",
             "country": "fr",
-            "rank": 30,
+            "rank": 31,
             "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
           },
           {
@@ -2774,33 +2653,50 @@
             "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=7/json"
           },
           {
-            "source": "iTunes Store purchases",
-            "country": "au",
-            "rank": 2,
-            "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=7/json"
-          },
-          {
             "source": "Apple Music v2",
             "country": "ca",
-            "rank": 85,
+            "rank": 80,
             "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "nl",
-            "rank": 25,
+            "rank": 26,
             "url": "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/albums.json"
           },
           {
             "source": "iTunes Store purchases",
             "country": "nl",
-            "rank": 42,
+            "rank": 57,
             "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=7/json"
           }
         ],
-        "purchaseScore": 637,
-        "streamScore": 448,
-        "score": 1085
+        "purchaseScore": 527,
+        "streamScore": 453,
+        "score": 980
+      },
+      {
+        "artist": "Justice",
+        "title": "Grand Theft Auto VI: Original Score (iTunes Exclusive)",
+        "releaseDate": "2026-12-11",
+        "catalogId": "6845806829",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "au",
+            "rank": 1,
+            "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=7/json"
+          },
+          {
+            "source": "iTunes Store purchases",
+            "country": "ca",
+            "rank": 1,
+            "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=7/json"
+          }
+        ],
+        "purchaseScore": 200,
+        "streamScore": 0,
+        "score": 200
       },
       {
         "artist": "Timecop1983",
@@ -2811,30 +2707,48 @@
           {
             "source": "iTunes Store purchases",
             "country": "us",
-            "rank": 2,
+            "rank": 8,
             "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=7/json"
-          }
-        ],
-        "purchaseScore": 99,
-        "streamScore": 0,
-        "score": 99
-      },
-      {
-        "artist": "Justice",
-        "title": "Grand Theft Auto VI: Original Score (iTunes Exclusive)",
-        "releaseDate": "2026-12-11",
-        "catalogId": "6845806829",
-        "signals": [
+          },
           {
             "source": "iTunes Store purchases",
             "country": "ca",
-            "rank": 2,
+            "rank": 34,
             "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=7/json"
           }
         ],
-        "purchaseScore": 99,
+        "purchaseScore": 160,
         "streamScore": 0,
-        "score": 99
+        "score": 160
+      },
+      {
+        "artist": "Neuroticfish",
+        "title": "Disorder",
+        "releaseDate": "2026-12-18",
+        "catalogId": "6830235128",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "us",
+            "rank": 74,
+            "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=7/json"
+          },
+          {
+            "source": "iTunes Store purchases",
+            "country": "se",
+            "rank": 54,
+            "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=7/json"
+          },
+          {
+            "source": "iTunes Store purchases",
+            "country": "ca",
+            "rank": 31,
+            "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=7/json"
+          }
+        ],
+        "purchaseScore": 144,
+        "streamScore": 0,
+        "score": 144
       },
       {
         "artist": "ジャスティス",
@@ -2845,30 +2759,13 @@
           {
             "source": "iTunes Store purchases",
             "country": "jp",
-            "rank": 7,
+            "rank": 1,
             "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=7/json"
           }
         ],
-        "purchaseScore": 94,
+        "purchaseScore": 100,
         "streamScore": 0,
-        "score": 94
-      },
-      {
-        "artist": "Vibe Your Reality",
-        "title": "collective MANIFESTING",
-        "releaseDate": "2026-12-22",
-        "catalogId": "6844280918",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "de",
-            "rank": 8,
-            "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
-          }
-        ],
-        "purchaseScore": 93,
-        "streamScore": 0,
-        "score": 93
+        "score": 100
       },
       {
         "artist": "ANIX",
@@ -2879,13 +2776,13 @@
           {
             "source": "iTunes Store purchases",
             "country": "jp",
-            "rank": 8,
+            "rank": 4,
             "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=7/json"
           }
         ],
-        "purchaseScore": 93,
+        "purchaseScore": 97,
         "streamScore": 0,
-        "score": 93
+        "score": 97
       },
       {
         "artist": "Otto",
@@ -2896,48 +2793,25 @@
           {
             "source": "iTunes Store purchases",
             "country": "jp",
-            "rank": 9,
+            "rank": 5,
             "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=7/json"
           }
         ],
-        "purchaseScore": 92,
+        "purchaseScore": 96,
         "streamScore": 0,
-        "score": 92
+        "score": 96
       },
       {
-        "artist": "ネオノスタルジカ - NeoNostalgica -",
-        "title": "Black Trigger",
-        "releaseDate": "2026-12-19",
-        "catalogId": "6842003408",
+        "artist": "TOXIC DIVA MIX",
+        "title": "Tales of Tails",
+        "releaseDate": "2026-12-23",
+        "catalogId": "6850503714",
         "signals": [
           {
             "source": "iTunes Store purchases",
             "country": "jp",
-            "rank": 12,
+            "rank": 15,
             "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=7/json"
-          }
-        ],
-        "purchaseScore": 89,
-        "streamScore": 0,
-        "score": 89
-      },
-      {
-        "artist": "Apparat",
-        "title": "AHOM live",
-        "releaseDate": "2026-12-15",
-        "catalogId": "6842412132",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "fr",
-            "rank": 76,
-            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=7/json"
-          },
-          {
-            "source": "iTunes Store purchases",
-            "country": "ca",
-            "rank": 40,
-            "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=7/json"
           }
         ],
         "purchaseScore": 86,
@@ -2945,38 +2819,44 @@
         "score": 86
       },
       {
-        "artist": "Aoide & 初音ミク",
-        "title": "U (:1.0)",
-        "releaseDate": "2026-12-14",
-        "catalogId": "6844088646",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "jp",
-            "rank": 19,
-            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=7/json"
-          }
-        ],
-        "purchaseScore": 82,
-        "streamScore": 0,
-        "score": 82
-      },
-      {
-        "artist": "Gautam Dev",
-        "title": "Still Here",
-        "releaseDate": "2026-12-18",
-        "catalogId": "6847536491",
+        "artist": "Nils Frahm",
+        "title": "Room for the Elephant",
+        "releaseDate": "2026-12-08",
+        "catalogId": "6833570173",
         "signals": [
           {
             "source": "iTunes Store purchases",
             "country": "us",
-            "rank": 20,
+            "rank": 17,
             "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=7/json"
           }
         ],
-        "purchaseScore": 81,
+        "purchaseScore": 84,
         "streamScore": 0,
-        "score": 81
+        "score": 84
+      },
+      {
+        "artist": "French 79",
+        "title": "Close To The Giants",
+        "releaseDate": "2026-12-04",
+        "catalogId": "1891319629",
+        "signals": [
+          {
+            "source": "iTunes Store purchases",
+            "country": "us",
+            "rank": 42,
+            "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=7/json"
+          },
+          {
+            "source": "iTunes Store purchases",
+            "country": "fr",
+            "rank": 84,
+            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=7/json"
+          }
+        ],
+        "purchaseScore": 76,
+        "streamScore": 0,
+        "score": 76
       },
       {
         "artist": "Zen Zoo & Sleep Science Studio",
@@ -2987,64 +2867,30 @@
           {
             "source": "iTunes Store purchases",
             "country": "se",
-            "rank": 23,
+            "rank": 26,
             "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=7/json"
           }
         ],
-        "purchaseScore": 78,
+        "purchaseScore": 75,
         "streamScore": 0,
-        "score": 78
+        "score": 75
       },
       {
-        "artist": "Yi Li Ren Jian",
-        "title": "名可名",
-        "releaseDate": "2026-12-21",
-        "catalogId": "6847260969",
+        "artist": "Boxplot",
+        "title": "In Need of Urgent Care",
+        "releaseDate": "2026-12-04",
+        "catalogId": "6808286578",
         "signals": [
           {
             "source": "iTunes Store purchases",
-            "country": "au",
-            "rank": 27,
-            "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=7/json"
+            "country": "ca",
+            "rank": 40,
+            "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=7/json"
           }
         ],
-        "purchaseScore": 74,
+        "purchaseScore": 61,
         "streamScore": 0,
-        "score": 74
-      },
-      {
-        "artist": "Yi Li Ren Jian",
-        "title": "道可道",
-        "releaseDate": "2026-12-21",
-        "catalogId": "6845839285",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "au",
-            "rank": 29,
-            "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=7/json"
-          }
-        ],
-        "purchaseScore": 72,
-        "streamScore": 0,
-        "score": 72
-      },
-      {
-        "artist": "Neuroticfish",
-        "title": "Disorder",
-        "releaseDate": "2026-12-18",
-        "catalogId": "6830235128",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "se",
-            "rank": 31,
-            "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=7/json"
-          }
-        ],
-        "purchaseScore": 70,
-        "streamScore": 0,
-        "score": 70
+        "score": 61
       },
       {
         "artist": "Zarel",
@@ -3055,13 +2901,13 @@
           {
             "source": "iTunes Store purchases",
             "country": "nl",
-            "rank": 33,
+            "rank": 48,
             "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=7/json"
           }
         ],
-        "purchaseScore": 68,
+        "purchaseScore": 53,
         "streamScore": 0,
-        "score": 68
+        "score": 53
       },
       {
         "artist": "AstroCycle",
@@ -3072,47 +2918,47 @@
           {
             "source": "iTunes Store purchases",
             "country": "nl",
-            "rank": 34,
+            "rank": 49,
             "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=7/json"
           }
         ],
-        "purchaseScore": 67,
+        "purchaseScore": 52,
         "streamScore": 0,
-        "score": 67
+        "score": 52
       },
       {
-        "artist": "Miracle Tones",
-        "title": "741 Hz Cortisol Detox",
-        "releaseDate": "2026-12-18",
-        "catalogId": "6842869622",
+        "artist": "Yi Li Ren Jian",
+        "title": "名可名",
+        "releaseDate": "2026-12-21",
+        "catalogId": "6847260969",
         "signals": [
           {
             "source": "iTunes Store purchases",
-            "country": "ca",
-            "rank": 39,
-            "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=7/json"
+            "country": "au",
+            "rank": 52,
+            "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=7/json"
           }
         ],
-        "purchaseScore": 62,
+        "purchaseScore": 49,
         "streamScore": 0,
-        "score": 62
+        "score": 49
       },
       {
-        "artist": "Hertz",
-        "title": "2026",
-        "releaseDate": "2026-12-18",
-        "catalogId": "6833036152",
+        "artist": "Yi Li Ren Jian",
+        "title": "道可道",
+        "releaseDate": "2026-12-21",
+        "catalogId": "6845839285",
         "signals": [
           {
             "source": "iTunes Store purchases",
-            "country": "jp",
-            "rank": 44,
-            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=7/json"
+            "country": "au",
+            "rank": 54,
+            "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=7/json"
           }
         ],
-        "purchaseScore": 57,
+        "purchaseScore": 47,
         "streamScore": 0,
-        "score": 57
+        "score": 47
       },
       {
         "artist": "Alesso",
@@ -3123,70 +2969,36 @@
           {
             "source": "Apple Music v2",
             "country": "se",
-            "rank": 53,
+            "rank": 84,
             "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
           },
           {
             "source": "Apple Music v2",
             "country": "ca",
-            "rank": 97,
+            "rank": 81,
             "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/albums.json"
           }
         ],
         "purchaseScore": 0,
-        "streamScore": 52,
-        "score": 52
+        "streamScore": 37,
+        "score": 37
       },
       {
-        "artist": "French 79",
-        "title": "Close To The Giants",
-        "releaseDate": "2026-12-04",
-        "catalogId": "1891319629",
+        "artist": "Anne",
+        "title": "The Memory That Never Existed",
+        "releaseDate": "2026-12-11",
+        "catalogId": "6836725941",
         "signals": [
           {
             "source": "iTunes Store purchases",
-            "country": "fr",
-            "rank": 55,
-            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=7/json"
+            "country": "de",
+            "rank": 69,
+            "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
           }
         ],
-        "purchaseScore": 46,
+        "purchaseScore": 32,
         "streamScore": 0,
-        "score": 46
-      },
-      {
-        "artist": "Max Coveri",
-        "title": "Running In The 90s - Remixes",
-        "releaseDate": "2026-12-16",
-        "catalogId": "6844759486",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "au",
-            "rank": 55,
-            "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=7/json"
-          }
-        ],
-        "purchaseScore": 46,
-        "streamScore": 0,
-        "score": 46
-      },
-      {
-        "artist": "Various Artists",
-        "title": "30 Years of Freerange",
-        "releaseDate": "2026-12-16",
-        "catalogId": "6844680497",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "gb",
-            "rank": 59,
-            "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=7/json"
-          }
-        ],
-        "purchaseScore": 42,
-        "streamScore": 0,
-        "score": 42
+        "score": 32
       },
       {
         "artist": "GoldFish",
@@ -3197,127 +3009,8 @@
           {
             "source": "iTunes Store purchases",
             "country": "nl",
-            "rank": 60,
-            "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=7/json"
-          }
-        ],
-        "purchaseScore": 41,
-        "streamScore": 0,
-        "score": 41
-      },
-      {
-        "artist": "ChillCafé",
-        "title": "SMOOTH CHILL LOUNGE | RELAXING MUSIC",
-        "releaseDate": "2026-12-25",
-        "catalogId": "6847596351",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "us",
-            "rank": 63,
-            "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=7/json"
-          }
-        ],
-        "purchaseScore": 38,
-        "streamScore": 0,
-        "score": 38
-      },
-      {
-        "artist": "Windows 96",
-        "title": "A.M.",
-        "releaseDate": "2026-12-18",
-        "catalogId": "6838558695",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "de",
-            "rank": 69,
-            "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
-          }
-        ],
-        "purchaseScore": 32,
-        "streamScore": 0,
-        "score": 32
-      },
-      {
-        "artist": "Various Artists",
-        "title": "2026 Disco House: the ultimate collection",
-        "releaseDate": "2026-12-25",
-        "catalogId": "6835684991",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "ca",
-            "rank": 69,
-            "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=7/json"
-          }
-        ],
-        "purchaseScore": 32,
-        "streamScore": 0,
-        "score": 32
-      },
-      {
-        "artist": "Technical Itch",
-        "title": "DF2",
-        "releaseDate": "2026-12-18",
-        "catalogId": "6836242803",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "de",
-            "rank": 70,
-            "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
-          }
-        ],
-        "purchaseScore": 31,
-        "streamScore": 0,
-        "score": 31
-      },
-      {
-        "artist": "808 Dot Pop",
-        "title": "Maximalism",
-        "releaseDate": "2026-11-30",
-        "catalogId": "6822503193",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "de",
-            "rank": 73,
-            "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
-          }
-        ],
-        "purchaseScore": 28,
-        "streamScore": 0,
-        "score": 28
-      },
-      {
-        "artist": "808 Dot Pop",
-        "title": "Minimalism",
-        "releaseDate": "2026-11-30",
-        "catalogId": "6822502646",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "de",
-            "rank": 74,
-            "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
-          }
-        ],
-        "purchaseScore": 27,
-        "streamScore": 0,
-        "score": 27
-      },
-      {
-        "artist": "いつきとみの吉",
-        "title": "UNDEFEATED",
-        "releaseDate": "2026-12-12",
-        "catalogId": "6832960775",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "jp",
             "rank": 75,
-            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=7/json"
+            "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=7/json"
           }
         ],
         "purchaseScore": 26,
@@ -3325,50 +3018,50 @@
         "score": 26
       },
       {
-        "artist": "Verschiedene Interpret:innen",
-        "title": "15 Years Of Flexout Audio",
-        "releaseDate": "2026-12-25",
-        "catalogId": "6815161604",
+        "artist": "zakè",
+        "title": "Rest Unto the Faint",
+        "releaseDate": "2026-12-24",
+        "catalogId": "6847456101",
         "signals": [
           {
             "source": "iTunes Store purchases",
-            "country": "de",
-            "rank": 76,
-            "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
+            "country": "us",
+            "rank": 77,
+            "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=7/json"
           }
         ],
-        "purchaseScore": 25,
+        "purchaseScore": 24,
         "streamScore": 0,
-        "score": 25
+        "score": 24
       },
       {
-        "artist": "Louf",
-        "title": "Lifelong",
-        "releaseDate": "2026-12-11",
-        "catalogId": "6803108823",
+        "artist": "Miracle Tones",
+        "title": "741 Hz Cortisol Detox",
+        "releaseDate": "2026-12-18",
+        "catalogId": "6842869622",
         "signals": [
           {
             "source": "iTunes Store purchases",
-            "country": "jp",
-            "rank": 76,
-            "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=7/json"
+            "country": "ca",
+            "rank": 78,
+            "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=7/json"
           }
         ],
-        "purchaseScore": 25,
+        "purchaseScore": 23,
         "streamScore": 0,
-        "score": 25
+        "score": 23
       },
       {
-        "artist": "Cassius",
-        "title": "DJ TOOL VOL 2",
-        "releaseDate": "2026-12-11",
-        "catalogId": "6829779645",
+        "artist": "Apparat",
+        "title": "AHOM Live",
+        "releaseDate": "2026-12-15",
+        "catalogId": "6842220029",
         "signals": [
           {
             "source": "iTunes Store purchases",
-            "country": "au",
+            "country": "ca",
             "rank": 79,
-            "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=7/json"
+            "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=7/json"
           }
         ],
         "purchaseScore": 22,
@@ -3376,16 +3069,16 @@
         "score": 22
       },
       {
-        "artist": "Bastelbande",
-        "title": "Seconds",
-        "releaseDate": "2026-12-11",
-        "catalogId": "6822705260",
+        "artist": "Max Coveri",
+        "title": "Running In The 90s - Remixes",
+        "releaseDate": "2026-12-16",
+        "catalogId": "6844759486",
         "signals": [
           {
             "source": "iTunes Store purchases",
-            "country": "fr",
+            "country": "au",
             "rank": 80,
-            "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=7/json"
+            "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=7/json"
           }
         ],
         "purchaseScore": 21,
@@ -3393,55 +3086,21 @@
         "score": 21
       },
       {
-        "artist": "Various Artists",
-        "title": "Initial Dave (Eurobeat Series, Vol.10)",
-        "releaseDate": "2026-12-24",
-        "catalogId": "6835961400",
+        "artist": "Mi7s3 & NEXTLIGHT",
+        "title": "#luvfloor",
+        "releaseDate": "2026-12-16",
+        "catalogId": "6839015117",
         "signals": [
           {
             "source": "iTunes Store purchases",
             "country": "jp",
-            "rank": 84,
+            "rank": 82,
             "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=7/json"
           }
         ],
-        "purchaseScore": 17,
+        "purchaseScore": 19,
         "streamScore": 0,
-        "score": 17
-      },
-      {
-        "artist": "Nils Frahm",
-        "title": "Room for the Elephant",
-        "releaseDate": "2026-12-08",
-        "catalogId": "6833570173",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "de",
-            "rank": 87,
-            "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
-          }
-        ],
-        "purchaseScore": 14,
-        "streamScore": 0,
-        "score": 14
-      },
-      {
-        "artist": "Verschiedene Interpret:innen",
-        "title": "2026 Disco House: the ultimate collection",
-        "releaseDate": "2026-12-25",
-        "catalogId": "6835684991",
-        "signals": [
-          {
-            "source": "iTunes Store purchases",
-            "country": "de",
-            "rank": 89,
-            "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
-          }
-        ],
-        "purchaseScore": 12,
-        "streamScore": 0,
-        "score": 12
+        "score": 19
       }
     ]
   }
