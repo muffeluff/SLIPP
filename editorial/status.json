@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-29T13:28:13.259506+00:00",
-  "total": 5820,
-  "candidates": 35,
+  "updated": "2026-12-30T12:46:09.704649+00:00",
+  "total": 5968,
+  "candidates": 30,
   "sources": [
     {
       "id": "pitchfork.com",
@@ -25,8 +25,8 @@
     },
     {
       "id": "brooklynvegan.com",
-      "count": 0,
-      "status": "HTTPSConnectionPool(host='brooklynvegan.com', port=443): Read timed out. (read timeout=20)"
+      "count": 30,
+      "status": "ok"
     },
     {
       "id": "thelineofbestfit.com",
@@ -315,8 +315,8 @@
     },
     {
       "id": "ratingsgamemusic.com",
-      "count": 0,
-      "status": "403 Client Error: Forbidden for url: https://ratingsgamemusic.com/feed/"
+      "count": 10,
+      "status": "ok"
     },
     {
       "id": "spillmagazine.com",
