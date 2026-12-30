@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T13:28:56.302006+00:00",
+  "updated": "2026-12-30T12:46:36.961565+00:00",
   "method": "Exact iTunes match; only individual verified review links are approved",
   "releases": [
     {
@@ -44,31 +44,6 @@
           "title": "Album Review – Cory Kosel’s “Dispatch From The Edge of Town”",
           "url": "https://savingcountrymusic.com/album-review-cory-kosels-dispatch-from-the-edge-of-town/",
           "published": "2026-12-24T15:59:08+00:00",
-          "kind": "review",
-          "verified": true,
-          "verification": "editorial-feed-match"
-        }
-      ],
-      "editorialVerification": "verified",
-      "independentSourceCount": 1
-    },
-    {
-      "artist": "AnomiC",
-      "title": "The Spider's Code",
-      "releaseDate": "2026-12-04",
-      "genre": "Rock",
-      "format": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/a5/35/36a5358f-f80c-f911-ec9e-820fb8941679/4266660000316_cover.jpg/100x100bb.jpg",
-      "catalogUrl": "https://music.apple.com/us/album/the-spiders-code/6841200271?uo=4",
-      "catalogId": 6841200271,
-      "articles": [
-        {
-          "source": "Metal Underground Webzine Austria",
-          "sourceId": "metalunderground.at",
-          "sourceType": "editorial",
-          "title": "ANOMIC – The Spider’s Code",
-          "url": "https://www.metalunderground.at/cd-berichte/anomic-the-spiders-code",
-          "published": "2026-12-23T10:02:26+00:00",
           "kind": "review",
           "verified": true,
           "verification": "editorial-feed-match"
