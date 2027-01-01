@@ -1,133 +1,69 @@
 {
-  "date": "2026-12-25",
+  "date": "2027-01-01",
   "sections": [
     {
       "source": "SLIPP",
       "title": "Indie · Ukens album",
-      "date": "2026-12-25",
-      "items": [
-        [
-          "Gyoson",
-          "MOTHERTOWN",
-          "オルタナティブ",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/11/c6/fe11c636-d287-abea-2525-66f738d5bd7d/4550797230181_cover.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-19",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "jp",
-                "rank": 8,
-                "size": 100,
-                "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=20/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/jp/album/mothertown/6842346808?uo=4",
-            "catalogId": "6842346808",
-            "ranking": {
-              "iTunes": 13.392
-            },
-            "score": 13.392,
-            "editorialSources": []
-          }
-        ],
-        [
-          "Modele",
-          "Divine Surrender",
-          "Alternative",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/ea/0f/d5ea0faa-1ce7-8c12-aaad-c903395846fc/artwork.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-23",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "no",
-                "rank": 22,
-                "size": 100,
-                "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=20/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/no/album/divine-surrender/6849593695?uo=4",
-            "catalogId": "6849593695",
-            "ranking": {
-              "iTunes": 11.376
-            },
-            "score": 11.376,
-            "editorialSources": []
-          }
-        ]
-      ]
+      "date": "2027-01-01",
+      "items": []
     },
     {
       "source": "SLIPP",
       "title": "R&B · Ukens album",
-      "date": "2026-12-25",
+      "date": "2027-01-01",
       "items": [
         [
-          "Sault",
-          "UNTITLED (Courage)",
-          "R&B/Soul",
+          "Joe Kay",
+          "NYE 2027: Soulection (DJ Mix)",
+          "Dance",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/d5/b8/8cd5b811-b2c8-f4e0-37b6-06f703e712ef/859760149937_cover.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/0f/51/130f5148-5708-d261-7d31-057eea8d2033/1a618b1e-6ed4-46ec-b9dc-4c280cc656d2.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-22",
+            "releaseDate": "2026-12-31",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
-                "source": "iTunes Store purchases",
-                "country": "us",
-                "rank": 1,
-                "size": 100,
-                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=15/json"
-              },
-              {
                 "source": "Apple Music v2",
                 "country": "gb",
-                "rank": 90,
+                "rank": 62,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/albums.json"
               },
               {
-                "source": "iTunes Store purchases",
-                "country": "gb",
-                "rank": 13,
-                "size": 100,
-                "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=15/json"
-              },
-              {
                 "source": "Apple Music v2",
                 "country": "no",
-                "rank": 77,
+                "rank": 18,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/no/music/most-played/100/albums.json"
               },
               {
                 "source": "Apple Music v2",
                 "country": "se",
-                "rank": 27,
+                "rank": 9,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
               },
               {
-                "source": "iTunes Store purchases",
+                "source": "Apple Music v2",
                 "country": "de",
-                "rank": 73,
+                "rank": 9,
                 "size": 100,
-                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=15/json"
+                "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
               },
               {
-                "source": "iTunes Store purchases",
-                "country": "au",
-                "rank": 39,
+                "source": "Apple Music v2",
+                "country": "fr",
+                "rank": 65,
                 "size": 100,
-                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=15/json"
+                "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
+              },
+              {
+                "source": "Apple Music v2",
+                "country": "au",
+                "rank": 14,
+                "size": 100,
+                "url": "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/100/albums.json"
               },
               {
                 "source": "Apple Music v2",
@@ -135,33 +71,95 @@
                 "rank": 24,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/albums.json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/gb/album/nye-2027-soulection-dj-mix/6845787214?uo=4",
+            "catalogId": "6845787214",
+            "ranking": {
+              "Apple Music": 22.4925
+            },
+            "score": 22.4925,
+            "editorialSources": []
+          }
+        ],
+        [
+          "Vulfmon",
+          "Dott",
+          "R&B/Soul",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/34/7c/66347c21-4be0-ae2b-59a1-8f5633b943c1/artwork.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-31",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "us",
+                "rank": 5,
+                "size": 100,
+                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=15/json"
               },
               {
                 "source": "iTunes Store purchases",
-                "country": "nl",
-                "rank": 9,
+                "country": "fr",
+                "rank": 29,
                 "size": 100,
-                "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=15/json"
+                "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=15/json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "jp",
+                "rank": 3,
+                "size": 100,
+                "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=15/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/us/album/untitled-courage/6849282205?uo=4",
-            "catalogId": "6849282205",
+            "catalogUrl": "https://music.apple.com/us/album/dott/6846958091?uo=4",
+            "catalogId": "6846958091",
             "ranking": {
-              "iTunes": 18.18,
-              "Apple Music": 15.7675
+              "iTunes": 16.464
             },
-            "score": 33.9475,
+            "score": 16.464,
+            "editorialSources": []
+          }
+        ],
+        [
+          "BOOMSLICK",
+          "Vintage Minimal Soul Funk, Vol. 4",
+          "R&B/Soul",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/87/0e/cd870e5c-7ae6-5279-c106-8c4f5f45346f/artwork.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-30",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "fr",
+                "rank": 53,
+                "size": 100,
+                "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=15/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/fr/album/vintage-minimal-soul-funk-vol-4/6854155164?uo=4",
+            "catalogId": "6854155164",
+            "ranking": {
+              "iTunes": 6.912
+            },
+            "score": 6.912,
             "editorialSources": []
           }
         ],
         [
           "東京不良倶楽部",
-          "艶女と俺たちのメロディー",
+          "Lovers",
           "R&B／ソウル",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/8e/d6/118ed6fb-b7d6-84ad-4903-dc17b4e5a48a/artwork.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2b/fe/5f/2bfe5f78-d4f0-5e68-3c29-c11ee13d723f/artwork.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-24",
+            "releaseDate": "2026-12-31",
             "label": "Populært nå",
             "articles": [],
             "signals": [
@@ -173,8 +171,8 @@
                 "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=15/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/jp/album/%E8%89%B6%E5%A5%B3%E3%81%A8%E4%BF%BA%E3%81%9F%E3%81%A1%E3%81%AE%E3%83%A1%E3%83%AD%E3%83%87%E3%82%A3%E3%83%BC/6843807802?uo=4",
-            "catalogId": "6843807802",
+            "catalogUrl": "https://music.apple.com/jp/album/lovers/6843790222?uo=4",
+            "catalogId": "6843790222",
             "ranking": {
               "iTunes": 5.328
             },
@@ -187,69 +185,61 @@
     {
       "source": "SLIPP",
       "title": "Rock · Ukens album",
-      "date": "2026-12-25",
+      "date": "2027-01-01",
       "items": [
         [
-          "MAN WITH A MISSION",
-          "THE CIRCUS",
+          "Hotaru",
+          "WOLF",
           "ロック",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/b1/d5/41b1d5a1-4f74-01ce-2c8a-a27582f5c627/4547366872552.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/e8/ac/f5e8ac53-6fc1-f227-6e84-3a7ae7e85337/artwork.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-23",
+            "releaseDate": "2026-12-29",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
-                "source": "Apple Music v2",
-                "country": "jp",
-                "rank": 8,
-                "size": 100,
-                "url": "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/albums.json"
-              },
-              {
                 "source": "iTunes Store purchases",
                 "country": "jp",
-                "rank": 1,
+                "rank": 43,
                 "size": 100,
                 "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=21/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/jp/album/the-circus/6841952164?uo=4",
-            "catalogId": "6841952164",
+            "catalogUrl": "https://music.apple.com/jp/album/wolf/6842972755?uo=4",
+            "catalogId": "6842972755",
             "ranking": {
-              "Apple Music": 16.74,
-              "iTunes": 14.4
+              "iTunes": 8.352
             },
-            "score": 31.14,
+            "score": 8.352,
             "editorialSources": []
           }
         ],
         [
-          "Rosa Betonggris",
-          "Angel in Black",
+          "Stairwell",
+          "In Algorithm We Trust",
           "Rock",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/b2/f9/53b2f92b-377e-cdf6-f397-aa5379b1e1f3/059442651097.png/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/4a/04/b64a042c-2f65-d2ff-2861-d7c6b599080b/713400055524.png/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-22",
+            "releaseDate": "2026-12-31",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
-                "source": "Apple Music v2",
-                "country": "se",
-                "rank": 54,
+                "source": "iTunes Store purchases",
+                "country": "ca",
+                "rank": 74,
                 "size": 100,
-                "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
+                "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=21/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/se/album/angel-in-black/6850808188?uo=4",
-            "catalogId": "6850808188",
+            "catalogUrl": "https://music.apple.com/ca/album/in-algorithm-we-trust/6843116598?uo=4",
+            "catalogId": "6843116598",
             "ranking": {
-              "Apple Music": 8.46
+              "iTunes": 3.888
             },
-            "score": 8.46,
+            "score": 3.888,
             "editorialSources": []
           }
         ]
@@ -258,33 +248,61 @@
     {
       "source": "SLIPP",
       "title": "Country · Ukens album",
-      "date": "2026-12-25",
+      "date": "2027-01-01",
       "items": [
         [
-          "Late Night Blues",
-          "Dust, Blues & Memories",
+          "Crazy Wally",
+          "All Roads Lead to Him",
           "Country",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/cc/b4/00ccb471-ba26-bd1c-81a6-a78e3ddfc389/artwork.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/e9/68/c6e96881-9d6a-b45d-80a8-5f3903d871fd/859760628470_cover.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-22",
+            "releaseDate": "2026-12-26",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
-                "country": "fr",
-                "rank": 22,
+                "country": "au",
+                "rank": 9,
                 "size": 100,
-                "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=6/json"
+                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=6/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/fr/album/dust-blues-memories/6851120770?uo=4",
-            "catalogId": "6851120770",
+            "catalogUrl": "https://music.apple.com/au/album/all-roads-lead-to-him/6851541503?uo=4",
+            "catalogId": "6851541503",
             "ranking": {
-              "iTunes": 11.376
+              "iTunes": 13.248
             },
-            "score": 11.376,
+            "score": 13.248,
+            "editorialSources": []
+          }
+        ],
+        [
+          "Jessda",
+          "All My Tomorrows Lost You",
+          "Country",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/19/36/9019367c-b6d1-deb1-234b-d2ea65d17116/859752429641_cover.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-27",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "gb",
+                "rank": 76,
+                "size": 100,
+                "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=6/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/gb/album/all-my-tomorrows-lost-you/6841177713?uo=4",
+            "catalogId": "6841177713",
+            "ranking": {
+              "iTunes": 3.6
+            },
+            "score": 3.6,
             "editorialSources": []
           }
         ]
@@ -293,226 +311,113 @@
     {
       "source": "SLIPP",
       "title": "Pop · Ukens album",
-      "date": "2026-12-25",
+      "date": "2027-01-01",
       "items": [
         [
-          "BABYMONSTER",
-          "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-          "K-pop",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/43/69/174369ea-d7c4-8b2f-4ee3-7e66249c110c/4547366872576.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-23",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "fr",
-                "rank": 75,
-                "size": 100,
-                "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=14/json"
-              },
-              {
-                "source": "Apple Music v2",
-                "country": "jp",
-                "rank": 13,
-                "size": 100,
-                "url": "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/albums.json"
-              },
-              {
-                "source": "iTunes Store purchases",
-                "country": "jp",
-                "rank": 4,
-                "size": 100,
-                "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=14/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/fr/album/2026-27-babymonster-world-tour-%EC%B6%A4-choom-in-japan/6844440117?uo=4",
-            "catalogId": "6844440117",
-            "ranking": {
-              "iTunes": 14.332,
-              "Apple Music": 15.84
-            },
-            "score": 30.172,
-            "editorialSources": []
-          }
-        ],
-        [
-          "Julia",
-          "Passe... comme tu sais (Instrumental)",
+          "Doja Cat",
+          "GIRLJUNK MIXTAPE",
           "Pop",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2c/68/a7/2c68a7a1-979e-249a-ba66-3c615520fa86/cover.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/8c/5e/c48c5ea4-d884-68a2-4c9a-c6a211e28f64/196875112778.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-25",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "fr",
-                "rank": 13,
-                "size": 100,
-                "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=14/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/fr/album/passe-comme-tu-sais-instrumental/6845471240?uo=4",
-            "catalogId": "6845471240",
-            "ranking": {
-              "iTunes": 12.672
-            },
-            "score": 12.672,
-            "editorialSources": []
-          }
-        ],
-        [
-          "JonIsJustTooLoud",
-          "Jon Is Just Too Emo",
-          "Pop",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/58/77/d4587755-4fb0-3415-a2a7-b692c280283a/artwork.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-22",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "no",
-                "rank": 62,
-                "size": 100,
-                "url": "https://itunes.apple.com/no/rss/topalbums/limit=100/genre=14/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/no/album/jon-is-just-too-emo/6850482426?uo=4",
-            "catalogId": "6850482426",
-            "ranking": {
-              "iTunes": 5.616
-            },
-            "score": 5.616,
-            "editorialSources": []
-          }
-        ]
-      ]
-    },
-    {
-      "source": "SLIPP",
-      "title": "Hip-hop · Ukens album",
-      "date": "2026-12-25",
-      "items": [
-        [
-          "Gazo & Freeze Corleone",
-          "CODE NOIR",
-          "Hip-hop/Rap",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/35/33/3c3533a7-7700-001c-a5cb-c82d145ab7d5/711641154471.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-25",
+            "releaseDate": "2026-12-26",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "Apple Music v2",
-                "country": "fr",
+                "country": "us",
                 "rank": 2,
+                "size": 100,
+                "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/albums.json"
+              },
+              {
+                "source": "Apple Music v2",
+                "country": "gb",
+                "rank": 8,
+                "size": 100,
+                "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/albums.json"
+              },
+              {
+                "source": "Apple Music v2",
+                "country": "no",
+                "rank": 8,
+                "size": 100,
+                "url": "https://rss.marketingtools.apple.com/api/v2/no/music/most-played/100/albums.json"
+              },
+              {
+                "source": "Apple Music v2",
+                "country": "se",
+                "rank": 12,
+                "size": 100,
+                "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
+              },
+              {
+                "source": "Apple Music v2",
+                "country": "de",
+                "rank": 29,
+                "size": 100,
+                "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
+              },
+              {
+                "source": "Apple Music v2",
+                "country": "fr",
+                "rank": 35,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
               },
               {
                 "source": "Apple Music v2",
+                "country": "au",
+                "rank": 5,
+                "size": 100,
+                "url": "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/100/albums.json"
+              },
+              {
+                "source": "Apple Music v2",
                 "country": "ca",
-                "rank": 35,
+                "rank": 5,
                 "size": 100,
                 "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/albums.json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/fr/album/code-noir/6832519088?uo=4",
-            "catalogId": "6832519088",
-            "ranking": {
-              "Apple Music": 18.975
-            },
-            "score": 18.975,
-            "editorialSources": []
-          }
-        ],
-        [
-          "RHYMESTER, SOIL &“PIMP”SESSIONS",
-          "Jazzy Conversations Vol. 1",
-          "ヒップホップ／ラップ",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/16/21/b116219f-da3f-8919-3412-82bd82476afa/VICL-66193.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-23",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
+              },
               {
-                "source": "iTunes Store purchases",
-                "country": "jp",
-                "rank": 1,
+                "source": "Apple Music v2",
+                "country": "nl",
+                "rank": 7,
                 "size": 100,
-                "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=18/json"
+                "url": "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/albums.json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/jp/album/jazzy-conversations-vol-1/6839885251?uo=4",
-            "catalogId": "6839885251",
+            "catalogUrl": "https://music.apple.com/us/album/girljunk-mixtape/6851317781?uo=4",
+            "catalogId": "6851317781",
             "ranking": {
-              "iTunes": 14.4
+              "Apple Music": 24.4525
             },
-            "score": 14.4,
+            "score": 24.4525,
             "editorialSources": []
           }
         ],
         [
-          "Glowing Oceans",
-          "Deep Dark Ocean",
-          "Hip-Hop/Rap",
+          "Anson Lo",
+          "Kiss & Bite",
+          "Cantopop",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/3a/16/403a161f-800a-c8d1-68d6-a6fcd873ca94/artwork.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/ba/82/a3ba822b-e293-cb4d-a0db-b183a553228d/301627921151.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-24",
+            "releaseDate": "2026-12-31",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
-                "country": "au",
-                "rank": 13,
-                "size": 100,
-                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=18/json"
-              }
-            ],
-            "catalogUrl": "https://music.apple.com/au/album/deep-dark-ocean/6851981810?uo=4",
-            "catalogId": "6851981810",
-            "ranking": {
-              "iTunes": 12.672
-            },
-            "score": 12.672,
-            "editorialSources": []
-          }
-        ],
-        [
-          "narpy",
-          "handwarmers",
-          "Hip-Hop/Rap",
-          "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/6a/e7/226ae71c-9915-010c-c5be-4279b8d30877/artwork.jpg/100x100bb.jpg",
-          {
-            "releaseDate": "2026-12-25",
-            "label": "Populært nå",
-            "articles": [],
-            "signals": [
-              {
-                "source": "iTunes Store purchases",
-                "country": "au",
+                "country": "gb",
                 "rank": 19,
                 "size": 100,
-                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=18/json"
+                "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=14/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/au/album/handwarmers/6849562883?uo=4",
-            "catalogId": "6849562883",
+            "catalogUrl": "https://music.apple.com/gb/album/kiss-bite/6850973992?uo=4",
+            "catalogId": "6850973992",
             "ranking": {
               "iTunes": 11.808
             },
@@ -521,30 +426,213 @@
           }
         ],
         [
-          "霊臨(TAMARIN) & soakubeats",
-          "私たちが見た未来",
-          "ヒップホップ／ラップ",
+          "森森鈴蘭",
+          "破曉前的呢喃",
+          "マンドポップ",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/ba/ad/a5baad87-4c34-3838-ca68-60dac2bbb8b5/4526180774259.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/e7/6f/51e76f2a-0c49-8a10-5745-b456e88343c8/193017220124.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-23",
+            "releaseDate": "2027-01-01",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
                 "country": "jp",
-                "rank": 24,
+                "rank": 30,
                 "size": 100,
-                "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=18/json"
+                "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=14/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/jp/album/%E7%A7%81%E3%81%9F%E3%81%A1%E3%81%8C%E8%A6%8B%E3%81%9F%E6%9C%AA%E6%9D%A5/6848459682?uo=4",
-            "catalogId": "6848459682",
+            "catalogUrl": "https://music.apple.com/jp/album/%E7%A0%B4%E6%9B%89%E5%89%8D%E7%9A%84%E5%91%A2%E5%96%83/6854075687?uo=4",
+            "catalogId": "6854075687",
             "ranking": {
-              "iTunes": 11.088
+              "iTunes": 10.224
             },
-            "score": 11.088,
+            "score": 10.224,
+            "editorialSources": []
+          }
+        ],
+        [
+          "AMIT",
+          "3⁰",
+          "Mandopop",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/11/88/501188b6-7885-8b6c-1fae-641ca3ae0132/26UM1IM61409.rgb.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-31",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "nl",
+                "rank": 40,
+                "size": 100,
+                "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=14/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/nl/album/3/6851255797?uo=4",
+            "catalogId": "6851255797",
+            "ranking": {
+              "iTunes": 8.784
+            },
+            "score": 8.784,
+            "editorialSources": []
+          }
+        ],
+        [
+          "Seoul Records",
+          "Bangkok City Pop Wave Vol.05",
+          "Pop",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/ed/d5/69edd54f-065e-5167-fd52-7780d1c67169/720534220223-copy-8bbdf8c7.png/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-29",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "se",
+                "rank": 57,
+                "size": 100,
+                "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=14/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/se/album/bangkok-city-pop-wave-vol-05/6849959347?uo=4",
+            "catalogId": "6849959347",
+            "ranking": {
+              "iTunes": 6.336
+            },
+            "score": 6.336,
+            "editorialSources": []
+          }
+        ]
+      ]
+    },
+    {
+      "source": "SLIPP",
+      "title": "Hip-hop · Ukens album",
+      "date": "2027-01-01",
+      "items": [
+        [
+          "MADEINBEN10",
+          "MADE 1N",
+          "ヒップホップ／ラップ",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/6b/e4/506be453-2811-63a1-13e2-774b22e9a890/4550798102159_cover.png/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-30",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "Apple Music v2",
+                "country": "jp",
+                "rank": 3,
+                "size": 100,
+                "url": "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/albums.json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/jp/album/made-1n/6852109159?uo=4",
+            "catalogId": "6852109159",
+            "ranking": {
+              "Apple Music": 17.64
+            },
+            "score": 17.64,
+            "editorialSources": []
+          }
+        ],
+        [
+          "Huh",
+          "BLANKET MUSIC (night covers everything)",
+          "Hip-Hop/Rap",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/66/d6/0b66d65b-d26f-3bda-30a0-7d1e2370cb78/8800440851598_cover.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-31",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "ca",
+                "rank": 14,
+                "size": 100,
+                "url": "https://itunes.apple.com/ca/rss/topalbums/limit=100/genre=18/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/ca/album/blanket-music-night-covers-everything/6852950594?uo=4",
+            "catalogId": "6852950594",
+            "ranking": {
+              "iTunes": 12.528
+            },
+            "score": 12.528,
+            "editorialSources": []
+          }
+        ],
+        [
+          "DA Uzi",
+          "WLR, Vol. 1",
+          "Hip-hop/Rap",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/a6/a7/22a6a728-706a-73ea-305a-fe32141fe73f/711641582991.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-30",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "Apple Music v2",
+                "country": "fr",
+                "rank": 83,
+                "size": 100,
+                "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/fr/album/wlr-vol-1/6848246153?uo=4",
+            "catalogId": "6848246153",
+            "ranking": {
+              "Apple Music": 3.24
+            },
+            "score": 3.24,
+            "editorialSources": []
+          }
+        ],
+        [
+          "Avoltraø",
+          "NITROUS EXCLUSIVE DON TOLIVER",
+          "Hip-hop",
+          "",
+          "https://i.scdn.co/image/ab67616d0000b27353b0b2595be916091b4090bf",
+          {
+            "releaseDate": "2027-01-01",
+            "articles": [],
+            "signals": [],
+            "spotifyUrl": "https://open.spotify.com/album/1VX6KrK4MOFdlXi87T64Ba",
+            "verification": "Spotify",
+            "genreSource": "Deezer 1179558991",
+            "ranking": {},
+            "score": 0,
+            "editorialSources": []
+          }
+        ],
+        [
+          "dabbackwood",
+          "новогодние рофланы",
+          "Hip-hop",
+          "",
+          "https://i.scdn.co/image/ab67616d0000b2733c7306fe00240ffaac4cd53d",
+          {
+            "releaseDate": "2027-01-01",
+            "articles": [],
+            "signals": [],
+            "spotifyUrl": "https://open.spotify.com/album/6U8TIsXGXvo3AIiWcaCCOi",
+            "verification": "Spotify",
+            "genreSource": "Deezer 1180360671",
+            "ranking": {},
+            "score": 0,
             "editorialSources": []
           }
         ]
@@ -553,33 +641,96 @@
     {
       "source": "SLIPP",
       "title": "Jazz · Ukens album",
-      "date": "2026-12-25",
+      "date": "2027-01-01",
       "items": [
         [
-          "Dark Jazz Noir Ambient",
-          "Dark Jazz Noir",
+          "EMMA JAZZ",
+          "Happy New Year, Here We Go",
           "Jazz",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/03/32/d8033236-e8bb-d812-a70c-90fa6f080a83/5064176048162_cover.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7d/87/a6/7d87a6bc-546a-149e-bdf8-0250b6905108/artwork.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-23",
+            "releaseDate": "2026-12-30",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
-                "country": "gb",
-                "rank": 87,
+                "country": "us",
+                "rank": 14,
                 "size": 100,
-                "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=11/json"
+                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=11/json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "de",
+                "rank": 94,
+                "size": 100,
+                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=11/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/gb/album/dark-jazz-noir/6849982492?uo=4",
-            "catalogId": "6849982492",
+            "catalogUrl": "https://music.apple.com/us/album/happy-new-year-here-we-go/6852270022?uo=4",
+            "catalogId": "6852270022",
             "ranking": {
-              "iTunes": 2.016
+              "iTunes": 12.626
             },
-            "score": 2.016,
+            "score": 12.626,
+            "editorialSources": []
+          }
+        ],
+        [
+          "Kim S. MacKenzie",
+          "Homage to the Stars: A Serenade",
+          "Jazz",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/9b/45/589b45c4-162f-5e34-6977-788657e59327/artwork.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-30",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "au",
+                "rank": 48,
+                "size": 100,
+                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=11/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/au/album/homage-to-the-stars-a-serenade/6853959106?uo=4",
+            "catalogId": "6853959106",
+            "ranking": {
+              "iTunes": 7.632
+            },
+            "score": 7.632,
+            "editorialSources": []
+          }
+        ],
+        [
+          "Francois Popineau",
+          "Better Late Than Never",
+          "Jazz",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/11/3d/9e113d3a-7a99-16dc-7694-1374f0b1f358/artwork.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-29",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "fr",
+                "rank": 77,
+                "size": 100,
+                "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=11/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/fr/album/better-late-than-never/6853698561?uo=4",
+            "catalogId": "6853698561",
+            "ranking": {
+              "iTunes": 3.456
+            },
+            "score": 3.456,
             "editorialSources": []
           }
         ]
@@ -588,33 +739,100 @@
     {
       "source": "SLIPP",
       "title": "Elektronisk · Ukens album",
-      "date": "2026-12-25",
+      "date": "2027-01-01",
       "items": [
         [
-          "Zen Zoo & Sleep Science Studio",
-          "Slowing Brainwaves (87,5 - 60 BPM)",
-          "Ambient",
+          "Ulver",
+          "Neverland II",
+          "Electronic",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/e2/91/44e291ae-3f85-01d5-7147-73f9efeda7d2/196875117858.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/79/12/cd/7912cd82-60cf-5be0-418f-72c7f5419ddc/3006.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-19",
+            "releaseDate": "2026-12-31",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
-                "country": "se",
+                "country": "us",
+                "rank": 3,
+                "size": 100,
+                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=7/json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "de",
+                "rank": 15,
+                "size": 100,
+                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "fr",
                 "rank": 23,
                 "size": 100,
-                "url": "https://itunes.apple.com/se/rss/topalbums/limit=100/genre=7/json"
+                "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=7/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/se/album/slowing-brainwaves-87-5-60-bpm/6849200359?uo=4",
-            "catalogId": "6849200359",
+            "catalogUrl": "https://music.apple.com/us/album/neverland-ii/6835805220?uo=4",
+            "catalogId": "6835805220",
             "ranking": {
-              "iTunes": 11.232
+              "iTunes": 16.408
             },
-            "score": 11.232,
+            "score": 16.408,
+            "editorialSources": []
+          }
+        ],
+        [
+          "Annabelle Kline",
+          "NYE 2027: Soulection (DJ Mix)",
+          "Dance",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/93/80/e8/9380e8ec-92b7-7b63-d3e9-45790da75961/ca163f16-9f90-4313-9313-d1249986ed21.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-31",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "Apple Music v2",
+                "country": "no",
+                "rank": 97,
+                "size": 100,
+                "url": "https://rss.marketingtools.apple.com/api/v2/no/music/most-played/100/albums.json"
+              },
+              {
+                "source": "Apple Music v2",
+                "country": "se",
+                "rank": 74,
+                "size": 100,
+                "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/no/album/nye-2027-soulection-dj-mix/6844271483?uo=4",
+            "catalogId": "6844271483",
+            "ranking": {
+              "Apple Music": 4.93
+            },
+            "score": 4.93,
+            "editorialSources": []
+          }
+        ],
+        [
+          "Sleeping At Last",
+          "Molecule 2",
+          "Elektronisk",
+          "",
+          "https://i.scdn.co/image/ab67616d0000b27387566470ada7002d55e7af06",
+          {
+            "releaseDate": "2027-01-01",
+            "articles": [],
+            "signals": [],
+            "spotifyUrl": "https://open.spotify.com/album/0VoubpShwSAoPcoDFBEXQj",
+            "verification": "Spotify",
+            "genreSource": "iTunes AU",
+            "ranking": {},
+            "score": 0,
             "editorialSources": []
           }
         ]
@@ -623,92 +841,131 @@
     {
       "source": "SLIPP",
       "title": "Metal · Ukens album",
-      "date": "2026-12-25",
+      "date": "2027-01-01",
       "items": [
         [
-          "Manntra",
-          "Wild Hunt",
+          "Thunder & Oliver",
+          "Dreams That Wake You",
           "Metal",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/b4/a7/e4b4a707-87ec-02ca-5567-40c4368846c8/810185195510.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/fd/79/08fd79a7-a4e6-e2fe-4c98-3c89bb8a5489/artwork.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-25",
+            "releaseDate": "2026-12-31",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
-                "country": "de",
-                "rank": 8,
+                "country": "us",
+                "rank": 6,
                 "size": 100,
-                "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=1153/json"
+                "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=1153/json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "gb",
+                "rank": 44,
+                "size": 100,
+                "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=1153/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/de/album/wild-hunt/6802261205?uo=4",
-            "catalogId": "6802261205",
+            "catalogUrl": "https://music.apple.com/us/album/dreams-that-wake-you/6847493355?uo=4",
+            "catalogId": "6847493355",
             "ranking": {
-              "iTunes": 13.392,
-              "Editorial": 7.5
+              "iTunes": 14.478
             },
-            "score": 20.892,
-            "editorialSources": [
-              "themidlandsrocks.co.uk"
-            ]
+            "score": 14.478,
+            "editorialSources": []
           }
         ],
         [
-          "Dead Reckoning",
-          "False Colors",
+          "Isiliel",
+          "Moonbow Empire",
           "Metal",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/8e/a7/948ea76b-8db9-f013-6ad2-6afa7eff6908/1666562.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/45/fa/d845fab6-7ee3-1833-f836-0f1801c66ff0/artwork.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-22",
+            "releaseDate": "2026-12-30",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
                 "country": "gb",
-                "rank": 21,
+                "rank": 49,
                 "size": 100,
                 "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=1153/json"
+              },
+              {
+                "source": "iTunes Store purchases",
+                "country": "au",
+                "rank": 41,
+                "size": 100,
+                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=1153/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/gb/album/false-colors/6834395803?uo=4",
-            "catalogId": "6834395803",
+            "catalogUrl": "https://music.apple.com/gb/album/moonbow-empire/6853639921?uo=4",
+            "catalogId": "6853639921",
             "ranking": {
-              "iTunes": 11.52
+              "iTunes": 9.368
             },
-            "score": 11.52,
+            "score": 9.368,
             "editorialSources": []
           }
         ],
         [
-          "Axel Frosten",
-          "When Ragnarök Calls",
+          "FALSE SUMMIT",
+          "ALL MY YEARS",
           "Metal",
           "",
-          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/cc/ac/11ccacff-7e3d-b2a8-33ed-9318c805ac24/artwork.jpg/100x100bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/c0/ca/7cc0ca23-81be-4949-3007-6c1b714d3ab1/artwork.jpg/100x100bb.jpg",
           {
-            "releaseDate": "2026-12-22",
+            "releaseDate": "2026-12-31",
             "label": "Populært nå",
             "articles": [],
             "signals": [
               {
                 "source": "iTunes Store purchases",
-                "country": "fr",
-                "rank": 33,
+                "country": "au",
+                "rank": 40,
                 "size": 100,
-                "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=1153/json"
+                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=1153/json"
               }
             ],
-            "catalogUrl": "https://music.apple.com/fr/album/when-ragnar%C3%B6k-calls/6850567836?uo=4",
-            "catalogId": "6850567836",
+            "catalogUrl": "https://music.apple.com/au/album/all-my-years/6853736169?uo=4",
+            "catalogId": "6853736169",
             "ranking": {
-              "iTunes": 9.792
+              "iTunes": 8.784
             },
-            "score": 9.792,
+            "score": 8.784,
+            "editorialSources": []
+          }
+        ],
+        [
+          "FALSE SUMMIT",
+          "EMPIRE",
+          "Metal",
+          "",
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/d7/6d/48d76d24-f88c-e29b-e557-9033183d2594/artwork.jpg/100x100bb.jpg",
+          {
+            "releaseDate": "2026-12-31",
+            "label": "Populært nå",
+            "articles": [],
+            "signals": [
+              {
+                "source": "iTunes Store purchases",
+                "country": "au",
+                "rank": 42,
+                "size": 100,
+                "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=1153/json"
+              }
+            ],
+            "catalogUrl": "https://music.apple.com/au/album/empire/6853532262?uo=4",
+            "catalogId": "6853532262",
+            "ranking": {
+              "iTunes": 8.496
+            },
+            "score": 8.496,
             "editorialSources": []
           }
         ]
@@ -716,8 +973,8 @@
     }
   ],
   "mustListen": {
-    "date": "2026-12-25",
-    "windowStart": "2026-12-19",
+    "date": "2027-01-01",
+    "windowStart": "2026-12-26",
     "weights": {
       "Apple Music": 25,
       "iTunes": 20,
@@ -729,64 +986,141 @@
     "method": "SLIPP · listeplasseringer og redaksjonelle anmeldelser",
     "albums": [
       [
-        "Sault",
-        "UNTITLED (Courage)",
-        "R&B/Soul",
+        "Doja Cat",
+        "GIRLJUNK MIXTAPE",
+        "Pop",
         "",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/d5/b8/8cd5b811-b2c8-f4e0-37b6-06f703e712ef/859760149937_cover.jpg/100x100bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/8c/5e/c48c5ea4-d884-68a2-4c9a-c6a211e28f64/196875112778.jpg/100x100bb.jpg",
         {
-          "releaseDate": "2026-12-22",
+          "releaseDate": "2026-12-26",
           "label": "Populært nå",
           "articles": [],
           "signals": [
             {
-              "source": "iTunes Store purchases",
+              "source": "Apple Music v2",
               "country": "us",
-              "rank": 1,
+              "rank": 2,
               "size": 100,
-              "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=15/json"
+              "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/albums.json"
             },
             {
               "source": "Apple Music v2",
               "country": "gb",
-              "rank": 90,
+              "rank": 8,
               "size": 100,
               "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/albums.json"
             },
             {
-              "source": "iTunes Store purchases",
-              "country": "gb",
-              "rank": 13,
-              "size": 100,
-              "url": "https://itunes.apple.com/gb/rss/topalbums/limit=100/genre=15/json"
-            },
-            {
               "source": "Apple Music v2",
               "country": "no",
-              "rank": 77,
+              "rank": 8,
               "size": 100,
               "url": "https://rss.marketingtools.apple.com/api/v2/no/music/most-played/100/albums.json"
             },
             {
               "source": "Apple Music v2",
               "country": "se",
-              "rank": 27,
+              "rank": 12,
               "size": 100,
               "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
             },
             {
-              "source": "iTunes Store purchases",
+              "source": "Apple Music v2",
               "country": "de",
-              "rank": 73,
+              "rank": 29,
               "size": 100,
-              "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=15/json"
+              "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
             },
             {
-              "source": "iTunes Store purchases",
-              "country": "au",
-              "rank": 39,
+              "source": "Apple Music v2",
+              "country": "fr",
+              "rank": 35,
               "size": 100,
-              "url": "https://itunes.apple.com/au/rss/topalbums/limit=100/genre=15/json"
+              "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
+            },
+            {
+              "source": "Apple Music v2",
+              "country": "au",
+              "rank": 5,
+              "size": 100,
+              "url": "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/100/albums.json"
+            },
+            {
+              "source": "Apple Music v2",
+              "country": "ca",
+              "rank": 5,
+              "size": 100,
+              "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/albums.json"
+            },
+            {
+              "source": "Apple Music v2",
+              "country": "nl",
+              "rank": 7,
+              "size": 100,
+              "url": "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/albums.json"
+            }
+          ],
+          "catalogUrl": "https://music.apple.com/us/album/girljunk-mixtape/6851317781?uo=4",
+          "catalogId": "6851317781",
+          "ranking": {
+            "Apple Music": 24.4525
+          },
+          "score": 24.4525,
+          "editorialSources": []
+        }
+      ],
+      [
+        "Joe Kay",
+        "NYE 2027: Soulection (DJ Mix)",
+        "Dance",
+        "",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/0f/51/130f5148-5708-d261-7d31-057eea8d2033/1a618b1e-6ed4-46ec-b9dc-4c280cc656d2.jpg/100x100bb.jpg",
+        {
+          "releaseDate": "2026-12-31",
+          "label": "Populært nå",
+          "articles": [],
+          "signals": [
+            {
+              "source": "Apple Music v2",
+              "country": "gb",
+              "rank": 62,
+              "size": 100,
+              "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/albums.json"
+            },
+            {
+              "source": "Apple Music v2",
+              "country": "no",
+              "rank": 18,
+              "size": 100,
+              "url": "https://rss.marketingtools.apple.com/api/v2/no/music/most-played/100/albums.json"
+            },
+            {
+              "source": "Apple Music v2",
+              "country": "se",
+              "rank": 9,
+              "size": 100,
+              "url": "https://rss.marketingtools.apple.com/api/v2/se/music/most-played/100/albums.json"
+            },
+            {
+              "source": "Apple Music v2",
+              "country": "de",
+              "rank": 9,
+              "size": 100,
+              "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/albums.json"
+            },
+            {
+              "source": "Apple Music v2",
+              "country": "fr",
+              "rank": 65,
+              "size": 100,
+              "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
+            },
+            {
+              "source": "Apple Music v2",
+              "country": "au",
+              "rank": 14,
+              "size": 100,
+              "url": "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/100/albums.json"
             },
             {
               "source": "Apple Music v2",
@@ -794,305 +1128,222 @@
               "rank": 24,
               "size": 100,
               "url": "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/albums.json"
-            },
-            {
-              "source": "iTunes Store purchases",
-              "country": "nl",
-              "rank": 9,
-              "size": 100,
-              "url": "https://itunes.apple.com/nl/rss/topalbums/limit=100/genre=15/json"
             }
           ],
-          "catalogUrl": "https://music.apple.com/us/album/untitled-courage/6849282205?uo=4",
-          "catalogId": "6849282205",
+          "catalogUrl": "https://music.apple.com/gb/album/nye-2027-soulection-dj-mix/6845787214?uo=4",
+          "catalogId": "6845787214",
           "ranking": {
-            "iTunes": 18.18,
-            "Apple Music": 15.7675
+            "Apple Music": 22.4925
           },
-          "score": 33.9475,
+          "score": 22.4925,
           "editorialSources": []
         }
       ],
       [
-        "MAN WITH A MISSION",
-        "THE CIRCUS",
-        "ロック",
+        "MADEINBEN10",
+        "MADE 1N",
+        "ヒップホップ／ラップ",
         "",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/b1/d5/41b1d5a1-4f74-01ce-2c8a-a27582f5c627/4547366872552.jpg/100x100bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/6b/e4/506be453-2811-63a1-13e2-774b22e9a890/4550798102159_cover.png/100x100bb.jpg",
         {
-          "releaseDate": "2026-12-23",
+          "releaseDate": "2026-12-30",
           "label": "Populært nå",
           "articles": [],
           "signals": [
             {
               "source": "Apple Music v2",
               "country": "jp",
-              "rank": 8,
+              "rank": 3,
               "size": 100,
               "url": "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/albums.json"
-            },
-            {
-              "source": "iTunes Store purchases",
-              "country": "jp",
-              "rank": 1,
-              "size": 100,
-              "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=21/json"
             }
           ],
-          "catalogUrl": "https://music.apple.com/jp/album/the-circus/6841952164?uo=4",
-          "catalogId": "6841952164",
+          "catalogUrl": "https://music.apple.com/jp/album/made-1n/6852109159?uo=4",
+          "catalogId": "6852109159",
           "ranking": {
-            "Apple Music": 16.74,
-            "iTunes": 14.4
+            "Apple Music": 17.64
           },
-          "score": 31.14,
+          "score": 17.64,
           "editorialSources": []
         }
       ],
       [
-        "BABYMONSTER",
-        "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
-        "K-pop",
+        "Vulfmon",
+        "Dott",
+        "R&B/Soul",
         "",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/43/69/174369ea-d7c4-8b2f-4ee3-7e66249c110c/4547366872576.jpg/100x100bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/34/7c/66347c21-4be0-ae2b-59a1-8f5633b943c1/artwork.jpg/100x100bb.jpg",
         {
-          "releaseDate": "2026-12-23",
+          "releaseDate": "2026-12-31",
           "label": "Populært nå",
           "articles": [],
           "signals": [
+            {
+              "source": "iTunes Store purchases",
+              "country": "us",
+              "rank": 5,
+              "size": 100,
+              "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=15/json"
+            },
             {
               "source": "iTunes Store purchases",
               "country": "fr",
-              "rank": 75,
+              "rank": 29,
               "size": 100,
-              "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=14/json"
-            },
-            {
-              "source": "Apple Music v2",
-              "country": "jp",
-              "rank": 13,
-              "size": 100,
-              "url": "https://rss.marketingtools.apple.com/api/v2/jp/music/most-played/100/albums.json"
+              "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=15/json"
             },
             {
               "source": "iTunes Store purchases",
               "country": "jp",
-              "rank": 4,
+              "rank": 3,
               "size": 100,
-              "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=14/json"
+              "url": "https://itunes.apple.com/jp/rss/topalbums/limit=100/genre=15/json"
             }
           ],
-          "catalogUrl": "https://music.apple.com/fr/album/2026-27-babymonster-world-tour-%EC%B6%A4-choom-in-japan/6844440117?uo=4",
-          "catalogId": "6844440117",
+          "catalogUrl": "https://music.apple.com/us/album/dott/6846958091?uo=4",
+          "catalogId": "6846958091",
           "ranking": {
-            "iTunes": 14.332,
-            "Apple Music": 15.84
+            "iTunes": 16.464
           },
-          "score": 30.172,
+          "score": 16.464,
           "editorialSources": []
         }
       ],
       [
-        "Manntra",
-        "Wild Hunt",
-        "Metal",
+        "Ulver",
+        "Neverland II",
+        "Electronic",
         "",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/b4/a7/e4b4a707-87ec-02ca-5567-40c4368846c8/810185195510.jpg/100x100bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/79/12/cd/7912cd82-60cf-5be0-418f-72c7f5419ddc/3006.jpg/100x100bb.jpg",
         {
-          "releaseDate": "2026-12-25",
+          "releaseDate": "2026-12-31",
           "label": "Populært nå",
           "articles": [],
           "signals": [
+            {
+              "source": "iTunes Store purchases",
+              "country": "us",
+              "rank": 3,
+              "size": 100,
+              "url": "https://itunes.apple.com/us/rss/topalbums/limit=100/genre=7/json"
+            },
             {
               "source": "iTunes Store purchases",
               "country": "de",
-              "rank": 8,
+              "rank": 15,
               "size": 100,
-              "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=1153/json"
-            }
-          ],
-          "catalogUrl": "https://music.apple.com/de/album/wild-hunt/6802261205?uo=4",
-          "catalogId": "6802261205",
-          "ranking": {
-            "iTunes": 13.392,
-            "Editorial": 7.5
-          },
-          "score": 20.892,
-          "editorialSources": [
-            "themidlandsrocks.co.uk"
-          ]
-        }
-      ],
-      [
-        "Gazo & Freeze Corleone",
-        "CODE NOIR",
-        "Hip-hop/Rap",
-        "",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/35/33/3c3533a7-7700-001c-a5cb-c82d145ab7d5/711641154471.jpg/100x100bb.jpg",
-        {
-          "releaseDate": "2026-12-25",
-          "label": "Populært nå",
-          "articles": [],
-          "signals": [
-            {
-              "source": "Apple Music v2",
-              "country": "fr",
-              "rank": 2,
-              "size": 100,
-              "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/albums.json"
+              "url": "https://itunes.apple.com/de/rss/topalbums/limit=100/genre=7/json"
             },
             {
-              "source": "Apple Music v2",
-              "country": "ca",
-              "rank": 35,
+              "source": "iTunes Store purchases",
+              "country": "fr",
+              "rank": 23,
               "size": 100,
-              "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/albums.json"
+              "url": "https://itunes.apple.com/fr/rss/topalbums/limit=100/genre=7/json"
             }
           ],
-          "catalogUrl": "https://music.apple.com/fr/album/code-noir/6832519088?uo=4",
-          "catalogId": "6832519088",
+          "catalogUrl": "https://music.apple.com/us/album/neverland-ii/6835805220?uo=4",
+          "catalogId": "6835805220",
           "ranking": {
-            "Apple Music": 18.975
+            "iTunes": 16.408
           },
-          "score": 18.975,
+          "score": 16.408,
           "editorialSources": []
         }
       ]
     ],
     "singles": [
       [
-        "RADWIMPS",
-        "4Eva song",
-        "Rock",
+        "Phineas Ward",
+        "Time After Time",
         "",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/52/6a/e2526a22-8594-f3e1-8aae-e092d8fe7ab1/0881061940685_Cover.jpg/100x100bb.jpg",
+        "",
+        "https://i.scdn.co/image/ab67616d0000b2735aa9a2ae764db284f12054f6",
         {
-          "releaseDate": "2026-12-25",
+          "releaseDate": "2027-01-01",
           "articles": [],
-          "signals": [
-            {
-              "source": "iTunes purchases",
-              "rank": 26,
-              "url": "https://itunes.apple.com/jp/rss/topsongs/limit=100/json",
-              "apple": true
-            }
-          ],
-          "ranking": {
-            "iTunes": 10.8
-          },
-          "score": 10.8,
+          "signals": [],
+          "verification": "Spotify",
+          "spotifyUrl": "https://open.spotify.com/track/66zz3KKFMqCAq62dPbgqka",
+          "spotifyAlbumId": "6d9kQR84Od6YOMAJRfeWJq",
+          "ranking": {},
+          "score": 0,
           "editorialSources": []
         }
       ],
       [
-        "Aris Jolee",
-        "To New Beginnings",
-        "R&B/Soul",
+        "Sky Holland",
+        "Tender Twilight",
         "",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/83/30/9483306d-9460-e4da-6532-f9aaba1d1a9e/artwork.jpg/100x100bb.jpg",
+        "",
+        "https://i.scdn.co/image/ab67616d0000b273604c9493bb31cebdbc0cd664",
         {
-          "releaseDate": "2026-12-25",
+          "releaseDate": "2027-01-01",
           "articles": [],
-          "signals": [
-            {
-              "source": "iTunes purchases",
-              "rank": 38,
-              "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/json",
-              "apple": true
-            },
-            {
-              "source": "iTunes purchases",
-              "rank": 59,
-              "url": "https://itunes.apple.com/gb/rss/topsongs/limit=100/json",
-              "apple": true
-            },
-            {
-              "source": "iTunes purchases",
-              "rank": 73,
-              "url": "https://itunes.apple.com/au/rss/topsongs/limit=100/json",
-              "apple": true
-            }
-          ],
-          "ranking": {
-            "iTunes": 9.072
-          },
-          "score": 9.072,
+          "signals": [],
+          "verification": "Spotify",
+          "spotifyUrl": "https://open.spotify.com/track/4EzDwrsMXzjLuTV6jlMLzG",
+          "spotifyAlbumId": "743U7w40YuKPTra2ZPNIqb",
+          "ranking": {},
+          "score": 0,
           "editorialSources": []
         }
       ],
       [
-        "Mango Silver",
-        "Feliz año nuevo",
-        "Latin",
+        "Snow in April",
+        "Sincere",
         "",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/18/5d/8c185d0b-359b-bb50-2536-95038feaa3e6/artwork.jpg/100x100bb.jpg",
+        "",
+        "https://i.scdn.co/image/ab67616d0000b27368f323d1644eba5927b2a313",
         {
-          "releaseDate": "2026-12-25",
+          "releaseDate": "2027-01-01",
           "articles": [],
-          "signals": [
-            {
-              "source": "iTunes purchases",
-              "rank": 70,
-              "url": "https://itunes.apple.com/se/rss/topsongs/limit=100/json",
-              "apple": true
-            }
-          ],
-          "ranking": {
-            "iTunes": 4.464
-          },
-          "score": 4.464,
+          "signals": [],
+          "verification": "Spotify",
+          "spotifyUrl": "https://open.spotify.com/track/3ZuQzlJ2jd79nlovv5IsNR",
+          "spotifyAlbumId": "7jfp8AB57tZpZSmesrJEK0",
+          "ranking": {},
+          "score": 0,
           "editorialSources": []
         }
       ],
       [
-        "Hans Zimmer, Kara Talve & Anže Rozman",
-        "The Boy Who Lived (from \"Harry Potter and the Philosopher's Stone\")",
-        "Soundtrack",
+        "The City of Birches",
+        "Weightless November",
         "",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/6d/ec/406dec86-720d-d2d3-61e5-db5ac05adc64/794043229725.jpg/100x100bb.jpg",
+        "",
+        "https://i.scdn.co/image/ab67616d0000b27317eae810b3741a843904a7ea",
         {
-          "releaseDate": "2026-12-25",
+          "releaseDate": "2027-01-01",
           "articles": [],
-          "signals": [
-            {
-              "source": "iTunes purchases",
-              "rank": 71,
-              "url": "https://itunes.apple.com/gb/rss/topsongs/limit=100/json",
-              "apple": true
-            }
-          ],
-          "ranking": {
-            "iTunes": 4.32
-          },
-          "score": 4.32,
+          "signals": [],
+          "verification": "Spotify",
+          "spotifyUrl": "https://open.spotify.com/track/0VZiSosYpD1wptmJIbK6Fl",
+          "spotifyAlbumId": "2jOV5Z5JQMFKgLCCMKmYf0",
+          "ranking": {},
+          "score": 0,
           "editorialSources": []
         }
       ],
       [
-        "Girls Archives.",
-        "ZendaiMimon",
-        "Anime",
+        "Victor Valverde",
+        "Me Dicen Kukis",
         "",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/0d/33/ca0d3322-fa8c-bea4-b101-d37bc10489b7/26UM1IM49911.rgb.jpg/100x100bb.jpg",
+        "",
+        "https://i.scdn.co/image/ab67616d0000b2734455b02b98b16e4acde8c55c",
         {
-          "releaseDate": "2026-12-25",
+          "releaseDate": "2027-01-01",
           "articles": [],
-          "signals": [
-            {
-              "source": "iTunes purchases",
-              "rank": 99,
-              "url": "https://itunes.apple.com/jp/rss/topsongs/limit=100/json",
-              "apple": true
-            }
-          ],
-          "ranking": {
-            "iTunes": 0.288
-          },
-          "score": 0.288,
+          "signals": [],
+          "verification": "Spotify",
+          "spotifyUrl": "https://open.spotify.com/track/3F2XjOBuecO6ZDUkHgo36R",
+          "spotifyAlbumId": "6ecjxTdwldmLVqYfqjubPR",
+          "ranking": {},
+          "score": 0,
           "editorialSources": []
         }
       ]
     ],
-    "singlesDate": "2026-12-25"
+    "singlesDate": "2027-01-01"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2027-01-01",
   "sources": {
     "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/songs.json": 100,
     "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/100/songs.json": 100,
@@ -11,19 +11,19 @@
     "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/100/songs.json": 100,
     "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/songs.json": 100,
     "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/songs.json": 100,
-    "https://itunes.apple.com/us/rss/topsongs/limit=100/json": 91,
-    "https://itunes.apple.com/gb/rss/topsongs/limit=100/json": 93,
-    "https://itunes.apple.com/no/rss/topsongs/limit=100/json": 84,
-    "https://itunes.apple.com/se/rss/topsongs/limit=100/json": 94,
-    "https://itunes.apple.com/de/rss/topsongs/limit=100/json": 92,
-    "https://itunes.apple.com/fr/rss/topsongs/limit=100/json": 89,
+    "https://itunes.apple.com/us/rss/topsongs/limit=100/json": 89,
+    "https://itunes.apple.com/gb/rss/topsongs/limit=100/json": 90,
+    "https://itunes.apple.com/no/rss/topsongs/limit=100/json": 88,
+    "https://itunes.apple.com/se/rss/topsongs/limit=100/json": 92,
+    "https://itunes.apple.com/de/rss/topsongs/limit=100/json": 96,
+    "https://itunes.apple.com/fr/rss/topsongs/limit=100/json": 98,
     "https://itunes.apple.com/jp/rss/topsongs/limit=100/json": 100,
-    "https://itunes.apple.com/au/rss/topsongs/limit=100/json": 85,
-    "https://itunes.apple.com/ca/rss/topsongs/limit=100/json": 89,
-    "https://itunes.apple.com/nl/rss/topsongs/limit=100/json": 90,
+    "https://itunes.apple.com/au/rss/topsongs/limit=100/json": 89,
+    "https://itunes.apple.com/ca/rss/topsongs/limit=100/json": 83,
+    "https://itunes.apple.com/nl/rss/topsongs/limit=100/json": 89,
     "https://charts.spotify.com/charts/view/regional-global-daily/latest": "not integrated: authenticated chart download required",
     "Spotify token": 200,
-    "Spotify candidates": 0,
+    "Spotify candidates": 59,
     "Ranking coverage": {
       "Official Charts album": 96,
       "Billboard album": 25,
@@ -33,119 +33,145 @@
       "Topplista single": 100
     }
   },
-  "checked": 12,
+  "checked": 23,
   "selected": 5,
   "selectedReleases": [
     {
-      "artist": "RADWIMPS",
-      "title": "4Eva song",
-      "releaseDate": "2026-12-25",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/52/6a/e2526a22-8594-f3e1-8aae-e092d8fe7ab1/0881061940685_Cover.jpg/100x100bb.jpg"
+      "artist": "Phineas Ward",
+      "title": "Time After Time",
+      "releaseDate": "2027-01-01",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b2735aa9a2ae764db284f12054f6"
     },
     {
-      "artist": "Aris Jolee",
-      "title": "To New Beginnings",
-      "releaseDate": "2026-12-25",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/83/30/9483306d-9460-e4da-6532-f9aaba1d1a9e/artwork.jpg/100x100bb.jpg"
+      "artist": "Sky Holland",
+      "title": "Tender Twilight",
+      "releaseDate": "2027-01-01",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b273604c9493bb31cebdbc0cd664"
     },
     {
-      "artist": "Mango Silver",
-      "title": "Feliz a\u00f1o nuevo",
-      "releaseDate": "2026-12-25",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/18/5d/8c185d0b-359b-bb50-2536-95038feaa3e6/artwork.jpg/100x100bb.jpg"
+      "artist": "Snow in April",
+      "title": "Sincere",
+      "releaseDate": "2027-01-01",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b27368f323d1644eba5927b2a313"
     },
     {
-      "artist": "Hans Zimmer, Kara Talve & An\u017ee Rozman",
-      "title": "The Boy Who Lived (from \"Harry Potter and the Philosopher's Stone\")",
-      "releaseDate": "2026-12-25",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/6d/ec/406dec86-720d-d2d3-61e5-db5ac05adc64/794043229725.jpg/100x100bb.jpg"
+      "artist": "The City of Birches",
+      "title": "Weightless November",
+      "releaseDate": "2027-01-01",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b27317eae810b3741a843904a7ea"
     },
     {
-      "artist": "Girls Archives.",
-      "title": "ZendaiMimon",
-      "releaseDate": "2026-12-25",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/0d/33/ca0d3322-fa8c-bea4-b101-d37bc10489b7/26UM1IM49911.rgb.jpg/100x100bb.jpg"
+      "artist": "Victor Valverde",
+      "title": "Me Dicen Kukis",
+      "releaseDate": "2027-01-01",
+      "artwork": "https://i.scdn.co/image/ab67616d0000b2734455b02b98b16e4acde8c55c"
     }
   ],
-  "targetDate": "2026-12-25",
+  "targetDate": "2027-01-01",
   "rejections": {
-    "no exact match": 3,
-    "MusicBrainz no verified single with artwork": 5,
-    "wrong track date": 12,
-    "MusicBrainz HTTP 503": 2
+    "wrong track date": 20,
+    "MusicBrainz HTTP 503": 10
   },
   "details": [
     {
-      "artist": "RADWIMPS",
-      "title": "4Eva song",
-      "verified": true,
-      "rejections": {}
-    },
-    {
-      "artist": "Aris Jolee",
-      "title": "To New Beginnings",
-      "verified": true,
-      "rejections": {}
-    },
-    {
-      "artist": "\u8d85\u7279\u6025 & DISH//",
-      "title": "MECHA KUCHA",
+      "artist": "ZAYLO",
+      "title": "MONTAGEM IMENSO",
       "verified": false,
-      "rejections": {
-        "no exact match": 2,
-        "MusicBrainz no verified single with artwork": 1
-      }
+      "reason": "older release or unavailable track history"
     },
     {
-      "artist": "Mango Silver",
-      "title": "Feliz a\u00f1o nuevo",
+      "artist": "Victor Valverde",
+      "title": "Me Dicen Kukis",
       "verified": true,
-      "rejections": {}
+      "reason": "verified"
     },
     {
-      "artist": "Hans Zimmer, Kara Talve & An\u017ee Rozman",
-      "title": "The Boy Who Lived (from \"Harry Potter and the Philosopher's Stone\")",
-      "verified": true,
-      "rejections": {}
+      "artist": "Valiant, Etana",
+      "title": "Triumphant",
+      "verified": false,
+      "reason": "older release or unavailable track history"
     },
     {
-      "artist": "Girls Archives.",
-      "title": "ZendaiMimon",
+      "artist": "treit",
+      "title": "She Wolf (Hardtekk)",
+      "verified": false,
+      "reason": "older release or unavailable track history"
+    },
+    {
+      "artist": "Timbuktu, Hver gang vi m\u00f8tes",
+      "title": "Dansa Ompa (Hela Norge)",
+      "verified": false,
+      "reason": "older release or unavailable track history"
+    },
+    {
+      "artist": "The Second Voice",
+      "title": "Holy Ghost",
+      "verified": false,
+      "reason": "older release or unavailable track history"
+    },
+    {
+      "artist": "The City of Birches",
+      "title": "Weightless November",
       "verified": true,
-      "rejections": {
-        "no exact match": 1
-      }
+      "reason": "verified"
+    },
+    {
+      "artist": "Swedish House Mafia, Lykke Li",
+      "title": "Happiness Is So Sad (Acoustic Version)",
+      "verified": false,
+      "reason": "older release or unavailable track history"
+    },
+    {
+      "artist": "Snow in April",
+      "title": "Sincere",
+      "verified": true,
+      "reason": "verified"
+    },
+    {
+      "artist": "Sky Travis",
+      "title": "Rainfall Dreams",
+      "verified": false,
+      "reason": "older release or unavailable track history"
+    },
+    {
+      "artist": "Sky Holland",
+      "title": "Tender Twilight",
+      "verified": true,
+      "reason": "verified"
+    },
+    {
+      "artist": "Pyotr Ilyich Tchaikovsky, Julie S\u00e9villa-Fraysse, Orchestre de la Garde r\u00e9publicaine, Bastien Stil",
+      "title": "Tchaikovsky: Variations on a Rococo Theme, Op. 33: Var. VII. Allegro vivo",
+      "verified": false,
+      "reason": "no exact title track"
+    },
+    {
+      "artist": "Phineas Ward",
+      "title": "Time After Time",
+      "verified": true,
+      "reason": "verified"
     },
     {
       "artist": "Mariah Carey",
       "title": "All I Want for Christmas Is You",
       "verified": false,
       "rejections": {
-        "MusicBrainz no verified single with artwork": 1,
-        "wrong track date": 2
+        "wrong track date": 2,
+        "MusicBrainz HTTP 503": 1
       }
     },
     {
-      "artist": "Wham!",
-      "title": "Last Christmas",
+      "artist": "Sia",
+      "title": "Snowman",
       "verified": false,
       "rejections": {
-        "MusicBrainz no verified single with artwork": 1,
-        "wrong track date": 2
+        "wrong track date": 2,
+        "MusicBrainz HTTP 503": 1
       }
     },
     {
       "artist": "Bobby Helms",
       "title": "Jingle Bell Rock",
-      "verified": false,
-      "rejections": {
-        "MusicBrainz no verified single with artwork": 1,
-        "wrong track date": 2
-      }
-    },
-    {
-      "artist": "Kelly Clarkson",
-      "title": "Underneath the Tree",
       "verified": false,
       "rejections": {
         "wrong track date": 2,
@@ -157,13 +183,58 @@
       "title": "Santa Tell Me",
       "verified": false,
       "rejections": {
-        "MusicBrainz no verified single with artwork": 1,
-        "wrong track date": 2
+        "wrong track date": 2,
+        "MusicBrainz HTTP 503": 1
       }
     },
     {
-      "artist": "Sia",
-      "title": "Snowman",
+      "artist": "Andy Williams",
+      "title": "It's the Most Wonderful Time of the Year",
+      "verified": false,
+      "rejections": {
+        "wrong track date": 2,
+        "MusicBrainz HTTP 503": 1
+      }
+    },
+    {
+      "artist": "Ashe",
+      "title": "Stop The Wedding!",
+      "verified": false,
+      "rejections": {
+        "wrong track date": 2,
+        "MusicBrainz HTTP 503": 1
+      }
+    },
+    {
+      "artist": "Justin Bieber",
+      "title": "Mistletoe",
+      "verified": false,
+      "rejections": {
+        "wrong track date": 2,
+        "MusicBrainz HTTP 503": 1
+      }
+    },
+    {
+      "artist": "WHAM",
+      "title": "LAST CHRISTMAS",
+      "verified": false,
+      "rejections": {
+        "wrong track date": 2,
+        "MusicBrainz HTTP 503": 1
+      }
+    },
+    {
+      "artist": "Tate McRae",
+      "title": "Housewife",
+      "verified": false,
+      "rejections": {
+        "wrong track date": 2,
+        "MusicBrainz HTTP 503": 1
+      }
+    },
+    {
+      "artist": "BRENDA LEE",
+      "title": "ROCKIN' AROUND THE CHRISTMAS TREE",
       "verified": false,
       "rejections": {
         "wrong track date": 2,
