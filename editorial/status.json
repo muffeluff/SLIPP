@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-31T13:01:14.749893+00:00",
-  "total": 6080,
-  "candidates": 30,
+  "updated": "2027-01-01T13:35:50.556349+00:00",
+  "total": 6192,
+  "candidates": 26,
   "sources": [
     {
       "id": "pitchfork.com",
@@ -120,8 +120,8 @@
     },
     {
       "id": "decibelmagazine.com",
-      "count": 0,
-      "status": "403 Client Error: Forbidden for url: https://www.decibelmagazine.com/feed/"
+      "count": 10,
+      "status": "ok"
     },
     {
       "id": "metalinjection.net",
