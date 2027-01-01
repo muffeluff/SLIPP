@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T02:53:02.717501+00:00",
+  "updated": "2027-01-01T22:11:48.340392+00:00",
   "date": "2027-01-01",
   "coverage": {
     "Indie": {
@@ -11,11 +11,11 @@
       "matched": 0
     },
     "Rock": {
-      "total": 2,
+      "total": 4,
       "matched": 0
     },
     "Country": {
-      "total": 2,
+      "total": 4,
       "matched": 0
     },
     "Pop": {
@@ -27,15 +27,15 @@
       "matched": 0
     },
     "Jazz": {
-      "total": 3,
+      "total": 5,
       "matched": 0
     },
     "Elektronisk": {
-      "total": 3,
+      "total": 4,
       "matched": 0
     },
     "Metal": {
-      "total": 4,
+      "total": 5,
       "matched": 0
     },
     "Singler": {
@@ -59,17 +59,17 @@
       "articles": []
     },
     {
-      "artist": "BOOMSLICK",
-      "title": "Vintage Minimal Soul Funk, Vol. 4",
-      "format": "album",
-      "releaseDate": "2026-12-30",
-      "articles": []
-    },
-    {
       "artist": "東京不良倶楽部",
       "title": "Lovers",
       "format": "album",
       "releaseDate": "2026-12-31",
+      "articles": []
+    },
+    {
+      "artist": "BOOMSLICK",
+      "title": "Vintage Minimal Soul Funk, Vol. 4",
+      "format": "album",
+      "releaseDate": "2026-12-30",
       "articles": []
     },
     {
@@ -80,10 +80,38 @@
       "articles": []
     },
     {
+      "artist": "少年ジャップ",
+      "title": "THE WILD ONE",
+      "format": "album",
+      "releaseDate": "2027-01-01",
+      "articles": []
+    },
+    {
+      "artist": "Chaotic Resemblance",
+      "title": "Holy Domination",
+      "format": "album",
+      "releaseDate": "2027-01-01",
+      "articles": []
+    },
+    {
       "artist": "Stairwell",
       "title": "In Algorithm We Trust",
       "format": "album",
       "releaseDate": "2026-12-31",
+      "articles": []
+    },
+    {
+      "artist": "Ryder James",
+      "title": "Homecoming",
+      "format": "album",
+      "releaseDate": "2027-01-01",
+      "articles": []
+    },
+    {
+      "artist": "Odin's Raven",
+      "title": "Wut The Crew Do",
+      "format": "album",
+      "releaseDate": "2026-12-30",
       "articles": []
     },
     {
@@ -108,10 +136,17 @@
       "articles": []
     },
     {
-      "artist": "Anson Lo",
-      "title": "Kiss & Bite",
+      "artist": "Sammi Cheng",
+      "title": "Power of Love",
       "format": "album",
-      "releaseDate": "2026-12-31",
+      "releaseDate": "2026-12-28",
+      "articles": []
+    },
+    {
+      "artist": "LUV TOWN",
+      "title": "KEY LIME",
+      "format": "album",
+      "releaseDate": "2027-01-01",
       "articles": []
     },
     {
@@ -122,17 +157,17 @@
       "articles": []
     },
     {
-      "artist": "AMIT",
-      "title": "3⁰",
+      "artist": "David Hababou",
+      "title": "DAVID דוד",
       "format": "album",
-      "releaseDate": "2026-12-31",
+      "releaseDate": "2027-01-01",
       "articles": []
     },
     {
-      "artist": "Seoul Records",
-      "title": "Bangkok City Pop Wave Vol.05",
+      "artist": "Samy Deluxe & DJ Desue",
+      "title": "D&D",
       "format": "album",
-      "releaseDate": "2026-12-29",
+      "releaseDate": "2027-01-01",
       "articles": []
     },
     {
@@ -140,6 +175,13 @@
       "title": "MADE 1N",
       "format": "album",
       "releaseDate": "2026-12-30",
+      "articles": []
+    },
+    {
+      "artist": "424KP",
+      "title": "Throwaways Vol.2026",
+      "format": "album",
+      "releaseDate": "2026-12-28",
       "articles": []
     },
     {
@@ -157,15 +199,8 @@
       "articles": []
     },
     {
-      "artist": "Avoltraø",
-      "title": "NITROUS EXCLUSIVE DON TOLIVER",
-      "format": "album",
-      "releaseDate": "2027-01-01",
-      "articles": []
-    },
-    {
-      "artist": "dabbackwood",
-      "title": "новогодние рофланы",
+      "artist": "松井 秀太郎",
+      "title": "ANCHOR",
       "format": "album",
       "releaseDate": "2027-01-01",
       "articles": []
@@ -175,6 +210,13 @@
       "title": "Happy New Year, Here We Go",
       "format": "album",
       "releaseDate": "2026-12-30",
+      "articles": []
+    },
+    {
+      "artist": "Greg Freeman",
+      "title": "Journey",
+      "format": "album",
+      "releaseDate": "2026-12-31",
       "articles": []
     },
     {
@@ -203,6 +245,13 @@
       "title": "NYE 2027: Soulection (DJ Mix)",
       "format": "album",
       "releaseDate": "2026-12-31",
+      "articles": []
+    },
+    {
+      "artist": "Bianca Kinane, Bradderz & Lee Viner",
+      "title": "Without You (The Remixes)",
+      "format": "album",
+      "releaseDate": "2027-01-01",
       "articles": []
     },
     {
@@ -241,36 +290,43 @@
       "articles": []
     },
     {
-      "artist": "Phineas Ward",
-      "title": "Time After Time",
+      "artist": "keisandeath",
+      "title": "Honest Lie",
+      "format": "album",
+      "releaseDate": "2027-01-01",
+      "articles": []
+    },
+    {
+      "artist": "One Trick Pony, Toby Rose & Walk on Water",
+      "title": "Live For The Day",
       "format": "single",
       "releaseDate": "2027-01-01",
       "articles": []
     },
     {
-      "artist": "Sky Holland",
-      "title": "Tender Twilight",
+      "artist": "Fay Wildhagen, Sondre Justad, Hver gang vi møtes",
+      "title": "Hjerteknuser",
       "format": "single",
       "releaseDate": "2027-01-01",
       "articles": []
     },
     {
-      "artist": "Snow in April",
-      "title": "Sincere",
+      "artist": "Flemming & Mart Hoogkamer",
+      "title": "Lekker Gaan",
       "format": "single",
       "releaseDate": "2027-01-01",
       "articles": []
     },
     {
-      "artist": "The City of Birches",
-      "title": "Weightless November",
+      "artist": "Jon Pardi",
+      "title": "Two Truths and a Lie",
       "format": "single",
       "releaseDate": "2027-01-01",
       "articles": []
     },
     {
-      "artist": "Victor Valverde",
-      "title": "Me Dicen Kukis",
+      "artist": "Walk Off the Earth",
+      "title": "My Day Just Got Better",
       "format": "single",
       "releaseDate": "2027-01-01",
       "articles": []
