@@ -1,262 +1,17 @@
 {
-  "updated": "2026-12-31T13:25:24.306366+00:00",
-  "releaseDate": "2026-12-25",
-  "windowStart": "2026-12-19",
+  "updated": "2027-01-01T13:54:21.978657+00:00",
+  "releaseDate": "2027-01-01",
+  "windowStart": "2026-12-26",
   "genres": {
-    "Breakbeat": [
+    "Breakbeat": [],
+    "Garage": [
       {
-        "artist": "Polygonia",
-        "title": "Polygonia Live: Fragments - Dark Matter",
-        "releaseDate": "2026-12-25",
-        "url": "https://music.apple.com/us/album/polygonia-live-fragments-dark-matter/6845656526?uo=2",
+        "artist": "Max Kernmayer",
+        "title": "Proper Bassline - EP",
+        "releaseDate": "2026-12-28",
+        "url": "https://music.apple.com/gb/album/proper-bassline-ep/6838386975?uo=2",
         "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/35/35/b5/3535b57a-6cca-e4b0-e7d0-33154538848a/8721741225867.png/170x170bb.png",
-        "rank": 1,
-        "country": "us",
-        "signals": {
-          "us": 100
-        },
-        "ranking": {
-          "iTunes": 14.4
-        },
-        "score": 14.4,
-        "articles": []
-      }
-    ],
-    "Garage": [],
-    "Hardcore": [
-      {
-        "artist": "ATEBOI",
-        "title": "Eclipse Beacons - EP",
-        "releaseDate": "2026-12-24",
-        "url": "https://music.apple.com/gb/album/eclipse-beacons-ep/6835554827?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/16/c2/a9/16c2a9fc-f289-1cc4-86a9-1428794b16da/cover.jpg/170x170bb.png",
-        "rank": 6,
-        "country": "gb",
-        "signals": {
-          "gb": 95
-        },
-        "ranking": {
-          "iTunes": 13.68
-        },
-        "score": 13.68,
-        "articles": []
-      },
-      {
-        "artist": "Samynator",
-        "title": "Mutation Intro EP",
-        "releaseDate": "2026-12-23",
-        "url": "https://music.apple.com/us/album/mutation-intro-ep/6847264776?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2a/5b/cb/2a5bcb14-6a2f-e61d-37a7-7e5154198b16/8721741277897.png/170x170bb.png",
-        "rank": 7,
-        "country": "us",
-        "signals": {
-          "us": 94
-        },
-        "ranking": {
-          "iTunes": 13.536
-        },
-        "score": 13.536,
-        "articles": []
-      },
-      {
-        "artist": "The Dark Horror F. Noize",
-        "title": "DARK NOIZE EP - EP",
-        "releaseDate": "2026-12-25",
-        "url": "https://music.apple.com/de/album/dark-noize-ep-ep/6850154175?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/a8/9f/eba89f12-daeb-c03a-6d5f-e22ddee65010/artwork.jpg/170x170bb.png",
-        "rank": 10,
-        "country": "de",
-        "signals": {
-          "de": 91
-        },
-        "ranking": {
-          "iTunes": 13.104
-        },
-        "score": 13.104,
-        "articles": []
-      }
-    ],
-    "House": [
-      {
-        "artist": "Dj Lexas",
-        "title": "Wild Hearts - EP",
-        "releaseDate": "2026-12-25",
-        "url": "https://music.apple.com/no/album/wild-hearts-ep/6852055280?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/fc/e4/aafce442-2150-b81a-d883-db203035a6b9/7333613773867.jpg/170x170bb.png",
-        "rank": 3,
-        "country": "no",
-        "signals": {
-          "no": 98
-        },
-        "ranking": {
-          "iTunes": 14.112
-        },
-        "score": 14.112,
-        "articles": []
-      },
-      {
-        "artist": "Zyara",
-        "title": "One last goodbye - EP",
-        "releaseDate": "2026-12-22",
-        "url": "https://music.apple.com/gb/album/one-last-goodbye-ep/6841536445?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b9/28/6a/b9286ae6-47f1-abc0-d0d1-68c9bf01ff0d/8447845639552.jpg/170x170bb.png",
-        "rank": 8,
-        "country": "gb",
-        "signals": {
-          "gb": 93
-        },
-        "ranking": {
-          "iTunes": 13.392
-        },
-        "score": 13.392,
-        "articles": []
-      },
-      {
-        "artist": "Miguel Angel Music 360",
-        "title": "Radiate",
-        "releaseDate": "2026-12-25",
-        "url": "https://music.apple.com/us/album/radiate/6842556252?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/39/31/4d/39314d1b-84c9-db32-3923-d584a3c56460/artwork.jpg/170x170bb.png",
-        "rank": 12,
-        "country": "us",
-        "signals": {
-          "us": 89
-        },
-        "ranking": {
-          "iTunes": 12.816
-        },
-        "score": 12.816,
-        "articles": []
-      },
-      {
-        "artist": "Multi-interprètes",
-        "title": "Housewave 2026",
-        "releaseDate": "2026-12-25",
-        "url": "https://music.apple.com/fr/album/housewave-2026/6841123584?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8c/93/b1/8c93b1e9-46a8-8f9c-7186-a10aef67ff85/cover.jpg/170x170bb.png",
-        "rank": 32,
-        "country": "fr",
-        "signals": {
-          "fr": 69
-        },
-        "ranking": {
-          "iTunes": 9.936
-        },
-        "score": 9.936,
-        "articles": []
-      },
-      {
-        "artist": "Multi-interprètes",
-        "title": "Best of 2026",
-        "releaseDate": "2026-12-25",
-        "url": "https://music.apple.com/fr/album/best-of-2026/6835688696?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ee/24/a9/ee24a944-0016-c0f3-1fd3-1b0e2cdc2a5b/cover.jpg/170x170bb.png",
-        "rank": 34,
-        "country": "fr",
-        "signals": {
-          "fr": 67
-        },
-        "ranking": {
-          "iTunes": 9.648
-        },
-        "score": 9.648,
-        "articles": []
-      }
-    ],
-    "Jungle/Drum & Bass": [],
-    "Techno": [
-      {
-        "artist": "Pōnky",
-        "title": "SWAMP EP - EP",
-        "releaseDate": "2026-12-24",
-        "url": "https://music.apple.com/us/album/swamp-ep-ep/6851865682?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7d/4c/17/7d4c17b1-bc00-6686-20f1-290a069595ba/artwork.jpg/170x170bb.png",
-        "rank": 56,
-        "country": "us",
-        "signals": {
-          "us": 45
-        },
-        "ranking": {
-          "iTunes": 6.48
-        },
-        "score": 6.48,
-        "articles": []
-      },
-      {
-        "artist": "MasCon",
-        "title": "Clownfarm - EP",
-        "releaseDate": "2026-12-21",
-        "url": "https://music.apple.com/de/album/clownfarm-ep/6834211710?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/b3/12/4ab312a2-25d8-2523-c013-c51181942f95/cover.jpg/170x170bb.png",
-        "rank": 85,
-        "country": "de",
-        "signals": {
-          "de": 16
-        },
-        "ranking": {
-          "iTunes": 2.304
-        },
-        "score": 2.304,
-        "articles": []
-      }
-    ],
-    "Trance": [
-      {
-        "artist": "Suanda Music",
-        "title": "Suanda True 2026 – the Highlights",
-        "releaseDate": "2026-12-21",
-        "url": "https://music.apple.com/gb/album/suanda-true-2026-the-highlights/6848310527?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/11/c1/1511c19a-64af-1168-5149-8e947310e2fe/cover.jpg/170x170bb.png",
-        "rank": 1,
-        "country": "gb",
-        "signals": {
-          "gb": 100
-        },
-        "ranking": {
-          "iTunes": 14.4
-        },
-        "score": 14.4,
-        "articles": []
-      },
-      {
-        "artist": "Various Artists",
-        "title": "Subculture 2026 (DJ Mix)",
-        "releaseDate": "2026-12-23",
-        "url": "https://music.apple.com/us/album/subculture-2026-dj-mix/6847654500?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/62/06/05620657-f286-9753-48f4-ce97f59b23e4/8718525418744.png/170x170bb.png",
-        "rank": 71,
-        "country": "us",
-        "signals": {
-          "us": 30,
-          "gb": 37,
-          "au": 93
-        },
-        "ranking": {
-          "iTunes": 14.33
-        },
-        "score": 14.33,
-        "articles": []
-      },
-      {
-        "artist": "Suanda Music",
-        "title": "Suanda Progressive 2026 – the Highlights",
-        "releaseDate": "2026-12-22",
-        "url": "https://music.apple.com/gb/album/suanda-progressive-2026-the-highlights/6847287209?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/7c/a1/3e7ca1fb-e3d9-4958-b4d9-1a9eaef4b2e9/cover.jpg/170x170bb.png",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/a3/70/1fa37079-5f5f-79d7-abae-6583a683c84a/cover.jpg/170x170bb.png",
         "rank": 2,
         "country": "gb",
         "signals": {
@@ -267,220 +22,113 @@
         },
         "score": 14.256,
         "articles": []
+      }
+    ],
+    "Hardcore": [],
+    "House": [
+      {
+        "artist": "DJ Bill Bennett",
+        "title": "Open Your Mind",
+        "releaseDate": "2027-01-01",
+        "url": "https://music.apple.com/us/album/open-your-mind/6791796632?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/09/a0/4d/09a04d92-a9a0-2c79-db14-13ba24edc357/artwork.jpg/170x170bb.png",
+        "rank": 2,
+        "country": "us",
+        "signals": {
+          "us": 99,
+          "gb": 97,
+          "de": 99,
+          "au": 98
+        },
+        "ranking": {
+          "iTunes": 18.372
+        },
+        "score": 18.372,
+        "articles": []
       },
       {
-        "artist": "Verschiedene Interpret:innen",
-        "title": "Best of FSOE 2026",
-        "releaseDate": "2026-12-21",
-        "url": "https://music.apple.com/de/album/best-of-fsoe-2026/6841510852?uo=2",
+        "artist": "Lavia",
+        "title": "The Basics",
+        "releaseDate": "2027-01-01",
+        "url": "https://music.apple.com/us/album/the-basics/6841162903?uo=2",
         "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/39/cd/6339cd58-f58a-bec7-cb4c-b9fd7f1e27c9/cover.jpg/170x170bb.png",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/e2/83/00e283c9-0d3a-4517-0cbb-8fcbc85359f0/artwork.jpg/170x170bb.png",
         "rank": 5,
+        "country": "us",
+        "signals": {
+          "us": 96,
+          "gb": 94
+        },
+        "ranking": {
+          "iTunes": 15.14
+        },
+        "score": 15.14,
+        "articles": []
+      },
+      {
+        "artist": "Noxvigor",
+        "title": "Freigeist",
+        "releaseDate": "2027-01-01",
+        "url": "https://music.apple.com/de/album/freigeist/6841005640?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/6b/5b/9b6b5b6c-c6bf-edc2-1b69-87a087230bbf/artwork.jpg/170x170bb.png",
+        "rank": 1,
         "country": "de",
         "signals": {
-          "de": 96
+          "de": 100
         },
         "ranking": {
-          "iTunes": 13.824
+          "iTunes": 14.4
         },
-        "score": 13.824,
+        "score": 14.4,
         "articles": []
       },
       {
-        "artist": "Various Artists",
-        "title": "Best of FSOE 2026",
-        "releaseDate": "2026-12-21",
-        "url": "https://music.apple.com/us/album/best-of-fsoe-2026/6841510852?uo=2",
+        "artist": "Claudia Mary",
+        "title": "A new chapter 2027",
+        "releaseDate": "2026-12-31",
+        "url": "https://music.apple.com/us/album/a-new-chapter-2027/6854927139?uo=2",
         "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/39/cd/6339cd58-f58a-bec7-cb4c-b9fd7f1e27c9/cover.jpg/170x170bb.png",
-        "rank": 55,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/fb/b8/73fbb8a9-46c6-4b50-6a4d-1decea607360/artwork.jpg/170x170bb.png",
+        "rank": 17,
         "country": "us",
         "signals": {
-          "us": 46,
-          "gb": 90
+          "us": 84
         },
         "ranking": {
-          "iTunes": 13.604
+          "iTunes": 12.096
         },
-        "score": 13.604,
+        "score": 12.096,
+        "articles": []
+      },
+      {
+        "artist": "Amin Wilder",
+        "title": "The Evolution of Being",
+        "releaseDate": "2026-12-31",
+        "url": "https://music.apple.com/us/album/the-evolution-of-being/6853861631?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/88/1b/aa881b13-8442-3187-d271-66ffb38cb452/artwork.jpg/170x170bb.png",
+        "rank": 18,
+        "country": "us",
+        "signals": {
+          "us": 83
+        },
+        "ranking": {
+          "iTunes": 11.952
+        },
+        "score": 11.952,
         "articles": []
       }
     ],
-    "Ambient": [
+    "Jungle/Drum & Bass": [
       {
-        "artist": "Zen Zoo & Sleep Science Studio",
-        "title": "Slowing Brainwaves (87,5 - 60 BPM)",
-        "releaseDate": "2026-12-19",
-        "url": "https://music.apple.com/se/album/slowing-brainwaves-87-5-60-bpm/6849200359?uo=2",
+        "artist": "Verschiedene Interpret:innen",
+        "title": "Sound of KOSEN",
+        "releaseDate": "2026-12-28",
+        "url": "https://music.apple.com/de/album/sound-of-kosen/6847754186?uo=2",
         "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/e2/91/44e291ae-3f85-01d5-7147-73f9efeda7d2/196875117858.jpg/170x170bb.png",
-        "rank": 4,
-        "country": "se",
-        "signals": {
-          "se": 97
-        },
-        "ranking": {
-          "iTunes": 13.968
-        },
-        "score": 13.968,
-        "articles": []
-      },
-      {
-        "artist": "Zen Zoo & Sleep Science Studio",
-        "title": "Stage N1: Floating Sleep - EP",
-        "releaseDate": "2026-12-21",
-        "url": "https://music.apple.com/se/album/stage-n1-floating-sleep-ep/6847104309?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/80/8a/ed808a48-1a39-daa1-736e-202ad3727ebc/196875093435.jpg/170x170bb.png",
-        "rank": 5,
-        "country": "se",
-        "signals": {
-          "se": 96
-        },
-        "ranking": {
-          "iTunes": 13.824
-        },
-        "score": 13.824,
-        "articles": []
-      },
-      {
-        "artist": "Noah",
-        "title": "The Nostalgia Collection, Vol. 1 (feat. Ephraim Sension) - EP",
-        "releaseDate": "2026-12-21",
-        "url": "https://music.apple.com/us/album/the-nostalgia-collection-vol-1-feat-ephraim-sension-ep/6850406809?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/8c/22/e68c2212-f45c-95f6-f10f-11a51f9d0dfe/059442571463.png/170x170bb.png",
-        "rank": 13,
-        "country": "us",
-        "signals": {
-          "us": 88
-        },
-        "ranking": {
-          "iTunes": 12.672
-        },
-        "score": 12.672,
-        "articles": []
-      },
-      {
-        "artist": "Califone",
-        "title": "Deceleration Three",
-        "releaseDate": "2026-12-25",
-        "url": "https://music.apple.com/gb/album/deceleration-three/6848757099?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/2a/30/712a30e3-8f4a-4ead-a831-a91918cf5030/cover.jpg/170x170bb.png",
-        "rank": 28,
-        "country": "gb",
-        "signals": {
-          "gb": 73
-        },
-        "ranking": {
-          "iTunes": 10.512
-        },
-        "score": 10.512,
-        "articles": []
-      },
-      {
-        "artist": "ChillCafé",
-        "title": "SMOOTH CHILL LOUNGE | RELAXING MUSIC",
-        "releaseDate": "2026-12-25",
-        "url": "https://music.apple.com/us/album/smooth-chill-lounge-relaxing-music/6847596351?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/84/f9/1a84f9c3-fc9c-0166-baa8-24aea4d460c6/7333613534857.jpg/170x170bb.png",
-        "rank": 90,
-        "country": "us",
-        "signals": {
-          "us": 11
-        },
-        "ranking": {
-          "iTunes": 1.584
-        },
-        "score": 1.584,
-        "articles": []
-      }
-    ],
-    "Downtempo": [
-      {
-        "artist": "Vibe Your Reality",
-        "title": "collective MANIFESTING",
-        "releaseDate": "2026-12-22",
-        "url": "https://music.apple.com/us/album/collective-manifesting/6844280918?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/ee/3c/8dee3c34-fc10-b3c4-7442-3c0b1b3080f6/artwork.jpg/170x170bb.png",
-        "rank": 10,
-        "country": "us",
-        "signals": {
-          "us": 91,
-          "gb": 57,
-          "de": 88,
-          "au": 84
-        },
-        "ranking": {
-          "iTunes": 16.31
-        },
-        "score": 16.31,
-        "articles": []
-      },
-      {
-        "artist": "Yi Li Ren Jian",
-        "title": "名可名",
-        "releaseDate": "2026-12-21",
-        "url": "https://music.apple.com/au/album/%E5%90%8D%E5%8F%AF%E5%90%8D/6847260969?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f4/b4/e8/f4b4e899-6aa2-57ff-9ac7-0b2abeda07a4/717400079467_cover.jpg/170x170bb.png",
-        "rank": 6,
-        "country": "au",
-        "signals": {
-          "au": 95
-        },
-        "ranking": {
-          "iTunes": 13.68
-        },
-        "score": 13.68,
-        "articles": []
-      },
-      {
-        "artist": "Yi Li Ren Jian",
-        "title": "非常道 - EP",
-        "releaseDate": "2026-12-21",
-        "url": "https://music.apple.com/au/album/%E9%9D%9E%E5%B8%B8%E9%81%93-ep/6847256721?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1e/44/4b/1e444b44-1065-026c-4885-7b8e79f7947d/717400079825_cover.jpg/170x170bb.png",
-        "rank": 7,
-        "country": "au",
-        "signals": {
-          "au": 94
-        },
-        "ranking": {
-          "iTunes": 13.536
-        },
-        "score": 13.536,
-        "articles": []
-      },
-      {
-        "artist": "Yi Li Ren Jian",
-        "title": "道可道",
-        "releaseDate": "2026-12-21",
-        "url": "https://music.apple.com/au/album/%E9%81%93%E5%8F%AF%E9%81%93/6845839285?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/78/ef/d678eff2-bd66-ff19-af13-3541e2325578/717400045431_cover.jpg/170x170bb.png",
-        "rank": 8,
-        "country": "au",
-        "signals": {
-          "au": 93
-        },
-        "ranking": {
-          "iTunes": 13.392
-        },
-        "score": 13.392,
-        "articles": []
-      },
-      {
-        "artist": "Makeke",
-        "title": "Tricky - EP",
-        "releaseDate": "2026-12-25",
-        "url": "https://music.apple.com/de/album/tricky-ep/6835106080?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/e4/f0/42e4f0e3-a3b6-3d0c-6835-f8c2041c72f6/00_Cover_Art.jpg/170x170bb.png",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/28/97/f52897f8-aaa0-0cbe-c62f-5ce08ff59a22/cover.jpg/170x170bb.png",
         "rank": 11,
         "country": "de",
         "signals": {
@@ -493,42 +141,210 @@
         "articles": []
       }
     ],
-    "Electronica": [
+    "Techno": [
       {
-        "artist": "zakè",
-        "title": "Rest Unto the Faint",
-        "releaseDate": "2026-12-24",
-        "url": "https://music.apple.com/us/album/rest-unto-the-faint/6847456101?uo=2",
+        "artist": "Kuhlbars",
+        "title": "MUDOKON - EP",
+        "releaseDate": "2026-12-31",
+        "url": "https://music.apple.com/de/album/mudokon-ep/6848007923?uo=2",
         "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/f1/40/1cf14036-453e-f6c5-8ba9-f8d932072727/artwork.jpg/170x170bb.png",
-        "rank": 19,
-        "country": "us",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/bd/fe/aabdfe16-ce57-5d33-96b8-701f617d8c7d/artwork.jpg/170x170bb.png",
+        "rank": 12,
+        "country": "de",
         "signals": {
-          "us": 82,
-          "gb": 41
+          "de": 89
         },
         "ranking": {
-          "iTunes": 12.382
+          "iTunes": 12.816
         },
-        "score": 12.382,
+        "score": 12.816,
         "articles": []
       },
       {
-        "artist": "Die Taube",
-        "title": "Pilgrimage",
-        "releaseDate": "2026-12-25",
-        "url": "https://music.apple.com/us/album/pilgrimage/6844641547?uo=2",
+        "artist": "皆陰詰者",
+        "title": "ambient techno",
+        "releaseDate": "2026-12-27",
+        "url": "https://music.apple.com/jp/album/ambient-techno/6852036569?uo=2",
         "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/e4/ae/00e4ae36-00aa-b302-58bc-aff399da4248/cover.jpg/170x170bb.png",
-        "rank": 82,
-        "country": "us",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/34/6f/71346f12-4f4f-ef7d-29af-194e04e25372/4550798081645_cover.jpg/170x170bb.png",
+        "rank": 37,
+        "country": "jp",
         "signals": {
-          "us": 19
+          "jp": 64
         },
         "ranking": {
-          "iTunes": 2.736
+          "iTunes": 9.216
         },
-        "score": 2.736,
+        "score": 9.216,
+        "articles": []
+      },
+      {
+        "artist": "DJ A.G. Forde",
+        "title": "No Mercy Protocol - EP",
+        "releaseDate": "2027-01-01",
+        "url": "https://music.apple.com/us/album/no-mercy-protocol-ep/6851977302?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/81/1c/e7811cb5-d3a2-8a90-56fb-c63672740609/artwork.jpg/170x170bb.png",
+        "rank": 49,
+        "country": "us",
+        "signals": {
+          "us": 52
+        },
+        "ranking": {
+          "iTunes": 7.488
+        },
+        "score": 7.488,
+        "articles": []
+      }
+    ],
+    "Trance": [
+      {
+        "artist": "Anthony Andujar Jr.",
+        "title": "Sol Morado",
+        "releaseDate": "2027-01-01",
+        "url": "https://music.apple.com/us/album/sol-morado/6853614799?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/83/7f/eb837ff7-86fe-74e6-764f-15c8c9ad9b62/artwork.jpg/170x170bb.png",
+        "rank": 4,
+        "country": "us",
+        "signals": {
+          "us": 97
+        },
+        "ranking": {
+          "iTunes": 13.968
+        },
+        "score": 13.968,
+        "articles": []
+      },
+      {
+        "artist": "Various Artists",
+        "title": "The Best of Trancemission 2026",
+        "releaseDate": "2026-12-28",
+        "url": "https://music.apple.com/jp/album/the-best-of-trancemission-2026/6850796454?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/6f/03/276f03c6-3707-bf25-cab8-dce51d995584/cover.jpg/170x170bb.png",
+        "rank": 21,
+        "country": "jp",
+        "signals": {
+          "jp": 80
+        },
+        "ranking": {
+          "iTunes": 11.52
+        },
+        "score": 11.52,
+        "articles": []
+      },
+      {
+        "artist": "TahTaOo",
+        "title": "Low Fly",
+        "releaseDate": "2026-12-30",
+        "url": "https://music.apple.com/us/album/low-fly/6851021119?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/82/2e/2e822e10-89b8-b10d-6a60-3b17e7c0b831/artwork.jpg/170x170bb.png",
+        "rank": 23,
+        "country": "us",
+        "signals": {
+          "us": 78
+        },
+        "ranking": {
+          "iTunes": 11.232
+        },
+        "score": 11.232,
+        "articles": []
+      },
+      {
+        "artist": "Thyla",
+        "title": "INFINITY",
+        "releaseDate": "2026-12-28",
+        "url": "https://music.apple.com/gb/album/infinity/6838421959?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/b0/4a/e6b04a07-1754-33c8-7c76-8121c8df4564/artwork.jpg/170x170bb.png",
+        "rank": 40,
+        "country": "gb",
+        "signals": {
+          "gb": 61
+        },
+        "ranking": {
+          "iTunes": 8.784
+        },
+        "score": 8.784,
+        "articles": []
+      }
+    ],
+    "Ambient": [],
+    "Downtempo": [
+      {
+        "artist": "Chillabytes",
+        "title": "SAVE STATE",
+        "releaseDate": "2026-12-31",
+        "url": "https://music.apple.com/us/album/save-state/6850979703?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/3d/cc/c63dcc7c-b36c-f458-00d8-3aa1e9377768/artwork.jpg/170x170bb.png",
+        "rank": 22,
+        "country": "us",
+        "signals": {
+          "us": 79
+        },
+        "ranking": {
+          "iTunes": 11.376
+        },
+        "score": 11.376,
+        "articles": []
+      }
+    ],
+    "Electronica": [
+      {
+        "artist": "Fury Road",
+        "title": "Meet Me After The World Ends",
+        "releaseDate": "2027-01-01",
+        "url": "https://music.apple.com/us/album/meet-me-after-the-world-ends/6849401810?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/80/2c/c4802c94-3158-f0aa-c00d-6c0d75955ca8/artwork.jpg/170x170bb.png",
+        "rank": 10,
+        "country": "us",
+        "signals": {
+          "us": 91
+        },
+        "ranking": {
+          "iTunes": 13.104
+        },
+        "score": 13.104,
+        "articles": []
+      },
+      {
+        "artist": "FretLevelZero",
+        "title": "Trinitarian Apocalypse",
+        "releaseDate": "2026-12-31",
+        "url": "https://music.apple.com/us/album/trinitarian-apocalypse/6843689426?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/44/58/8d44583d-f98d-fd6c-9d51-f19a463192a2/artwork.jpg/170x170bb.png",
+        "rank": 11,
+        "country": "us",
+        "signals": {
+          "us": 90
+        },
+        "ranking": {
+          "iTunes": 12.96
+        },
+        "score": 12.96,
+        "articles": []
+      },
+      {
+        "artist": "Najwa Al-Aswad & Thomas Hawk",
+        "title": "Ya Habibi Ana - EP",
+        "releaseDate": "2027-01-01",
+        "url": "https://music.apple.com/us/album/ya-habibi-ana-ep/6841724660?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d3/39/4e/d3394e54-d2df-bccc-839d-fdbdb53a11fa/artwork.jpg/170x170bb.png",
+        "rank": 63,
+        "country": "us",
+        "signals": {
+          "us": 38
+        },
+        "ranking": {
+          "iTunes": 5.472
+        },
+        "score": 5.472,
         "articles": []
       }
     ],
@@ -536,21 +352,21 @@
     "Industrial": [],
     "Dubstep": [
       {
-        "artist": "AlexAAG",
-        "title": "Basswave",
-        "releaseDate": "2026-12-25",
-        "url": "https://music.apple.com/us/album/basswave/6852490889?uo=2",
+        "artist": "Xchange",
+        "title": "Split Horizon",
+        "releaseDate": "2026-12-26",
+        "url": "https://music.apple.com/us/album/split-horizon/6852386827?uo=2",
         "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/d9/82/1fd9821d-a4c0-4716-3880-c112865ad5a3/artwork.jpg/170x170bb.png",
-        "rank": 8,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/bf/9f/25bf9f0d-7893-f908-b956-146065ad84d4/artwork.jpg/170x170bb.png",
+        "rank": 15,
         "country": "us",
         "signals": {
-          "us": 93
+          "us": 86
         },
         "ranking": {
-          "iTunes": 13.392
+          "iTunes": 12.384
         },
-        "score": 13.392,
+        "score": 12.384,
         "articles": []
       }
     ],
@@ -559,62 +375,62 @@
   "audit": {
     "Breakbeat": {
       "successfulCharts": 8,
-      "eligible": 1,
-      "selected": 1,
+      "eligible": 0,
+      "selected": 0,
       "matched": 0
     },
     "Garage": {
       "successfulCharts": 8,
-      "eligible": 0,
-      "selected": 0,
+      "eligible": 1,
+      "selected": 1,
       "matched": 0
     },
     "Hardcore": {
       "successfulCharts": 8,
-      "eligible": 3,
-      "selected": 3,
-      "matched": 0
-    },
-    "House": {
-      "successfulCharts": 8,
-      "eligible": 10,
-      "selected": 5,
-      "matched": 0
-    },
-    "Jungle/Drum & Bass": {
-      "successfulCharts": 8,
       "eligible": 0,
       "selected": 0,
       "matched": 0
     },
-    "Techno": {
-      "successfulCharts": 8,
-      "eligible": 2,
-      "selected": 2,
-      "matched": 0
-    },
-    "Trance": {
+    "House": {
       "successfulCharts": 8,
       "eligible": 9,
       "selected": 5,
       "matched": 0
     },
+    "Jungle/Drum & Bass": {
+      "successfulCharts": 8,
+      "eligible": 1,
+      "selected": 1,
+      "matched": 0
+    },
+    "Techno": {
+      "successfulCharts": 8,
+      "eligible": 3,
+      "selected": 3,
+      "matched": 0
+    },
+    "Trance": {
+      "successfulCharts": 8,
+      "eligible": 4,
+      "selected": 4,
+      "matched": 0
+    },
     "Ambient": {
       "successfulCharts": 8,
-      "eligible": 5,
-      "selected": 5,
+      "eligible": 0,
+      "selected": 0,
       "matched": 0
     },
     "Downtempo": {
-      "successfulCharts": 7,
-      "eligible": 11,
-      "selected": 5,
+      "successfulCharts": 8,
+      "eligible": 1,
+      "selected": 1,
       "matched": 0
     },
     "Electronica": {
       "successfulCharts": 8,
-      "eligible": 2,
-      "selected": 2,
+      "eligible": 3,
+      "selected": 3,
       "matched": 0
     },
     "IDM/Experimental": {
