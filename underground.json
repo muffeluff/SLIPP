@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T13:54:21.978657+00:00",
+  "updated": "2027-01-02T12:35:17.177091+00:00",
   "releaseDate": "2027-01-01",
   "windowStart": "2026-12-26",
   "genres": {
@@ -12,15 +12,15 @@
         "url": "https://music.apple.com/gb/album/proper-bassline-ep/6838386975?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/a3/70/1fa37079-5f5f-79d7-abae-6583a683c84a/cover.jpg/170x170bb.png",
-        "rank": 2,
+        "rank": 4,
         "country": "gb",
         "signals": {
-          "gb": 99
+          "gb": 97
         },
         "ranking": {
-          "iTunes": 14.256
+          "iTunes": 13.968
         },
-        "score": 14.256,
+        "score": 13.968,
         "articles": []
       }
     ],
@@ -33,18 +33,18 @@
         "url": "https://music.apple.com/us/album/open-your-mind/6791796632?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/09/a0/4d/09a04d92-a9a0-2c79-db14-13ba24edc357/artwork.jpg/170x170bb.png",
-        "rank": 2,
+        "rank": 1,
         "country": "us",
         "signals": {
-          "us": 99,
-          "gb": 97,
-          "de": 99,
-          "au": 98
+          "us": 100,
+          "gb": 98,
+          "de": 95,
+          "au": 91
         },
         "ranking": {
-          "iTunes": 18.372
+          "iTunes": 18.376
         },
-        "score": 18.372,
+        "score": 18.376,
         "articles": []
       },
       {
@@ -54,16 +54,16 @@
         "url": "https://music.apple.com/us/album/the-basics/6841162903?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/e2/83/00e283c9-0d3a-4517-0cbb-8fcbc85359f0/artwork.jpg/170x170bb.png",
-        "rank": 5,
+        "rank": 2,
         "country": "us",
         "signals": {
-          "us": 96,
-          "gb": 94
+          "us": 99,
+          "gb": 100
         },
         "ranking": {
-          "iTunes": 15.14
+          "iTunes": 15.786
         },
-        "score": 15.14,
+        "score": 15.786,
         "articles": []
       },
       {
@@ -85,43 +85,61 @@
         "articles": []
       },
       {
-        "artist": "Claudia Mary",
-        "title": "A new chapter 2027",
-        "releaseDate": "2026-12-31",
-        "url": "https://music.apple.com/us/album/a-new-chapter-2027/6854927139?uo=2",
+        "artist": "Lionel Weets",
+        "title": "Beyond the Void",
+        "releaseDate": "2026-12-28",
+        "url": "https://music.apple.com/fr/album/beyond-the-void/6853781060?uo=2",
         "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/fb/b8/73fbb8a9-46c6-4b50-6a4d-1decea607360/artwork.jpg/170x170bb.png",
-        "rank": 17,
-        "country": "us",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/88/23/86/882386c6-90f9-c742-7ee3-c4dbe0b92322/9008798798025_cover.jpg/170x170bb.png",
+        "rank": 3,
+        "country": "fr",
         "signals": {
-          "us": 84
+          "fr": 98
         },
         "ranking": {
-          "iTunes": 12.096
+          "iTunes": 14.112
         },
-        "score": 12.096,
+        "score": 14.112,
         "articles": []
       },
       {
-        "artist": "Amin Wilder",
-        "title": "The Evolution of Being",
-        "releaseDate": "2026-12-31",
-        "url": "https://music.apple.com/us/album/the-evolution-of-being/6853861631?uo=2",
+        "artist": "PNM BassVibe",
+        "title": "LUNAR AFTERIMAGE",
+        "releaseDate": "2027-01-01",
+        "url": "https://music.apple.com/au/album/lunar-afterimage/6849030342?uo=2",
         "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/88/1b/aa881b13-8442-3187-d271-66ffb38cb452/artwork.jpg/170x170bb.png",
-        "rank": 18,
-        "country": "us",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/95/77/e3/9577e31c-345b-f141-9d5c-d85e0e9d87ea/artwork.jpg/170x170bb.png",
+        "rank": 8,
+        "country": "au",
         "signals": {
-          "us": 83
+          "au": 93
         },
         "ranking": {
-          "iTunes": 11.952
+          "iTunes": 13.392
         },
-        "score": 11.952,
+        "score": 13.392,
         "articles": []
       }
     ],
     "Jungle/Drum & Bass": [
+      {
+        "artist": "Offish",
+        "title": "Last Resort",
+        "releaseDate": "2027-01-01",
+        "url": "https://music.apple.com/de/album/last-resort/6838547834?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/7c/3f/277c3ff4-870f-a31a-e7e8-0ba7f1662449/cover.jpg/170x170bb.png",
+        "rank": 2,
+        "country": "de",
+        "signals": {
+          "de": 99
+        },
+        "ranking": {
+          "iTunes": 14.256
+        },
+        "score": 14.256,
+        "articles": []
+      },
       {
         "artist": "Verschiedene Interpret:innen",
         "title": "Sound of KOSEN",
@@ -129,15 +147,15 @@
         "url": "https://music.apple.com/de/album/sound-of-kosen/6847754186?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/28/97/f52897f8-aaa0-0cbe-c62f-5ce08ff59a22/cover.jpg/170x170bb.png",
-        "rank": 11,
+        "rank": 13,
         "country": "de",
         "signals": {
-          "de": 90
+          "de": 88
         },
         "ranking": {
-          "iTunes": 12.96
+          "iTunes": 12.672
         },
-        "score": 12.96,
+        "score": 12.672,
         "articles": []
       }
     ],
@@ -149,15 +167,15 @@
         "url": "https://music.apple.com/de/album/mudokon-ep/6848007923?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/bd/fe/aabdfe16-ce57-5d33-96b8-701f617d8c7d/artwork.jpg/170x170bb.png",
-        "rank": 12,
+        "rank": 22,
         "country": "de",
         "signals": {
-          "de": 89
+          "de": 79
         },
         "ranking": {
-          "iTunes": 12.816
+          "iTunes": 11.376
         },
-        "score": 12.816,
+        "score": 11.376,
         "articles": []
       },
       {
@@ -167,15 +185,15 @@
         "url": "https://music.apple.com/jp/album/ambient-techno/6852036569?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/34/6f/71346f12-4f4f-ef7d-29af-194e04e25372/4550798081645_cover.jpg/170x170bb.png",
-        "rank": 37,
+        "rank": 44,
         "country": "jp",
         "signals": {
-          "jp": 64
+          "jp": 57
         },
         "ranking": {
-          "iTunes": 9.216
+          "iTunes": 8.208
         },
-        "score": 9.216,
+        "score": 8.208,
         "articles": []
       },
       {
@@ -185,15 +203,15 @@
         "url": "https://music.apple.com/us/album/no-mercy-protocol-ep/6851977302?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/81/1c/e7811cb5-d3a2-8a90-56fb-c63672740609/artwork.jpg/170x170bb.png",
-        "rank": 49,
+        "rank": 55,
         "country": "us",
         "signals": {
-          "us": 52
+          "us": 46
         },
         "ranking": {
-          "iTunes": 7.488
+          "iTunes": 6.624
         },
-        "score": 7.488,
+        "score": 6.624,
         "articles": []
       }
     ],
@@ -205,15 +223,15 @@
         "url": "https://music.apple.com/us/album/sol-morado/6853614799?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/83/7f/eb837ff7-86fe-74e6-764f-15c8c9ad9b62/artwork.jpg/170x170bb.png",
-        "rank": 4,
+        "rank": 15,
         "country": "us",
         "signals": {
-          "us": 97
+          "us": 86
         },
         "ranking": {
-          "iTunes": 13.968
+          "iTunes": 12.384
         },
-        "score": 13.968,
+        "score": 12.384,
         "articles": []
       },
       {
@@ -223,15 +241,15 @@
         "url": "https://music.apple.com/jp/album/the-best-of-trancemission-2026/6850796454?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/6f/03/276f03c6-3707-bf25-cab8-dce51d995584/cover.jpg/170x170bb.png",
-        "rank": 21,
+        "rank": 29,
         "country": "jp",
         "signals": {
-          "jp": 80
+          "jp": 72
         },
         "ranking": {
-          "iTunes": 11.52
+          "iTunes": 10.368
         },
-        "score": 11.52,
+        "score": 10.368,
         "articles": []
       },
       {
@@ -241,15 +259,15 @@
         "url": "https://music.apple.com/us/album/low-fly/6851021119?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/82/2e/2e822e10-89b8-b10d-6a60-3b17e7c0b831/artwork.jpg/170x170bb.png",
-        "rank": 23,
+        "rank": 34,
         "country": "us",
         "signals": {
-          "us": 78
+          "us": 67
         },
         "ranking": {
-          "iTunes": 11.232
+          "iTunes": 9.648
         },
-        "score": 11.232,
+        "score": 9.648,
         "articles": []
       },
       {
@@ -259,20 +277,129 @@
         "url": "https://music.apple.com/gb/album/infinity/6838421959?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/b0/4a/e6b04a07-1754-33c8-7c76-8121c8df4564/artwork.jpg/170x170bb.png",
-        "rank": 40,
+        "rank": 46,
         "country": "gb",
         "signals": {
-          "gb": 61
+          "gb": 55
         },
         "ranking": {
-          "iTunes": 8.784
+          "iTunes": 7.92
         },
-        "score": 8.784,
+        "score": 7.92,
         "articles": []
       }
     ],
-    "Ambient": [],
+    "Ambient": [
+      {
+        "artist": "Acerting Art",
+        "title": "Fireworks Night Ambience",
+        "releaseDate": "2026-12-31",
+        "url": "https://music.apple.com/gb/album/fireworks-night-ambience/6852714756?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/a4/00/cca4004f-215f-06a5-3063-3c1e6373b1a7/859760938432_cover.jpg/170x170bb.png",
+        "rank": 9,
+        "country": "gb",
+        "signals": {
+          "gb": 92
+        },
+        "ranking": {
+          "iTunes": 13.248
+        },
+        "score": 13.248,
+        "articles": []
+      },
+      {
+        "artist": "Sleeping At Last",
+        "title": "Molecule 2",
+        "releaseDate": "2027-01-01",
+        "url": "https://music.apple.com/us/album/molecule-2/6843924517?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/cd/d3/2ecdd340-e907-b491-b7ce-f0ca4799aea5/859752952828_cover.jpg/170x170bb.png",
+        "rank": 13,
+        "country": "us",
+        "signals": {
+          "us": 88
+        },
+        "ranking": {
+          "iTunes": 12.672
+        },
+        "score": 12.672,
+        "articles": []
+      }
+    ],
     "Downtempo": [
+      {
+        "artist": "Davspro",
+        "title": "O T I U M - EP",
+        "releaseDate": "2027-01-01",
+        "url": "https://music.apple.com/us/album/o-t-i-u-m-ep/6852670556?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/b6/ab/beb6ab8b-65f8-2353-0a44-8df47bac1ad6/artwork.jpg/170x170bb.png",
+        "rank": 3,
+        "country": "us",
+        "signals": {
+          "us": 98
+        },
+        "ranking": {
+          "iTunes": 14.112
+        },
+        "score": 14.112,
+        "articles": []
+      },
+      {
+        "artist": "Maria Davis",
+        "title": "Music For Takeoff",
+        "releaseDate": "2027-01-01",
+        "url": "https://music.apple.com/gb/album/music-for-takeoff/6850052140?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/e0/81/e6e081bc-3712-bbd8-1238-e6eec37cbf6b/artwork.jpg/170x170bb.png",
+        "rank": 6,
+        "country": "gb",
+        "signals": {
+          "gb": 95
+        },
+        "ranking": {
+          "iTunes": 13.68
+        },
+        "score": 13.68,
+        "articles": []
+      },
+      {
+        "artist": "Between Venus and Mars",
+        "title": "Is That It?",
+        "releaseDate": "2027-01-01",
+        "url": "https://music.apple.com/gb/album/is-that-it/6848900541?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/00/99/520099e6-f50e-0317-ab8f-2fa1a1ae4d76/artwork.jpg/170x170bb.png",
+        "rank": 7,
+        "country": "gb",
+        "signals": {
+          "gb": 94
+        },
+        "ranking": {
+          "iTunes": 13.536
+        },
+        "score": 13.536,
+        "articles": []
+      },
+      {
+        "artist": "Feizor",
+        "title": "The Weight Of Everything",
+        "releaseDate": "2027-01-01",
+        "url": "https://music.apple.com/gb/album/the-weight-of-everything/6825975019?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/17/30/25/17302566-4e4c-9f55-dab0-7a9294584c0f/artwork.jpg/170x170bb.png",
+        "rank": 8,
+        "country": "gb",
+        "signals": {
+          "gb": 93
+        },
+        "ranking": {
+          "iTunes": 13.392
+        },
+        "score": 13.392,
+        "articles": []
+      },
       {
         "artist": "Chillabytes",
         "title": "SAVE STATE",
@@ -280,19 +407,37 @@
         "url": "https://music.apple.com/us/album/save-state/6850979703?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/3d/cc/c63dcc7c-b36c-f458-00d8-3aa1e9377768/artwork.jpg/170x170bb.png",
-        "rank": 22,
+        "rank": 38,
         "country": "us",
         "signals": {
-          "us": 79
+          "us": 63
         },
         "ranking": {
-          "iTunes": 11.376
+          "iTunes": 9.072
         },
-        "score": 11.376,
+        "score": 9.072,
         "articles": []
       }
     ],
     "Electronica": [
+      {
+        "artist": "BT",
+        "title": "genesis.Json",
+        "releaseDate": "2027-01-01",
+        "url": "https://music.apple.com/us/album/genesis-json/6851712783?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/4a/c2/d94ac2ab-ad57-f317-ac06-08f0163a164a/8718525418980.png/170x170bb.png",
+        "rank": 1,
+        "country": "us",
+        "signals": {
+          "us": 100
+        },
+        "ranking": {
+          "iTunes": 14.4
+        },
+        "score": 14.4,
+        "articles": []
+      },
       {
         "artist": "Fury Road",
         "title": "Meet Me After The World Ends",
@@ -300,51 +445,69 @@
         "url": "https://music.apple.com/us/album/meet-me-after-the-world-ends/6849401810?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/80/2c/c4802c94-3158-f0aa-c00d-6c0d75955ca8/artwork.jpg/170x170bb.png",
-        "rank": 10,
+        "rank": 2,
         "country": "us",
         "signals": {
-          "us": 91
+          "us": 99
         },
         "ranking": {
-          "iTunes": 13.104
+          "iTunes": 14.256
         },
-        "score": 13.104,
+        "score": 14.256,
         "articles": []
       },
       {
-        "artist": "FretLevelZero",
-        "title": "Trinitarian Apocalypse",
-        "releaseDate": "2026-12-31",
-        "url": "https://music.apple.com/us/album/trinitarian-apocalypse/6843689426?uo=2",
-        "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/44/58/8d44583d-f98d-fd6c-9d51-f19a463192a2/artwork.jpg/170x170bb.png",
-        "rank": 11,
-        "country": "us",
-        "signals": {
-          "us": 90
-        },
-        "ranking": {
-          "iTunes": 12.96
-        },
-        "score": 12.96,
-        "articles": []
-      },
-      {
-        "artist": "Najwa Al-Aswad & Thomas Hawk",
-        "title": "Ya Habibi Ana - EP",
+        "artist": "nulldendria",
+        "title": "天孫帰るってよ",
         "releaseDate": "2027-01-01",
-        "url": "https://music.apple.com/us/album/ya-habibi-ana-ep/6841724660?uo=2",
+        "url": "https://music.apple.com/jp/album/%E5%A4%A9%E5%AD%AB%E5%B8%B0%E3%82%8B%E3%81%A3%E3%81%A6%E3%82%88/6851411696?uo=2",
         "source": "Apple / iTunes",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d3/39/4e/d3394e54-d2df-bccc-839d-fdbdb53a11fa/artwork.jpg/170x170bb.png",
-        "rank": 63,
-        "country": "us",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/3c/47/d93c4765-a5a3-e024-9618-f775f3d45219/artwork.jpg/170x170bb.png",
+        "rank": 4,
+        "country": "jp",
         "signals": {
-          "us": 38
+          "jp": 97
         },
         "ranking": {
-          "iTunes": 5.472
+          "iTunes": 13.968
         },
-        "score": 5.472,
+        "score": 13.968,
+        "articles": []
+      },
+      {
+        "artist": "nulldendria",
+        "title": "ヌルヌル",
+        "releaseDate": "2027-01-01",
+        "url": "https://music.apple.com/jp/album/%E3%83%8C%E3%83%AB%E3%83%8C%E3%83%AB/6851364524?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/b4/4b/56b44b6d-53d4-6ee6-f083-3d1d1ca6a31a/artwork.jpg/170x170bb.png",
+        "rank": 5,
+        "country": "jp",
+        "signals": {
+          "jp": 96
+        },
+        "ranking": {
+          "iTunes": 13.824
+        },
+        "score": 13.824,
+        "articles": []
+      },
+      {
+        "artist": "Infinite Truth",
+        "title": "Mental Momentum",
+        "releaseDate": "2027-01-01",
+        "url": "https://music.apple.com/us/album/mental-momentum/6840730360?uo=2",
+        "source": "Apple / iTunes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/b3/77/e6b37709-2779-82ee-ac37-f613fdef7bf0/artwork.jpg/170x170bb.png",
+        "rank": 9,
+        "country": "us",
+        "signals": {
+          "us": 92
+        },
+        "ranking": {
+          "iTunes": 13.248
+        },
+        "score": 13.248,
         "articles": []
       }
     ],
@@ -358,15 +521,15 @@
         "url": "https://music.apple.com/us/album/split-horizon/6852386827?uo=2",
         "source": "Apple / iTunes",
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/bf/9f/25bf9f0d-7893-f908-b956-146065ad84d4/artwork.jpg/170x170bb.png",
-        "rank": 15,
+        "rank": 18,
         "country": "us",
         "signals": {
-          "us": 86
+          "us": 83
         },
         "ranking": {
-          "iTunes": 12.384
+          "iTunes": 11.952
         },
-        "score": 12.384,
+        "score": 11.952,
         "articles": []
       }
     ],
@@ -393,14 +556,14 @@
     },
     "House": {
       "successfulCharts": 8,
-      "eligible": 9,
+      "eligible": 12,
       "selected": 5,
       "matched": 0
     },
     "Jungle/Drum & Bass": {
       "successfulCharts": 8,
-      "eligible": 1,
-      "selected": 1,
+      "eligible": 2,
+      "selected": 2,
       "matched": 0
     },
     "Techno": {
@@ -417,20 +580,20 @@
     },
     "Ambient": {
       "successfulCharts": 8,
-      "eligible": 0,
-      "selected": 0,
+      "eligible": 2,
+      "selected": 2,
       "matched": 0
     },
     "Downtempo": {
       "successfulCharts": 8,
-      "eligible": 1,
-      "selected": 1,
+      "eligible": 5,
+      "selected": 5,
       "matched": 0
     },
     "Electronica": {
       "successfulCharts": 8,
-      "eligible": 3,
-      "selected": 3,
+      "eligible": 6,
+      "selected": 5,
       "matched": 0
     },
     "IDM/Experimental": {
