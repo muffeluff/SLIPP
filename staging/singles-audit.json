@@ -11,19 +11,19 @@
     "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/100/songs.json": 100,
     "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/100/songs.json": 100,
     "https://rss.marketingtools.apple.com/api/v2/nl/music/most-played/100/songs.json": 100,
-    "https://itunes.apple.com/us/rss/topsongs/limit=100/json": 88,
+    "https://itunes.apple.com/us/rss/topsongs/limit=100/json": 87,
     "https://itunes.apple.com/gb/rss/topsongs/limit=100/json": 91,
-    "https://itunes.apple.com/no/rss/topsongs/limit=100/json": 90,
-    "https://itunes.apple.com/se/rss/topsongs/limit=100/json": 92,
+    "https://itunes.apple.com/no/rss/topsongs/limit=100/json": 88,
+    "https://itunes.apple.com/se/rss/topsongs/limit=100/json": 88,
     "https://itunes.apple.com/de/rss/topsongs/limit=100/json": 96,
-    "https://itunes.apple.com/fr/rss/topsongs/limit=100/json": 93,
+    "https://itunes.apple.com/fr/rss/topsongs/limit=100/json": 96,
     "https://itunes.apple.com/jp/rss/topsongs/limit=100/json": 100,
-    "https://itunes.apple.com/au/rss/topsongs/limit=100/json": 88,
-    "https://itunes.apple.com/ca/rss/topsongs/limit=100/json": 89,
-    "https://itunes.apple.com/nl/rss/topsongs/limit=100/json": 90,
+    "https://itunes.apple.com/au/rss/topsongs/limit=100/json": 89,
+    "https://itunes.apple.com/ca/rss/topsongs/limit=100/json": 86,
+    "https://itunes.apple.com/nl/rss/topsongs/limit=100/json": 93,
     "https://charts.spotify.com/charts/view/regional-global-daily/latest": "not integrated: authenticated chart download required",
     "Spotify token": 200,
-    "Spotify candidates": 46,
+    "Spotify candidates": 44,
     "Ranking coverage": {
       "Official Charts album": 97,
       "Billboard album": 25,
@@ -37,10 +37,16 @@
   "selected": 5,
   "selectedReleases": [
     {
-      "artist": "One Trick Pony, Toby Rose & Walk on Water",
-      "title": "Live For The Day",
+      "artist": "Ruben & Hver gang vi m\u00f8tes",
+      "title": "Dr\u00f8m videre",
       "releaseDate": "2027-01-01",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/ed/b4/3cedb44c-70cf-fcbf-eb62-c256a99fcffc/5064208270356_cover.jpg/100x100bb.jpg"
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/83/e2/ee83e28c-2216-3484-1acf-e1702a25d7af/1200220628728.jpg/100x100bb.jpg"
+    },
+    {
+      "artist": "Walk Off the Earth",
+      "title": "My Day Just Got Better",
+      "releaseDate": "2027-01-01",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b8/11/31/b81131cd-adee-8f92-ac04-c77bf47ea466/711641508397.jpg/100x100bb.jpg"
     },
     {
       "artist": "Fay Wildhagen, Sondre Justad, Hver gang vi m\u00f8tes",
@@ -59,12 +65,6 @@
       "title": "Two Truths and a Lie",
       "releaseDate": "2027-01-01",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/49/8d/6a498d8c-3f7e-c0ec-6a72-cf6524bd73c9/26UM1IM54461.rgb.jpg/100x100bb.jpg"
-    },
-    {
-      "artist": "Walk Off the Earth",
-      "title": "My Day Just Got Better",
-      "releaseDate": "2027-01-01",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b8/11/31/b81131cd-adee-8f92-ac04-c77bf47ea466/711641508397.jpg/100x100bb.jpg"
     }
   ],
   "targetDate": "2027-01-01",
@@ -91,20 +91,28 @@
       "reason": "verified"
     },
     {
-      "artist": "Valiant, Etana",
-      "title": "Triumphant",
-      "verified": true,
-      "reason": "verified"
-    },
-    {
       "artist": "treit",
       "title": "She Wolf (Hardtekk)",
       "verified": true,
       "reason": "verified"
     },
     {
-      "artist": "One Trick Pony, Toby Rose & Walk on Water",
-      "title": "Live For The Day",
+      "artist": "Timbuktu, Hver gang vi m\u00f8tes",
+      "title": "Dansa Ompa (Hela Norge)",
+      "verified": true,
+      "reason": "verified"
+    },
+    {
+      "artist": "Ruben & Hver gang vi m\u00f8tes",
+      "title": "Dr\u00f8m videre",
+      "verified": true,
+      "rejections": {
+        "no exact match": 1
+      }
+    },
+    {
+      "artist": "Walk Off the Earth",
+      "title": "My Day Just Got Better",
       "verified": true,
       "rejections": {}
     },
@@ -121,18 +129,10 @@
       "rejections": {}
     },
     {
-      "artist": "Walk Off the Earth",
-      "title": "My Day Just Got Better",
+      "artist": "Veul G\u00e8re",
+      "title": "Dikke Maoten (XXXL)",
       "verified": true,
       "rejections": {}
-    },
-    {
-      "artist": "Ruben & Hver gang vi m\u00f8tes",
-      "title": "Dr\u00f8m videre",
-      "verified": true,
-      "rejections": {
-        "no exact match": 1
-      }
     }
   ]
 }

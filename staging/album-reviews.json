@@ -1,13 +1,13 @@
 {
-  "updated": "2027-01-01T22:11:48.340392+00:00",
+  "updated": "2027-01-02T13:30:06.329448+00:00",
   "date": "2027-01-01",
   "coverage": {
     "Indie": {
-      "total": 0,
+      "total": 4,
       "matched": 0
     },
     "R&B": {
-      "total": 4,
+      "total": 5,
       "matched": 0
     },
     "Rock": {
@@ -31,7 +31,7 @@
       "matched": 0
     },
     "Elektronisk": {
-      "total": 4,
+      "total": 5,
       "matched": 0
     },
     "Metal": {
@@ -44,6 +44,34 @@
     }
   },
   "releases": [
+    {
+      "artist": "Fire EX. (滅火器)",
+      "title": "你也是夢想家",
+      "format": "album",
+      "releaseDate": "2027-01-01",
+      "articles": []
+    },
+    {
+      "artist": "Ok Listen",
+      "title": "My Heart Is Open",
+      "format": "album",
+      "releaseDate": "2027-01-01",
+      "articles": []
+    },
+    {
+      "artist": "Otto Benson",
+      "title": "Pocket Loops",
+      "format": "album",
+      "releaseDate": "2027-01-01",
+      "articles": []
+    },
+    {
+      "artist": "Leoniden",
+      "title": "if you say forever one more time, i'll remind you that we die",
+      "format": "album",
+      "releaseDate": "2027-01-01",
+      "articles": []
+    },
     {
       "artist": "Joe Kay",
       "title": "NYE 2027: Soulection (DJ Mix)",
@@ -59,17 +87,24 @@
       "articles": []
     },
     {
-      "artist": "東京不良倶楽部",
-      "title": "Lovers",
+      "artist": "Queen Vibes Manifestation",
+      "title": "Ma nouvelle ère (Volume 2)",
       "format": "album",
       "releaseDate": "2026-12-31",
       "articles": []
     },
     {
-      "artist": "BOOMSLICK",
-      "title": "Vintage Minimal Soul Funk, Vol. 4",
+      "artist": "Teng Zhang",
+      "title": "Midnight Is Ours",
       "format": "album",
-      "releaseDate": "2026-12-30",
+      "releaseDate": "2026-12-28",
+      "articles": []
+    },
+    {
+      "artist": "東京不良倶楽部",
+      "title": "Lovers",
+      "format": "album",
+      "releaseDate": "2026-12-31",
       "articles": []
     },
     {
@@ -115,13 +150,6 @@
       "articles": []
     },
     {
-      "artist": "Crazy Wally",
-      "title": "All Roads Lead to Him",
-      "format": "album",
-      "releaseDate": "2026-12-26",
-      "articles": []
-    },
-    {
       "artist": "Jessda",
       "title": "All My Tomorrows Lost You",
       "format": "album",
@@ -129,10 +157,31 @@
       "articles": []
     },
     {
+      "artist": "Crazy Wally",
+      "title": "All Roads Lead to Him",
+      "format": "album",
+      "releaseDate": "2026-12-26",
+      "articles": []
+    },
+    {
       "artist": "Doja Cat",
       "title": "GIRLJUNK MIXTAPE",
       "format": "album",
       "releaseDate": "2026-12-26",
+      "articles": []
+    },
+    {
+      "artist": "AMIT",
+      "title": "3⁰",
+      "format": "album",
+      "releaseDate": "2026-12-31",
+      "articles": []
+    },
+    {
+      "artist": "Neo",
+      "title": "Angel Number",
+      "format": "album",
+      "releaseDate": "2026-12-30",
       "articles": []
     },
     {
@@ -145,20 +194,6 @@
     {
       "artist": "LUV TOWN",
       "title": "KEY LIME",
-      "format": "album",
-      "releaseDate": "2027-01-01",
-      "articles": []
-    },
-    {
-      "artist": "森森鈴蘭",
-      "title": "破曉前的呢喃",
-      "format": "album",
-      "releaseDate": "2027-01-01",
-      "articles": []
-    },
-    {
-      "artist": "David Hababou",
-      "title": "DAVID דוד",
       "format": "album",
       "releaseDate": "2027-01-01",
       "articles": []
@@ -178,6 +213,13 @@
       "articles": []
     },
     {
+      "artist": "Obey the Altar Native",
+      "title": "4000 Reasons",
+      "format": "album",
+      "releaseDate": "2027-01-01",
+      "articles": []
+    },
+    {
       "artist": "424KP",
       "title": "Throwaways Vol.2026",
       "format": "album",
@@ -192,13 +234,6 @@
       "articles": []
     },
     {
-      "artist": "DA Uzi",
-      "title": "WLR, Vol. 1",
-      "format": "album",
-      "releaseDate": "2026-12-30",
-      "articles": []
-    },
-    {
       "artist": "松井 秀太郎",
       "title": "ANCHOR",
       "format": "album",
@@ -206,10 +241,10 @@
       "articles": []
     },
     {
-      "artist": "EMMA JAZZ",
-      "title": "Happy New Year, Here We Go",
+      "artist": "Cafe Music BGM Channel",
+      "title": "New Year Jazz 2027",
       "format": "album",
-      "releaseDate": "2026-12-30",
+      "releaseDate": "2026-12-26",
       "articles": []
     },
     {
@@ -220,8 +255,8 @@
       "articles": []
     },
     {
-      "artist": "Kim S. MacKenzie",
-      "title": "Homage to the Stars: A Serenade",
+      "artist": "EMMA JAZZ",
+      "title": "Happy New Year, Here We Go",
       "format": "album",
       "releaseDate": "2026-12-30",
       "articles": []
@@ -241,6 +276,20 @@
       "articles": []
     },
     {
+      "artist": "BT",
+      "title": "genesis.Json",
+      "format": "album",
+      "releaseDate": "2027-01-01",
+      "articles": []
+    },
+    {
+      "artist": "Fury Road",
+      "title": "Meet Me After The World Ends",
+      "format": "album",
+      "releaseDate": "2027-01-01",
+      "articles": []
+    },
+    {
       "artist": "Annabelle Kline",
       "title": "NYE 2027: Soulection (DJ Mix)",
       "format": "album",
@@ -255,8 +304,8 @@
       "articles": []
     },
     {
-      "artist": "Sleeping At Last",
-      "title": "Molecule 2",
+      "artist": "keisandeath",
+      "title": "Honest Lie",
       "format": "album",
       "releaseDate": "2027-01-01",
       "articles": []
@@ -290,15 +339,15 @@
       "articles": []
     },
     {
-      "artist": "keisandeath",
-      "title": "Honest Lie",
-      "format": "album",
+      "artist": "Ruben & Hver gang vi møtes",
+      "title": "Drøm videre",
+      "format": "single",
       "releaseDate": "2027-01-01",
       "articles": []
     },
     {
-      "artist": "One Trick Pony, Toby Rose & Walk on Water",
-      "title": "Live For The Day",
+      "artist": "Walk Off the Earth",
+      "title": "My Day Just Got Better",
       "format": "single",
       "releaseDate": "2027-01-01",
       "articles": []
@@ -320,13 +369,6 @@
     {
       "artist": "Jon Pardi",
       "title": "Two Truths and a Lie",
-      "format": "single",
-      "releaseDate": "2027-01-01",
-      "articles": []
-    },
-    {
-      "artist": "Walk Off the Earth",
-      "title": "My Day Just Got Better",
       "format": "single",
       "releaseDate": "2027-01-01",
       "articles": []
